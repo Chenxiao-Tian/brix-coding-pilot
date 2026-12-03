@@ -1,0 +1,77 @@
+# Brix Coding Pilot
+
+本仓库集中保存 **v4 代码任务样本的全部交付文件、完整评审源码、测试与来源证据**。
+
+工单：`brix-anytree-streaming-001` · 契约/评分协议：`4.0` · 参考补丁：`v2` · 交付日期：2026-12-03
+
+**当前状态：** 技术样本与评审流程已实际复核；Alex 的 E1–E4 人工终审及目标模型难度校准待完成。此项目参考公开 FrontierCode 方法，由本项目独立编写。
+
+## 先看交付文件
+
+| 文件 | 用途 |
+|---|---|
+| [Brix_Delivery_v4.zip](deliverables/Brix_Delivery_v4.zip) | 下载整套交付，包括下面所有文件和校验摘要 |
+| [Brix_Overview_v4.pdf](deliverables/Brix_Overview_v4.pdf) | 两页中文说明：任务、关键结果及验收路径 |
+| [Brix_Sample_EN_v4.pdf](deliverables/Brix_Sample_EN_v4.pdf) | 一页英文样本卡，便于转交技术评审 |
+| [Brix_Review_v4.zip](deliverables/Brix_Review_v4.zip) | 完整评审包，含参考解、评分器与原始结果 |
+| [Brix_Candidate_v4.zip](deliverables/Brix_Candidate_v4.zip) | 求解者输入：40 个文件，含题面、源码和公开测试 |
+| [Brix_Message_v4.txt](deliverables/Brix_Message_v4.txt) | 发给 Katherine 和 Alex 的群消息草稿 |
+| [Brix_Verification_v4.json](deliverables/Brix_Verification_v4.json) | 最终 ZIP 解压复核的完整记录、依赖信息及文件摘要 |
+
+## 浏览源码与证据
+
+`kit/` 与最终 Review ZIP 的解压内容逐文件一致，内部 431 项 manifest 保持不变。
+
+| 入口 | 内容 |
+|---|---|
+| [完整使用说明](kit/README.md) / [中文说明](kit/README_zh.md) | 运行、依赖、版本及证据索引 |
+| [公开题面](kit/candidate/TASK.md) | 深层遍历、搜索、渲染和一次性子节点流的行为契约 |
+| [参考补丁](kit/reference/patch_v2.diff) | 经过复核的实际修复和回归测试 |
+| [验收标准](kit/reviewer/rubric_v4.md) | B1–B9 自动门槛与 E1–E4 人工判断 |
+| [一键复核](kit/review.py) | 重放校准案例、评分器协议、来源与补充检查 |
+| [当前证据](kit/evidence/current/) | 封包前实测记录；最终包检查另见交付 JSON |
+| [独立审计](kit/evidence/audits/) | 参考解、评分器和官方来源核对 |
+| [人工审阅记录](kit/docs/current/REVIEW_DECISIONS_CN.md) | AI 辅助初审依据；人工签收仍待完成 |
+| [变更记录](kit/CHANGELOG_v4.md) / [历史材料](kit/history/) | 保留旧契约及历史结果，不改写旧试跑 |
+| [正式模型试跑协议](kit/MODEL_RUN_PROTOCOL.md) | 目标模型、预算、隔离、轨迹及判分的准备要求 |
+
+## 本地运行
+
+在仓库根目录，使用 Python 3.12 和 Git：
+
+```bash
+python3 -B kit/review.py --output-dir ./review_results
+```
+
+输出目录必须不存在或为空。默认检查使用标准库，不联网、不自动安装依赖。
+
+若要重现完整上游回归，系统还需有 Graphviz 的 `dot` 命令（实测 2.42.4），并安装固定 Python 测试依赖：
+
+```bash
+dot -V
+python3 -m venv .venv
+.venv/bin/python -m pip install -r kit/upstream_audit/test-requirements.txt
+.venv/bin/python -B kit/review.py --full-upstream --output-dir ./review_results_full
+```
+
+首次依赖安装可能联网。缺少 Graphviz 时，上游会跳过一项图像生成测试，不能复现记录中的完整 163/163。
+
+## 已测结果
+
+- 参考解 B1–B9 全通过，提交测试 9/9。
+- 8 个历史校准案例加历史 C，9/9 分类符合预期；应失败的案例确实失败。
+- 评分器协议对照 22/22；参考解和历史替代解 B 各通过 15 项补充检查。
+- 原版、参考解与历史 C 分别通过 163 项 pytest、720 条源码 doctest、160 条文档 doctest，分别计数。
+- 在 128 兄弟节点的惰性流上，参考解返回首个子行前读取 2 项，历史 C 读取 128 项。C 即使通过自带的 19 项测试，仍不满足 B7。
+- 33 个运行时源码文件及 LICENSE、METADATA，共 35/35 与官方 anytree 2.13.0 wheel 一致；37 个 RECORD 哈希匹配。
+- 最终 Review ZIP 解压后完整复跑，执行前后 431/431 个 manifest 条目匹配。
+
+完整逐项记录见 [最终验证 JSON](deliverables/Brix_Verification_v4.json)。这些是样本及评审器的验证结果，不是目标模型通过率。
+
+## 使用范围与出处
+
+仓库含参考答案和私有评分材料。安排独立求解时仅提供 Candidate 包，评审材料由评审者保管。本地评审器用于可信随包样例，进程分离不构成恶意代码沙箱；正式外部代码/模型试跑需要另行验证的隔离环境。
+
+上游 Apache-2.0 [许可证](kit/candidate/LICENSE) 和 [来源说明](kit/candidate/PROVENANCE.md) 已保留。原创 pilot 的商业条款另行约定。本仓库不代表官方 FrontierCode 结果、上游维护者签收或 Brix/Google 接收决定。
+
+历史日志中的工作区绝对路径是原始执行记录；当前入口按自身文件位置解析路径，可在其他目录运行。GitHub 根目录仅增加导航及忽略规则，冻结评审材料保持原样。
