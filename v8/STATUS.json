@@ -1,0 +1,70 @@
+{
+  "version": "v8",
+  "state": "screening_complete_continue_development",
+  "distinct_tasks": 3,
+  "screening_passes_across_distinct_tasks": 3,
+  "tasks": [
+    {
+      "task": "deltaledger",
+      "title": "DeltaLedger",
+      "task_id": "deltaledger-v8-atomic-batch",
+      "screening_attempts": 1,
+      "automatic_result": "PASS",
+      "artifact_integrity_review": "no_violation_found",
+      "formal_brix_qualified": false,
+      "formal_pass_at_3": null,
+      "freeze_sha256": "d8a5679263e3f80c18564236382f2ddff4012d036a909bf7a9de25368ecc0902",
+      "result_sha256": "b68d0149aaeff0444ac769b35b732bfaf0fb5798ab39811a89e212e0429e5f63"
+    },
+    {
+      "task": "replicatree",
+      "title": "ReplicaTree",
+      "task_id": "replicatree-v8",
+      "screening_attempts": 1,
+      "automatic_result": "PASS",
+      "artifact_integrity_review": "no_violation_found",
+      "formal_brix_qualified": false,
+      "formal_pass_at_3": null,
+      "freeze_sha256": "771e5aa3ce63e4c45b339bb5440e73deb9c5f95b32e8f2ea667c415c6baf6724",
+      "result_sha256": "8f49732713b514ebfc3e47f3220d0ffda6c9bc285acf9ae8601814398c33a470"
+    },
+    {
+      "task": "patchflux",
+      "title": "PatchFlux",
+      "task_id": "patchflux-v8",
+      "screening_attempts": 1,
+      "automatic_result": "PASS",
+      "artifact_integrity_review": "no_violation_found",
+      "formal_brix_qualified": false,
+      "formal_pass_at_3": null,
+      "freeze_sha256": "d8abd8ebb9d30a543ef8a948154b80d1285165fdf0e7b92c7602c5dbe9311d67",
+      "result_sha256": "dea95f00e6c0d066dfe544b884944640b04c621a6b2d6ce01aa04a55bd628923"
+    }
+  ],
+  "patchflux_v8_1": {
+    "task_id": "patchflux-v8.1",
+    "kind": "review_correction_revision",
+    "reference_full_gates": 29,
+    "public_test_methods": 9,
+    "fresh_model_attempts": 0,
+    "freeze_sha256": "e8103c1677b5779bd540d60d335f5db8b08c7e43586beb96081a44ca4ff440ca",
+    "formal_brix_qualified": false,
+    "formal_pass_at_3": null
+  },
+  "requested_solver_model_option": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "provider_resolved_model": null,
+  "provider_token_usage": null,
+  "fresh_context_per_attempt": true,
+  "private_feedback_before_submission": false,
+  "orchestrator_imposed_short_coding_deadline": null,
+  "enforced_filesystem_isolation": false,
+  "formal_eight_hour_budget_verified": false,
+  "formal_brix_model_harness_verified": false,
+  "formal_pass_at_3": null,
+  "notes": [
+    "Different tasks are not a pass@3 cohort.",
+    "Original screen results retain their original version; the review correction is not a fresh model result.",
+    "All passes and failures are retained. No task is claimed formally difficulty-qualified."
+  ]
+}

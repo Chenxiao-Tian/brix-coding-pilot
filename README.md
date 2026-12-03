@@ -1,6 +1,15 @@
 # Brix Coding Pilot
 
-## 最新已完成筛选：v7 三条独立路线
+## 最新完成：v8 三条路线与评测修订
+
+**三道不同任务各完成一次独立筛查，自动通过 3/3。所有结果保留，继续开发下一轮；没有任务被宣称达到 Brix 的正式难度门槛。**
+
+- [v8 任务、实际结果与下载](v8/README.md)
+- [机器可读状态](v8/STATUS.json) · [英文样本说明](v8/SAMPLE_CARD_EN.md) · [压缩包校验](v8/downloads/SHA256SUMS.txt)
+
+另附 PatchFlux v8.1 评测修订包，修复独立审计发现的两处边界问题，未改写原 v8 试跑结果。给求解模型只提供对应 Candidate 导出；旧版历史含答案。
+
+## 前一轮筛选：v7 三条独立路线
 
 **v7 的 DeltaLedger、SpanWeave、AsterScope 各完成一次全新模型筛选，均通过独立自动评分。已保留全部结果，继续开发更有挑战的版本；当前没有任务被宣称达到 Brix 的目标难度。**
 
@@ -100,4 +109,5 @@ python3 -m venv .venv
 上游 Apache-2.0 [许可证](kit/candidate/LICENSE) 和 [来源说明](kit/candidate/PROVENANCE.md) 已保留。原创 pilot 的商业条款另行约定。本仓库不代表官方 FrontierCode 结果、上游维护者签收或 Brix/Google 接收决定。
 
 历史日志中的工作区绝对路径是原始执行记录；当前入口按自身文件位置解析路径，可在其他目录运行。GitHub 根目录仅增加导航及忽略规则，冻结评审材料保持原样。
+
 

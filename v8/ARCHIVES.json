@@ -1,0 +1,68 @@
+[
+  {
+    "task": "deltaledger",
+    "file": "Brix_DeltaLedger_v8_Candidate.zip",
+    "bytes": 28393,
+    "sha256": "e8b159b44570f1c65f3e42fbb2a54ba111ab91601dec0ed6c05bf25fbeb6c076",
+    "candidate_files": 20,
+    "extraction_hashes_match_freeze": true
+  },
+  {
+    "task": "deltaledger",
+    "file": "Brix_DeltaLedger_v8_Candidate.tar.gz",
+    "bytes": 22233,
+    "sha256": "582e780f0c374c50d43e7893f36a81620e39fadc6b3b2974ed5521a3d4b08cbc",
+    "candidate_files": 20,
+    "extraction_hashes_match_freeze": true
+  },
+  {
+    "task": "replicatree",
+    "file": "Brix_ReplicaTree_v8_Candidate.zip",
+    "bytes": 12148,
+    "sha256": "5de4131158fc63e177428e8e33ed72510537101d2c1766e8bd1e1b39e0bf7e3b",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true
+  },
+  {
+    "task": "replicatree",
+    "file": "Brix_ReplicaTree_v8_Candidate.tar.gz",
+    "bytes": 10576,
+    "sha256": "6feabb01a91d619205472328ae69933c2c282fe32c3915daf5e6e3def1bb0a5e",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true
+  },
+  {
+    "task": "patchflux",
+    "file": "Brix_PatchFlux_v8_Candidate.zip",
+    "bytes": 12178,
+    "sha256": "71878dc8114146863e3c8f9e04528d34b47130f0612bf1707c2c21726b31907b",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true
+  },
+  {
+    "task": "patchflux",
+    "file": "Brix_PatchFlux_v8_Candidate.tar.gz",
+    "bytes": 10652,
+    "sha256": "06b86997bf248393a356fcfc3f27789fc89f1cb3a315d030c4ae187b9669855b",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true
+  },
+  {
+    "task_id": "patchflux-v8.1",
+    "file": "Brix_PatchFlux_v8_1_Candidate.zip",
+    "bytes": 12601,
+    "sha256": "e1070b8b621cfd713255eb3796dffad18ac1ae5eff4fd31b61b3e5a9c4feb7cc",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "e8103c1677b5779bd540d60d335f5db8b08c7e43586beb96081a44ca4ff440ca"
+  },
+  {
+    "task_id": "patchflux-v8.1",
+    "file": "Brix_PatchFlux_v8_1_Candidate.tar.gz",
+    "bytes": 10896,
+    "sha256": "7f90848b951742509b22d556cf53135d055aaaeb2b8e345997c654bbabf5088c",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "e8103c1677b5779bd540d60d335f5db8b08c7e43586beb96081a44ca4ff440ca"
+  }
+]
