@@ -1,0 +1,99 @@
+{
+  "scope": "Focused runner state checks; no release files were mutated.",
+  "checks": [
+    {
+      "id": "nonempty_output_rejected",
+      "pass": true,
+      "exit_code": 2
+    },
+    {
+      "id": "missing_optional_dependencies_not_run",
+      "pass": true,
+      "status": "NOT_RUN",
+      "unavailable": [
+        {
+          "package": "pytest",
+          "expected_version": "8.4.2",
+          "installed_version": null,
+          "matches_pin": false
+        },
+        {
+          "package": "pluggy",
+          "expected_version": "1.5.0",
+          "installed_version": null,
+          "matches_pin": false
+        },
+        {
+          "package": "iniconfig",
+          "expected_version": "2.1.0",
+          "installed_version": null,
+          "matches_pin": false
+        },
+        {
+          "package": "packaging",
+          "expected_version": "25.0",
+          "installed_version": "26.4",
+          "matches_pin": false
+        },
+        {
+          "package": "Pygments",
+          "expected_version": "2.18.0",
+          "installed_version": "2.21.0",
+          "matches_pin": false
+        },
+        {
+          "package": "test2ref",
+          "expected_version": "0.4.2",
+          "installed_version": null,
+          "matches_pin": false
+        },
+        {
+          "package": "binaryornot",
+          "expected_version": "0.4.4",
+          "installed_version": null,
+          "matches_pin": false
+        },
+        {
+          "package": "chardet",
+          "expected_version": "5.2.0",
+          "installed_version": null,
+          "matches_pin": false
+        }
+      ]
+    },
+    {
+      "id": "requested_upstream_not_run_is_overall_failure",
+      "pass": true,
+      "exit_code": 1,
+      "failed_stages": [
+        "upstream"
+      ]
+    },
+    {
+      "id": "listed_manifest_bytes_match",
+      "pass": true
+    },
+    {
+      "id": "listed_manifest_changed_bytes_rejected",
+      "pass": true,
+      "errors": [
+        "Digest mismatch: payload.txt"
+      ]
+    },
+    {
+      "id": "listed_manifest_missing_file_rejected",
+      "pass": true,
+      "errors": [
+        "payload.txt: Listed file is missing or not regular"
+      ]
+    },
+    {
+      "id": "broken_manifest_symlink_rejected",
+      "pass": true,
+      "errors": [
+        "MANIFEST.sha256 must be a regular non-symlink file."
+      ]
+    }
+  ],
+  "pass": true
+}

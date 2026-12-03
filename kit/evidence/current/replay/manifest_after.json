@@ -1,0 +1,9 @@
+{
+  "status": "SKIPPED",
+  "pass": null,
+  "present": false,
+  "reason": "MANIFEST.sha256 is absent; this is a prepackage review only.",
+  "listed_files": 0,
+  "verified_files": 0,
+  "elapsed_seconds": 0.0
+}

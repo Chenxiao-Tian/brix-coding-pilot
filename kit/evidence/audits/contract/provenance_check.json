@@ -1,0 +1,590 @@
+{
+  "recorded_at_utc": "2026-12-03T02:10:41.402935+00:00",
+  "method": "read-only bytes hashed independently; no upstream script executed",
+  "sha256_manifest": {
+    "count": 35,
+    "matches": 35,
+    "items": [
+      {
+        "path": "UPSTREAM_METADATA.txt",
+        "matches": true
+      },
+      {
+        "path": "LICENSE",
+        "matches": true
+      },
+      {
+        "path": "anytree/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/cachedsearch.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/config.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/dotexport.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/exporter/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/exporter/dictexporter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/exporter/dotexporter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/exporter/jsonexporter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/exporter/mermaidexporter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/importer/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/importer/dictimporter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/importer/jsonimporter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/iterators/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/iterators/abstractiter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/iterators/levelordergroupiter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/iterators/levelorderiter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/iterators/postorderiter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/iterators/preorderiter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/iterators/zigzaggroupiter.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/anynode.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/exceptions.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/lightnodemixin.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/node.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/nodemixin.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/symlinknode.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/symlinknodemixin.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/node/util.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/render.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/resolver.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/search.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/util/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "anytree/walker.py",
+        "matches": true
+      }
+    ]
+  },
+  "git_blob_manifest": {
+    "count": 108,
+    "matches": 108,
+    "items": [
+      {
+        "path": "conftest.py",
+        "matches": true
+      },
+      {
+        "path": "docs/api.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.cachedsearch.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.iterators.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.node.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.render.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.resolver.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.search.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.util.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/api/anytree.walker.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/dotexport.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/exporter.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/exporter/dictexporter.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/exporter/dotexporter.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/exporter/jsonexporter.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/exporter/mermaidexporter.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/importer.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/importer/dictimporter.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/importer/jsonimporter.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/index.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/installation.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/intro.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/tricks.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/tricks/consistencychecks.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/tricks/multidim.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/tricks/readonly.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/tricks/weightededges.rst",
+        "matches": true
+      },
+      {
+        "path": "docs/tricks/yaml.rst",
+        "matches": true
+      },
+      {
+        "path": "LICENSE",
+        "matches": true
+      },
+      {
+        "path": "pyproject.toml",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/cachedsearch.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/config.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/dotexport.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/exporter/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/exporter/dictexporter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/exporter/dotexporter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/exporter/jsonexporter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/exporter/mermaidexporter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/importer/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/importer/dictimporter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/importer/jsonimporter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/iterators/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/iterators/abstractiter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/iterators/levelordergroupiter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/iterators/levelorderiter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/iterators/postorderiter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/iterators/preorderiter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/iterators/zigzaggroupiter.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/anynode.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/exceptions.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/lightnodemixin.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/node.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/nodemixin.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/symlinknode.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/symlinknodemixin.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/node/util.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/render.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/resolver.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/search.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/util/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "src/anytree/walker.py",
+        "matches": true
+      },
+      {
+        "path": "tests/__init__.py",
+        "matches": true
+      },
+      {
+        "path": "tests/helper.py",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_dotexport/test_tree1/tree1.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_dotexport/test_tree2/tree2.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_dotexporter/test_tree_custom/tree_custom.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_dotexporter/test_tree_filter/tree_filter.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_dotexporter/test_tree_maxlevel/tree_maxlevel.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_dotexporter/test_tree_stop/tree_stop.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_dotexporter/test_tree/tree.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_mermaidexporter/test_tree_custom/tree_custom.md",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_mermaidexporter/test_tree_filter/tree_filter.md",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_mermaidexporter/test_tree_maxlevel/tree_maxlevel.md",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_mermaidexporter/test_tree_stop/tree_stop.md",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_mermaidexporter/test_tree/tree.md",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_uniquedotexporter/test_tree_custom/tree_custom.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_uniquedotexporter/test_tree_filter/tree_filter.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_uniquedotexporter/test_tree_maxlevel/tree_maxlevel.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_uniquedotexporter/test_tree_stop/tree_stop.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/refdata/tests.test_uniquedotexporter/test_tree/tree.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/test_cachedsearch.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_dictexporter.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_dictimporter.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_dotexport.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_dotexporter.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_examples.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_iterators.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_jsonexporter.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_jsonimporter.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_lightnode.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_mermaidexporter.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_node_attach_detach.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_node_integrity.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_node_sep.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_node_symlink.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_node.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_pickle.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_render.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_resolver.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_search.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_special_methods_access.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_uniquedotexporter.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_util.py",
+        "matches": true
+      },
+      {
+        "path": "tests/test_walker.py",
+        "matches": true
+      },
+      {
+        "path": "tests/testdata/tree1.dot",
+        "matches": true
+      },
+      {
+        "path": "tests/testdata/tree2.dot",
+        "matches": true
+      }
+    ]
+  },
+  "original_candidate_zip_vs_review_kit_candidate_differences": [],
+  "source_identity_limit": "Matches locally stored reference digests; no fresh online tag or original distribution RECORD authentication was performed by this audit."
+}

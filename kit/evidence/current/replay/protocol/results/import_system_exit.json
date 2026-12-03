@@ -1,0 +1,82 @@
+{
+  "schema_version": "4.0",
+  "status": "graded",
+  "automatic_decision": "FAIL",
+  "manual_review": "pending",
+  "recorded_at_utc": "2026-12-03T02:27:04.309215+00:00",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "patch_sha256": "7ee5aa6e827c94c01a5c692464d2e8c9633f11ce495fd431f45854c1188fbf73",
+  "worker_runs": [
+    {
+      "mode": "import",
+      "exit_code": 0,
+      "elapsed_seconds": 0.08,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "candidate_error",
+      "result_sha256": "ca84c853d005726d54eec6712e3c8c49fd1793ed7786281cfdbe35e408b6be6e",
+      "captured_output_tail": "",
+      "captured_output_chars": 0
+    }
+  ],
+  "isolation": {
+    "fresh_processes": true,
+    "security_sandbox": false,
+    "use": "Trusted local fixtures only. Do not run arbitrary third-party patches on the host."
+  },
+  "base_snapshot_sha256": "f93e3841288c058a3c33b66e01824edf3f487c8f325cbcf376947080a1d151a2",
+  "base_file_count": 40,
+  "task_sha256": "32cad9266213b2a896d27a4540afd9097211cd946e47935d36d636bba4e99bdc",
+  "rubric_sha256": "5b63a0214f9794b39182efa7ffd65d7b5e0a74a52815dabbbc945d6f46cdb6a3",
+  "verifier_sha256": {
+    "checks.py": "5eeee125a5f566e3eb9e925f5f6da878693e05c5b1df76e6a2bc77bec1672b99",
+    "upstream_examples.json": "abb114f128d94c5fe60fcd8b0c2603112c6b0e84377dd2ebba6530e53c0500f3",
+    "probes_v3.py": "34245805c665656d3fc1295c1c0067d3311e1a6f7f541ba819b612287ccca6c4",
+    "worker_v4.py": "17c16a1cb0b056ca1f2bc0a6aa9d7ceee53cf04ca85faeba5c80363d8b01ded1",
+    "evaluate_v4.py": "4d415350a3906f331431a625dcc4aa26627a3a69dec6e71562beb735ee8ffd83",
+    "rubric_v3.md": "b9a001e35725698765e8160b425e8ba57025b074acaf718db605d88f821d8a4f"
+  },
+  "patch_paths": [
+    "anytree/__init__.py",
+    "anytree/iterators/abstractiter.py",
+    "anytree/iterators/postorderiter.py",
+    "anytree/iterators/preorderiter.py",
+    "anytree/render.py",
+    "tests/test_deep_traversal.py"
+  ],
+  "submitted_snapshot_sha256": "753808a37494b089d8c44f33de7a6f3432f7c22fa859e82a5becf44d8beafbd3",
+  "changed_files": [
+    "anytree/__init__.py",
+    "anytree/iterators/abstractiter.py",
+    "anytree/iterators/postorderiter.py",
+    "anytree/iterators/preorderiter.py",
+    "anytree/render.py",
+    "tests/test_deep_traversal.py"
+  ],
+  "changed_test_files": [
+    "tests/test_deep_traversal.py"
+  ],
+  "candidate_error_detail": {
+    "worker_schema": "4.0",
+    "mode": "import",
+    "state": "candidate_error",
+    "exception_type": "SystemExit",
+    "message": "0",
+    "traceback": "Traceback (most recent call last):\n  File \"/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/worker_v4.py\", line 198, in main\n    report['result'] = perform(args, snapshot, captured)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/worker_v4.py\", line 156, in perform\n    import anytree\n  File \"/tmp/brix-v4-uood2nih/project/anytree/__init__.py\", line 57, in <module>\n    raise SystemExit(0)\nSystemExit: 0\n",
+    "captured_output_tail": "",
+    "captured_output_chars": 0
+  },
+  "automatic_gate_pass": false,
+  "failed_gate_ids": [
+    "submission_validity"
+  ],
+  "failure_category": "candidate_execution_error",
+  "error_phase": "candidate_import",
+  "error_type": "CandidateInvalid",
+  "error": "SystemExit: 0",
+  "composite_score": 0,
+  "elapsed_seconds": 0.111
+}

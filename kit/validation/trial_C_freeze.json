@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-12-01T05:01:58.895594+00:00",
+  "purpose": "prospective trial of existing v1 checks plus v1.1 supplemental probes",
+  "files": {
+    "candidate/TASK.md": "6138144f997f9507633acaf4f4f09f930bd54f70cecc182d5c655739a8f807a5",
+    "reviewer/rubric.md": "4adb64f4dc8cd4ec9a436c9d23037273de8405fde5cf3a3239f9ad49c9e9b424",
+    "reviewer/checks.py": "5eeee125a5f566e3eb9e925f5f6da878693e05c5b1df76e6a2bc77bec1672b99",
+    "reviewer/posthoc_probe.py": "4103ca57cae4f8f6dcf62289a9548cafd746939e76f1d49600ee515311c9ef0d",
+    "reviewer/grade.py": "eb5731165f8ad190f335706fd12c07ea3b172728eec29fec2f898c146a9f2038"
+  },
+  "new_checks_after_this_freeze": "must be labeled retrospective; not a new blind success-rate estimate"
+}

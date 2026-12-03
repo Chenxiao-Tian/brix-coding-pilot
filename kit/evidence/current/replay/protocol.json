@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "pass": true,
+  "total": 22,
+  "passed": 22,
+  "execution": {
+    "command": [
+      "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+      "-I",
+      "-B",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/validation/grader_protocol/protocol_regression.py",
+      "--output-dir",
+      "/tmp/brix-protocol-review-qmk7odx7/run"
+    ],
+    "timeout_seconds": 360,
+    "stdout": "logs/protocol.stdout.txt",
+    "stderr": "logs/protocol.stderr.txt",
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 13.206
+  },
+  "protocol_script_sha256": "6567418267ea5d8c8caed4cb9e3564ec2cd4c33982721bbdab622370d43e4307",
+  "result_file": "protocol/protocol_regression_results.json",
+  "scope": "Authored deterministic grader protocol controls; not hostile-Python containment or model trials.",
+  "elapsed_seconds": 13.224
+}

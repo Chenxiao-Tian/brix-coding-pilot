@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Brix_Sample_EN_v4</title><style>
+@page {
+  size: A4;
+  margin: 15mm 17mm 15mm;
+  @bottom-left { content: "CHENXIAO  /  ENGINEERING DATA PILOT"; font-family: sans-serif; font-size: 7.2pt; color: #607286; }
+  @bottom-right { content: "v4  ·  03 DEC 2026   |   " counter(page) " / " counter(pages); font-family: sans-serif; font-size: 7.2pt; color: #607286; }
+}
+* { box-sizing: border-box; }
+body { color: #172d42; font-family: 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; font-size: 9.1pt; line-height: 1.62; margin: 0; }
+h1, h2, h3, p, ul, table { margin-top: 0; }
+h1 { font-size: 23.5pt; line-height: 1.3; letter-spacing: -.4pt; margin-bottom: 3.7mm; font-weight: 700; }
+h2 { font-size: 12pt; line-height: 1.35; margin: 5mm 0 2.1mm; font-weight: 700; }
+h3 { font-size: 10pt; margin: 3mm 0 1mm; }
+p { margin-bottom: 2.1mm; }
+a { color: #087e8b; text-decoration: none; }
+code, pre { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.1pt; }
+code { color: #205970; }
+pre { background: #eef4f7; border-left: 3px solid #0b8891; padding: 2.4mm 3mm; line-height: 1.5; white-space: pre-wrap; margin: 2.6mm 0; }
+table { width: 100%; border-collapse: collapse; font-size: 8.5pt; line-height: 1.5; margin: 2mm 0 3mm; }
+th { background: #172d42; color: white; text-align: left; padding: 2mm 2.3mm; font-weight: 600; }
+td { padding: 2mm 2.3mm; border-bottom: .5pt solid #dce5eb; vertical-align: top; }
+tr:nth-child(even) td { background: #f7f9fb; }
+.eyebrow { color: #087e8b; font-size: 8.2pt; letter-spacing: 1pt; font-weight: 700; margin-bottom: 3.4mm; }
+.meta { color: #53687b; font-size: 8.4pt; margin-bottom: 3.5mm; }
+.lead { font-size: 10.3pt; line-height: 1.65; }
+.status { padding: 2.5mm 3mm; background: #eaf6f4; border-left: 3px solid #168a79; font-size: 8.8pt; margin-bottom: 4mm; }
+.muted { color: #596e80; }
+.small { font-size: 7.7pt; line-height: 1.55; }
+.callout { background: #eef4f7; padding: 3.5mm 4mm; margin: 3mm 0; border-radius: 2mm; }
+.callout p:last-child { margin-bottom: 0; }
+.numbers { display: table; width: 100%; margin: 1mm 0 2.5mm; }
+.metric { display: table-cell; width: 50%; vertical-align: top; }
+.metric strong { color: #087e8b; font-size: 28pt; font-weight: 700; line-height: 1.2; }
+.metric.bad strong { color: #b96541; }
+.metric span { display: block; font-size: 8.2pt; margin-top: .8mm; }
+.page-break { break-before: page; }
+ul { padding-left: 4.8mm; margin-bottom: 2mm; }
+li { margin-bottom: 1.1mm; }
+.file { font-family: 'DejaVu Sans Mono', monospace; font-size: 7.7pt; white-space: nowrap; }
+.source { font-size: 7.1pt; color: #5f7180; line-height: 1.5; }
+.english { font-family: 'DejaVu Sans', sans-serif; font-size: 8.8pt; line-height: 1.43; }
+.english h1 { font-size: 21pt; line-height: 1.2; margin-bottom: 2.7mm; }
+.english h2 { font-size: 10.4pt; margin-top: 3.8mm; margin-bottom: 1.4mm; }
+.english p { margin-bottom: 1.9mm; }
+.english li { margin-bottom: 1.6mm; }
+.english code, .english pre { font-size: 7.6pt; }
+.english .source { font-size: 7.1pt; }
+</style></head><body class="english"><div class="eyebrow">BRIX  /  CODE DATA SAMPLE</div><h1>Streaming trees: executable coding sample</h1>
+<p><b>Task:</b> <code>brix-anytree-streaming-001</code> · <b>Version:</b> 4.0 · <b>Contributor:</b> Chenxiao · <b>Date:</b> 03 December 2026</p>
+<h2>Task</h2>
+<p>Repair depth-first traversal, search and text rendering in the fixed anytree 2.13.0 runtime snapshot. Deep hierarchies must work beyond Python&#x27;s recursion limit while preserving node identity, ordering, filtering versus pruning, depth conventions and rendering output. One-shot child streams must be read incrementally. Retained traversal bookkeeping must follow the active path.</p>
+<p>The public brief defines default/builtin <code>list</code> rendering as streaming, preserves custom transforms and permits demand-driven postorder callbacks. Solvers submit a Git patch, executable regression tests and a short handoff.</p>
+<h2>Package and replay</h2>
+<p>The Candidate Bundle contains the brief, original runtime, public reproductions and provenance. The separate Review Kit adds reference patches, versioned acceptance rules, evaluators, raw evidence and review notes. Keep reviewer material out of future solver environments.</p>
+<p>From the extracted Review Kit root:</p>
+<pre>python3 -B review.py --output-dir ../brix_review_results</pre>
+<p>Use Python 3.12, Git and an empty output directory. Default review needs only the standard library and no network. Optional full-upstream dependencies are pinned in the README. Linux / Python 3.12.16 was measured.</p>
+<h2>Observed evidence</h2>
+<ul>
+<li><b>Reference:</b> B1–B9 passed; all nine submitted tests executed successfully. Of seven added tests transferred to the original, five exposed target-related failures and two preserved compatible behavior.</li>
+<li><b>Compatibility:</b> Original, reference v2 and historical C each passed 163 upstream pytest cases, 720 source doctest examples and 160 documentation examples, counted separately.</li>
+<li><b>Review controls:</b> Reference v2 and historical B each passed 15 additional checks. All 22 authored grader controls matched expected classifications. Eight historical calibration controls and C have versioned, retrospective replay records.</li>
+<li><b>Observable distinction:</b> With 128 lazy siblings, the first child row required two reads in reference v2 versus all 128 in C. Both read zero after the root row. C passed its 19 submitted tests but failed the streaming gate.</li>
+<li><b>Provenance:</b> All 33 runtime files plus LICENSE and METADATA matched the official PyPI wheel byte for byte; all 37 hashed RECORD entries verified.</li>
+</ul>
+<h2>Interpretation and next decision</h2>
+<p>This is an independently authored pilot informed by public FrontierCode methodology. Target-model difficulty is uncalibrated. Historical attempts lacked controlled access isolation; finite controls are not model pass rates or asymptotic proofs. AI-assisted authorship, testing and review are disclosed. Automatic PASS leaves E1–E4 and Alex&#x27;s human acceptance pending.</p>
+<p>The local harness is for trusted fixtures and is not a security sandbox. Upstream Apache-2.0 attribution is retained; original pilot commercial terms require agreement. No official benchmark, upstream or customer endorsement is claimed.</p>
+<p>Alex can reproduce the reference and review relevance, complexity, scope, tests and maintainability. Then agree the receiving format, target models and run budget before formal calibration.</p>
+<p>Evidence and review notes: <code>evidence/</code>, <code>validation/</code>, <code>docs/current/REVIEW_DECISIONS_CN.md</code>. Source: <a href="https://pypi.org/project/anytree/2.13.0/">official PyPI release</a>.</p></body></html>

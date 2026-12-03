@@ -1,0 +1,36 @@
+{
+  "schema_version": "3.0",
+  "status": "graded",
+  "automatic_decision": "FAIL",
+  "manual_review": "pending",
+  "recorded_at_utc": "2026-12-01T05:12:04.255477+00:00",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "patch_sha256": "13d9c319a59877d57fdd8fd5527928f2fefc93d4cf7a5a38c372b34b858b1c6f",
+  "base_tree_sha256": "d5c9751295aaba5638324efd9a504db87b11f06b6b769d7944b8ca0f0df83ca5",
+  "rubric_sha256": "b9a001e35725698765e8160b425e8ba57025b074acaf718db605d88f821d8a4f",
+  "verifier_sha256": {
+    "checks.py": "5eeee125a5f566e3eb9e925f5f6da878693e05c5b1df76e6a2bc77bec1672b99",
+    "upstream_examples.json": "abb114f128d94c5fe60fcd8b0c2603112c6b0e84377dd2ebba6530e53c0500f3",
+    "suite_probe.py": "65c953413e6ce9726a61b7e09a6571132ea818c7fdafc10190fe5bd8ffee902f",
+    "probes_v3.py": "34245805c665656d3fc1295c1c0067d3311e1a6f7f541ba819b612287ccca6c4",
+    "import_probe.py": "c489e8f77bce56db8a9311c34af531596e374b316dd2953cace4d749cd2bacee",
+    "evaluate_v3.py": "aebc4d24394a994a28ae29ed162dac2cada144d0f9d8d70f02f27f91fb865efd"
+  },
+  "submitted_tree_sha256": "38aa515bf92d045127ebbfb4c0e778d0b32f0cc7a629424c7f7d3e8d16f4a64a",
+  "changed_test_files": [
+    "tests/test_deep_traversal.py"
+  ],
+  "automatic_gate_pass": false,
+  "failed_gate_ids": [
+    "submission_validity"
+  ],
+  "failure_category": "candidate_execution_error",
+  "error_phase": "candidate_compilation",
+  "error_type": "CandidateInvalid",
+  "error": "anytree/__init__.py: invalid syntax (__init__.py, line 1)",
+  "composite_score": 0,
+  "elapsed_seconds": 0.011
+}

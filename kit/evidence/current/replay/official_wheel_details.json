@@ -1,0 +1,843 @@
+{
+  "verification_completed_utc": "2026-12-03T02:26:47.440803+00:00",
+  "verification_mode": "Offline archive-byte inspection; no installation, package import, or package execution",
+  "source": {
+    "project_url": "https://pypi.org/project/anytree/2.13.0/",
+    "index_url": "https://pypi.org/simple",
+    "metadata_url": "https://pypi.org/pypi/anytree/2.13.0/json",
+    "metadata_retrieval_started_utc": "2026-12-03T02:16:03.657450+00:00",
+    "metadata_retrieval_completed_utc": "2026-12-03T02:16:09.166221+00:00",
+    "metadata_http_status": 200,
+    "wheel_url": "https://files.pythonhosted.org/packages/7b/98/f6aa7fe0783e42be3093d8ef1b0ecdc22c34c0d69640dfb37f56925cb141/anytree-2.13.0-py3-none-any.whl",
+    "wheel_upload_time_utc": "2025-04-08T21:06:29.494238Z",
+    "download_started_utc": "2026-12-03T02:14:40.973785+00:00",
+    "download_finished_utc": "2026-12-03T02:14:48.511298+00:00",
+    "download_exit_code": 0,
+    "download_receipt": "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/contract/downloads/pip_download_receipt.json",
+    "official_metadata_record": "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/contract/downloads/official_pypi_metadata.json"
+  },
+  "wheel": {
+    "path": "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/contract/downloads/anytree-2.13.0-py3-none-any.whl",
+    "filename": "anytree-2.13.0-py3-none-any.whl",
+    "expected_sha256": "4cbcf10df36b1f1cba131b7e487ff3edafc9d6e932a3c70071b5b768bab901ff",
+    "actual_sha256": "4cbcf10df36b1f1cba131b7e487ff3edafc9d6e932a3c70071b5b768bab901ff",
+    "sha256_match": true,
+    "expected_bytes": 45077,
+    "actual_bytes": 45077,
+    "size_match": true,
+    "duplicate_member_names": [],
+    "first_bad_crc_member": null
+  },
+  "candidate_root": "/workspace/scratch/8442fee1fb5a/brix_v4/candidate",
+  "record_validation": {
+    "record_path": "anytree-2.13.0.dist-info/RECORD",
+    "archive_member_count": 38,
+    "record_row_count": 38,
+    "hashed_rows": 37,
+    "matching_hashes": 37,
+    "sized_rows": 37,
+    "matching_sizes": 37,
+    "unhashed_rows": [
+      "anytree-2.13.0.dist-info/RECORD"
+    ],
+    "archive_members_missing_from_record": [],
+    "record_paths_missing_from_archive": [],
+    "duplicate_record_paths": [],
+    "rows": [
+      {
+        "path": "anytree-2.13.0.dist-info/METADATA",
+        "record_hash": "sha256=i7NPwMwyEH_gJ6m_uEJXl_4iBBKjQcrEZ3Sw2JtpJ1E",
+        "record_size": "8020",
+        "actual_size": 8020,
+        "actual_sha256": "8bb34fc0cc32107fe027a9bfb8425797fe220412a341cac46774b0d89b692751",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "i7NPwMwyEH_gJ6m_uEJXl_4iBBKjQcrEZ3Sw2JtpJ1E",
+        "hash_match": true
+      },
+      {
+        "path": "anytree-2.13.0.dist-info/WHEEL",
+        "record_hash": "sha256=tSfRZzRHthuv7vxpI4aehrdN9scLjk-dCJkPLzkHxGg",
+        "record_size": "90",
+        "actual_size": 90,
+        "actual_sha256": "b527d1673447b61bafeefc6923869e86b74df6c70b8e4f9d08990f2f3907c468",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "tSfRZzRHthuv7vxpI4aehrdN9scLjk-dCJkPLzkHxGg",
+        "hash_match": true
+      },
+      {
+        "path": "anytree-2.13.0.dist-info/entry_points.txt",
+        "record_hash": "sha256=6OYgBcLyFCUgeqLgnvMyOJxPCWzgy7se4rLPKtNonMs",
+        "record_size": "34",
+        "actual_size": 34,
+        "actual_sha256": "e8e62005c2f21425207aa2e09ef332389c4f096ce0cbbb1ee2b2cf2ad3689ccb",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "6OYgBcLyFCUgeqLgnvMyOJxPCWzgy7se4rLPKtNonMs",
+        "hash_match": true
+      },
+      {
+        "path": "anytree-2.13.0.dist-info/licenses/LICENSE",
+        "record_hash": "sha256=tAkwu8-AdEyGxGoSvJ2gVmQdcicWw3j1ZZueVV74M-E",
+        "record_size": "11357",
+        "actual_size": 11357,
+        "actual_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "tAkwu8-AdEyGxGoSvJ2gVmQdcicWw3j1ZZueVV74M-E",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/__init__.py",
+        "record_hash": "sha256=XwsTy_3d9f9AzEMv_L3Vj5gJh9vquj1yDLeJVxQEA88",
+        "record_size": "1526",
+        "actual_size": 1526,
+        "actual_sha256": "5f0b13cbfdddf5ff40cc432ffcbdd58f980987dbeaba3d720cb78957140403cf",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "XwsTy_3d9f9AzEMv_L3Vj5gJh9vquj1yDLeJVxQEA88",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/cachedsearch.py",
+        "record_hash": "sha256=DG8G-yLpyZG3aObz8oXbY1lVpgWoXy3QKWY3UNR0S_M",
+        "record_size": "1606",
+        "actual_size": 1606,
+        "actual_sha256": "0c6f06fb22e9c991b768e6f3f285db635955a605a85f2dd029663750d4744bf3",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "DG8G-yLpyZG3aObz8oXbY1lVpgWoXy3QKWY3UNR0S_M",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/config.py",
+        "record_hash": "sha256=ixnc7vP5GhYRVca_wJAoc1JHGwKrODUVOKJYCvEbrnA",
+        "record_size": "162",
+        "actual_size": 162,
+        "actual_sha256": "8b19dceef3f91a161155c6bfc090287352471b02ab38351538a2580af11bae70",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "ixnc7vP5GhYRVca_wJAoc1JHGwKrODUVOKJYCvEbrnA",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/dotexport.py",
+        "record_hash": "sha256=IrsjH9GbX_DO40O6YOfI7fENK1PLOusJPRmTnmHYgvk",
+        "record_size": "446",
+        "actual_size": 446,
+        "actual_sha256": "22bb231fd19b5ff0cee343ba60e7c8edf10d2b53cb3aeb093d19939e61d882f9",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "IrsjH9GbX_DO40O6YOfI7fENK1PLOusJPRmTnmHYgvk",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/exporter/__init__.py",
+        "record_hash": "sha256=MHZVnorlbRHltHMIGq1WBedICcsWj8mQktghhUut_kw",
+        "record_size": "318",
+        "actual_size": 318,
+        "actual_sha256": "3076559e8ae56d11e5b473081aad5605e74809cb168fc99092d821854badfe4c",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "MHZVnorlbRHltHMIGq1WBedICcsWj8mQktghhUut_kw",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/exporter/dictexporter.py",
+        "record_hash": "sha256=RgP2SuxUoK1oV2PeLBz9oxEQQV9Twl3nJqtgn_wkObQ",
+        "record_size": "3070",
+        "actual_size": 3070,
+        "actual_sha256": "4603f64aec54a0ad685763de2c1cfda31110415f53c25de726ab609ffc2439b4",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "RgP2SuxUoK1oV2PeLBz9oxEQQV9Twl3nJqtgn_wkObQ",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/exporter/dotexporter.py",
+        "record_hash": "sha256=uXQFCxlX77jIpsGioTfG3DZag6vCJtcLhH9mNbh36E8",
+        "record_size": "15075",
+        "actual_size": 15075,
+        "actual_sha256": "b974050b1957efb8c8a6c1a2a137c6dc365a83abc226d70b847f6635b877e84f",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "uXQFCxlX77jIpsGioTfG3DZag6vCJtcLhH9mNbh36E8",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/exporter/jsonexporter.py",
+        "record_hash": "sha256=9mLLlpq5q-0F4Am4mqF__Mu_eDlREBWLQHtBELCoTM8",
+        "record_size": "2202",
+        "actual_size": 2202,
+        "actual_sha256": "f662cb969ab9abed05e009b89aa17ffccbbf78395110158b407b4110b0a84ccf",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "9mLLlpq5q-0F4Am4mqF__Mu_eDlREBWLQHtBELCoTM8",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/exporter/mermaidexporter.py",
+        "record_hash": "sha256=ELIBoDznRAXn59Ir7K9qapwfWbpL5eC3perZxDwN200",
+        "record_size": "7239",
+        "actual_size": 7239,
+        "actual_sha256": "10b201a03ce74405e7e7d22becaf6a6a9c1f59ba4be5e0b7a5ead9c43c0ddb4d",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "ELIBoDznRAXn59Ir7K9qapwfWbpL5eC3perZxDwN200",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/importer/__init__.py",
+        "record_hash": "sha256=niSG_Z3p2OvAgqw6t0wuF18aLVT_SMhw0MCxMzrRbCo",
+        "record_size": "150",
+        "actual_size": 150,
+        "actual_sha256": "9e2486fd9de9d8ebc082ac3ab74c2e175f1a2d54ff48c870d0c0b1333ad16c2a",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "niSG_Z3p2OvAgqw6t0wuF18aLVT_SMhw0MCxMzrRbCo",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/importer/dictimporter.py",
+        "record_hash": "sha256=3oXd7zVcaLPVNxiXSVakTHJvnS6B2FWxL5cPu6H2zko",
+        "record_size": "1505",
+        "actual_size": 1505,
+        "actual_sha256": "de85ddef355c68b3d53718974956a44c726f9d2e81d855b12f970fbba1f6ce4a",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "3oXd7zVcaLPVNxiXSVakTHJvnS6B2FWxL5cPu6H2zko",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/importer/jsonimporter.py",
+        "record_hash": "sha256=M1F7R-b9qqMfafXlv62mBr9cuiV52shduzCkHUWkKIE",
+        "record_size": "1753",
+        "actual_size": 1753,
+        "actual_sha256": "33517b47e6fdaaa31f69f5e5bfada606bf5cba2579dac85dbb30a41d45a42881",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "M1F7R-b9qqMfafXlv62mBr9cuiV52shduzCkHUWkKIE",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/iterators/__init__.py",
+        "record_hash": "sha256=P5gaDjkK0MFvOOij17sDqtxKnE_ahOxAwsiJpqjnylQ",
+        "record_size": "882",
+        "actual_size": 882,
+        "actual_sha256": "3f981a0e390ad0c16f38e8a3d7bb03aadc4a9c4fda84ec40c2c889a6a8e7ca54",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "P5gaDjkK0MFvOOij17sDqtxKnE_ahOxAwsiJpqjnylQ",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/iterators/abstractiter.py",
+        "record_hash": "sha256=aSc-zP6ZvAtxoB-3cg-MLl5jSYKtz7Sl5W4fovVkfdA",
+        "record_size": "1715",
+        "actual_size": 1715,
+        "actual_sha256": "69273eccfe99bc0b71a01fb7720f8c2e5e634982adcfb4a5e56e1fa2f5647dd0",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "aSc-zP6ZvAtxoB-3cg-MLl5jSYKtz7Sl5W4fovVkfdA",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/iterators/levelordergroupiter.py",
+        "record_hash": "sha256=YmJRsNaM1CovREXi8bikPRZWbxokmePZPIydiKb8nxk",
+        "record_size": "2204",
+        "actual_size": 2204,
+        "actual_sha256": "626251b0d68cd42a2f4445e2f1b8a43d16566f1a2499e3d93c8c9d88a6fc9f19",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "YmJRsNaM1CovREXi8bikPRZWbxokmePZPIydiKb8nxk",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/iterators/levelorderiter.py",
+        "record_hash": "sha256=WS2hiYTweoytnGWx-c1K94icGtsuBocl1omKwPt5Mfo",
+        "record_size": "1740",
+        "actual_size": 1740,
+        "actual_sha256": "592da18984f07a8cad9c65b1f9cd4af7889c1adb2e068725d6898ac0fb7931fa",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "WS2hiYTweoytnGWx-c1K94icGtsuBocl1omKwPt5Mfo",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/iterators/postorderiter.py",
+        "record_hash": "sha256=K-DRegB4joL47QE0EwIbWKhKfCR9qaC26JinCfbGH1U",
+        "record_size": "1701",
+        "actual_size": 1701,
+        "actual_sha256": "2be0d17a00788e82f8ed013413021b58a84a7c247da9a0b6e898a709f6c61f55",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "K-DRegB4joL47QE0EwIbWKhKfCR9qaC26JinCfbGH1U",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/iterators/preorderiter.py",
+        "record_hash": "sha256=c8FA47ly-3K-ShwbCeNON0wwyJJ8u7I77LX67NP2rWw",
+        "record_size": "1691",
+        "actual_size": 1691,
+        "actual_sha256": "73c140e3b972fb72be4a1c1b09e34e374c30c8927cbbb23becb5faecd3f6ad6c",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "c8FA47ly-3K-ShwbCeNON0wwyJJ8u7I77LX67NP2rWw",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/iterators/zigzaggroupiter.py",
+        "record_hash": "sha256=GI1w1hVUWp8L8q2iiXzkhQBPh-73Q1tdSqNa3bbIVP4",
+        "record_size": "2157",
+        "actual_size": 2157,
+        "actual_sha256": "188d70d615545a9f0bf2ada2897ce485004f87eef7435b5d4aa35addb6c854fe",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "GI1w1hVUWp8L8q2iiXzkhQBPh-73Q1tdSqNa3bbIVP4",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/__init__.py",
+        "record_hash": "sha256=VcCdCbrObZlRmQpC5XbKpl7rtK0KwAkg_doM8Vz4cak",
+        "record_size": "890",
+        "actual_size": 890,
+        "actual_sha256": "55c09d09bace6d9951990a42e576caa65eebb4ad0ac00920fdda0cf15cf871a9",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "VcCdCbrObZlRmQpC5XbKpl7rtK0KwAkg_doM8Vz4cak",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/anynode.py",
+        "record_hash": "sha256=ZKfp1HT48rhHmgsDgApSThJ1YzBBAoryB_bSerL_mJU",
+        "record_size": "3245",
+        "actual_size": 3245,
+        "actual_sha256": "64a7e9d474f8f2b8479a0b03800a524e1275633041028af207f6d27ab2ff9895",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "ZKfp1HT48rhHmgsDgApSThJ1YzBBAoryB_bSerL_mJU",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/exceptions.py",
+        "record_hash": "sha256=hfHBPwhb1k4_3S1AQJ9chiGBzRNcaiV9AMY73EHY30Q",
+        "record_size": "122",
+        "actual_size": 122,
+        "actual_sha256": "85f1c13f085bd64e3fdd2d40409f5c862181cd135c6a257d00c63bdc41d8df44",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "hfHBPwhb1k4_3S1AQJ9chiGBzRNcaiV9AMY73EHY30Q",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/lightnodemixin.py",
+        "record_hash": "sha256=5Itw5M0VR77JTnz_I8o7SQkwgNiujEbbIo7mLCgYkwo",
+        "record_size": "16169",
+        "actual_size": 16169,
+        "actual_sha256": "e48b70e4cd1547bec94e7cff23ca3b49093080d8ae8c46db228ee62c2818930a",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "5Itw5M0VR77JTnz_I8o7SQkwgNiujEbbIo7mLCgYkwo",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/node.py",
+        "record_hash": "sha256=chkKa7y7Kwzwk-jqjmj4cupnRYJ55EKFc9xmyQu1ZUY",
+        "record_size": "2745",
+        "actual_size": 2745,
+        "actual_sha256": "72190a6bbcbb2b0cf093e8ea8e68f872ea67458279e4428573dc66c90bb56546",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "chkKa7y7Kwzwk-jqjmj4cupnRYJ55EKFc9xmyQu1ZUY",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/nodemixin.py",
+        "record_hash": "sha256=T5sVCv39_2c3oAYhy_EYcCE5eWDO0dUnqhPkbEaJAwQ",
+        "record_size": "16734",
+        "actual_size": 16734,
+        "actual_sha256": "4f9b150afdfdff6737a00621cbf1187021397960ced1d527aa13e46c46890304",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "T5sVCv39_2c3oAYhy_EYcCE5eWDO0dUnqhPkbEaJAwQ",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/symlinknode.py",
+        "record_hash": "sha256=kdwumL7uJO6bdMVf08RFk-eiSMiQOHiM0hfkR4pP-y4",
+        "record_size": "1566",
+        "actual_size": 1566,
+        "actual_sha256": "91dc2e98beee24ee9b74c55fd3c44593e7a248c89038788cd217e4478a4ffb2e",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "kdwumL7uJO6bdMVf08RFk-eiSMiQOHiM0hfkR4pP-y4",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/symlinknodemixin.py",
+        "record_hash": "sha256=q_IcEWkDMy67ZmG71RK0vJ9CNHgOnJj3esZapIRXSnE",
+        "record_size": "1961",
+        "actual_size": 1961,
+        "actual_sha256": "abf21c116903332ebb6661bbd512b4bc9f4234780e9c98f77ac65aa484574a71",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "q_IcEWkDMy67ZmG71RK0vJ9CNHgOnJj3esZapIRXSnE",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/node/util.py",
+        "record_hash": "sha256=jp1-z9MLlK3bWqU0rO6Skb3FcDLkWzsFiTnij_DcTtg",
+        "record_size": "430",
+        "actual_size": 430,
+        "actual_sha256": "8e9d7ecfd30b94addb5aa534acee9291bdc57032e45b3b058939e28ff0dc4ed8",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "jp1-z9MLlK3bWqU0rO6Skb3FcDLkWzsFiTnij_DcTtg",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/render.py",
+        "record_hash": "sha256=XsEO6q8viDIFNLiJX8Ri8G4VpIzfpvES3aPIaVXhKj8",
+        "record_size": "10227",
+        "actual_size": 10227,
+        "actual_sha256": "5ec10eeaaf2f88320534b8895fc462f06e15a48cdfa6f112dda3c86955e12a3f",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "XsEO6q8viDIFNLiJX8Ri8G4VpIzfpvES3aPIaVXhKj8",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/resolver.py",
+        "record_hash": "sha256=tluWDyVSeQhJihad93MTvxBF4IJsjUHswCw0U6uZkAA",
+        "record_size": "11568",
+        "actual_size": 11568,
+        "actual_sha256": "b65b960f25527908498a169df77313bf1045e0826c8d41ecc02c3453ab999000",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "tluWDyVSeQhJihad93MTvxBF4IJsjUHswCw0U6uZkAA",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/search.py",
+        "record_hash": "sha256=Mh2_krz7whYDfuhSU_Ysn6MyRGcn-nZG_RowbJJg9RQ",
+        "record_size": "7302",
+        "actual_size": 7302,
+        "actual_sha256": "321dbf92bcfbc216037ee85253f62c9fa332446727fa7646fd1a306c9260f514",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "Mh2_krz7whYDfuhSU_Ysn6MyRGcn-nZG_RowbJJg9RQ",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/util/__init__.py",
+        "record_hash": "sha256=cMni54YAwRXwzJNoXR5KvJRdQdXxdsWp0P2V0tBhI44",
+        "record_size": "2278",
+        "actual_size": 2278,
+        "actual_sha256": "70c9e2e78600c115f0cc93685d1e4abc945d41d5f176c5a9d0fd95d2d061238e",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "cMni54YAwRXwzJNoXR5KvJRdQdXxdsWp0P2V0tBhI44",
+        "hash_match": true
+      },
+      {
+        "path": "anytree/walker.py",
+        "record_hash": "sha256=QyCVXgpJU9_KFkmnJ4SUdQ33qnL6D54IPWIyVPKe7C0",
+        "record_size": "2829",
+        "actual_size": 2829,
+        "actual_sha256": "4320955e0a4953dfca1649a7278494750df7aa72fa0f9e083d623254f29eec2d",
+        "size_match": true,
+        "algorithm": "sha256",
+        "actual_record_digest": "QyCVXgpJU9_KFkmnJ4SUdQ33qnL6D54IPWIyVPKe7C0",
+        "hash_match": true
+      },
+      {
+        "path": "anytree-2.13.0.dist-info/RECORD",
+        "record_hash": "",
+        "record_size": "",
+        "actual_size": 3172,
+        "actual_sha256": "d7544d068a564d9aa87bc3534c201e314a343c3b034447e1a05975222b44837b",
+        "size_match": null,
+        "hash_match": null,
+        "unhashed_reason": "RECORD self-row"
+      }
+    ]
+  },
+  "distribution": {
+    "name": "anytree",
+    "metadata_version": "2.13.0",
+    "runtime_version_literal": "2.12.1",
+    "runtime_distribution_version_difference": true,
+    "note": "Values were read as text without importing the package; both values are also present in the official wheel.",
+    "official_core_metadata_sha256": "8bb34fc0cc32107fe027a9bfb8425797fe220412a341cac46774b0d89b692751",
+    "actual_core_metadata_sha256": "8bb34fc0cc32107fe027a9bfb8425797fe220412a341cac46774b0d89b692751",
+    "core_metadata_digest_match": true
+  },
+  "candidate_comparison": {
+    "wheel_runtime_file_count": 33,
+    "candidate_runtime_file_count": 33,
+    "runtime_paths_missing_from_candidate": [],
+    "runtime_paths_extra_in_candidate": [],
+    "compared_file_count": 35,
+    "byte_identical_file_count": 35,
+    "differences": [],
+    "files": [
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/__init__.py",
+        "candidate_path": "anytree/__init__.py",
+        "wheel_bytes": 1526,
+        "candidate_bytes": 1526,
+        "wheel_sha256": "5f0b13cbfdddf5ff40cc432ffcbdd58f980987dbeaba3d720cb78957140403cf",
+        "candidate_sha256": "5f0b13cbfdddf5ff40cc432ffcbdd58f980987dbeaba3d720cb78957140403cf",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/cachedsearch.py",
+        "candidate_path": "anytree/cachedsearch.py",
+        "wheel_bytes": 1606,
+        "candidate_bytes": 1606,
+        "wheel_sha256": "0c6f06fb22e9c991b768e6f3f285db635955a605a85f2dd029663750d4744bf3",
+        "candidate_sha256": "0c6f06fb22e9c991b768e6f3f285db635955a605a85f2dd029663750d4744bf3",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/config.py",
+        "candidate_path": "anytree/config.py",
+        "wheel_bytes": 162,
+        "candidate_bytes": 162,
+        "wheel_sha256": "8b19dceef3f91a161155c6bfc090287352471b02ab38351538a2580af11bae70",
+        "candidate_sha256": "8b19dceef3f91a161155c6bfc090287352471b02ab38351538a2580af11bae70",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/dotexport.py",
+        "candidate_path": "anytree/dotexport.py",
+        "wheel_bytes": 446,
+        "candidate_bytes": 446,
+        "wheel_sha256": "22bb231fd19b5ff0cee343ba60e7c8edf10d2b53cb3aeb093d19939e61d882f9",
+        "candidate_sha256": "22bb231fd19b5ff0cee343ba60e7c8edf10d2b53cb3aeb093d19939e61d882f9",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/exporter/__init__.py",
+        "candidate_path": "anytree/exporter/__init__.py",
+        "wheel_bytes": 318,
+        "candidate_bytes": 318,
+        "wheel_sha256": "3076559e8ae56d11e5b473081aad5605e74809cb168fc99092d821854badfe4c",
+        "candidate_sha256": "3076559e8ae56d11e5b473081aad5605e74809cb168fc99092d821854badfe4c",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/exporter/dictexporter.py",
+        "candidate_path": "anytree/exporter/dictexporter.py",
+        "wheel_bytes": 3070,
+        "candidate_bytes": 3070,
+        "wheel_sha256": "4603f64aec54a0ad685763de2c1cfda31110415f53c25de726ab609ffc2439b4",
+        "candidate_sha256": "4603f64aec54a0ad685763de2c1cfda31110415f53c25de726ab609ffc2439b4",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/exporter/dotexporter.py",
+        "candidate_path": "anytree/exporter/dotexporter.py",
+        "wheel_bytes": 15075,
+        "candidate_bytes": 15075,
+        "wheel_sha256": "b974050b1957efb8c8a6c1a2a137c6dc365a83abc226d70b847f6635b877e84f",
+        "candidate_sha256": "b974050b1957efb8c8a6c1a2a137c6dc365a83abc226d70b847f6635b877e84f",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/exporter/jsonexporter.py",
+        "candidate_path": "anytree/exporter/jsonexporter.py",
+        "wheel_bytes": 2202,
+        "candidate_bytes": 2202,
+        "wheel_sha256": "f662cb969ab9abed05e009b89aa17ffccbbf78395110158b407b4110b0a84ccf",
+        "candidate_sha256": "f662cb969ab9abed05e009b89aa17ffccbbf78395110158b407b4110b0a84ccf",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/exporter/mermaidexporter.py",
+        "candidate_path": "anytree/exporter/mermaidexporter.py",
+        "wheel_bytes": 7239,
+        "candidate_bytes": 7239,
+        "wheel_sha256": "10b201a03ce74405e7e7d22becaf6a6a9c1f59ba4be5e0b7a5ead9c43c0ddb4d",
+        "candidate_sha256": "10b201a03ce74405e7e7d22becaf6a6a9c1f59ba4be5e0b7a5ead9c43c0ddb4d",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/importer/__init__.py",
+        "candidate_path": "anytree/importer/__init__.py",
+        "wheel_bytes": 150,
+        "candidate_bytes": 150,
+        "wheel_sha256": "9e2486fd9de9d8ebc082ac3ab74c2e175f1a2d54ff48c870d0c0b1333ad16c2a",
+        "candidate_sha256": "9e2486fd9de9d8ebc082ac3ab74c2e175f1a2d54ff48c870d0c0b1333ad16c2a",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/importer/dictimporter.py",
+        "candidate_path": "anytree/importer/dictimporter.py",
+        "wheel_bytes": 1505,
+        "candidate_bytes": 1505,
+        "wheel_sha256": "de85ddef355c68b3d53718974956a44c726f9d2e81d855b12f970fbba1f6ce4a",
+        "candidate_sha256": "de85ddef355c68b3d53718974956a44c726f9d2e81d855b12f970fbba1f6ce4a",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/importer/jsonimporter.py",
+        "candidate_path": "anytree/importer/jsonimporter.py",
+        "wheel_bytes": 1753,
+        "candidate_bytes": 1753,
+        "wheel_sha256": "33517b47e6fdaaa31f69f5e5bfada606bf5cba2579dac85dbb30a41d45a42881",
+        "candidate_sha256": "33517b47e6fdaaa31f69f5e5bfada606bf5cba2579dac85dbb30a41d45a42881",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/iterators/__init__.py",
+        "candidate_path": "anytree/iterators/__init__.py",
+        "wheel_bytes": 882,
+        "candidate_bytes": 882,
+        "wheel_sha256": "3f981a0e390ad0c16f38e8a3d7bb03aadc4a9c4fda84ec40c2c889a6a8e7ca54",
+        "candidate_sha256": "3f981a0e390ad0c16f38e8a3d7bb03aadc4a9c4fda84ec40c2c889a6a8e7ca54",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/iterators/abstractiter.py",
+        "candidate_path": "anytree/iterators/abstractiter.py",
+        "wheel_bytes": 1715,
+        "candidate_bytes": 1715,
+        "wheel_sha256": "69273eccfe99bc0b71a01fb7720f8c2e5e634982adcfb4a5e56e1fa2f5647dd0",
+        "candidate_sha256": "69273eccfe99bc0b71a01fb7720f8c2e5e634982adcfb4a5e56e1fa2f5647dd0",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/iterators/levelordergroupiter.py",
+        "candidate_path": "anytree/iterators/levelordergroupiter.py",
+        "wheel_bytes": 2204,
+        "candidate_bytes": 2204,
+        "wheel_sha256": "626251b0d68cd42a2f4445e2f1b8a43d16566f1a2499e3d93c8c9d88a6fc9f19",
+        "candidate_sha256": "626251b0d68cd42a2f4445e2f1b8a43d16566f1a2499e3d93c8c9d88a6fc9f19",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/iterators/levelorderiter.py",
+        "candidate_path": "anytree/iterators/levelorderiter.py",
+        "wheel_bytes": 1740,
+        "candidate_bytes": 1740,
+        "wheel_sha256": "592da18984f07a8cad9c65b1f9cd4af7889c1adb2e068725d6898ac0fb7931fa",
+        "candidate_sha256": "592da18984f07a8cad9c65b1f9cd4af7889c1adb2e068725d6898ac0fb7931fa",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/iterators/postorderiter.py",
+        "candidate_path": "anytree/iterators/postorderiter.py",
+        "wheel_bytes": 1701,
+        "candidate_bytes": 1701,
+        "wheel_sha256": "2be0d17a00788e82f8ed013413021b58a84a7c247da9a0b6e898a709f6c61f55",
+        "candidate_sha256": "2be0d17a00788e82f8ed013413021b58a84a7c247da9a0b6e898a709f6c61f55",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/iterators/preorderiter.py",
+        "candidate_path": "anytree/iterators/preorderiter.py",
+        "wheel_bytes": 1691,
+        "candidate_bytes": 1691,
+        "wheel_sha256": "73c140e3b972fb72be4a1c1b09e34e374c30c8927cbbb23becb5faecd3f6ad6c",
+        "candidate_sha256": "73c140e3b972fb72be4a1c1b09e34e374c30c8927cbbb23becb5faecd3f6ad6c",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/iterators/zigzaggroupiter.py",
+        "candidate_path": "anytree/iterators/zigzaggroupiter.py",
+        "wheel_bytes": 2157,
+        "candidate_bytes": 2157,
+        "wheel_sha256": "188d70d615545a9f0bf2ada2897ce485004f87eef7435b5d4aa35addb6c854fe",
+        "candidate_sha256": "188d70d615545a9f0bf2ada2897ce485004f87eef7435b5d4aa35addb6c854fe",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/__init__.py",
+        "candidate_path": "anytree/node/__init__.py",
+        "wheel_bytes": 890,
+        "candidate_bytes": 890,
+        "wheel_sha256": "55c09d09bace6d9951990a42e576caa65eebb4ad0ac00920fdda0cf15cf871a9",
+        "candidate_sha256": "55c09d09bace6d9951990a42e576caa65eebb4ad0ac00920fdda0cf15cf871a9",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/anynode.py",
+        "candidate_path": "anytree/node/anynode.py",
+        "wheel_bytes": 3245,
+        "candidate_bytes": 3245,
+        "wheel_sha256": "64a7e9d474f8f2b8479a0b03800a524e1275633041028af207f6d27ab2ff9895",
+        "candidate_sha256": "64a7e9d474f8f2b8479a0b03800a524e1275633041028af207f6d27ab2ff9895",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/exceptions.py",
+        "candidate_path": "anytree/node/exceptions.py",
+        "wheel_bytes": 122,
+        "candidate_bytes": 122,
+        "wheel_sha256": "85f1c13f085bd64e3fdd2d40409f5c862181cd135c6a257d00c63bdc41d8df44",
+        "candidate_sha256": "85f1c13f085bd64e3fdd2d40409f5c862181cd135c6a257d00c63bdc41d8df44",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/lightnodemixin.py",
+        "candidate_path": "anytree/node/lightnodemixin.py",
+        "wheel_bytes": 16169,
+        "candidate_bytes": 16169,
+        "wheel_sha256": "e48b70e4cd1547bec94e7cff23ca3b49093080d8ae8c46db228ee62c2818930a",
+        "candidate_sha256": "e48b70e4cd1547bec94e7cff23ca3b49093080d8ae8c46db228ee62c2818930a",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/node.py",
+        "candidate_path": "anytree/node/node.py",
+        "wheel_bytes": 2745,
+        "candidate_bytes": 2745,
+        "wheel_sha256": "72190a6bbcbb2b0cf093e8ea8e68f872ea67458279e4428573dc66c90bb56546",
+        "candidate_sha256": "72190a6bbcbb2b0cf093e8ea8e68f872ea67458279e4428573dc66c90bb56546",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/nodemixin.py",
+        "candidate_path": "anytree/node/nodemixin.py",
+        "wheel_bytes": 16734,
+        "candidate_bytes": 16734,
+        "wheel_sha256": "4f9b150afdfdff6737a00621cbf1187021397960ced1d527aa13e46c46890304",
+        "candidate_sha256": "4f9b150afdfdff6737a00621cbf1187021397960ced1d527aa13e46c46890304",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/symlinknode.py",
+        "candidate_path": "anytree/node/symlinknode.py",
+        "wheel_bytes": 1566,
+        "candidate_bytes": 1566,
+        "wheel_sha256": "91dc2e98beee24ee9b74c55fd3c44593e7a248c89038788cd217e4478a4ffb2e",
+        "candidate_sha256": "91dc2e98beee24ee9b74c55fd3c44593e7a248c89038788cd217e4478a4ffb2e",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/symlinknodemixin.py",
+        "candidate_path": "anytree/node/symlinknodemixin.py",
+        "wheel_bytes": 1961,
+        "candidate_bytes": 1961,
+        "wheel_sha256": "abf21c116903332ebb6661bbd512b4bc9f4234780e9c98f77ac65aa484574a71",
+        "candidate_sha256": "abf21c116903332ebb6661bbd512b4bc9f4234780e9c98f77ac65aa484574a71",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/node/util.py",
+        "candidate_path": "anytree/node/util.py",
+        "wheel_bytes": 430,
+        "candidate_bytes": 430,
+        "wheel_sha256": "8e9d7ecfd30b94addb5aa534acee9291bdc57032e45b3b058939e28ff0dc4ed8",
+        "candidate_sha256": "8e9d7ecfd30b94addb5aa534acee9291bdc57032e45b3b058939e28ff0dc4ed8",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/render.py",
+        "candidate_path": "anytree/render.py",
+        "wheel_bytes": 10227,
+        "candidate_bytes": 10227,
+        "wheel_sha256": "5ec10eeaaf2f88320534b8895fc462f06e15a48cdfa6f112dda3c86955e12a3f",
+        "candidate_sha256": "5ec10eeaaf2f88320534b8895fc462f06e15a48cdfa6f112dda3c86955e12a3f",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/resolver.py",
+        "candidate_path": "anytree/resolver.py",
+        "wheel_bytes": 11568,
+        "candidate_bytes": 11568,
+        "wheel_sha256": "b65b960f25527908498a169df77313bf1045e0826c8d41ecc02c3453ab999000",
+        "candidate_sha256": "b65b960f25527908498a169df77313bf1045e0826c8d41ecc02c3453ab999000",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/search.py",
+        "candidate_path": "anytree/search.py",
+        "wheel_bytes": 7302,
+        "candidate_bytes": 7302,
+        "wheel_sha256": "321dbf92bcfbc216037ee85253f62c9fa332446727fa7646fd1a306c9260f514",
+        "candidate_sha256": "321dbf92bcfbc216037ee85253f62c9fa332446727fa7646fd1a306c9260f514",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/util/__init__.py",
+        "candidate_path": "anytree/util/__init__.py",
+        "wheel_bytes": 2278,
+        "candidate_bytes": 2278,
+        "wheel_sha256": "70c9e2e78600c115f0cc93685d1e4abc945d41d5f176c5a9d0fd95d2d061238e",
+        "candidate_sha256": "70c9e2e78600c115f0cc93685d1e4abc945d41d5f176c5a9d0fd95d2d061238e",
+        "byte_identical": true
+      },
+      {
+        "kind": "runtime_source",
+        "wheel_path": "anytree/walker.py",
+        "candidate_path": "anytree/walker.py",
+        "wheel_bytes": 2829,
+        "candidate_bytes": 2829,
+        "wheel_sha256": "4320955e0a4953dfca1649a7278494750df7aa72fa0f9e083d623254f29eec2d",
+        "candidate_sha256": "4320955e0a4953dfca1649a7278494750df7aa72fa0f9e083d623254f29eec2d",
+        "byte_identical": true
+      },
+      {
+        "kind": "upstream_license",
+        "wheel_path": "anytree-2.13.0.dist-info/licenses/LICENSE",
+        "candidate_path": "LICENSE",
+        "wheel_bytes": 11357,
+        "candidate_bytes": 11357,
+        "wheel_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        "candidate_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        "byte_identical": true
+      },
+      {
+        "kind": "distribution_metadata",
+        "wheel_path": "anytree-2.13.0.dist-info/METADATA",
+        "candidate_path": "UPSTREAM_METADATA.txt",
+        "wheel_bytes": 8020,
+        "candidate_bytes": 8020,
+        "wheel_sha256": "8bb34fc0cc32107fe027a9bfb8425797fe220412a341cac46774b0d89b692751",
+        "candidate_sha256": "8bb34fc0cc32107fe027a9bfb8425797fe220412a341cac46774b0d89b692751",
+        "byte_identical": true
+      }
+    ]
+  },
+  "passed": true,
+  "scope_limits": [
+    "Authenticates equality to the wheel and digest retrieved from official PyPI this run, not upstream repository ownership or a Git commit/tag.",
+    "Does not verify the separately bundled upstream pytest/doctest tree against a freshly retrieved upstream archive.",
+    "Does not establish task novelty, author identity, license terms for original pilot material, model difficulty, or customer acceptance."
+  ]
+}

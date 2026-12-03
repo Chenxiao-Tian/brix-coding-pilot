@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "pass": true,
+  "execution": {
+    "command": [
+      "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+      "-I",
+      "-B",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/contract/verify_official_wheel.py",
+      "--wheel",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/contract/downloads/anytree-2.13.0-py3-none-any.whl",
+      "--candidate",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/candidate",
+      "--pypi-metadata",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/contract/downloads/official_pypi_metadata.json",
+      "--download-receipt",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/contract/downloads/pip_download_receipt.json",
+      "--output",
+      "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/official_wheel_details.json"
+    ],
+    "timeout_seconds": 60,
+    "stdout": "logs/official_wheel.stdout.txt",
+    "stderr": "logs/official_wheel.stderr.txt",
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 0.065
+  },
+  "result_file": "official_wheel_details.json",
+  "runtime_files": 33,
+  "compared_files": 35,
+  "identical_files": 35,
+  "record_hashes": 37,
+  "scope": "Offline recheck against the bundled official wheel, saved PyPI metadata and prior download receipt; no fresh retrieval.",
+  "elapsed_seconds": 0.065
+}

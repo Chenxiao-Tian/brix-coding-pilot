@@ -1,0 +1,39 @@
+{
+  "callback_stopiteration": {
+    "PreOrderIter": {
+      "exception": "RuntimeError",
+      "original_cause": true
+    },
+    "PostOrderIter": {
+      "exception": "RuntimeError",
+      "original_cause": true
+    }
+  },
+  "first_rows": [
+    "root",
+    "A"
+  ],
+  "sibling_reads_after_root": [],
+  "sibling_reads_after_first_child": [
+    "A",
+    "B"
+  ],
+  "zigzag_calls": [
+    "root",
+    "x"
+  ],
+  "zigzag_groups_with_stateful_stop": [
+    [
+      "root"
+    ],
+    [
+      "x"
+    ]
+  ],
+  "additional_findings": {
+    "single_sibling_lookahead": true,
+    "child_stopiteration_visible": true
+  },
+  "supplemental_pass": true,
+  "patch_sha256": "28a9c959a599159d4101cf2f97a6be6bf77adc6fb00ab517e9b911c9ebe3855e"
+}

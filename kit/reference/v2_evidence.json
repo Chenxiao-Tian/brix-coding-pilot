@@ -1,0 +1,68 @@
+{
+  "scope": "Separate post-hoc reference comparison; the frozen independent rubric is unchanged.",
+  "python": "3.12.14",
+  "reference_runs": [
+    {
+      "patch": "patch.diff",
+      "sha256": "91b29b0ae6a67603da88d5069c708e11d88355ced064483ebcde76018828ec6a",
+      "patch_applied_to_fresh_candidate": true,
+      "public_and_submission_tests": "Ran 6 tests; passed",
+      "wide_nodes": [
+        "root",
+        "0",
+        "1"
+      ],
+      "wide_fetched": [
+        0,
+        128,
+        128
+      ],
+      "reversed": [
+        "root",
+        "b",
+        "a"
+      ],
+      "PreOrderIter_callback": [
+        "RuntimeError",
+        "StopIteration",
+        "callback stopped"
+      ],
+      "PostOrderIter_callback": [
+        "RuntimeError",
+        "StopIteration",
+        "callback stopped"
+      ]
+    },
+    {
+      "patch": "patch_v2.diff",
+      "sha256": "ecae8eb7164d5ed920e789a3e53d372e44a039fd670a2d269afd867ec1641f55",
+      "patch_applied_to_fresh_candidate": true,
+      "public_and_submission_tests": "Ran 9 tests; passed",
+      "wide_nodes": [
+        "root",
+        "0",
+        "1"
+      ],
+      "wide_fetched": [
+        0,
+        2,
+        3
+      ],
+      "reversed": [
+        "root",
+        "b",
+        "a"
+      ],
+      "PreOrderIter_callback": [
+        "RuntimeError",
+        "StopIteration",
+        "callback stopped"
+      ],
+      "PostOrderIter_callback": [
+        "RuntimeError",
+        "StopIteration",
+        "callback stopped"
+      ]
+    }
+  ]
+}

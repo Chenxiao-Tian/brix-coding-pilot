@@ -1,0 +1,26 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-m",
+    "pip",
+    "download",
+    "--disable-pip-version-check",
+    "--no-deps",
+    "--only-binary=:all:",
+    "--no-cache-dir",
+    "--index-url",
+    "https://pypi.org/simple",
+    "--retries",
+    "0",
+    "--timeout",
+    "15",
+    "--dest",
+    "/workspace/scratch/8442fee1fb5a/audit_work/contract/downloads",
+    "anytree==2.13.0"
+  ],
+  "started_at_utc": "2026-12-03T02:14:40.973785+00:00",
+  "finished_at_utc": "2026-12-03T02:14:48.511298+00:00",
+  "returncode": 0,
+  "stdout": "Collecting anytree==2.13.0\n  Downloading anytree-2.13.0-py3-none-any.whl.metadata (8.0 kB)\nDownloading anytree-2.13.0-py3-none-any.whl (45 kB)\nSaved ./audit_work/contract/downloads/anytree-2.13.0-py3-none-any.whl\nSuccessfully downloaded anytree\n",
+  "stderr": ""
+}

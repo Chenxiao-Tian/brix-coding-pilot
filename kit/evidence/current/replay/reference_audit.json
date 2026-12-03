@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "pass": true,
+  "audit_script_sha256": "757e07a14285eea3042519eb57c6faa423820d48de729ac77cbcf7f59a3c9853",
+  "records": [
+    {
+      "id": "reference_v2",
+      "patch_sha256": "ecae8eb7164d5ed920e789a3e53d372e44a039fd670a2d269afd867ec1641f55",
+      "pass": true,
+      "passed": 15,
+      "total": 15,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/reference/audit_reference.py",
+          "--snapshot",
+          "/tmp/brix-independent-review-jf8uz2dc/reference_v2"
+        ],
+        "timeout_seconds": 60,
+        "stdout": "logs/independent_reference_v2.stdout.txt",
+        "stderr": "logs/independent_reference_v2.stderr.txt",
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 0.065
+      },
+      "result_file": "reference_audit/reference_v2.json"
+    },
+    {
+      "id": "historical_B",
+      "patch_sha256": "28a9c959a599159d4101cf2f97a6be6bf77adc6fb00ab517e9b911c9ebe3855e",
+      "pass": true,
+      "passed": 15,
+      "total": 15,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/evidence/audits/reference/audit_reference.py",
+          "--snapshot",
+          "/tmp/brix-independent-review-jf8uz2dc/historical_B"
+        ],
+        "timeout_seconds": 60,
+        "stdout": "logs/independent_historical_B.stdout.txt",
+        "stderr": "logs/independent_historical_B.stderr.txt",
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 0.064
+      },
+      "result_file": "reference_audit/historical_B.json"
+    }
+  ],
+  "scope": "Targeted independent checks; not an exhaustive correctness or asymptotic proof.",
+  "elapsed_seconds": 0.141
+}

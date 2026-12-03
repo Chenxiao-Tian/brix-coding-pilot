@@ -1,0 +1,7 @@
+{
+  "audit_reference.py": "757e07a14285eea3042519eb57c6faa423820d48de729ac77cbcf7f59a3c9853",
+  "reference_results.json": "0b30ca44d602e8c90802f87bdcb4b7e554df7e74beb7798a7a624ebf797a407b",
+  "alternative_B_results.json": "192e9a1b2dd6dc42225b5e851e7cbd433d538cf1ff5e2db8fb385c3d2c4f82eb",
+  "REFERENCE_REVIEW.md": "371da9826ae514bd07e8d5c6d7b09b8874ad0d3175cdd2a7f460cfac3fefee32",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+}

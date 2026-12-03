@@ -1,0 +1,96 @@
+{
+  "release_tag": "2.13.0",
+  "release_commit": "2e0a1b956172654d75aff93277ce3d883355e0bf",
+  "results": {
+    "baseline": {
+      "runtime_tree_sha256": "d5c9751295aaba5638324efd9a504db87b11f06b6b769d7944b8ca0f0df83ca5",
+      "upstream_pytest": {
+        "passed": 163,
+        "failed": 0,
+        "skipped": 0
+      },
+      "frozen_runtime_docstrings": {
+        "groups": 64,
+        "passed_examples": 720,
+        "failed_examples": 0
+      },
+      "upstream_rst": {
+        "groups": 8,
+        "passed_examples": 160,
+        "failed_examples": 0
+      }
+    },
+    "blind_A": {
+      "runtime_tree_sha256": "750dd66f71cb8a92b84f0593f2a81b40b2e09aa128b4e2cb07c082657bbb1753",
+      "upstream_pytest": {
+        "passed": 163,
+        "failed": 0,
+        "skipped": 0
+      },
+      "frozen_runtime_docstrings": {
+        "groups": 64,
+        "passed_examples": 720,
+        "failed_examples": 0
+      },
+      "upstream_rst": {
+        "groups": 8,
+        "passed_examples": 160,
+        "failed_examples": 0
+      }
+    },
+    "blind_B": {
+      "runtime_tree_sha256": "bee272d7fa798ca21391e56bb8096a6bf21fc2de159ad39cab0c89ffd384b87e",
+      "upstream_pytest": {
+        "passed": 163,
+        "failed": 0,
+        "skipped": 0
+      },
+      "frozen_runtime_docstrings": {
+        "groups": 64,
+        "passed_examples": 720,
+        "failed_examples": 0
+      },
+      "upstream_rst": {
+        "groups": 8,
+        "passed_examples": 160,
+        "failed_examples": 0
+      }
+    },
+    "reference_v1": {
+      "runtime_tree_sha256": "d202204308e4b9ef9a42dca50812ede5a799968066f1fa728a565979815c943a",
+      "upstream_pytest": {
+        "passed": 163,
+        "failed": 0,
+        "skipped": 0
+      },
+      "frozen_runtime_docstrings": {
+        "groups": 64,
+        "passed_examples": 720,
+        "failed_examples": 0
+      },
+      "upstream_rst": {
+        "groups": 8,
+        "passed_examples": 160,
+        "failed_examples": 0
+      }
+    },
+    "reference_v2": {
+      "runtime_tree_sha256": "34e6912753cf3804cbe71b1dba7a22efdffd2efc7b0c79f3d74765cea74e3726",
+      "upstream_pytest": {
+        "passed": 163,
+        "failed": 0,
+        "skipped": 0
+      },
+      "frozen_runtime_docstrings": {
+        "groups": 64,
+        "passed_examples": 720,
+        "failed_examples": 0
+      },
+      "upstream_rst": {
+        "groups": 8,
+        "passed_examples": 160,
+        "failed_examples": 0
+      }
+    }
+  }
+}

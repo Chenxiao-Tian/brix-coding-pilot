@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "pass": true,
+  "matched": 108,
+  "total": 108,
+  "execution": {
+    "command": [
+      "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+      "-I",
+      "-B",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/upstream_audit/verify_release.py"
+    ],
+    "timeout_seconds": 30,
+    "stdout": "logs/release_blobs.stdout.txt",
+    "stderr": "logs/release_blobs.stderr.txt",
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 0.032
+  },
+  "blob_table_sha256": "2d9ebe263f18347688efe3761bad6e25186c848409caeda6b968120392e42914",
+  "scope": "Matches the 108 stored release Git blob IDs; this does not freshly authenticate the upstream Git tag.",
+  "elapsed_seconds": 0.033
+}

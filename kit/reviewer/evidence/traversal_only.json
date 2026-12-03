@@ -1,0 +1,149 @@
+{
+  "patch_sha256": "e7438d8bc656f8d841608a1c649cf47cb28446bec940d6721a451821b0e1d0dc",
+  "python": "3.12.14",
+  "status": "graded",
+  "rubric_sha256": "4adb64f4dc8cd4ec9a436c9d23037273de8405fde5cf3a3239f9ad49c9e9b424",
+  "blockers": [
+    {
+      "id": "B1",
+      "weight": 15,
+      "pass": true,
+      "probes": [
+        {
+          "probe": "preorder",
+          "pass": true
+        },
+        {
+          "probe": "postorder",
+          "pass": true
+        },
+        {
+          "probe": "search",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "weight": 10,
+      "pass": false,
+      "probes": [
+        {
+          "probe": "rows",
+          "pass": false,
+          "why": "RecursionError: maximum recursion depth exceeded"
+        },
+        {
+          "probe": "by_attr",
+          "pass": false,
+          "why": "RecursionError: maximum recursion depth exceeded"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "weight": 15,
+      "pass": true,
+      "probes": [
+        {
+          "probe": "path oracle and callback trace PreOrderIter",
+          "pass": true
+        },
+        {
+          "probe": "path oracle and callback trace PostOrderIter",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "weight": 10,
+      "pass": true,
+      "probes": [
+        {
+          "probe": "root first",
+          "pass": true
+        },
+        {
+          "probe": "no_visit PreOrderIter",
+          "pass": true
+        },
+        {
+          "probe": "no_visit PostOrderIter",
+          "pass": true
+        },
+        {
+          "probe": "unopened_sibling PreOrderIter",
+          "pass": true
+        },
+        {
+          "probe": "unopened_sibling PostOrderIter",
+          "pass": true
+        },
+        {
+          "probe": "callback_errors PreOrderIter",
+          "pass": true
+        },
+        {
+          "probe": "callback_errors PostOrderIter",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "weight": 10,
+      "pass": true,
+      "probes": [
+        {
+          "probe": "AsciiStyle",
+          "pass": true
+        },
+        {
+          "probe": "DoubleStyle",
+          "pass": true
+        },
+        {
+          "probe": "ContRoundStyle",
+          "pass": true
+        },
+        {
+          "probe": "AbstractStyle",
+          "pass": true
+        },
+        {
+          "probe": "root first",
+          "pass": true
+        },
+        {
+          "probe": "unopened sibling",
+          "pass": true
+        },
+        {
+          "probe": "cutoff",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "B6",
+      "weight": 10,
+      "pass": true,
+      "probes": [
+        {
+          "probe": "139 frozen original doctest examples",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "raw_automatic_points": 60,
+  "automatic_gate_pass": false,
+  "submitted_suite": {
+    "tests": 2,
+    "pass": true,
+    "errors": 0,
+    "failures": 0
+  },
+  "composite_before_editorial": 0
+}

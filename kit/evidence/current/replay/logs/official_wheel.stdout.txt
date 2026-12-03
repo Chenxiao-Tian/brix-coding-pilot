@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "output": "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/official_wheel_details.json",
+  "wheel_sha256": "4cbcf10df36b1f1cba131b7e487ff3edafc9d6e932a3c70071b5b768bab901ff",
+  "record_hashes": "37/37",
+  "candidate_files": "35/35",
+  "differences": []
+}

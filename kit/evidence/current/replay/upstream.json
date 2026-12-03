@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "pass": true,
+  "execution": {
+    "command": [
+      "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+      "-I",
+      "-B",
+      "/workspace/scratch/8442fee1fb5a/brix_v4/upstream_audit/replay_current.py",
+      "--output",
+      "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/upstream_details.json"
+    ],
+    "timeout_seconds": 600,
+    "stdout": "logs/upstream.stdout.txt",
+    "stderr": "logs/upstream.stderr.txt",
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 3.574
+  },
+  "dependencies": [
+    {
+      "package": "pytest",
+      "expected_version": "8.4.2",
+      "installed_version": "8.4.2",
+      "matches_pin": true
+    },
+    {
+      "package": "pluggy",
+      "expected_version": "1.5.0",
+      "installed_version": "1.5.0",
+      "matches_pin": true
+    },
+    {
+      "package": "iniconfig",
+      "expected_version": "2.1.0",
+      "installed_version": "2.1.0",
+      "matches_pin": true
+    },
+    {
+      "package": "packaging",
+      "expected_version": "25.0",
+      "installed_version": "25.0",
+      "matches_pin": true
+    },
+    {
+      "package": "Pygments",
+      "expected_version": "2.18.0",
+      "installed_version": "2.18.0",
+      "matches_pin": true
+    },
+    {
+      "package": "test2ref",
+      "expected_version": "0.4.2",
+      "installed_version": "0.4.2",
+      "matches_pin": true
+    },
+    {
+      "package": "binaryornot",
+      "expected_version": "0.4.4",
+      "installed_version": "0.4.4",
+      "matches_pin": true
+    },
+    {
+      "package": "chardet",
+      "expected_version": "5.2.0",
+      "installed_version": "5.2.0",
+      "matches_pin": true
+    },
+    {
+      "package": "PyYAML",
+      "expected_version": "6.0.3",
+      "installed_version": "6.0.3",
+      "matches_pin": true
+    }
+  ],
+  "result_file": "upstream_details.json",
+  "records": [
+    {
+      "id": "original",
+      "upstream_test_count": 163,
+      "examples": {
+        "documentation": {
+          "examples": 160,
+          "failed": 0,
+          "groups": 8
+        },
+        "package": {
+          "examples": 720,
+          "failed": 0,
+          "groups": 64
+        }
+      }
+    },
+    {
+      "id": "reference_v2",
+      "upstream_test_count": 163,
+      "examples": {
+        "documentation": {
+          "examples": 160,
+          "failed": 0,
+          "groups": 8
+        },
+        "package": {
+          "examples": 720,
+          "failed": 0,
+          "groups": 64
+        }
+      }
+    },
+    {
+      "id": "fresh_C",
+      "upstream_test_count": 163,
+      "examples": {
+        "documentation": {
+          "examples": 160,
+          "failed": 0,
+          "groups": 8
+        },
+        "package": {
+          "examples": 720,
+          "failed": 0,
+          "groups": 64
+        }
+      }
+    }
+  ],
+  "scope": "Replay of frozen upstream compatibility tests and examples, not v4 task acceptance.",
+  "elapsed_seconds": 3.58
+}

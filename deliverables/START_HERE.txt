@@ -1,0 +1,13 @@
+Brix coding sample — v4 — 2026-12-03
+
+先看 Brix_Overview_v4.pdf（两页中文说明）。
+Alex 进行技术验收：解压 Brix_Review_v4.zip，进入 brix_review_v4，按 README 运行 review.py。
+转交英文技术评审：Brix_Sample_EN_v4.pdf（一页）。
+求解环境输入：Brix_Candidate_v4.zip。此包不含参考答案或私有评分材料。
+群消息草稿：Brix_Message_v4.txt。
+最终压缩包的完整复核与文件摘要：Brix_Verification_v4.json。
+
+评审包已从最终ZIP解压复跑；431项manifest校验、默认检查及完整上游回归通过。
+技术样本可供评审；Alex的E1–E4终审及目标模型难度校准仍待完成。
+
+仅在可信本地样例上运行随包评审器；外部代码或正式模型试跑需要另行验证的隔离环境。

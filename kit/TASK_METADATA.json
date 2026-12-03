@@ -1,0 +1,93 @@
+{
+  "schema": "brix_pilot_local_metadata/1.0",
+  "task_id": "brix-anytree-streaming-001",
+  "contract_version": "4.0",
+  "release_date": "2026-12-03",
+  "contributor": "Chenxiao",
+  "task_type": "repository_runtime_repair_and_behavior_extension",
+  "language": "Python",
+  "runtime_distribution": "anytree 2.13.0",
+  "upstream_license": "Apache-2.0",
+  "source_scope": "complete runtime distribution snapshot, not full Git repository",
+  "task_file": "candidate/TASK.md",
+  "public_tests": "candidate/tests/test_public.py",
+  "reference_patch": "reference/patch_v2.diff",
+  "reference_patch_version": "2",
+  "evaluation_protocol": "4.0",
+  "evaluator": "reviewer/evaluate_v4.py",
+  "rubric": "reviewer/rubric_v4.md",
+  "review_entrypoint": "review.py",
+  "review_environment_measured": {
+    "os": "Linux",
+    "python": "3.12.16",
+    "core_dependencies": [
+      "Python standard library",
+      "Git"
+    ],
+    "optional_full_regression_requirements": "upstream_audit/test-requirements.txt",
+    "full_regression_system_dependency": {
+      "program": "Graphviz dot",
+      "measured_version": "2.42.4",
+      "required_for_recorded_163_cases": true
+    }
+  },
+  "automatic_gate_ids": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9"
+  ],
+  "manual_review_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "evidence": {
+    "current_review": "evidence/current/replay/summary.json",
+    "upstream": "evidence/current/upstream.json",
+    "source": "evidence/audits/contract/official_release_check.json",
+    "independent_review": "evidence/audits/reference/REFERENCE_REVIEW.md",
+    "packaged_archive_check": "Brix_Verification_v4.json (sibling delivery artifact)"
+  },
+  "status": {
+    "technical_review": "reproducible_pilot",
+    "human_acceptance": "pending",
+    "customer_acceptance": "pending",
+    "target_model_difficulty": "not_calibrated",
+    "new_formal_model_runs": 0,
+    "arbitrary_code_sandbox": false,
+    "container_execution": "not_run",
+    "official_frontiercode_item": false
+  },
+  "intended_solver_context": [
+    "candidate only"
+  ],
+  "excluded_from_solver_context": [
+    "reference",
+    "reviewer",
+    "evidence",
+    "runs",
+    "validation",
+    "history"
+  ],
+  "unknown": {
+    "customer_schema": null,
+    "target_models": null,
+    "model_budget": null,
+    "pass_rate": null,
+    "model_run_cost": null
+  },
+  "artifact_hashes": {
+    "candidate/TASK.md": "32cad9266213b2a896d27a4540afd9097211cd946e47935d36d636bba4e99bdc",
+    "reference/patch_v2.diff": "ecae8eb7164d5ed920e789a3e53d372e44a039fd670a2d269afd867ec1641f55",
+    "reviewer/evaluate_v4.py": "4d415350a3906f331431a625dcc4aa26627a3a69dec6e71562beb735ee8ffd83",
+    "reviewer/worker_v4.py": "17c16a1cb0b056ca1f2bc0a6aa9d7ceee53cf04ca85faeba5c80363d8b01ded1",
+    "reviewer/rubric_v4.md": "5b63a0214f9794b39182efa7ffd65d7b5e0a74a52815dabbbc945d6f46cdb6a3"
+  }
+}

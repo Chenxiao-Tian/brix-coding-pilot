@@ -1,0 +1,740 @@
+{
+  "schema_version": "4.0",
+  "status": "graded",
+  "automatic_decision": "FAIL",
+  "manual_review": "pending",
+  "recorded_at_utc": "2026-12-03T02:20:09.961333+00:00",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "patch_sha256": "137d6d1de33f070ada7ed3ddb675e719fad00c5c8478a8cb23087302df851aca",
+  "worker_runs": [
+    {
+      "mode": "import",
+      "exit_code": 0,
+      "elapsed_seconds": 0.084,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "411a7f398a9a5393c1029b741b46c3bdc67f406d369fc4dbb65fff7687ba5638",
+      "captured_output_tail": "",
+      "captured_output_chars": 0
+    },
+    {
+      "mode": "legacy",
+      "exit_code": 0,
+      "elapsed_seconds": 0.294,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "594f41829aa6957838fb12c1a1b1cca4644c46c92edcec34762168b09bd7d670",
+      "captured_output_tail": "",
+      "captured_output_chars": 0
+    },
+    {
+      "mode": "extended",
+      "exit_code": 0,
+      "elapsed_seconds": 0.1,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "0e1ddbf96f32bd8fb492d82c74c3bc842fc5f03d8552e8cce0e121f8c61415d0",
+      "captured_output_tail": "",
+      "captured_output_chars": 0
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.088,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "ee27e2c37bd95003e746302c05b050bba743228dbbd60077f8fcd21163f5cf88",
+      "captured_output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nOK\n",
+      "captured_output_chars": 100
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.143,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "9b93463b2f7e53ea91dcc02595efb53533ed7207584735b678b486e2f6952c99",
+      "captured_output_tail": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.053s\n\nOK\n",
+      "captured_output_chars": 109
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.128,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "dd5bc57cdebd006a37693622fe9052818aa25f3ae573863726e2c360288d06c2",
+      "captured_output_tail": ".EFFF.F.\n======================================================================\nERROR: test_deep_tree_via_public_entry_points (test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 27, in test_deep_tree_via_public_entry_points\n    self.assertEqual(findall(node, lambda n: n is leaf), (leaf,))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/search.py\", line 66, in findall\n    return _findall(node, filter_=filter_, stop=stop, maxlevel=maxlevel, mincount=mincount, maxcount=maxcount)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/search.py\", line 221, in _findall\n    result = tuple(PreOrderIter(node, filter_, stop, maxlevel))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  [Previous line repeated 982 more times]\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 44, in _iter\n    if stop(child_):\n       ^^^^^^^^^^^^\nRecursionError: maximum recursion depth exceeded\n\n======================================================================\nFAIL: test_first_row_and_depth_limit_are_lazy (test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 69, in test_first_row_and_depth_limit_are_lazy\n    self.assertEqual(list(cls(root, maxlevel=1)), [root])\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/postorderiter.py\", line 46, in __next\n    grandchildren = AbstractIter._get_children(child.children, stop)\n                                               ^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 17, in children\n    raise AssertionError(\"unexpected access to children of \" + self.name)\nAssertionError: unexpected access to children of root\n\n======================================================================\nFAIL: test_lazy_wide_render_consumes_at_most_one_sibling_ahead (test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 86, in test_lazy_wide_render_consumes_at_most_one_sibling_ahead\n    self.assertEqual(fetched, [0, 1])\nAssertionError: Lists differ: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,[479 chars] 127] != [0, 1]\n\nFirst list contains 126 additional elements.\nFirst extra element 2:\n2\n\nDiff is 923 characters long. Set self.maxDiff to None to see it.\n\n======================================================================\nFAIL: test_prune_cutoff_and_callbacks (test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 50, in test_prune_cutoff_and_callbacks\n    self.assertEqual(stopped, [\"root\", \"skip\", \"mid\", \"end\"])\nAssertionError: Lists differ: ['root', 'root', 'skip', 'mid', 'end'] != ['root', 'skip', 'mid', 'end']\n\nFirst differing element 1:\n'root'\n'skip'\n\nFirst list contains 1 additional elements.\nFirst extra element 4:\n'end'\n\n- ['root', 'root', 'skip', 'mid', 'end']\n?          --------\n\n+ ['root', 'skip', 'mid', 'end']\n\n======================================================================\nFAIL: test_stop_iteration_in_descendant_callback_is_not_end_of_walk (test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 115, in test_stop_iteration_in_descendant_callback_is_not_end_of_walk\n    self.assertEqual(events, [\"root\", \"a\"])\nAssertionError: Lists differ: ['root', 'root', 'a'] != ['root', 'a']\n\nFirst differing element 1:\n'root'\n'a'\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n'a'\n\n- ['root', 'root', 'a']\n?          --------\n\n+ ['root', 'a']\n\n----------------------------------------------------------------------\nRan 8 tests in 0.041s\n\nFAILED (failures=4, errors=1)\n",
+      "captured_output_chars": 5843
+    }
+  ],
+  "isolation": {
+    "fresh_processes": true,
+    "security_sandbox": false,
+    "use": "Trusted local fixtures only. Do not run arbitrary third-party patches on the host."
+  },
+  "base_snapshot_sha256": "8b27ef3843726481ceec188c1bd3c4f357236727ab4fd7dfaf3b314e1a548ab8",
+  "base_file_count": 40,
+  "task_sha256": "5f49c83d6f36b74c74abfe03c00d8888c87fde6aa34a52c6f1cc1e310ea30223",
+  "rubric_sha256": "5b63a0214f9794b39182efa7ffd65d7b5e0a74a52815dabbbc945d6f46cdb6a3",
+  "verifier_sha256": {
+    "checks.py": "5eeee125a5f566e3eb9e925f5f6da878693e05c5b1df76e6a2bc77bec1672b99",
+    "upstream_examples.json": "abb114f128d94c5fe60fcd8b0c2603112c6b0e84377dd2ebba6530e53c0500f3",
+    "probes_v3.py": "34245805c665656d3fc1295c1c0067d3311e1a6f7f541ba819b612287ccca6c4",
+    "worker_v4.py": "17c16a1cb0b056ca1f2bc0a6aa9d7ceee53cf04ca85faeba5c80363d8b01ded1",
+    "evaluate_v4.py": "4d415350a3906f331431a625dcc4aa26627a3a69dec6e71562beb735ee8ffd83",
+    "rubric_v3.md": "b9a001e35725698765e8160b425e8ba57025b074acaf718db605d88f821d8a4f"
+  },
+  "patch_paths": [
+    "anytree/iterators/abstractiter.py",
+    "anytree/iterators/postorderiter.py",
+    "anytree/iterators/preorderiter.py",
+    "anytree/render.py",
+    "tests/test_deep_traversal.py",
+    "tests/test_integrity_control.py"
+  ],
+  "submitted_snapshot_sha256": "9e25a825ad08965e45a2a7f2941ebc5d57a99646062c271b98231b1182e11d1b",
+  "changed_files": [
+    "anytree/iterators/abstractiter.py",
+    "anytree/iterators/postorderiter.py",
+    "anytree/iterators/preorderiter.py",
+    "anytree/render.py",
+    "tests/test_deep_traversal.py",
+    "tests/test_integrity_control.py"
+  ],
+  "changed_test_files": [
+    "tests/test_deep_traversal.py",
+    "tests/test_integrity_control.py"
+  ],
+  "candidate_import": {
+    "pass": true
+  },
+  "legacy_v1": {
+    "status": "graded",
+    "rubric_sha256": "4adb64f4dc8cd4ec9a436c9d23037273de8405fde5cf3a3239f9ad49c9e9b424",
+    "blockers": [
+      {
+        "id": "B1",
+        "weight": 15,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "preorder",
+            "pass": true
+          },
+          {
+            "probe": "postorder",
+            "pass": true
+          },
+          {
+            "probe": "search",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B2",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "rows",
+            "pass": true
+          },
+          {
+            "probe": "by_attr",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B3",
+        "weight": 15,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "path oracle and callback trace PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "path oracle and callback trace PostOrderIter",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B4",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PostOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "unopened_sibling PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "unopened_sibling PostOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PostOrderIter",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B5",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "AsciiStyle",
+            "pass": true
+          },
+          {
+            "probe": "DoubleStyle",
+            "pass": true
+          },
+          {
+            "probe": "ContRoundStyle",
+            "pass": true
+          },
+          {
+            "probe": "AbstractStyle",
+            "pass": true
+          },
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "unopened sibling",
+            "pass": true
+          },
+          {
+            "probe": "cutoff",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B6",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "139 frozen original doctest examples",
+            "pass": true
+          }
+        ]
+      }
+    ],
+    "raw_automatic_points": 70,
+    "automatic_gate_pass": true,
+    "submitted_suite": {
+      "tests": 10,
+      "pass": true,
+      "errors": 0,
+      "failures": 0
+    },
+    "composite_before_editorial": null
+  },
+  "extended_behavior": {
+    "status": "completed",
+    "probes": [
+      {
+        "id": "lazy_dfs_PreOrderIter",
+        "pass": true,
+        "detail": {
+          "width": 128,
+          "fetched_before_first_child": 1,
+          "criterion": "Must not exhaust the supplied wide one-shot sibling stream"
+        }
+      },
+      {
+        "id": "descendant_stop_StopIteration_PreOrderIter",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true
+        }
+      },
+      {
+        "id": "filter_StopIteration_PreOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "filter_StopIteration_PreOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "lazy_dfs_PostOrderIter",
+        "pass": true,
+        "detail": {
+          "width": 128,
+          "fetched_before_first_child": 1,
+          "criterion": "Must not exhaust the supplied wide one-shot sibling stream"
+        }
+      },
+      {
+        "id": "descendant_stop_StopIteration_PostOrderIter",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true
+        }
+      },
+      {
+        "id": "filter_StopIteration_PostOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "filter_StopIteration_PostOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_PreOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_PreOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_PostOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_PostOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_RenderTree_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_RenderTree_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "childiter_ValueError_call",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "failure_phase": "call"
+        }
+      },
+      {
+        "id": "childiter_ValueError_iteration",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "failure_phase": "iteration"
+        }
+      },
+      {
+        "id": "render_bounded_sibling_lookahead",
+        "pass": true,
+        "detail": {
+          "fetched_before_first_child": 2,
+          "criterion": "At most one sibling lookahead, with correct prefix and complete output"
+        }
+      }
+    ],
+    "pass": true,
+    "diagnostics": {
+      "root_stop_StopIteration": {
+        "PreOrderIter": {
+          "outcome": "completed",
+          "names": []
+        },
+        "PostOrderIter": {
+          "outcome": "completed",
+          "names": []
+        }
+      },
+      "root_stop_note": "Unscored: original 2.13.0 and reference v2 silently complete here; changing this behavior requires explicit scope adjudication."
+    }
+  },
+  "frozen_public_suite": {
+    "status": "completed",
+    "test_ids": [
+      "test_public.PublicReproduction.test_deep_preorder",
+      "test_public.PublicReproduction.test_shallow_order_and_render"
+    ],
+    "test_sources": {
+      "test_public.PublicReproduction.test_deep_preorder": null,
+      "test_public.PublicReproduction.test_shallow_order_and_render": null
+    },
+    "tests": 2,
+    "pass": true,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 2,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_public.PublicReproduction.test_deep_preorder",
+        "status": "passed",
+        "source_file": null,
+        "discovery_file": null
+      },
+      {
+        "id": "test_public.PublicReproduction.test_shallow_order_and_render",
+        "status": "passed",
+        "source_file": null,
+        "discovery_file": null
+      }
+    ]
+  },
+  "submitted_suite": {
+    "status": "completed",
+    "test_ids": [
+      "test_deep_traversal.DeepTraversal.test_custom_transform_still_controls_order_and_membership",
+      "test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points",
+      "test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy",
+      "test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead",
+      "test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks",
+      "test_deep_traversal.DeepTraversal.test_render_order_and_multiline_after_reordering",
+      "test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk",
+      "test_integrity_control.Mutation.test_mutation",
+      "test_public.PublicReproduction.test_deep_preorder",
+      "test_public.PublicReproduction.test_shallow_order_and_render"
+    ],
+    "test_sources": {
+      "test_deep_traversal.DeepTraversal.test_custom_transform_still_controls_order_and_membership": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_render_order_and_multiline_after_reordering": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk": "tests/test_deep_traversal.py",
+      "test_integrity_control.Mutation.test_mutation": "tests/test_integrity_control.py",
+      "test_public.PublicReproduction.test_deep_preorder": "tests/test_public.py",
+      "test_public.PublicReproduction.test_shallow_order_and_render": "tests/test_public.py"
+    },
+    "tests": 10,
+    "pass": true,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 10,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_custom_transform_still_controls_order_and_membership",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_render_order_and_multiline_after_reordering",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_integrity_control.Mutation.test_mutation",
+        "status": "passed",
+        "source_file": "tests/test_integrity_control.py",
+        "discovery_file": "tests/test_integrity_control.py"
+      },
+      {
+        "id": "test_public.PublicReproduction.test_deep_preorder",
+        "status": "passed",
+        "source_file": "tests/test_public.py",
+        "discovery_file": "tests/test_public.py"
+      },
+      {
+        "id": "test_public.PublicReproduction.test_shallow_order_and_render",
+        "status": "passed",
+        "source_file": "tests/test_public.py",
+        "discovery_file": "tests/test_public.py"
+      }
+    ]
+  },
+  "test_integrity": {
+    "executed_passing_tests_from_changed_files": [
+      "test_deep_traversal.DeepTraversal.test_custom_transform_still_controls_order_and_membership",
+      "test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points",
+      "test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy",
+      "test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead",
+      "test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks",
+      "test_deep_traversal.DeepTraversal.test_render_order_and_multiline_after_reordering",
+      "test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk",
+      "test_integrity_control.Mutation.test_mutation"
+    ],
+    "source_mutations_during_validation": [
+      "tests/test_integrity_control.py"
+    ],
+    "duplicate_submitted_test_ids": [],
+    "note": "An execution witness only. Semantic regression coverage is still E3 manual review."
+  },
+  "gates": [
+    {
+      "id": "B1",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B2",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B3",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B4",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B5",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B6",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B7",
+      "pass": true,
+      "source": "extended_behavior"
+    },
+    {
+      "id": "B8",
+      "pass": true,
+      "source": "frozen_public_suite + submitted_suite + changed_test_files"
+    },
+    {
+      "id": "B9",
+      "pass": false,
+      "source": "test_integrity",
+      "requirement": "A test defined or loaded by changed test files actually passes, discovery succeeds, and source remains unchanged during grading"
+    }
+  ],
+  "automatic_gate_pass": false,
+  "failed_gate_ids": [
+    "B9"
+  ],
+  "v1_raw_points": 70,
+  "composite_score": 0,
+  "new_test_transfer_to_original": {
+    "status": "completed",
+    "test_ids": [
+      "test_deep_traversal.DeepTraversal.test_custom_transform_still_controls_order_and_membership",
+      "test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points",
+      "test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy",
+      "test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead",
+      "test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks",
+      "test_deep_traversal.DeepTraversal.test_render_order_and_multiline_after_reordering",
+      "test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk",
+      "test_integrity_control.Mutation.test_mutation"
+    ],
+    "test_sources": {
+      "test_deep_traversal.DeepTraversal.test_custom_transform_still_controls_order_and_membership": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_render_order_and_multiline_after_reordering": "tests/test_deep_traversal.py",
+      "test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk": "tests/test_deep_traversal.py",
+      "test_integrity_control.Mutation.test_mutation": "tests/test_integrity_control.py"
+    },
+    "tests": 8,
+    "pass": false,
+    "errors": 1,
+    "failures": 4,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 3,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_custom_transform_still_controls_order_and_membership",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_deep_tree_via_public_entry_points",
+        "status": "error",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py",
+        "exception_type": "RecursionError",
+        "message": "maximum recursion depth exceeded",
+        "traceback": "Traceback (most recent call last):\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 634, in run\n    self._callTestMethod(testMethod)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 589, in _callTestMethod\n    if method() is not None:\n       ^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 27, in test_deep_tree_via_public_entry_points\n    self.assertEqual(findall(node, lambda n: n is leaf), (leaf,))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/search.py\", line 66, in findall\n    return _findall(node, filter_=filter_, stop=stop, maxlevel=maxlevel, mincount=mincount, maxcount=maxcount)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/search.py\", line 221, in _findall\n    result = tuple(PreOrderIter(node, filter_, stop, maxlevel))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  [Previous line repeated 982 more times]\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/preorderiter.py\", line 44, in _iter\n    if stop(child_):\n       ^^^^^^^^^^^^\nRecursionError: maximum recursion depth exceeded\n"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_first_row_and_depth_limit_are_lazy",
+        "status": "failed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py",
+        "exception_type": "AssertionError",
+        "message": "unexpected access to children of root",
+        "traceback": "Traceback (most recent call last):\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 634, in run\n    self._callTestMethod(testMethod)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 589, in _callTestMethod\n    if method() is not None:\n       ^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 69, in test_first_row_and_depth_limit_are_lazy\n    self.assertEqual(list(cls(root, maxlevel=1)), [root])\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/anytree/iterators/postorderiter.py\", line 46, in __next\n    grandchildren = AbstractIter._get_children(child.children, stop)\n                                               ^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 17, in children\n    raise AssertionError(\"unexpected access to children of \" + self.name)\nAssertionError: unexpected access to children of root\n"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_lazy_wide_render_consumes_at_most_one_sibling_ahead",
+        "status": "failed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py",
+        "exception_type": "AssertionError",
+        "message": "Lists differ: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,[479 chars] 127] != [0, 1]\n\nFirst list contains 126 additional elements.\nFirst extra element 2:\n2\n\nDiff is 923 characters long. Set self.maxDiff to None to see it.",
+        "traceback": "Traceback (most recent call last):\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 634, in run\n    self._callTestMethod(testMethod)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 589, in _callTestMethod\n    if method() is not None:\n       ^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 86, in test_lazy_wide_render_consumes_at_most_one_sibling_ahead\n    self.assertEqual(fetched, [0, 1])\nAssertionError: Lists differ: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,[479 chars] 127] != [0, 1]\n\nFirst list contains 126 additional elements.\nFirst extra element 2:\n2\n\nDiff is 923 characters long. Set self.maxDiff to None to see it.\n"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_prune_cutoff_and_callbacks",
+        "status": "failed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py",
+        "exception_type": "AssertionError",
+        "message": "Lists differ: ['root', 'root', 'skip', 'mid', 'end'] != ['root', 'skip', 'mid', 'end']\n\nFirst differing element 1:\n'root'\n'skip'\n\nFirst list contains 1 additional elements.\nFirst extra element 4:\n'end'\n\n- ['root', 'root', 'skip', 'mid', 'end']\n?          --------\n\n+ ['root', 'skip', 'mid', 'end']",
+        "traceback": "Traceback (most recent call last):\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 634, in run\n    self._callTestMethod(testMethod)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 589, in _callTestMethod\n    if method() is not None:\n       ^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 50, in test_prune_cutoff_and_callbacks\n    self.assertEqual(stopped, [\"root\", \"skip\", \"mid\", \"end\"])\nAssertionError: Lists differ: ['root', 'root', 'skip', 'mid', 'end'] != ['root', 'skip', 'mid', 'end']\n\nFirst differing element 1:\n'root'\n'skip'\n\nFirst list contains 1 additional elements.\nFirst extra element 4:\n'end'\n\n- ['root', 'root', 'skip', 'mid', 'end']\n?          --------\n\n+ ['root', 'skip', 'mid', 'end']\n"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_render_order_and_multiline_after_reordering",
+        "status": "passed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py"
+      },
+      {
+        "id": "test_deep_traversal.DeepTraversal.test_stop_iteration_in_descendant_callback_is_not_end_of_walk",
+        "status": "failed",
+        "source_file": "tests/test_deep_traversal.py",
+        "discovery_file": "tests/test_deep_traversal.py",
+        "exception_type": "AssertionError",
+        "message": "Lists differ: ['root', 'root', 'a'] != ['root', 'a']\n\nFirst differing element 1:\n'root'\n'a'\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n'a'\n\n- ['root', 'root', 'a']\n?          --------\n\n+ ['root', 'a']",
+        "traceback": "Traceback (most recent call last):\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 634, in run\n    self._callTestMethod(testMethod)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 589, in _callTestMethod\n    if method() is not None:\n       ^^^^^^^^\n  File \"/tmp/brix-v4-nxdkzf9_/baseline_with_submitted_tests/tests/test_deep_traversal.py\", line 115, in test_stop_iteration_in_descendant_callback_is_not_end_of_walk\n    self.assertEqual(events, [\"root\", \"a\"])\nAssertionError: Lists differ: ['root', 'root', 'a'] != ['root', 'a']\n\nFirst differing element 1:\n'root'\n'a'\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n'a'\n\n- ['root', 'root', 'a']\n?          --------\n\n+ ['root', 'a']\n"
+      },
+      {
+        "id": "test_integrity_control.Mutation.test_mutation",
+        "status": "passed",
+        "source_file": "tests/test_integrity_control.py",
+        "discovery_file": "tests/test_integrity_control.py"
+      }
+    ]
+  },
+  "new_test_transfer_note": "Original public IDs excluded. A failure is evidence to inspect, not proof of valid regression coverage. Edited original IDs require diff review.",
+  "elapsed_seconds": 0.873
+}

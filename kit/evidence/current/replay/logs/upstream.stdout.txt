@@ -1,0 +1,56 @@
+{
+  "pass": true,
+  "records": [
+    {
+      "id": "original",
+      "upstream_pass": true,
+      "upstream_count": 163,
+      "examples": {
+        "documentation": {
+          "examples": 160,
+          "failed": 0,
+          "groups": 8
+        },
+        "package": {
+          "examples": 720,
+          "failed": 0,
+          "groups": 64
+        }
+      }
+    },
+    {
+      "id": "reference_v2",
+      "upstream_pass": true,
+      "upstream_count": 163,
+      "examples": {
+        "documentation": {
+          "examples": 160,
+          "failed": 0,
+          "groups": 8
+        },
+        "package": {
+          "examples": 720,
+          "failed": 0,
+          "groups": 64
+        }
+      }
+    },
+    {
+      "id": "fresh_C",
+      "upstream_pass": true,
+      "upstream_count": 163,
+      "examples": {
+        "documentation": {
+          "examples": 160,
+          "failed": 0,
+          "groups": 8
+        },
+        "package": {
+          "examples": 720,
+          "failed": 0,
+          "groups": 64
+        }
+      }
+    }
+  ]
+}

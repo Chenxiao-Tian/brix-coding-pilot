@@ -1,0 +1,118 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>Brix FrontierCode Pilot v3</title><style>
+@page { size:A4; margin:17mm 17mm 17mm; @top-left{content:'CHENXIAO TIAN  /  BRIX DISCUSSION';font:8pt 'DejaVu Sans';color:#68788a;} @top-right{content:'2026.12.01  ·  v3.0';font:8pt 'DejaVu Sans';color:#68788a;} @bottom-left{content:'独立工程评测试点 · 来源与实测证据随包提供';font:7.5pt 'Noto Sans CJK SC';color:#68788a;} @bottom-right{content:counter(page);font:9pt 'DejaVu Sans';color:#173b50;} }
+*{box-sizing:border-box} body{margin:0;color:#182b3a;font-family:'Noto Sans CJK SC',sans-serif;font-size:10pt;line-height:1.68} .page{break-after:page}.page:last-child{break-after:auto} h1{font-size:28pt;line-height:1.35;margin:8mm 0 5mm;letter-spacing:-.4pt;color:#13364d} h2{font-size:21pt;line-height:1.4;margin:3mm 0 5mm;color:#13364d} h3{font-size:12pt;margin:5mm 0 2mm;color:#126b70} p{margin:2.5mm 0} .eyebrow{font-family:'DejaVu Sans',sans-serif;font-size:9pt;font-weight:bold;letter-spacing:1.8pt;color:#15777a;margin:3mm 0 2mm} .lead{font-size:12pt;line-height:1.7;color:#354d60} .small{font-size:8.4pt;line-height:1.58;color:#536779} .tiny{font-size:7.8pt;line-height:1.55;color:#536779} .box{background:#edf6f5;border-left:3pt solid #168782;padding:3.4mm 4.2mm;margin:4mm 0}.amber{background:#fcf4e7;border-left-color:#bb8332}.navy{background:#173b50;color:white;border:0;padding:5mm}.navy .small{color:#cfdfeb} table{border-collapse:collapse;width:100%;table-layout:fixed;margin:3.5mm 0;font-size:9pt;line-height:1.55} th{text-align:left;background:#173b50;color:white;font-weight:500;padding:2.5mm 2.8mm} td{padding:2.7mm 2.8mm;border-bottom:.5pt solid #d9e3e9;vertical-align:top;overflow-wrap:anywhere} tr:nth-child(even) td{background:#f4f7f9} .tight td{padding:2mm 2.5mm}.tight{font-size:8.5pt} .stats{display:flex;gap:4mm;margin:5mm 0}.stat{flex:1;background:#eef4f7;padding:4mm;border-top:2pt solid #168782}.stat strong{display:block;font-family:'DejaVu Sans';font-size:23pt;line-height:1.2;color:#176d74}.stat span{display:block;font-size:9pt;margin-top:2mm} .num{font-family:'DejaVu Sans';font-weight:bold}.pass{color:#087a65;font-weight:bold}.fail{color:#a65529;font-weight:bold}.code{font-family:'DejaVu Sans Mono',monospace;font-size:8.3pt;background:#edf2f5;padding:3mm;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6} code{font-family:'DejaVu Sans Mono',monospace;font-size:8.4pt} .cols{display:flex;gap:6mm}.col{flex:1}.step{border-top:1pt solid #dbe5e9;padding-top:2.5mm;margin-top:3mm}.step b{color:#126b70} a{color:#116f7c;text-decoration:none;overflow-wrap:anywhere} ul,ol{padding-left:6mm;margin:2mm 0} li{margin:1.5mm 0} .label{font-size:8pt;color:#15777a;font-weight:bold;letter-spacing:.5pt}.note{border-top:.7pt solid #dce5ea;padding-top:2.5mm;margin-top:4mm} .barrow{display:flex;align-items:center;gap:4mm;margin:4mm 0}.barlabel{width:30mm;font-size:9pt}.bararea{flex:1;height:8mm;background:#eef3f5;position:relative}.bar{height:8mm;background:#bc7b38}.bar.good{background:#14837e}.barvalue{width:18mm;font-family:'DejaVu Sans';font-weight:bold;text-align:right}
+</style></head><body>
+<section class="page">
+<div class="eyebrow">FRONTIERCODE-INSPIRED ENGINEERING PILOT</div>
+<h1>把一道工程题<br>做成可复核的交付</h1>
+<p class="lead">anytree 深层树遍历、搜索与文本渲染<br>田晨霄 · 供 Katherine / Brix 讨论</p>
+<div class="box navy"><b>当前结论</b><p>题面、源码、测试、参考解与验收程序已经齐备。本轮进一步发现并堵住三类评分漏检，又通过一次独立作答检验了题目的实际区分能力。现在可以拿具体补丁和证据开展技术讨论。</p><p class="small">当前定位：工程评测机制试点。目标模型难度、真实维护者验收和客户需求仍需下一轮校准。</p></div>
+<div class="stats"><div class="stat"><strong>3</strong><span>可复现的旧评分漏检<br>本轮全部拦截</span></div><div class="stat"><strong>8 / 8</strong><span>有限校准对照<br>决策符合预期</span></div><div class="stat"><strong>19 / 19</strong><span>新提交自测成功<br>仍未通过行为验收</span></div></div>
+<h3>交付物已经包含什么</h3>
+<table><tr><th style="width:24%">材料</th><th>可以怎样使用</th></tr><tr><td>中文技术报告</td><td>理解公开方法、样题价值、实测发现，以及下一次电话应决策的问题。</td></tr><tr><td>候选人题包</td><td>单独发给工程师或编码助手；包含原始运行时、英文工单与公开复现。</td></tr><tr><td>评审与复现包</td><td>运行参考解、替代提交、错误对照、隐藏检查及上游回归；核查逐项 JSON。</td></tr></table>
+<p class="small note">报告更新于 2026-12-01。旧题面、历史提交和原分数保留；新增验收明确标记 v3。全部数字来自本轮实际重放或注明的公开来源。</p>
+</section>
+<section class="page">
+<div class="eyebrow">01 / PUBLIC RESEARCH</div><h2>FrontierCode 评的是什么</h2>
+<p class="lead">核心问题是：这份修改是否达到维护者愿意合并的标准？功能结果、兼容性、测试和可维护性需要共同成立。[S1]</p>
+<p>2.0 于 2026 年 10 月 27 日发布，官方版本记录列出 132 道题。公开材料展示了方法与案例，不能据此取得或复现完整私有题库。[S3, S4]</p>
+<table><tr><th style="width:25%">公开案例</th><th style="width:33%">表面上已修复</th><th>仍会阻止合并的问题</th></tr><tr><td>Mock Service Worker<br><span class="small">2.0</span></td><td>重置之后，新生成器重新从头工作。</td><td>只丢弃旧生成器引用，未完成关闭；用户放在 finally 中的清理没有执行。</td></tr><tr><td>PostHog Android<br><span class="small">2.0</span></td><td>启动时的新旧事件统一发送，恢复顺序。</td><td>删掉外部应用可能引用的公开类，造成不必要的 API 破坏。</td></tr><tr><td>jsonschema · C++<br><span class="small">初版</span></td><td>多行警告在当前终端上输出正确。</td><td>后续行绕过统一日志出口；日志目的地改变时，消息会被分流。</td></tr></table>
+<p class="small">案例依据：[S3]、[S1]。表中为简要转述，不是公开任务全文。</p>
+<h3>这次采用的三个设计判断</h3>
+<div class="step"><b>要求必须有依据。</b><p>隐含条件应能追溯到题面、已有调用方式、源码约定或语言语义；不把作者偏好的实现方式变成隐藏答案。</p></div>
+<div class="step"><b>评分器也要接受反例。</b><p>既放入会骗过表面测试的错误补丁，也放入不同写法的正确补丁，检查漏判和误杀。</p></div>
+<div class="step"><b>发现问题后公开改版。</b><p>Cognition 1.1 将 75 个过严的阻断条件降为非阻断项。我们的旧分数与新验收也分开保留，避免改写历史。[S2]</p></div>
+<div class="box amber"><b>评分原则：</b>任一阻断条件失败，本地综合分为零；自动检查全部通过后，仍要完成代码评审。自动 PASS 不等同于上游维护者已经接受。</div>
+<p class="small note">上述规则启发本试点的设计；本题的分值、检查和结果均为独立制定，不能与官方排行榜成绩直接比较。</p>
+</section>
+<section class="page">
+<div class="eyebrow">02 / THE TASK</div><h2>样题：深层树可以建，<br>为何却不能搜、不能打印？</h2>
+<p>基础是 anytree 2.13.0 的完整运行时快照，保留 33 个原始 Python 文件、许可证和来源指纹。项目是真实的；工单和新增测试是为试点原创的。[S5，包内来源记录]</p>
+<div class="box"><span class="label">候选人需求的中文说明</span><p>从惰性适配器读取一棵大树。深度超过 Python 的递归上限时，先序、后序、搜索或文本渲染可能失败。请修复现有 API；保留输出顺序和渲染习惯；每个实际考虑的节点只记录一次 stop；剪枝与深度边界之外不取数据；首个先序结果和渲染行应便宜；随补丁交回可运行回归测试。</p></div>
+<p>题面要求遍历的额外管理状态随活动路径增长，排除调用方本有的集合、合理渲染前瞻和输出体积。不能通过提高整个进程的递归限额来绕过问题。</p>
+<h3>一个小分叉已经有三种不同契约</h3>
+<p>根有 A、B 两个孩子，A 下有 A1。以下是先序输出：</p>
+<table class="tight"><tr><th style="width:24%">条件</th><th style="width:34%">期望输出</th><th>需要理解的语义</th></tr><tr><td>正常遍历</td><td>root, A, A1, B</td><td>按树结构和兄弟顺序访问。</td></tr><tr><td>filter_ 不选 A</td><td>root, A1, B</td><td>过滤只影响输出，A 的后代仍可出现。</td></tr><tr><td>stop 在 A 返回真</td><td>root, B</td><td>剪枝排除 A 及其后代，不读取 A.children。</td></tr></table>
+<h3>数学和工程分别体现在哪里</h3>
+<div class="cols"><div class="col"><b>算法层</b><p>用显式栈保留活动路径；先序在进入时输出，后序在退出时输出；证明次序与深度边界正确。</p></div><div class="col"><b>系统层</b><p>同样的最终列表可能对应不同的数据请求、异常传播和内存占用。只比较返回值会漏掉真实调用成本。</p></div></div>
+<div class="box amber"><b>契约的准确边界：</b>保持节点输出顺序，并按需访问；不声称所有历史 stop 回调时序都原样保留。旧后序会批量检查兄弟，本题明确的流式要求允许改为按需检查。</div>
+<p class="small note">完整英文工单见 candidate/TASK.md。候选人题包不包含参考补丁、审阅报告或隐藏检查。原稿中的数据来源说明也被完整保留。</p>
+</section>
+<section class="page">
+<div class="eyebrow">03 / ACCEPTANCE</div><h2>验收必须可解释、可重跑</h2>
+<p>首先区分输入与程序有效性；随后执行八组门槛。每个结果保存补丁摘要、评分规则摘要、运行环境和具体失败探针。</p>
+<table class="tight"><tr><th style="width:12%">门槛</th><th style="width:38%">要证明什么</th><th>验收方式</th></tr><tr><td>B1</td><td>深层遍历与搜索正确</td><td>超过递归限额的链；节点身份、顺序；禁止调整全局限额。</td></tr><tr><td>B2</td><td>深层渲染完整</td><td>逐行前缀与填充；by_attr 与多行内容。</td></tr><tr><td>B3</td><td>过滤、剪枝、深度、回调一致</td><td>独立路径顺序模型；18 棵树、六种深度的行为比较。</td></tr><tr><td>B4</td><td>访问和异常符合调用约定</td><td>不可读取子树、提前结束、普通回调异常。</td></tr><tr><td>B5</td><td>渲染接口兼容</td><td>样式、子节点变序、一次性输入与深度边界。</td></tr><tr><td>B6</td><td>已有使用示例继续成立</td><td>从原代码冻结的 139 条文档示例。</td></tr><tr><td>B7</td><td>惰性流与异常细节可靠</td><td>17 项补充探针：DFS 预读、filter/stop 异常、children/childiter 异常、渲染前瞻。</td></tr><tr><td>B8</td><td>测试交付能运行</td><td>固定公开测试通过；提交套件成功；测试区确有改动。有效覆盖另由 E3 审查。</td></tr></table>
+<h3>自动通过后还要查四件事</h3>
+<table class="tight"><tr><th style="width:16%">人工项</th><th>必须留下的证据</th></tr><tr><td>E1 · 空间</td><td>分析保留的栈、迭代器与前缀；有限输入测试不能证明渐近复杂度。</td></tr><tr><td>E2 · 范围</td><td>逐项解释改动必要性和公共接口影响；不能因改了某个相邻文件就拒绝。</td></tr><tr><td>E3 · 测试</td><td>新增测试确实复现缺陷，并覆盖兼容情形；基线失败须是目标行为造成。</td></tr><tr><td>E4 · 可读性</td><td>能检查先序/后序退出和缩进逻辑，没有显著无关改动。</td></tr></table>
+<p class="small">新测试回放会排除原有两项公开测试的 ID，防止把原本就失败的公开复现误当成新测试的贡献。原 ID 内的编辑仍需人工检查；跳过测试和预期失败单列。</p>
+<p class="small note">原六组共 22 个探针；新增 17 个行为探针不等于 17 道题。139 条示例属于上游 720 条源码示例的一部分，不能重复计数。通过后综合分保持未定，等待人工审查。</p>
+</section>
+<section class="page">
+<div class="eyebrow">04 / VERIFIER AUDIT</div><h2>本轮抓到了三种真实漏检</h2>
+<p>独立审查在参考修复上注入最小错误，再重新运行旧检查。三个错误对照都通过旧六组门槛和旧补测；v3 分别给出可定位的拒绝理由。</p>
+<h3>01 · 输出正确，却预先读完整批兄弟</h3>
+<div class="code">iter(node.children)  →  iter(tuple(node.children))</div>
+<p>普通 Node 的 children 已经是 tuple，因此常规结果不变。惰性输入却被一次性读完：返回首个孩子前，128 个兄弟已全部取出。新探针采用一次性流，拦住这一行为；活动路径的空间分析仍由人工完成。</p>
+<h3>02 · 把过滤器的错误当成“不匹配”</h3>
+<p>错误补丁捕获 filter_ 的 StopIteration 并返回 False。旧测试只覆盖普通 ValueError 和 stop 的 StopIteration，因此会漏掉它。新增矩阵检查两种 DFS 在根与子节点处的 filter_ 异常。</p>
+<div class="box"><p>Python PEP 479 规定，StopIteration 离开生成器时变成 RuntimeError。检查保留原始 cause，不比较错误文案。根 stop 的初始化位于普通方法中，其既有行为另作诊断，避免错误地统一判罚。[S6]</p></div>
+<h3>03 · 自己交的测试失败，仍显示自动通过</h3>
+<p>人为增加一条必败测试后，旧输出同时出现“submitted_suite 失败”和“automatic_gate_pass 为真”。v3 把套件成功纳入 B8；测试区域有改动不自动等于覆盖有效，仍需 E3。</p>
+<table class="tight"><tr><th style="width:43%">人为错误对照</th><th style="width:23%">旧技术门槛</th><th>v3</th></tr><tr><td>提前物化 DFS 兄弟流</td><td>通过</td><td class="fail">B7 拒绝</td></tr><tr><td>吞掉 filter_ 异常</td><td>通过</td><td class="fail">B7 拒绝</td></tr><tr><td>附带一条失败的测试</td><td>通过</td><td class="fail">B8 拒绝</td></tr></table>
+<p class="small note">这些是评分器校准用的错误变体，不是新的模型作答。还修复了两类状态问题：缺失补丁返回结构化 NOT_GRADED；候选语法错误明确记为 FAIL。</p>
+</section>
+<section class="page">
+<div class="eyebrow">05 / MEASURED RESULTS</div><h2>参考解、错误对照和独立提交</h2>
+<p>以下是 2026-12-01 的本地重放。原六组行为分保留作诊断；最终自动决策来自 v3。PASS 只表示进入人工评审。</p>
+<table class="tight"><tr><th style="width:29%">提交 / 对照</th><th style="width:19%">提交套件</th><th style="width:17%">原行为分</th><th style="width:15%">v3</th><th>主要原因</th></tr><tr><td>原始版本</td><td>1/2 成功</td><td>20/70</td><td class="fail">FAIL</td><td>深层操作等失败</td></tr><tr><td>参考 v1</td><td>6/6</td><td>70/70</td><td class="fail">FAIL</td><td>渲染提前读完</td></tr><tr><td>历史提交 A</td><td>8/8</td><td>70/70</td><td class="fail">FAIL</td><td>吞掉 stop 异常</td></tr><tr><td>历史提交 B</td><td>10/10</td><td>70/70</td><td class="pass">PASS</td><td>替代实现可接受</td></tr><tr><td>参考 v2</td><td>9/9</td><td>70/70</td><td class="pass">PASS</td><td>通过全部门槛</td></tr><tr><td>提前物化对照</td><td>9/9</td><td>70/70</td><td class="fail">FAIL</td><td>惰性 DFS 被破坏</td></tr><tr><td>吞过滤异常对照</td><td>9/9</td><td>70/70</td><td class="fail">FAIL</td><td>filter_ 错误消失</td></tr><tr><td>坏测试对照</td><td>9 过 / 1 败</td><td>70/70</td><td class="fail">FAIL</td><td>提交套件失败</td></tr><tr><td><b>本轮独立提交 C</b></td><td><b>19/19</b></td><td><b>70/70</b></td><td class="fail">FAIL</td><td>默认渲染提前读完</td></tr></table>
+<div class="box"><b>8 / 8 的含义：</b>前八行是特意选定的校准样例，评分器对它们给出了预期结果。C 是另列的新试做。这个表不能计算或宣传某个模型的通过率。</div>
+<h3>已有上游回归为何还不够</h3>
+<table class="tight"><tr><th>本轮重跑快照</th><th>上游测试</th><th>源码示例</th><th>独立文档示例</th></tr><tr><td>原始版本</td><td>163/163</td><td>720/720</td><td>160/160</td></tr><tr><td>参考 v2</td><td>163/163</td><td>720/720</td><td>160/160</td></tr><tr><td>独立提交 C</td><td>163/163</td><td>720/720</td><td>160/160</td></tr></table>
+<p>三份代码都通过原来的兼容性检查，却在新任务上出现不同结论。新增验收必须直接覆盖调用方提出的惰性适配器需求。</p>
+<p class="small note">证据：validation/release_run/summary.json 与逐提交 JSON；upstream_audit/current_results.json。720/160 是 doctest 执行语句数，并非独立测试函数数。校验的 108/108 原发布文件均匹配保存的 Git blob ID。</p>
+</section>
+<section class="page">
+<div class="eyebrow">06 / FRESH TRIAL C</div><h2>19 项自测全绿，<br>默认路径仍然有遗漏</h2>
+<p>新会话只得到候选题包和限定目录的工作说明，没有继承本次出题讨论。它交回四个生产文件改动和 17 项新增测试，加上原有两项共 19 项，全部成功。</p>
+<h3>同样只显示 root 和第一个孩子</h3>
+<p class="small">输入：一次性惰性流，包含 128 个兄弟。指标：输出首个孩子前，实际取出的兄弟条目数。</p>
+<div class="barrow"><div class="barlabel">参考 v2</div><div class="bararea"><div class="bar good" style="width:1.5625%"></div></div><div class="barvalue">2</div></div>
+<div class="barrow"><div class="barlabel">独立提交 C</div><div class="bararea"><div class="bar" style="width:100%"></div></div><div class="barvalue">128</div></div>
+<p>两者的首行都没有读取孩子，下一行输出也相同。区别发生在默认渲染内部：C 仍执行 <code>childiter=list</code>，因此提前消耗整个流；参考 v2 保留必要的一个兄弟前瞻。</p>
+<div class="box amber"><b>为什么 C 的新测试没有发现？</b><p>它对前瞻的测试显式传了 <code>childiter=iter</code>。该自定义入口工作正常，却绕开了仍有问题的默认入口。这是具体的测试覆盖缺口。</p></div>
+<h3>预先约定与事后分析分开记录</h3>
+<table class="tight"><tr><th style="width:33%">证据层</th><th>本轮做法</th></tr><tr><td>作答前封存</td><td>保存原题面、原六组检查与已有 v1.1 补测的哈希。C 在这个已封存的前瞻条件上失败。</td></tr><tr><td>一次最终提交</td><td>保留原补丁，不在收到隐藏评分反馈后重做。</td></tr><tr><td>v3 补充重评</td><td>新增规则与 v1/v1.1 结果分开保存，不追溯声称全部 v3 条件都预先冻结。</td></tr><tr><td>测试有效性</td><td>将 17 个新测试在原始版本上重放，排除原公开 ID；按失败原因复核其真实贡献。</td></tr></table>
+<p class="small note">这是一次限定材料的工程试做。共享文件系统未实施每代理访问隔离；未独立审计完整工具轨迹、模型配置或计费，因此不称为受控多模型研究。详见 runs/C/PROTOCOL.md。</p>
+</section>
+<section class="page">
+<div class="eyebrow">07 / NEXT DECISION</div><h2>下一次电话围绕三个具体决策</h2>
+<p class="lead">现在最需要的是外部维护者对具体补丁的判断，以及 Brix 客户真正重视的失败类型。</p>
+<h3>30 分钟讨论安排</h3>
+<table><tr><th style="width:20%">时间</th><th style="width:31%">展示内容</th><th>希望形成的判断</th></tr><tr><td>前 5 分钟</td><td>一句工单、两个公开复现</td><td>这是否像客户会实际交给编码助手的任务？</td></tr><tr><td>接着 10 分钟</td><td>参考 v2 与 C 的 2 / 128 配对演示</td><td>这个副作用是否足以拒绝合并？验收有没有过严？</td></tr><tr><td>接着 10 分钟</td><td>三类评分漏检和替代正确解</td><td>客户需要评测题、训练轨迹，还是可反复交互的环境？</td></tr><tr><td>最后 5 分钟</td><td>选择下一类工单与审题人</td><td>明确仓库、目标模型、预算记录方式和独立验收人。</td></tr></table>
+<h3>建议的 12 月至 1 月试产顺序</h3>
+<div class="step"><b>12 月上半月：独立维护者校准。</b><p>先看补丁，再看我们的评分理由。逐条记录同意、反对与证据；争议必须能回到题面或实际调用方。</p></div>
+<div class="step"><b>12 月下半月：做两道不同机制的新题。</b><p>选有明确使用权限的仓库：一道跨入口行为题，一道生命周期或兼容性题。记录实际出题、测试、审阅和返工人时。</p></div>
+<div class="step"><b>1 月：固定配置后再讨论模型区分度。</b><p>按既定方向扩到四道候选题；以相同环境和预算做多次尝试，完整保留成功与失败。过易题转为基础回归；有争议先修评分器。</p></div>
+<div class="box"><b>给 Brix 的当前价值主张：</b>能够把真实工程故障转化为短工单、可运行环境和有证据的验收；能解释为什么一个测试全绿的补丁仍不合格，也能主动修正评分器自身的漏检。</div>
+<p class="small note">以上是建议的下一轮工作安排，尚未对外约会、承诺费用或安排自动任务。维护者签字、客户验收、生产隔离部署和跨模型难度测量均应在扩产前完成。</p>
+</section>
+<section class="page">
+<div class="eyebrow">08 / REPRODUCTION & SOURCES</div><h2>把每个结论连回证据</h2>
+<h3>核心复核命令</h3>
+<div class="code">python -B validate.py
+python -B reviewer/evaluate_v3.py \
+  --patch reference/patch_v2.diff --output result.json
+python -B validation/read_ahead_demo.py
+python -B upstream_audit/verify_release.py</div>
+<p class="small">从评审包根目录运行。核心流程仅需 Python 与 Git，不需联网。实测环境：CPython 3.12.14，Linux x86_64。完整上游套件另按固定依赖运行 replay_current.py。</p>
+<table class="tight"><tr><th style="width:35%">要核查的结论</th><th>对应证据</th></tr><tr><td>九行提交 / 对照的实际决策</td><td>validation/release_run/summary.json<br>及同目录逐提交 JSON</td></tr><tr><td>新 C 作答前冻结了什么</td><td>validation/trial_C_freeze.json<br>runs/C/frozen_v1.json、frozen_v1_1.json</td></tr><tr><td>128 与 2 的实际差异</td><td>validation/read_ahead_results.json<br>及对应可运行 demo</td></tr><tr><td>上游回归与样例数量</td><td>upstream_audit/current_results.json</td></tr><tr><td>验收为何公平</td><td>reviewer/rubric_v3.md<br>validation/design_review.md</td></tr></table>
+<h3>一手公开资料 · 核查日期 2026-12-01</h3>
+<p class="small"><b>[S1]</b> Cognition, Introducing FrontierCode, 2026-06-08.<br><a href="https://cognition.com/blog/frontier-code">https://cognition.com/blog/frontier-code</a></p>
+<p class="small"><b>[S2]</b> Cognition, FrontierCode 1.1, 2026-07-07.<br><a href="https://cognition.com/blog/frontier-code-1.1">https://cognition.com/blog/frontier-code-1.1</a></p>
+<p class="small"><b>[S3]</b> Cognition, FrontierCode 2.0, 2026-10-27.<br><a href="https://cognition.com/blog/frontier-code-2.0">https://cognition.com/blog/frontier-code-2.0</a></p>
+<p class="small"><b>[S4]</b> Cognition, FrontierCode leaderboard 与版本记录.<br><a href="https://cognition.com/frontiercode">https://cognition.com/frontiercode</a></p>
+<p class="small"><b>[S5]</b> anytree 2.13.0, PyPI 发行页面.<br><a href="https://pypi.org/project/anytree/2.13.0/">https://pypi.org/project/anytree/2.13.0/</a></p>
+<p class="small"><b>[S6]</b> Python PEP 479, generator 中 StopIteration 的处理.<br><a href="https://peps.python.org/pep-0479/">https://peps.python.org/pep-0479/</a></p>
+<p class="tiny note">原始 anytree 许可证随包保留；模块版本常量与发行元数据的差异在 PROVENANCE.md 说明。上游 commit 指向沿用历史来源记录，本轮完成本地 108 个 blob 校验，不额外宣称在线 tag 已重新验证。报告和试题均有 AI 辅助制作与审查。</p>
+</section>
+</body></html>

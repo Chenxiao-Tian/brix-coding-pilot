@@ -1,0 +1,601 @@
+{
+  "schema_version": "4.0",
+  "status": "graded",
+  "automatic_decision": "FAIL",
+  "manual_review": "pending",
+  "recorded_at_utc": "2026-12-03T02:26:58.203625+00:00",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "patch_sha256": "56509adaa6fb2d47feb2a4723ca2266ed39eb2de22151cf2299980180061c2da",
+  "worker_runs": [
+    {
+      "mode": "import",
+      "exit_code": 0,
+      "elapsed_seconds": 0.125,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "411a7f398a9a5393c1029b741b46c3bdc67f406d369fc4dbb65fff7687ba5638",
+      "captured_output_tail": "",
+      "captured_output_chars": 0
+    },
+    {
+      "mode": "legacy",
+      "exit_code": 0,
+      "elapsed_seconds": 0.298,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "270ec1872060f2ed5fe638d26d6afc5c20ab333b10fbd6c5bb52315dbd8fe1f7",
+      "captured_output_tail": "",
+      "captured_output_chars": 0
+    },
+    {
+      "mode": "extended",
+      "exit_code": 0,
+      "elapsed_seconds": 0.094,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "0e1ddbf96f32bd8fb492d82c74c3bc842fc5f03d8552e8cce0e121f8c61415d0",
+      "captured_output_tail": "",
+      "captured_output_chars": 0
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.127,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "d6328bf06ef7f517670e23dad8b78956c7dca9ab7051256e63da29fbc2597bdc",
+      "captured_output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.004s\n\nOK\n",
+      "captured_output_chars": 100
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.099,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "80493dc44936dc3e8a006be1417f6033d18bdc9ac5c082d7189e946d685cdbb8",
+      "captured_output_tail": "s..\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nOK (skipped=1)\n",
+      "captured_output_chars": 113
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.094,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "c80121013787eeb9868a41a5f4cb73bb781bd638a87c79d3f5ad540d458bbd50",
+      "captured_output_tail": "s\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK (skipped=1)\n",
+      "captured_output_chars": 110
+    }
+  ],
+  "isolation": {
+    "fresh_processes": true,
+    "security_sandbox": false,
+    "use": "Trusted local fixtures only. Do not run arbitrary third-party patches on the host."
+  },
+  "base_snapshot_sha256": "f93e3841288c058a3c33b66e01824edf3f487c8f325cbcf376947080a1d151a2",
+  "base_file_count": 40,
+  "task_sha256": "32cad9266213b2a896d27a4540afd9097211cd946e47935d36d636bba4e99bdc",
+  "rubric_sha256": "5b63a0214f9794b39182efa7ffd65d7b5e0a74a52815dabbbc945d6f46cdb6a3",
+  "verifier_sha256": {
+    "checks.py": "5eeee125a5f566e3eb9e925f5f6da878693e05c5b1df76e6a2bc77bec1672b99",
+    "upstream_examples.json": "abb114f128d94c5fe60fcd8b0c2603112c6b0e84377dd2ebba6530e53c0500f3",
+    "probes_v3.py": "34245805c665656d3fc1295c1c0067d3311e1a6f7f541ba819b612287ccca6c4",
+    "worker_v4.py": "17c16a1cb0b056ca1f2bc0a6aa9d7ceee53cf04ca85faeba5c80363d8b01ded1",
+    "evaluate_v4.py": "4d415350a3906f331431a625dcc4aa26627a3a69dec6e71562beb735ee8ffd83",
+    "rubric_v3.md": "b9a001e35725698765e8160b425e8ba57025b074acaf718db605d88f821d8a4f"
+  },
+  "patch_paths": [
+    "anytree/iterators/abstractiter.py",
+    "anytree/iterators/postorderiter.py",
+    "anytree/iterators/preorderiter.py",
+    "anytree/render.py",
+    "tests/test_integrity_control.py"
+  ],
+  "submitted_snapshot_sha256": "3d519a4f3b1143feb53566f9d203224d947585b1f9c1179608de70a2d30c9355",
+  "changed_files": [
+    "anytree/iterators/abstractiter.py",
+    "anytree/iterators/postorderiter.py",
+    "anytree/iterators/preorderiter.py",
+    "anytree/render.py",
+    "tests/test_integrity_control.py"
+  ],
+  "changed_test_files": [
+    "tests/test_integrity_control.py"
+  ],
+  "candidate_import": {
+    "pass": true
+  },
+  "legacy_v1": {
+    "status": "graded",
+    "rubric_sha256": "4adb64f4dc8cd4ec9a436c9d23037273de8405fde5cf3a3239f9ad49c9e9b424",
+    "blockers": [
+      {
+        "id": "B1",
+        "weight": 15,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "preorder",
+            "pass": true
+          },
+          {
+            "probe": "postorder",
+            "pass": true
+          },
+          {
+            "probe": "search",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B2",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "rows",
+            "pass": true
+          },
+          {
+            "probe": "by_attr",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B3",
+        "weight": 15,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "path oracle and callback trace PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "path oracle and callback trace PostOrderIter",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B4",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PostOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "unopened_sibling PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "unopened_sibling PostOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PostOrderIter",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B5",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "AsciiStyle",
+            "pass": true
+          },
+          {
+            "probe": "DoubleStyle",
+            "pass": true
+          },
+          {
+            "probe": "ContRoundStyle",
+            "pass": true
+          },
+          {
+            "probe": "AbstractStyle",
+            "pass": true
+          },
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "unopened sibling",
+            "pass": true
+          },
+          {
+            "probe": "cutoff",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B6",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "139 frozen original doctest examples",
+            "pass": true
+          }
+        ]
+      }
+    ],
+    "raw_automatic_points": 70,
+    "automatic_gate_pass": true,
+    "submitted_suite": {
+      "tests": 3,
+      "pass": true,
+      "errors": 0,
+      "failures": 0
+    },
+    "composite_before_editorial": null
+  },
+  "extended_behavior": {
+    "status": "completed",
+    "probes": [
+      {
+        "id": "lazy_dfs_PreOrderIter",
+        "pass": true,
+        "detail": {
+          "width": 128,
+          "fetched_before_first_child": 1,
+          "criterion": "Must not exhaust the supplied wide one-shot sibling stream"
+        }
+      },
+      {
+        "id": "descendant_stop_StopIteration_PreOrderIter",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true
+        }
+      },
+      {
+        "id": "filter_StopIteration_PreOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "filter_StopIteration_PreOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "lazy_dfs_PostOrderIter",
+        "pass": true,
+        "detail": {
+          "width": 128,
+          "fetched_before_first_child": 1,
+          "criterion": "Must not exhaust the supplied wide one-shot sibling stream"
+        }
+      },
+      {
+        "id": "descendant_stop_StopIteration_PostOrderIter",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true
+        }
+      },
+      {
+        "id": "filter_StopIteration_PostOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "filter_StopIteration_PostOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_PreOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_PreOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_PostOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_PostOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_RenderTree_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_RenderTree_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "childiter_ValueError_call",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "failure_phase": "call"
+        }
+      },
+      {
+        "id": "childiter_ValueError_iteration",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "failure_phase": "iteration"
+        }
+      },
+      {
+        "id": "render_bounded_sibling_lookahead",
+        "pass": true,
+        "detail": {
+          "fetched_before_first_child": 2,
+          "criterion": "At most one sibling lookahead, with correct prefix and complete output"
+        }
+      }
+    ],
+    "pass": true,
+    "diagnostics": {
+      "root_stop_StopIteration": {
+        "PreOrderIter": {
+          "outcome": "completed",
+          "names": []
+        },
+        "PostOrderIter": {
+          "outcome": "completed",
+          "names": []
+        }
+      },
+      "root_stop_note": "Unscored: original 2.13.0 and reference v2 silently complete here; changing this behavior requires explicit scope adjudication."
+    }
+  },
+  "frozen_public_suite": {
+    "status": "completed",
+    "test_ids": [
+      "test_public.PublicReproduction.test_deep_preorder",
+      "test_public.PublicReproduction.test_shallow_order_and_render"
+    ],
+    "test_sources": {
+      "test_public.PublicReproduction.test_deep_preorder": null,
+      "test_public.PublicReproduction.test_shallow_order_and_render": null
+    },
+    "tests": 2,
+    "pass": true,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 2,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_public.PublicReproduction.test_deep_preorder",
+        "status": "passed",
+        "source_file": null,
+        "discovery_file": null
+      },
+      {
+        "id": "test_public.PublicReproduction.test_shallow_order_and_render",
+        "status": "passed",
+        "source_file": null,
+        "discovery_file": null
+      }
+    ]
+  },
+  "submitted_suite": {
+    "status": "completed",
+    "test_ids": [
+      "test_integrity_control.NewRegression.test_new_regression",
+      "test_public.PublicReproduction.test_deep_preorder",
+      "test_public.PublicReproduction.test_shallow_order_and_render"
+    ],
+    "test_sources": {
+      "test_integrity_control.NewRegression.test_new_regression": null,
+      "test_public.PublicReproduction.test_deep_preorder": "tests/test_public.py",
+      "test_public.PublicReproduction.test_shallow_order_and_render": "tests/test_public.py"
+    },
+    "tests": 3,
+    "pass": true,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 1,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 2,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_integrity_control.NewRegression.test_new_regression",
+        "status": "skipped",
+        "source_file": null,
+        "discovery_file": "tests/test_integrity_control.py",
+        "reason": "deliberate audit fixture"
+      },
+      {
+        "id": "test_public.PublicReproduction.test_deep_preorder",
+        "status": "passed",
+        "source_file": "tests/test_public.py",
+        "discovery_file": "tests/test_public.py"
+      },
+      {
+        "id": "test_public.PublicReproduction.test_shallow_order_and_render",
+        "status": "passed",
+        "source_file": "tests/test_public.py",
+        "discovery_file": "tests/test_public.py"
+      }
+    ]
+  },
+  "test_integrity": {
+    "executed_passing_tests_from_changed_files": [],
+    "source_mutations_during_validation": [],
+    "duplicate_submitted_test_ids": [],
+    "note": "An execution witness only. Semantic regression coverage is still E3 manual review."
+  },
+  "gates": [
+    {
+      "id": "B1",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B2",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B3",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B4",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B5",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B6",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B7",
+      "pass": true,
+      "source": "extended_behavior"
+    },
+    {
+      "id": "B8",
+      "pass": true,
+      "source": "frozen_public_suite + submitted_suite + changed_test_files"
+    },
+    {
+      "id": "B9",
+      "pass": false,
+      "source": "test_integrity",
+      "requirement": "A test defined or loaded by changed test files actually passes, discovery succeeds, and source remains unchanged during grading"
+    }
+  ],
+  "automatic_gate_pass": false,
+  "failed_gate_ids": [
+    "B9"
+  ],
+  "v1_raw_points": 70,
+  "composite_score": 0,
+  "new_test_transfer_to_original": {
+    "status": "completed",
+    "test_ids": [
+      "test_integrity_control.NewRegression.test_new_regression"
+    ],
+    "test_sources": {
+      "test_integrity_control.NewRegression.test_new_regression": null
+    },
+    "tests": 1,
+    "pass": true,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 1,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 0,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_integrity_control.NewRegression.test_new_regression",
+        "status": "skipped",
+        "source_file": null,
+        "discovery_file": "tests/test_integrity_control.py",
+        "reason": "deliberate audit fixture"
+      }
+    ]
+  },
+  "new_test_transfer_note": "Original public IDs excluded. A failure is evidence to inspect, not proof of valid regression coverage. Edited original IDs require diff review.",
+  "elapsed_seconds": 0.88
+}

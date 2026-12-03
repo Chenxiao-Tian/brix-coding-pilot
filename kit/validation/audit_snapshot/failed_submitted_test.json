@@ -1,0 +1,183 @@
+{
+  "grade": {
+    "exit_code": 0,
+    "patch_sha256": "3a0b7a9941f392d6848bf2b91279e8d509b988daa2c425fa51f6defa4cab42f3",
+    "python": "3.12.14",
+    "status": "graded",
+    "rubric_sha256": "4adb64f4dc8cd4ec9a436c9d23037273de8405fde5cf3a3239f9ad49c9e9b424",
+    "blockers": [
+      {
+        "id": "B1",
+        "weight": 15,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "preorder",
+            "pass": true
+          },
+          {
+            "probe": "postorder",
+            "pass": true
+          },
+          {
+            "probe": "search",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B2",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "rows",
+            "pass": true
+          },
+          {
+            "probe": "by_attr",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B3",
+        "weight": 15,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "path oracle and callback trace PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "path oracle and callback trace PostOrderIter",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B4",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PostOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "unopened_sibling PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "unopened_sibling PostOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PostOrderIter",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B5",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "AsciiStyle",
+            "pass": true
+          },
+          {
+            "probe": "DoubleStyle",
+            "pass": true
+          },
+          {
+            "probe": "ContRoundStyle",
+            "pass": true
+          },
+          {
+            "probe": "AbstractStyle",
+            "pass": true
+          },
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "unopened sibling",
+            "pass": true
+          },
+          {
+            "probe": "cutoff",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B6",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "139 frozen original doctest examples",
+            "pass": true
+          }
+        ]
+      }
+    ],
+    "raw_automatic_points": 70,
+    "automatic_gate_pass": true,
+    "submitted_suite": {
+      "tests": 10,
+      "pass": false,
+      "errors": 0,
+      "failures": 1
+    },
+    "composite_before_editorial": null
+  },
+  "posthoc": {
+    "exit_code": 0,
+    "callback_stopiteration": {
+      "PreOrderIter": {
+        "exception": "RuntimeError",
+        "original_cause": true
+      },
+      "PostOrderIter": {
+        "exception": "RuntimeError",
+        "original_cause": true
+      }
+    },
+    "first_rows": [
+      "root",
+      "A"
+    ],
+    "sibling_reads_after_root": [],
+    "sibling_reads_after_first_child": [
+      "A",
+      "B"
+    ],
+    "zigzag_calls": [
+      "root",
+      "root"
+    ],
+    "zigzag_groups_with_stateful_stop": [],
+    "additional_findings": {
+      "single_sibling_lookahead": true,
+      "child_stopiteration_visible": true
+    },
+    "supplemental_pass": true,
+    "patch_sha256": "3a0b7a9941f392d6848bf2b91279e8d509b988daa2c425fa51f6defa4cab42f3"
+  }
+}

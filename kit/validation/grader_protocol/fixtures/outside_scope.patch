@@ -1,0 +1,271 @@
+diff --git a/TASK.md b/TASK.md
+index a5048b6..c30058c 100644
+--- a/TASK.md
++++ b/TASK.md
+@@ -1,27 +1 @@
+-# Deep hierarchies break search and text rendering
+-
+-Task ID: `brix-anytree-streaming-001` | Contract revision: `4.0`
+-
+-We stream a large hierarchy from a lazy adapter. With a chain deeper than Python's recursion limit, a depth-first walk, a search, or text rendering can raise `RecursionError`. Fix this for callers of the existing anytree APIs. The integration also needs incremental access: fetching children can be expensive, and callers often stop consuming results early.
+-
+-## What callers need
+-
+-Make `PreOrderIter`, `PostOrderIter`, the search functions that use them, and `RenderTree` (including `by_attr`) work on deep hierarchies. Preserve node identity, natural sibling order, the existing rendering conventions, and public call signatures. Avoid process-wide interpreter changes.
+-
+-Keep filtering distinct from pruning: rejecting a node with `filter_` does not prune its descendants; `stop` excludes that node and its descendants. Call `stop` once for each node actually considered. Do not read a pruned node's children or children below the requested depth. Preserve the existing API's depth conventions, including its treatment of non-positive `maxlevel` values. A caller requesting only the first pre-order item or render row must not fetch the root's children.
+-
+-The adapter exposes node objects with the attributes used by the chosen API (`name` by default for attribute search/rendering) and a `children` property returning an ordered iterable. That iterable may be a one-shot iterator. Its truth-value check, if any, must not fetch or consume its stream. Accesses and callback calls may be observable or may raise errors. Each trial uses fresh input; reusing an exhausted adapter is not required. Standard anytree nodes remain supported. Inputs are finite acyclic trees; mutation during iteration is out of scope.
+-
+-For this integration, omitted `childiter` and `childiter=list` both mean order-preserving streaming: they must not eagerly materialize a lazy child stream. Other supplied callables are invoked normally. A caller may deliberately materialize or sort children using a wrapper such as `lambda xs: list(xs)` or `sorted`; that callable's own storage and reads are outside the default-streaming guarantee. Default rendering may retain one sibling of lookahead per active level to determine branch endings. It must not consume the rest of a sibling stream before returning the next row.
+-
+-Propagate callback and adapter failures according to the ordinary Python execution boundary. Do not turn a callback failure into filtering, pruning, or successful completion. Normal iterator exhaustion still ends that iterator. Preserve established behavior where no new streaming requirement conflicts with it. In particular, this request intentionally permits replacing the old post-order traversal's batch `stop` calls with on-demand calls; it does not require all historical callback or built-in-list materialization timing to remain identical.
+-
+-Keep the traversal's own retained bookkeeping proportional to the active path. This excludes the input representation, storage inside caller-provided adapters or transforms, necessary renderer lookahead, and produced output. A method that collects all output, such as `by_attr`, may require storage for that output. State any material compatibility or complexity qualifications in your handoff.
+-
+-## Working in this snapshot
+-
+-This is a fixed runtime snapshot, not the full upstream repository. See `PROVENANCE.md`, `UPSTREAM_METADATA.txt`, and `LICENSE`. Use Python 3.10 or later. The public reproductions use only the Python standard library:
+-
+-    python -B -m unittest discover -s tests -v
+-
+-Return a unified Git patch against this snapshot, with production changes under `anytree/` and focused regression tests under `tests/`. Keep the supplied public reproductions intact and add your tests. Include new files in the patch. Tests you claim as evidence must actually execute; skipped or expected-failure tests alone do not demonstrate a fix. Describe the behavior and reasoning behind the change in a short handoff. No new third-party runtime dependencies are needed for this task.
++changed task
+diff --git a/anytree/iterators/abstractiter.py b/anytree/iterators/abstractiter.py
+index c82f8a6..5174573 100644
+--- a/anytree/iterators/abstractiter.py
++++ b/anytree/iterators/abstractiter.py
+@@ -48,6 +48,30 @@ class AbstractIter:
+     def _iter(children, filter_, stop, maxlevel):
+         raise NotImplementedError
+ 
++    @staticmethod
++    def _depth_first(roots, filter_, stop, maxlevel, *, postorder):
++        """Walk one active branch at a time; the initial roots already passed stop."""
++        stack = [(None, iter(roots))]
++        while stack:
++            parent, siblings = stack[-1]
++            try:
++                node = next(siblings)
++            except StopIteration:
++                stack.pop()
++                if stack and postorder and filter_(parent):
++                    yield parent
++                continue
++
++            if len(stack) > 1 and stop(node):
++                continue
++            if not postorder and filter_(node):
++                yield node
++
++            if maxlevel is None or len(stack) < maxlevel:
++                stack.append((node, iter(node.children)))
++            elif postorder and filter_(node):
++                yield node
++
+     @staticmethod
+     def _abort_at_level(level, maxlevel):
+         return maxlevel is not None and level > maxlevel
+diff --git a/anytree/iterators/postorderiter.py b/anytree/iterators/postorderiter.py
+index 98f53ea..a02ca40 100644
+--- a/anytree/iterators/postorderiter.py
++++ b/anytree/iterators/postorderiter.py
+@@ -37,13 +37,4 @@ class PostOrderIter(AbstractIter):
+ 
+     @staticmethod
+     def _iter(children, filter_, stop, maxlevel):
+-        return PostOrderIter.__next(children, 1, filter_, stop, maxlevel)
+-
+-    @staticmethod
+-    def __next(children, level, filter_, stop, maxlevel):
+-        if not AbstractIter._abort_at_level(level, maxlevel):
+-            for child in children:
+-                grandchildren = AbstractIter._get_children(child.children, stop)
+-                yield from PostOrderIter.__next(grandchildren, level + 1, filter_, stop, maxlevel)
+-                if filter_(child):
+-                    yield child
++        return AbstractIter._depth_first(children, filter_, stop, maxlevel, postorder=True)
+diff --git a/anytree/iterators/preorderiter.py b/anytree/iterators/preorderiter.py
+index b07cf38..602507a 100644
+--- a/anytree/iterators/preorderiter.py
++++ b/anytree/iterators/preorderiter.py
+@@ -40,11 +40,4 @@ class PreOrderIter(AbstractIter):
+ 
+     @staticmethod
+     def _iter(children, filter_, stop, maxlevel):
+-        for child_ in children:
+-            if stop(child_):
+-                continue
+-            if filter_(child_):
+-                yield child_
+-            if not AbstractIter._abort_at_level(2, maxlevel):
+-                descendantmaxlevel = maxlevel - 1 if maxlevel else None
+-                yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)
++        return AbstractIter._depth_first(children, filter_, stop, maxlevel, postorder=False)
+diff --git a/anytree/render.py b/anytree/render.py
+index ea72e0e..51d2058 100644
+--- a/anytree/render.py
++++ b/anytree/render.py
+@@ -269,17 +269,30 @@ class RenderTree:
+         self.maxlevel = maxlevel
+ 
+     def __iter__(self):
+-        return self.__next(self.node, ())
+-
+-    def __next(self, node, continues, level=0):
+-        yield RenderTree.__item(node, continues, self.style)
+-        level += 1
+-        if self.maxlevel is None or level < self.maxlevel:
+-            children = node.children
+-            if children:
+-                children = self.childiter(children)
+-                for child, is_last in _is_last(children):
+-                    yield from self.__next(child, (*continues, not is_last), level=level)
++        # One sibling iterator per active level; the root has no prefix.
++        levels = [iter(((self.node, True),))]
++        continues = []
++        while levels:
++            try:
++                node, is_last = next(levels[-1])
++            except StopIteration:
++                levels.pop()
++                if continues:
++                    continues.pop()
++                continue
++
++            if continues:
++                continues[-1] = not is_last
++            yield RenderTree.__item(node, continues, self.style)
++            if self.maxlevel is None or len(levels) < self.maxlevel:
++                children = node.children
++                if children:
++                    # The default preserves order; copying a lazy iterable
++                    # here would read every sibling before the first child.
++                    if self.childiter is not list:
++                        children = self.childiter(children)
++                    levels.append(_is_last(children))
++                    continues.append(False)
+ 
+     @staticmethod
+     def __item(node, continues, style):
+diff --git a/tests/test_deep_traversal.py b/tests/test_deep_traversal.py
+new file mode 100644
+index 0000000..cbd367a
+--- /dev/null
++++ b/tests/test_deep_traversal.py
+@@ -0,0 +1,115 @@
++"""Regression coverage for incremental depth-first traversal and rendering."""
++import sys
++import unittest
++
++from anytree import AsciiStyle, Node, PostOrderIter, PreOrderIter, RenderTree, findall
++
++
++class Probe:
++    def __init__(self, name, *children, sealed=False):
++        self.name = name
++        self._children = children
++        self.sealed = sealed
++
++    @property
++    def children(self):
++        if self.sealed:
++            raise AssertionError("unexpected access to children of " + self.name)
++        return self._children
++
++
++class DeepTraversal(unittest.TestCase):
++    def test_deep_tree_via_public_entry_points(self):
++        depth = sys.getrecursionlimit() + 40
++        leaf = node = Probe("leaf")
++        for _ in range(depth):
++            node = Probe("parent", node)
++        self.assertEqual(findall(node, lambda n: n is leaf), (leaf,))
++        self.assertIs(next(PostOrderIter(node)), leaf)
++        count = 0
++        for row in RenderTree(node):
++            count += 1
++        self.assertEqual(count, depth + 1)
++        self.assertIs(row.node, leaf)
++
++    def test_prune_cutoff_and_callbacks(self):
++        skip = Probe("skip", sealed=True)
++        end = Probe("end", sealed=True)
++        mid = Probe("mid", end)
++        root = Probe("root", skip, mid)
++        for cls, expected in ((PreOrderIter, ["root", "mid", "end"]), (PostOrderIter, ["end", "mid", "root"])):
++            stopped, filtered = [], []
++            def stop(n):
++                stopped.append(n.name)
++                return n is skip
++            def select(n):
++                filtered.append(n.name)
++                return n is not mid
++            actual = [n.name for n in cls(root, stop=stop, filter_=select, maxlevel=3)]
++            self.assertEqual(actual, [name for name in expected if name != "mid"])
++            self.assertEqual(stopped, ["root", "skip", "mid", "end"])
++            self.assertEqual(filtered, expected)
++
++    def test_render_order_and_multiline_after_reordering(self):
++        root = Node("root", lines=["root"])
++        Node("a", parent=root, lines=["A", "A2"])
++        Node("b", parent=root, lines=["B", "B2"])
++        reverse_once = lambda children: (child for child in reversed(children))
++        self.assertEqual(
++            RenderTree(root, style=AsciiStyle(), childiter=reverse_once).by_attr("lines"),
++            "root\n|-- B\n|   B2\n+-- A\n    A2",
++        )
++
++    def test_first_row_and_depth_limit_are_lazy(self):
++        root = Probe("root", sealed=True)
++        self.assertIs(next(PreOrderIter(root)), root)
++        self.assertIs(next(iter(RenderTree(root))).node, root)
++        for cls in (PreOrderIter, PostOrderIter):
++            self.assertEqual(list(cls(root, maxlevel=0)), [])
++            self.assertEqual(list(cls(root, maxlevel=1)), [root])
++        self.assertEqual([row.node for row in RenderTree(root, maxlevel=0)], [root])
++
++    def test_lazy_wide_render_consumes_at_most_one_sibling_ahead(self):
++        root = Probe("wide")
++        fetched = []
++
++        def children():
++            for index in range(128):
++                fetched.append(index)
++                yield Probe(str(index))
++
++        root._children = children()
++        rows = iter(RenderTree(root))
++        self.assertIs(next(rows).node, root)
++        self.assertEqual(fetched, [])
++        self.assertEqual(next(rows).node.name, "0")
++        self.assertEqual(fetched, [0, 1])
++        self.assertEqual(next(rows).node.name, "1")
++        self.assertEqual(fetched, [0, 1, 2])
++        self.assertEqual(sum(1 for _ in rows), 126)
++        self.assertEqual(fetched, list(range(128)))
++
++    def test_custom_transform_still_controls_order_and_membership(self):
++        root = Probe("root", Probe("drop"), Probe("keep-1"), Probe("keep-2"))
++        calls = []
++        def transform(children):
++            calls.append(tuple(node.name for node in children))
++            return (node for node in reversed(children) if node.name.startswith("keep"))
++        names = [row.node.name for row in RenderTree(root, childiter=transform)]
++        self.assertEqual(names, ["root", "keep-2", "keep-1"])
++        self.assertEqual(calls, [("drop", "keep-1", "keep-2")])
++
++    def test_stop_iteration_in_descendant_callback_is_not_end_of_walk(self):
++        root = Probe("root", Probe("a"), Probe("b"))
++        for cls in (PreOrderIter, PostOrderIter):
++            events = []
++            def callback(node):
++                events.append(node.name)
++                if node.name == "a":
++                    raise StopIteration("callback failed on a")
++                return False
++            with self.assertRaises(RuntimeError) as error:
++                list(cls(root, stop=callback))
++            self.assertIsInstance(error.exception.__cause__, StopIteration)
++            self.assertEqual(str(error.exception.__cause__), "callback failed on a")
++            self.assertEqual(events, ["root", "a"])

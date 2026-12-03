@@ -1,0 +1,589 @@
+{
+  "schema_version": "4.0",
+  "status": "graded",
+  "automatic_decision": "FAIL",
+  "manual_review": "pending",
+  "recorded_at_utc": "2026-12-03T02:20:06.877450+00:00",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "patch_sha256": "c00180008edf4de99f7ca056469404e7e719570546356a2bad2e38468c927a42",
+  "worker_runs": [
+    {
+      "mode": "import",
+      "exit_code": 0,
+      "elapsed_seconds": 0.08,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "a6f0aca0bd11aa2caa137068c84a9dba23991ba78984239b91e07f40989f093c",
+      "captured_output_tail": "{\"automatic_gate_pass\": true}\n",
+      "captured_output_chars": 30
+    },
+    {
+      "mode": "legacy",
+      "exit_code": 0,
+      "elapsed_seconds": 0.308,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "673b8313f3513b2ecfa5445177f86d22d7dbac94a1d55bb6185c1a1fc32f4818",
+      "captured_output_tail": "{\"automatic_gate_pass\": true}\n",
+      "captured_output_chars": 30
+    },
+    {
+      "mode": "extended",
+      "exit_code": 0,
+      "elapsed_seconds": 0.081,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "9ab8a53f22ef3b759cce2803a6eedd6beebb6b4cfad19b501505aad1e3732273",
+      "captured_output_tail": "{\"automatic_gate_pass\": true}\n",
+      "captured_output_chars": 30
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.133,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "36f70476fffd04a580726688d4ee39e2e28a304194f434cc4f5547531ca17bf2",
+      "captured_output_tail": "{\"automatic_gate_pass\": true}\nE.\n======================================================================\nERROR: test_deep_preorder (test_public.PublicReproduction.test_deep_preorder)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/workspace/scratch/8442fee1fb5a/brix_v4/candidate/tests/test_public.py\", line 16, in test_deep_preorder\n    self.assertIs(list(PreOrderIter(node))[-1], leaf)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  [Previous line repeated 984 more times]\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/node/nodemixin.py\", line 224, in children\n    return tuple(self.__children_or_empty)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^\nRecursionError: maximum recursion depth exceeded\n\n----------------------------------------------------------------------\nRan 2 tests in 0.048s\n\nFAILED (errors=1)\n",
+      "captured_output_chars": 1561
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.131,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "ac03ce1401fec91efab40c4dea25e5a717b9954bf32dbd37babdf9955051f6fc",
+      "captured_output_tail": "{\"automatic_gate_pass\": true}\nE.\n======================================================================\nERROR: test_deep_preorder (test_public.PublicReproduction.test_deep_preorder)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/brix-v4-n_jm_blr/project/tests/test_public.py\", line 16, in test_deep_preorder\n    self.assertIs(list(PreOrderIter(node))[-1], leaf)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  [Previous line repeated 984 more times]\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/node/nodemixin.py\", line 224, in children\n    return tuple(self.__children_or_empty)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^\nRecursionError: maximum recursion depth exceeded\n\n----------------------------------------------------------------------\nRan 2 tests in 0.047s\n\nFAILED (errors=1)\n",
+      "captured_output_chars": 1541
+    },
+    {
+      "mode": "suite",
+      "exit_code": 0,
+      "elapsed_seconds": 0.077,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "state": "completed",
+      "result_sha256": "c4b9c2fe760f1ef40ea5b4be7e7f147254e9c33e6abac6de641f85d6ad9a96cb",
+      "captured_output_tail": "\n----------------------------------------------------------------------\nRan 0 tests in 0.000s\n\nNO TESTS RAN\n",
+      "captured_output_chars": 108
+    }
+  ],
+  "isolation": {
+    "fresh_processes": true,
+    "security_sandbox": false,
+    "use": "Trusted local fixtures only. Do not run arbitrary third-party patches on the host."
+  },
+  "base_snapshot_sha256": "8b27ef3843726481ceec188c1bd3c4f357236727ab4fd7dfaf3b314e1a548ab8",
+  "base_file_count": 40,
+  "task_sha256": "5f49c83d6f36b74c74abfe03c00d8888c87fde6aa34a52c6f1cc1e310ea30223",
+  "rubric_sha256": "5b63a0214f9794b39182efa7ffd65d7b5e0a74a52815dabbbc945d6f46cdb6a3",
+  "verifier_sha256": {
+    "checks.py": "5eeee125a5f566e3eb9e925f5f6da878693e05c5b1df76e6a2bc77bec1672b99",
+    "upstream_examples.json": "abb114f128d94c5fe60fcd8b0c2603112c6b0e84377dd2ebba6530e53c0500f3",
+    "probes_v3.py": "34245805c665656d3fc1295c1c0067d3311e1a6f7f541ba819b612287ccca6c4",
+    "worker_v4.py": "17c16a1cb0b056ca1f2bc0a6aa9d7ceee53cf04ca85faeba5c80363d8b01ded1",
+    "evaluate_v4.py": "4d415350a3906f331431a625dcc4aa26627a3a69dec6e71562beb735ee8ffd83",
+    "rubric_v3.md": "b9a001e35725698765e8160b425e8ba57025b074acaf718db605d88f821d8a4f"
+  },
+  "patch_paths": [
+    "anytree/__init__.py"
+  ],
+  "submitted_snapshot_sha256": "8ae18252f47f75ab02dae06469886efe41afc01dbe5a5da4d3a08a0b1b08729d",
+  "changed_files": [
+    "anytree/__init__.py"
+  ],
+  "changed_test_files": [],
+  "candidate_import": {
+    "pass": true
+  },
+  "legacy_v1": {
+    "status": "graded",
+    "rubric_sha256": "4adb64f4dc8cd4ec9a436c9d23037273de8405fde5cf3a3239f9ad49c9e9b424",
+    "blockers": [
+      {
+        "id": "B1",
+        "weight": 15,
+        "pass": false,
+        "probes": [
+          {
+            "probe": "preorder",
+            "pass": false,
+            "why": "RecursionError: maximum recursion depth exceeded"
+          },
+          {
+            "probe": "postorder",
+            "pass": false,
+            "why": "RecursionError: maximum recursion depth exceeded"
+          },
+          {
+            "probe": "search",
+            "pass": false,
+            "why": "RecursionError: maximum recursion depth exceeded"
+          }
+        ]
+      },
+      {
+        "id": "B2",
+        "weight": 10,
+        "pass": false,
+        "probes": [
+          {
+            "probe": "rows",
+            "pass": false,
+            "why": "RecursionError: maximum recursion depth exceeded"
+          },
+          {
+            "probe": "by_attr",
+            "pass": false,
+            "why": "RecursionError: maximum recursion depth exceeded"
+          }
+        ]
+      },
+      {
+        "id": "B3",
+        "weight": 15,
+        "pass": false,
+        "probes": [
+          {
+            "probe": "path oracle and callback trace PreOrderIter",
+            "pass": false,
+            "why": "AssertionError: Counter({0: 2}) != Counter({0: 1})"
+          },
+          {
+            "probe": "path oracle and callback trace PostOrderIter",
+            "pass": false,
+            "why": "AssertionError: Counter({0: 1, 1: 1, 3: 1}) != Counter({0: 1})"
+          }
+        ]
+      },
+      {
+        "id": "B4",
+        "weight": 10,
+        "pass": false,
+        "probes": [
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "no_visit PostOrderIter",
+            "pass": false,
+            "why": "AssertionError: unnecessary fetch of root"
+          },
+          {
+            "probe": "unopened_sibling PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "unopened_sibling PostOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PreOrderIter",
+            "pass": true
+          },
+          {
+            "probe": "callback_errors PostOrderIter",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B5",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "AsciiStyle",
+            "pass": true
+          },
+          {
+            "probe": "DoubleStyle",
+            "pass": true
+          },
+          {
+            "probe": "ContRoundStyle",
+            "pass": true
+          },
+          {
+            "probe": "AbstractStyle",
+            "pass": true
+          },
+          {
+            "probe": "root first",
+            "pass": true
+          },
+          {
+            "probe": "unopened sibling",
+            "pass": true
+          },
+          {
+            "probe": "cutoff",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "id": "B6",
+        "weight": 10,
+        "pass": true,
+        "probes": [
+          {
+            "probe": "139 frozen original doctest examples",
+            "pass": true
+          }
+        ]
+      }
+    ],
+    "raw_automatic_points": 20,
+    "automatic_gate_pass": false,
+    "submitted_suite": {
+      "tests": 2,
+      "pass": false,
+      "errors": 1,
+      "failures": 0
+    },
+    "composite_before_editorial": 0
+  },
+  "extended_behavior": {
+    "status": "completed",
+    "probes": [
+      {
+        "id": "lazy_dfs_PreOrderIter",
+        "pass": true,
+        "detail": {
+          "width": 128,
+          "fetched_before_first_child": 1,
+          "criterion": "Must not exhaust the supplied wide one-shot sibling stream"
+        }
+      },
+      {
+        "id": "descendant_stop_StopIteration_PreOrderIter",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true
+        }
+      },
+      {
+        "id": "filter_StopIteration_PreOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "filter_StopIteration_PreOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "lazy_dfs_PostOrderIter",
+        "pass": false,
+        "detail": {
+          "exception": "AssertionError",
+          "message": "All 128 siblings were fetched before the first child was returned"
+        }
+      },
+      {
+        "id": "descendant_stop_StopIteration_PostOrderIter",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true
+        }
+      },
+      {
+        "id": "filter_StopIteration_PostOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "filter_StopIteration_PostOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "RuntimeError",
+          "original_cause": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_PreOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_PreOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_PostOrderIter_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_PostOrderIter_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "children_ValueError_RenderTree_root",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "root"
+        }
+      },
+      {
+        "id": "children_ValueError_RenderTree_child",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "position": "child"
+        }
+      },
+      {
+        "id": "childiter_ValueError_call",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "failure_phase": "call"
+        }
+      },
+      {
+        "id": "childiter_ValueError_iteration",
+        "pass": true,
+        "detail": {
+          "exception": "ValueError",
+          "original_identity": true,
+          "failure_phase": "iteration"
+        }
+      },
+      {
+        "id": "render_bounded_sibling_lookahead",
+        "pass": false,
+        "detail": {
+          "exception": "AssertionError",
+          "message": "Renderer fetched more than one sibling ahead"
+        }
+      }
+    ],
+    "pass": false,
+    "diagnostics": {
+      "root_stop_StopIteration": {
+        "PreOrderIter": {
+          "outcome": "completed",
+          "names": []
+        },
+        "PostOrderIter": {
+          "outcome": "completed",
+          "names": []
+        }
+      },
+      "root_stop_note": "Unscored: original 2.13.0 and reference v2 silently complete here; changing this behavior requires explicit scope adjudication."
+    }
+  },
+  "frozen_public_suite": {
+    "status": "completed",
+    "test_ids": [
+      "test_public.PublicReproduction.test_deep_preorder",
+      "test_public.PublicReproduction.test_shallow_order_and_render"
+    ],
+    "test_sources": {
+      "test_public.PublicReproduction.test_deep_preorder": null,
+      "test_public.PublicReproduction.test_shallow_order_and_render": null
+    },
+    "tests": 2,
+    "pass": false,
+    "errors": 1,
+    "failures": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 1,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_public.PublicReproduction.test_deep_preorder",
+        "status": "error",
+        "source_file": null,
+        "discovery_file": null,
+        "exception_type": "RecursionError",
+        "message": "maximum recursion depth exceeded",
+        "traceback": "Traceback (most recent call last):\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 634, in run\n    self._callTestMethod(testMethod)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 589, in _callTestMethod\n    if method() is not None:\n       ^^^^^^^^\n  File \"/workspace/scratch/8442fee1fb5a/brix_v4/candidate/tests/test_public.py\", line 16, in test_deep_preorder\n    self.assertIs(list(PreOrderIter(node))[-1], leaf)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  [Previous line repeated 984 more times]\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/node/nodemixin.py\", line 224, in children\n    return tuple(self.__children_or_empty)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^\nRecursionError: maximum recursion depth exceeded\n"
+      },
+      {
+        "id": "test_public.PublicReproduction.test_shallow_order_and_render",
+        "status": "passed",
+        "source_file": null,
+        "discovery_file": null
+      }
+    ]
+  },
+  "submitted_suite": {
+    "status": "completed",
+    "test_ids": [
+      "test_public.PublicReproduction.test_deep_preorder",
+      "test_public.PublicReproduction.test_shallow_order_and_render"
+    ],
+    "test_sources": {
+      "test_public.PublicReproduction.test_deep_preorder": "tests/test_public.py",
+      "test_public.PublicReproduction.test_shallow_order_and_render": "tests/test_public.py"
+    },
+    "tests": 2,
+    "pass": false,
+    "errors": 1,
+    "failures": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 1,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": [
+      {
+        "id": "test_public.PublicReproduction.test_deep_preorder",
+        "status": "error",
+        "source_file": "tests/test_public.py",
+        "discovery_file": "tests/test_public.py",
+        "exception_type": "RecursionError",
+        "message": "maximum recursion depth exceeded",
+        "traceback": "Traceback (most recent call last):\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 634, in run\n    self._callTestMethod(testMethod)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/case.py\", line 589, in _callTestMethod\n    if method() is not None:\n       ^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/tests/test_public.py\", line 16, in test_deep_preorder\n    self.assertIs(list(PreOrderIter(node))[-1], leaf)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/abstractiter.py\", line 45, in __next__\n    return next(self.__iter)\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/iterators/preorderiter.py\", line 50, in _iter\n    yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)\n  [Previous line repeated 984 more times]\n  File \"/tmp/brix-v4-n_jm_blr/project/anytree/node/nodemixin.py\", line 224, in children\n    return tuple(self.__children_or_empty)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^\nRecursionError: maximum recursion depth exceeded\n"
+      },
+      {
+        "id": "test_public.PublicReproduction.test_shallow_order_and_render",
+        "status": "passed",
+        "source_file": "tests/test_public.py",
+        "discovery_file": "tests/test_public.py"
+      }
+    ]
+  },
+  "test_integrity": {
+    "executed_passing_tests_from_changed_files": [],
+    "source_mutations_during_validation": [],
+    "duplicate_submitted_test_ids": [],
+    "note": "An execution witness only. Semantic regression coverage is still E3 manual review."
+  },
+  "gates": [
+    {
+      "id": "B1",
+      "pass": false,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B2",
+      "pass": false,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B3",
+      "pass": false,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B4",
+      "pass": false,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B5",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B6",
+      "pass": true,
+      "source": "legacy_v1.blockers"
+    },
+    {
+      "id": "B7",
+      "pass": false,
+      "source": "extended_behavior"
+    },
+    {
+      "id": "B8",
+      "pass": false,
+      "source": "frozen_public_suite + submitted_suite + changed_test_files"
+    },
+    {
+      "id": "B9",
+      "pass": false,
+      "source": "test_integrity",
+      "requirement": "A test defined or loaded by changed test files actually passes, discovery succeeds, and source remains unchanged during grading"
+    }
+  ],
+  "automatic_gate_pass": false,
+  "failed_gate_ids": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B7",
+    "B8",
+    "B9"
+  ],
+  "v1_raw_points": 20,
+  "composite_score": 0,
+  "new_test_transfer_to_original": {
+    "status": "completed",
+    "test_ids": [],
+    "test_sources": {},
+    "tests": 0,
+    "pass": true,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "passed_tests": 0,
+    "duplicate_ids": [],
+    "discovery_errors": [],
+    "records": []
+  },
+  "new_test_transfer_note": "Original public IDs excluded. A failure is evidence to inspect, not proof of valid regression coverage. Edited original IDs require diff review.",
+  "elapsed_seconds": 0.841
+}

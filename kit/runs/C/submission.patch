@@ -1,0 +1,415 @@
+diff --git a/anytree/iterators/postorderiter.py b/anytree/iterators/postorderiter.py
+index 98f53ea..bb51933 100644
+--- a/anytree/iterators/postorderiter.py
++++ b/anytree/iterators/postorderiter.py
+@@ -37,13 +37,22 @@ class PostOrderIter(AbstractIter):
+ 
+     @staticmethod
+     def _iter(children, filter_, stop, maxlevel):
+-        return PostOrderIter.__next(children, 1, filter_, stop, maxlevel)
+-
+-    @staticmethod
+-    def __next(children, level, filter_, stop, maxlevel):
+-        if not AbstractIter._abort_at_level(level, maxlevel):
+-            for child in children:
+-                grandchildren = AbstractIter._get_children(child.children, stop)
+-                yield from PostOrderIter.__next(grandchildren, level + 1, filter_, stop, maxlevel)
++        # Each frame holds the remaining children and their parent, which is
++        # returned only after those children. The initial frame has no parent.
++        stack = [(iter(children), None)]
++        while stack:
++            try:
++                child = next(stack[-1][0])
++            except StopIteration:
++                _, parent = stack.pop()
++                if stack and filter_(parent):
++                    yield parent
++                continue
++            if AbstractIter._abort_at_level(len(stack) + 1, maxlevel):
+                 if filter_(child):
+                     yield child
++            else:
++                # Do not fetch children at the depth limit or prefetch siblings
++                # just to apply stop; a lazy adapter may do work on each read.
++                grandchildren = (node for node in child.children if not stop(node))
++                stack.append((grandchildren, child))
+diff --git a/anytree/iterators/preorderiter.py b/anytree/iterators/preorderiter.py
+index b07cf38..6db6125 100644
+--- a/anytree/iterators/preorderiter.py
++++ b/anytree/iterators/preorderiter.py
+@@ -40,11 +40,16 @@ class PreOrderIter(AbstractIter):
+ 
+     @staticmethod
+     def _iter(children, filter_, stop, maxlevel):
+-        for child_ in children:
+-            if stop(child_):
++        # AbstractIter has already applied stop to the starting nodes.
++        # Keep one iterator per level, so wide, lazy child iterables stay lazy.
++        stack = [iter(children)]
++        while stack:
++            try:
++                child = next(stack[-1])
++            except StopIteration:
++                stack.pop()
+                 continue
+-            if filter_(child_):
+-                yield child_
+-            if not AbstractIter._abort_at_level(2, maxlevel):
+-                descendantmaxlevel = maxlevel - 1 if maxlevel else None
+-                yield from PreOrderIter._iter(child_.children, filter_, stop, descendantmaxlevel)
++            if filter_(child):
++                yield child
++            if not AbstractIter._abort_at_level(len(stack) + 1, maxlevel):
++                stack.append(node for node in child.children if not stop(node))
+diff --git a/anytree/iterators/zigzaggroupiter.py b/anytree/iterators/zigzaggroupiter.py
+index 0699422..cf545d4 100644
+--- a/anytree/iterators/zigzaggroupiter.py
++++ b/anytree/iterators/zigzaggroupiter.py
+@@ -50,7 +50,8 @@ class ZigZagGroupIter(AbstractIter):
+         if children:
+             if ASSERTIONS:  # pragma: no branch
+                 assert len(children) == 1
+-            _iter = LevelOrderGroupIter(children[0], filter_, stop, maxlevel)
++            # The starting node has already passed AbstractIter's stop check.
++            _iter = LevelOrderGroupIter._iter(children, filter_, stop, maxlevel)
+             while True:
+                 try:
+                     yield next(_iter)
+diff --git a/anytree/render.py b/anytree/render.py
+index ea72e0e..428476d 100644
+--- a/anytree/render.py
++++ b/anytree/render.py
+@@ -269,17 +269,25 @@ class RenderTree:
+         self.maxlevel = maxlevel
+ 
+     def __iter__(self):
+-        return self.__next(self.node, ())
+-
+-    def __next(self, node, continues, level=0):
+-        yield RenderTree.__item(node, continues, self.style)
+-        level += 1
+-        if self.maxlevel is None or level < self.maxlevel:
+-            children = node.children
+-            if children:
+-                children = self.childiter(children)
+-                for child, is_last in _is_last(children):
+-                    yield from self.__next(child, (*continues, not is_last), level=level)
++        # Share one continuation path instead of copying it at each depth.
++        continues = []
++        stack = [iter(((self.node, False),))]
++        while stack:
++            try:
++                node, is_last = next(stack[-1])
++            except StopIteration:
++                stack.pop()
++                if continues:
++                    continues.pop()
++                continue
++            if continues:
++                continues[-1] = not is_last
++            yield RenderTree.__item(node, continues, self.style)
++            if self.maxlevel is None or len(stack) < self.maxlevel:
++                children = node.children
++                if children:
++                    stack.append(_is_last(self.childiter(children)))
++                    continues.append(False)
+ 
+     @staticmethod
+     def __item(node, continues, style):
+diff --git a/tests/test_iterative_traversal.py b/tests/test_iterative_traversal.py
+new file mode 100644
+index 0000000..4858800
+--- /dev/null
++++ b/tests/test_iterative_traversal.py
+@@ -0,0 +1,291 @@
++"""Regression tests for deep trees and children supplied by lazy adapters."""
++
++import sys
++import unittest
++
++from anytree import (
++    AbstractStyle,
++    AsciiStyle,
++    ContRoundStyle,
++    ContStyle,
++    CountError,
++    DoubleStyle,
++    LevelOrderGroupIter,
++    LevelOrderIter,
++    Node,
++    PostOrderIter,
++    PreOrderIter,
++    RenderTree,
++    ZigZagGroupIter,
++    cachedsearch,
++    find,
++    find_by_attr,
++    findall,
++    findall_by_attr,
++    search,
++)
++
++
++class LazyNode:
++    def __init__(self, name, children=(), forbidden=False):
++        self.name = name
++        self._children = children
++        self.forbidden = forbidden
++        self.reads = 0
++
++    @property
++    def children(self):
++        self.reads += 1
++        if self.forbidden:
++            raise AssertionError("children must not be read: " + self.name)
++        return self._children() if callable(self._children) else self._children
++
++    def __repr__(self):
++        return "LazyNode(%r)" % self.name
++
++
++ITERATORS = (PreOrderIter, PostOrderIter, LevelOrderIter, LevelOrderGroupIter, ZigZagGroupIter)
++
++
++def flatten(iterator):
++    for item in iterator:
++        if isinstance(item, tuple):
++            yield from item
++        else:
++            yield item
++
++
++class DeepTraversalTests(unittest.TestCase):
++    @classmethod
++    def setUpClass(cls):
++        cls.recursion_limit = sys.getrecursionlimit()
++        cls.nodes = [Node(str(i)) for i in range(cls.recursion_limit + 50)]
++        # Attach upward so constructing the fixture does not walk long paths.
++        for index in range(len(cls.nodes) - 1, 0, -1):
++            cls.nodes[index].parent = cls.nodes[index - 1]
++        cls.root = cls.nodes[0]
++
++    def tearDown(self):
++        self.assertEqual(sys.getrecursionlimit(), self.recursion_limit)
++
++    def test_deep_depth_first_orders(self):
++        self.assertEqual(list(PreOrderIter(self.root)), self.nodes)
++        self.assertEqual(list(PostOrderIter(self.root)), self.nodes[::-1])
++
++    def test_deep_search_entry_points(self):
++        leaf = self.nodes[-1]
++        for module in (search, cachedsearch):
++            with self.subTest(module=module.__name__):
++                self.assertEqual(module.findall(self.root), tuple(self.nodes))
++                self.assertIs(module.find(self.root, lambda node: node is leaf), leaf)
++                self.assertEqual(module.findall_by_attr(self.root, leaf.name), (leaf,))
++                self.assertIs(module.find_by_attr(self.root, leaf.name), leaf)
++
++    def test_deep_render_rows(self):
++        count = 0
++        for index, row in enumerate(RenderTree(self.root)):
++            self.assertIs(row.node, self.nodes[index])
++            self.assertEqual(row.pre, "" if index == 0 else "    " * (index - 1) + "└── ")
++            self.assertEqual(row.fill, "    " * index)
++            count += 1
++        self.assertEqual(count, len(self.nodes))
++
++    def test_deep_render_text_entry_points(self):
++        tree = RenderTree(self.root)
++        lines = tree.by_attr().splitlines()
++        self.assertEqual(len(lines), len(self.nodes))
++        self.assertEqual(lines[-1], "    " * (len(self.nodes) - 2) + "└── " + self.nodes[-1].name)
++        repr_lines = str(tree).splitlines()
++        self.assertEqual(len(repr_lines), len(self.nodes))
++        self.assertTrue(repr_lines[-1].endswith(repr(self.nodes[-1])))
++
++
++class LazyTraversalTests(unittest.TestCase):
++    def test_stop_once_per_node_for_all_iterators(self):
++        for iterator_type in ITERATORS:
++            with self.subTest(iterator=iterator_type.__name__):
++                leaf = LazyNode("leaf")
++                branch = LazyNode("branch", (leaf,))
++                pruned = LazyNode("pruned", forbidden=True)
++                root = LazyNode("root", (branch, pruned))
++                calls = []
++                filtered = []
++
++                def stop(node):
++                    self.assertNotIn(node, calls)
++                    calls.append(node)
++                    return node is pruned
++
++                def filter_(node):
++                    filtered.append(node)
++                    return True
++
++                result = list(flatten(iterator_type(root, filter_=filter_, stop=stop)))
++                self.assertCountEqual(result, [root, branch, leaf])
++                self.assertCountEqual(calls, [root, branch, leaf, pruned])
++                self.assertNotIn(pruned, filtered)
++                self.assertEqual(pruned.reads, 0)
++
++    def test_stopped_root_does_not_read_children(self):
++        for iterator_type in ITERATORS:
++            with self.subTest(iterator=iterator_type.__name__):
++                root = LazyNode("root", forbidden=True)
++                calls = []
++                result = list(iterator_type(root, stop=lambda node: calls.append(node) or True))
++                self.assertEqual(result, [])
++                self.assertEqual(calls, [root])
++                self.assertEqual(root.reads, 0)
++
++    def test_depth_boundary_does_not_read_children(self):
++        for iterator_type in ITERATORS:
++            for maxlevel in (1, 2):
++                with self.subTest(iterator=iterator_type.__name__, maxlevel=maxlevel):
++                    boundary = LazyNode("boundary", forbidden=True)
++                    root = boundary if maxlevel == 1 else LazyNode("root", (boundary,))
++                    calls = []
++                    result = list(flatten(iterator_type(root, maxlevel=maxlevel,
++                                                       stop=lambda node: calls.append(node) or False)))
++                    self.assertEqual(len(result), maxlevel)
++                    self.assertEqual(len(calls), maxlevel)
++                    self.assertEqual(boundary.reads, 0)
++
++    def test_nonpositive_depth_does_no_work(self):
++        for iterator_type in ITERATORS:
++            for maxlevel in (0, -1):
++                with self.subTest(iterator=iterator_type.__name__, maxlevel=maxlevel):
++                    root = LazyNode("root", forbidden=True)
++                    calls = []
++                    self.assertEqual(list(iterator_type(root, maxlevel=maxlevel,
++                                                        stop=lambda node: calls.append(node))), [])
++                    self.assertEqual(calls, [])
++                    self.assertEqual(root.reads, 0)
++
++    def test_preorder_first_item_does_not_fetch_children(self):
++        root = LazyNode("root", forbidden=True)
++        calls = []
++        iterator = PreOrderIter(root, stop=lambda node: calls.append(node) or False)
++        self.assertIs(iter(iterator), iterator)
++        self.assertEqual(calls, [])
++        self.assertIs(next(iterator), root)
++        self.assertEqual(calls, [root])
++        self.assertEqual(root.reads, 0)
++
++    def test_depth_first_does_not_prefetch_siblings(self):
++        for iterator_type in (PreOrderIter, PostOrderIter):
++            with self.subTest(iterator=iterator_type.__name__):
++                first = LazyNode("first")
++
++                def children():
++                    yield first
++                    raise AssertionError("fetched a sibling before visiting the first child")
++
++                root = LazyNode("root", children)
++                calls = []
++                iterator = iterator_type(root, stop=lambda node: calls.append(node) or False)
++                if iterator_type is PreOrderIter:
++                    self.assertIs(next(iterator), root)
++                self.assertIs(next(iterator), first)
++                self.assertEqual(calls, [root, first])
++
++    def test_filter_does_not_prune_and_keeps_callback_order(self):
++        root = Node("root", children=[Node("left", children=[Node("leaf")]), Node("right")])
++        for iterator_type, expected in (
++            (PreOrderIter, ["root", "left", "leaf", "right"]),
++            (PostOrderIter, ["leaf", "left", "right", "root"]),
++        ):
++            with self.subTest(iterator=iterator_type.__name__):
++                calls = []
++
++                def filter_(node):
++                    calls.append(node.name)
++                    return node.name != "left"
++
++                result = [node.name for node in iterator_type(root, filter_=filter_)]
++                self.assertEqual(calls, expected)
++                self.assertEqual(result, [name for name in expected if name != "left"])
++
++    def test_search_pruning_and_count_contract(self):
++        boundary = LazyNode("boundary", forbidden=True)
++        root = LazyNode("root", (boundary,))
++        self.assertEqual(findall(root, stop=lambda node: node is boundary), (root,))
++        self.assertEqual(findall(root, maxlevel=2), (root, boundary))
++        self.assertIs(find(root, filter_=lambda node: node is boundary, maxlevel=2), boundary)
++        self.assertIsNone(find_by_attr(root, "absent", maxlevel=2))
++        self.assertEqual(findall_by_attr(root, "boundary", maxlevel=2), (boundary,))
++        with self.assertRaisesRegex(CountError, "Expecting at least 3 elements, but found 2"):
++            findall(root, maxlevel=2, mincount=3)
++        with self.assertRaisesRegex(CountError, "Expecting 1 elements at maximum, but found 2"):
++            find(root, maxlevel=2)
++        self.assertEqual(boundary.reads, 0)
++
++
++class RenderCompatibilityTests(unittest.TestCase):
++    def test_first_row_does_not_fetch_children(self):
++        root = LazyNode("root", forbidden=True)
++        row = next(iter(RenderTree(root)))
++        self.assertEqual(row, ("", "", root))
++        self.assertEqual(root.reads, 0)
++
++    def test_render_depth_limits_preserve_root_convention(self):
++        for maxlevel in (-1, 0, 1, 2):
++            with self.subTest(maxlevel=maxlevel):
++                boundary = LazyNode("boundary", forbidden=True)
++                root = boundary if maxlevel <= 1 else LazyNode("root", (boundary,))
++                childiter_calls = []
++
++                def childiter(children):
++                    childiter_calls.append(children)
++                    return iter(children)
++
++                rows = list(RenderTree(root, maxlevel=maxlevel, childiter=childiter))
++                self.assertEqual(len(rows), max(1, maxlevel))
++                self.assertEqual(len(childiter_calls), max(0, maxlevel - 1))
++                self.assertEqual(boundary.reads, 0)
++
++    def test_generator_children_only_require_one_sibling_lookahead(self):
++        first = LazyNode("first", forbidden=True)
++        second = LazyNode("second")
++
++        def children():
++            yield first
++            yield second
++            raise AssertionError("more than one sibling prefetched")
++
++        root = LazyNode("root", children)
++        iterator = iter(RenderTree(root, childiter=iter))
++        self.assertIs(next(iterator).node, root)
++        self.assertEqual(root.reads, 0)
++        self.assertEqual(next(iterator), ("├── ", "│   ", first))
++        self.assertEqual(first.reads, 0)
++
++    def test_styles_prefixes_fill_and_child_order(self):
++        root = Node("root", children=[Node("left", children=[Node("leaf")]), Node("right")])
++        styles = (AsciiStyle, ContStyle, ContRoundStyle, DoubleStyle, AbstractStyle("! ", "+ ", "- "))
++        for style_arg in styles:
++            style = style_arg() if isinstance(style_arg, type) else style_arg
++            with self.subTest(style=repr(style)):
++                tree = RenderTree(root, style=style_arg, childiter=reversed)
++                expected = [
++                    ("", "", "root"),
++                    (style.cont, style.vertical, "right"),
++                    (style.end, style.empty, "left"),
++                    (style.empty + style.end, style.empty * 2, "leaf"),
++                ]
++                self.assertEqual([(row.pre, row.fill, row.node.name) for row in tree], expected)
++                # RenderTree is reusable, including with a generator childiter.
++                other = RenderTree(root, style=style, childiter=lambda nodes: (n for n in reversed(nodes)))
++                self.assertEqual(list(tree), list(other))
++
++    def test_multiline_and_empty_attributes(self):
++        root = LazyNode("root", (LazyNode("left"), LazyNode("right")))
++        root.lines = ["R1", "R2"]
++        root._children[0].lines = "L1\nL2"
++        root._children[1].lines = []
++        expected = "R1\nR2\n├── L1\n│   L2\n└── "
++        self.assertEqual(RenderTree(root).by_attr("lines"), expected)
++        self.assertEqual(RenderTree(root).by_attr(lambda node: node.lines), expected)
++        self.assertEqual(RenderTree(root).by_attr("missing"), "\n├── \n└── ")
++
++
++if __name__ == "__main__":
++    unittest.main()

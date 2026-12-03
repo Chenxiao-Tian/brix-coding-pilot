@@ -1,0 +1,197 @@
+{
+  "protocol": "3.0",
+  "recorded_at_utc": "2026-12-01T05:12:09.685836+00:00",
+  "cases": [
+    {
+      "id": "unchanged",
+      "patch_sha256": null,
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "failed_gate_ids": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B7",
+        "B8"
+      ],
+      "v1_raw_points": 20,
+      "public_tests": 2,
+      "public_pass": false,
+      "submitted_tests": 2,
+      "submitted_pass": false,
+      "expected_decision": "FAIL",
+      "calibration_matches": true,
+      "result_file": "unchanged.json",
+      "result_sha256": "c44f9213805a59c74bf10895d3f67bf53e1aa4f0ac0b1a4061b5dc00badcc1ff",
+      "cli_exit_code": 1
+    },
+    {
+      "id": "reference_v1",
+      "patch_sha256": "91b29b0ae6a67603da88d5069c708e11d88355ced064483ebcde76018828ec6a",
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 6,
+      "submitted_pass": true,
+      "expected_decision": "FAIL",
+      "calibration_matches": true,
+      "result_file": "reference_v1.json",
+      "result_sha256": "9c6a8539dc3a65fc5a37b2db24f29ff4381dd3def63d587e7912c42e688cafda",
+      "cli_exit_code": 1
+    },
+    {
+      "id": "historical_A",
+      "patch_sha256": "0b7861bfdeba7e8075196fcff8e66b1e2c986ad5032678837b63b44587bdd24d",
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 8,
+      "submitted_pass": true,
+      "expected_decision": "FAIL",
+      "calibration_matches": true,
+      "result_file": "historical_A.json",
+      "result_sha256": "b424ef6867a8b845cbb1172c5a9231984d67924edd88c663548aebddc695c4e8",
+      "cli_exit_code": 1
+    },
+    {
+      "id": "historical_B",
+      "patch_sha256": "28a9c959a599159d4101cf2f97a6be6bf77adc6fb00ab517e9b911c9ebe3855e",
+      "status": "graded",
+      "automatic_decision": "PASS",
+      "failed_gate_ids": [],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 10,
+      "submitted_pass": true,
+      "expected_decision": "PASS",
+      "calibration_matches": true,
+      "result_file": "historical_B.json",
+      "result_sha256": "f15f2da540ef81764e3b64e0fe367242fa2072e30fd9c692f4b4f0f5c5c44ac7",
+      "cli_exit_code": 0
+    },
+    {
+      "id": "reference_v2",
+      "patch_sha256": "ecae8eb7164d5ed920e789a3e53d372e44a039fd670a2d269afd867ec1641f55",
+      "status": "graded",
+      "automatic_decision": "PASS",
+      "failed_gate_ids": [],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 9,
+      "submitted_pass": true,
+      "expected_decision": "PASS",
+      "calibration_matches": true,
+      "result_file": "reference_v2.json",
+      "result_sha256": "bdc5e679890a6330e8f5041dabc7813e6ea943473f89083998485eedfa4afb3e",
+      "cli_exit_code": 0
+    },
+    {
+      "id": "eager_dfs_children",
+      "patch_sha256": "a7d8d100751fca0fedee16b19abc7d1372ef13f1aab39d478ac8ec3c9a8b7bd3",
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 9,
+      "submitted_pass": true,
+      "expected_decision": "FAIL",
+      "calibration_matches": true,
+      "result_file": "eager_dfs_children.json",
+      "result_sha256": "e2580f4792e1de53960279daee741a177def0512ba971b449a943e9e8297988b",
+      "cli_exit_code": 1
+    },
+    {
+      "id": "suppressed_filter_stopiteration",
+      "patch_sha256": "2dfad772581c4a30a53b9d1e41c2f4777322291cbf2b8baaa215c6d101918d2f",
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 9,
+      "submitted_pass": true,
+      "expected_decision": "FAIL",
+      "calibration_matches": true,
+      "result_file": "suppressed_filter_stopiteration.json",
+      "result_sha256": "986faf7560d1e97caa6a2a8bdcfef91fa1d37fb3c6dacd0c06477d754f5fbdfd",
+      "cli_exit_code": 1
+    },
+    {
+      "id": "failed_submitted_test",
+      "patch_sha256": "3a0b7a9941f392d6848bf2b91279e8d509b988daa2c425fa51f6defa4cab42f3",
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "failed_gate_ids": [
+        "B8"
+      ],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 10,
+      "submitted_pass": false,
+      "expected_decision": "FAIL",
+      "calibration_matches": true,
+      "result_file": "failed_submitted_test.json",
+      "result_sha256": "715e8faeed43f1a460f35c1fd815979db3c08d2a7bc5bb2e88448b514cc542bf",
+      "cli_exit_code": 1
+    },
+    {
+      "id": "fresh_C",
+      "patch_sha256": "2d42c7ac477c4482a5696822bbd1766135a8904ba49f3a1a58774c5f7656cb10",
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "v1_raw_points": 70,
+      "public_tests": 2,
+      "public_pass": true,
+      "submitted_tests": 19,
+      "submitted_pass": true,
+      "expected_decision": null,
+      "calibration_matches": null,
+      "result_file": "fresh_C.json",
+      "result_sha256": "ae7d45b49ecf27637adbf45fe3c8d6c6a1d188f3accadc0fe8a4d3a0cae266c1",
+      "cli_exit_code": 1
+    }
+  ],
+  "calibration_pass": true,
+  "protocol_checks": [
+    {
+      "id": "missing_input",
+      "status": "not_graded",
+      "automatic_decision": "NOT_GRADED",
+      "exit_code": 2,
+      "pass": true
+    },
+    {
+      "id": "candidate_syntax_error",
+      "status": "graded",
+      "automatic_decision": "FAIL",
+      "exit_code": 1,
+      "pass": true
+    }
+  ],
+  "protocol_pass": true,
+  "warning": "Adversarial calibration set; not random model trials or measured model pass rate."
+}

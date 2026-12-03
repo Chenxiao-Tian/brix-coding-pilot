@@ -1,0 +1,914 @@
+[
+  {
+    "module": "anytree.iterators.preorderiter",
+    "name": "anytree.iterators.preorderiter.PreOrderIter",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree, AsciiStyle, PreOrderIter\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "f = Node(\"f\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "b = Node(\"b\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "a = Node(\"a\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "d = Node(\"d\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "c = Node(\"c\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "e = Node(\"e\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "g = Node(\"g\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "i = Node(\"i\", parent=g)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "h = Node(\"h\", parent=i)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(f, style=AsciiStyle()).by_attr())\n",
+        "want": "f\n|-- b\n|   |-- a\n|   +-- d\n|       |-- c\n|       +-- e\n+-- g\n    +-- i\n        +-- h\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PreOrderIter(f)]\n",
+        "want": "['f', 'b', 'a', 'd', 'c', 'e', 'g', 'i', 'h']\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PreOrderIter(f, maxlevel=3)]\n",
+        "want": "['f', 'b', 'a', 'd', 'g', 'i']\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PreOrderIter(f, filter_=lambda n: n.name not in ('e', 'g'))]\n",
+        "want": "['f', 'b', 'a', 'd', 'c', 'i', 'h']\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PreOrderIter(f, stop=lambda n: n.name == 'd')]\n",
+        "want": "['f', 'b', 'a', 'g', 'i', 'h']\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.iterators.postorderiter",
+    "name": "anytree.iterators.postorderiter.PostOrderIter",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree, AsciiStyle, PostOrderIter\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "f = Node(\"f\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "b = Node(\"b\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "a = Node(\"a\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "d = Node(\"d\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "c = Node(\"c\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "e = Node(\"e\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "g = Node(\"g\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "i = Node(\"i\", parent=g)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "h = Node(\"h\", parent=i)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(f, style=AsciiStyle()).by_attr())\n",
+        "want": "f\n|-- b\n|   |-- a\n|   +-- d\n|       |-- c\n|       +-- e\n+-- g\n    +-- i\n        +-- h\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PostOrderIter(f)]\n",
+        "want": "['a', 'c', 'e', 'd', 'b', 'h', 'i', 'g', 'f']\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PostOrderIter(f, maxlevel=3)]\n",
+        "want": "['a', 'd', 'b', 'i', 'g', 'f']\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PostOrderIter(f, filter_=lambda n: n.name not in ('e', 'g'))]\n",
+        "want": "['a', 'c', 'd', 'b', 'h', 'i', 'f']\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "[node.name for node in PostOrderIter(f, stop=lambda n: n.name == 'd')]\n",
+        "want": "['a', 'b', 'h', 'i', 'g', 'f']\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.render",
+    "name": "anytree.render.AsciiStyle",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "root = Node(\"root\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0 = Node(\"sub0\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0b = Node(\"sub0B\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0a = Node(\"sub0A\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1 = Node(\"sub1\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root, style=AsciiStyle()))\n",
+        "want": "Node('/root')\n|-- Node('/root/sub0')\n|   |-- Node('/root/sub0/sub0B')\n|   +-- Node('/root/sub0/sub0A')\n+-- Node('/root/sub1')\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.render",
+    "name": "anytree.render.ContRoundStyle",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "root = Node(\"root\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0 = Node(\"sub0\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0b = Node(\"sub0B\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0a = Node(\"sub0A\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1 = Node(\"sub1\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root, style=ContRoundStyle()))\n",
+        "want": "Node('/root')\n\u251c\u2500\u2500 Node('/root/sub0')\n\u2502   \u251c\u2500\u2500 Node('/root/sub0/sub0B')\n\u2502   \u2570\u2500\u2500 Node('/root/sub0/sub0A')\n\u2570\u2500\u2500 Node('/root/sub1')\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.render",
+    "name": "anytree.render.ContStyle",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "root = Node(\"root\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0 = Node(\"sub0\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0b = Node(\"sub0B\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0a = Node(\"sub0A\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1 = Node(\"sub1\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root, style=ContStyle()))\n",
+        "want": "Node('/root')\n\u251c\u2500\u2500 Node('/root/sub0')\n\u2502   \u251c\u2500\u2500 Node('/root/sub0/sub0B')\n\u2502   \u2514\u2500\u2500 Node('/root/sub0/sub0A')\n\u2514\u2500\u2500 Node('/root/sub1')\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.render",
+    "name": "anytree.render.DoubleStyle",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "root = Node(\"root\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0 = Node(\"sub0\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0b = Node(\"sub0B\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0a = Node(\"sub0A\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1 = Node(\"sub1\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root, style=DoubleStyle))\n",
+        "want": "Node('/root')\n\u2560\u2550\u2550 Node('/root/sub0')\n\u2551   \u2560\u2550\u2550 Node('/root/sub0/sub0B')\n\u2551   \u255a\u2550\u2550 Node('/root/sub0/sub0A')\n\u255a\u2550\u2550 Node('/root/sub1')\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.render",
+    "name": "anytree.render.RenderTree",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "root = Node(\"root\", lines=[\"c0fe\", \"c0de\"])\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0 = Node(\"sub0\", parent=root, lines=[\"ha\", \"ba\"])\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0b = Node(\"sub0B\", parent=s0, lines=[\"1\", \"2\", \"3\"])\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0a = Node(\"sub0A\", parent=s0, lines=[\"a\", \"b\"])\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1 = Node(\"sub1\", parent=root, lines=[\"Z\"])\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "for pre, _, node in RenderTree(root):\n    print(\"%s%s\" % (pre, node.name))\n",
+        "want": "root\n\u251c\u2500\u2500 sub0\n\u2502   \u251c\u2500\u2500 sub0B\n\u2502   \u2514\u2500\u2500 sub0A\n\u2514\u2500\u2500 sub1\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "for pre, fill, node in RenderTree(root):\n    print(\"%s%s\" % (pre, node.lines[0]))\n    for line in node.lines[1:]:\n        print(\"%s%s\" % (fill, line))\n",
+        "want": "c0fe\nc0de\n\u251c\u2500\u2500 ha\n\u2502   ba\n\u2502   \u251c\u2500\u2500 1\n\u2502   \u2502   2\n\u2502   \u2502   3\n\u2502   \u2514\u2500\u2500 a\n\u2502       b\n\u2514\u2500\u2500 Z\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root, maxlevel=2))\n",
+        "want": "Node('/root', lines=['c0fe', 'c0de'])\n\u251c\u2500\u2500 Node('/root/sub0', lines=['ha', 'ba'])\n\u2514\u2500\u2500 Node('/root/sub1', lines=['Z'])\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "for row in RenderTree(root, childiter=reversed):\n    print(\"%s%s\" % (row.pre, row.node.name))\n",
+        "want": "root\n\u251c\u2500\u2500 sub1\n\u2514\u2500\u2500 sub0\n    \u251c\u2500\u2500 sub0A\n    \u2514\u2500\u2500 sub0B\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "def mysort(items):\n    return sorted(items, key=lambda item: item.name)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "for row in RenderTree(root, childiter=mysort):\n    print(\"%s%s\" % (row.pre, row.node.name))\n",
+        "want": "root\n\u251c\u2500\u2500 sub0\n\u2502   \u251c\u2500\u2500 sub0A\n\u2502   \u2514\u2500\u2500 sub0B\n\u2514\u2500\u2500 sub1\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root).by_attr())\n",
+        "want": "root\n\u251c\u2500\u2500 sub0\n\u2502   \u251c\u2500\u2500 sub0B\n\u2502   \u2514\u2500\u2500 sub0A\n\u2514\u2500\u2500 sub1\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root).by_attr(\"lines\"))\n",
+        "want": "c0fe\nc0de\n\u251c\u2500\u2500 ha\n\u2502   ba\n\u2502   \u251c\u2500\u2500 1\n\u2502   \u2502   2\n\u2502   \u2502   3\n\u2502   \u2514\u2500\u2500 a\n\u2502       b\n\u2514\u2500\u2500 Z\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root).by_attr(lambda n: \" \".join(n.lines)))\n",
+        "want": "c0fe c0de\n\u251c\u2500\u2500 ha ba\n\u2502   \u251c\u2500\u2500 1 2 3\n\u2502   \u2514\u2500\u2500 a b\n\u2514\u2500\u2500 Z\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.render",
+    "name": "anytree.render.RenderTree.by_attr",
+    "examples": [
+      {
+        "source": "from anytree import AnyNode, RenderTree\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "root = AnyNode(id=\"root\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0 = AnyNode(id=\"sub0\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0b = AnyNode(id=\"sub0B\", parent=s0, foo=4, bar=109)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s0a = AnyNode(id=\"sub0A\", parent=s0)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1 = AnyNode(id=\"sub1\", parent=root)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1a = AnyNode(id=\"sub1A\", parent=s1)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1b = AnyNode(id=\"sub1B\", parent=s1, bar=8)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1c = AnyNode(id=\"sub1C\", parent=s1)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "s1ca = AnyNode(id=\"sub1Ca\", parent=s1c)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(root).by_attr('id'))\n",
+        "want": "root\n\u251c\u2500\u2500 sub0\n\u2502   \u251c\u2500\u2500 sub0B\n\u2502   \u2514\u2500\u2500 sub0A\n\u2514\u2500\u2500 sub1\n    \u251c\u2500\u2500 sub1A\n    \u251c\u2500\u2500 sub1B\n    \u2514\u2500\u2500 sub1C\n        \u2514\u2500\u2500 sub1Ca\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.search",
+    "name": "anytree.search.find",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree, AsciiStyle\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "f = Node(\"f\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "b = Node(\"b\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "a = Node(\"a\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "d = Node(\"d\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "c = Node(\"c\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "e = Node(\"e\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "g = Node(\"g\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "i = Node(\"i\", parent=g)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "h = Node(\"h\", parent=i)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(f, style=AsciiStyle()).by_attr())\n",
+        "want": "f\n|-- b\n|   |-- a\n|   +-- d\n|       |-- c\n|       +-- e\n+-- g\n    +-- i\n        +-- h\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "find(f, lambda node: node.name == \"d\")\n",
+        "want": "Node('/f/b/d')\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "find(f, lambda node: node.name == \"z\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "find(f, lambda node: b in node.path)  # doctest: +ELLIPSIS\n",
+        "want": "Traceback (most recent call last):\n    ...\nanytree.search.CountError: Expecting 1 elements at maximum, but found 5. (Node('/f/b')... Node('/f/b/d/e'))\n",
+        "exc_msg": "anytree.search.CountError: Expecting 1 elements at maximum, but found 5. (Node('/f/b')... Node('/f/b/d/e'))\n",
+        "options": {
+          "8": true
+        }
+      }
+    ]
+  },
+  {
+    "module": "anytree.search",
+    "name": "anytree.search.find_by_attr",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree, AsciiStyle\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "f = Node(\"f\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "b = Node(\"b\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "a = Node(\"a\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "d = Node(\"d\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "c = Node(\"c\", parent=d, foo=4)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "e = Node(\"e\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "g = Node(\"g\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "i = Node(\"i\", parent=g)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "h = Node(\"h\", parent=i)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(f, style=AsciiStyle()).by_attr())\n",
+        "want": "f\n|-- b\n|   |-- a\n|   +-- d\n|       |-- c\n|       +-- e\n+-- g\n    +-- i\n        +-- h\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "find_by_attr(f, \"d\")\n",
+        "want": "Node('/f/b/d')\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "find_by_attr(f, name=\"foo\", value=4)\n",
+        "want": "Node('/f/b/d/c', foo=4)\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "find_by_attr(f, name=\"foo\", value=8)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "module": "anytree.search",
+    "name": "anytree.search.findall",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree, AsciiStyle\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "f = Node(\"f\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "b = Node(\"b\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "a = Node(\"a\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "d = Node(\"d\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "c = Node(\"c\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "e = Node(\"e\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "g = Node(\"g\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "i = Node(\"i\", parent=g)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "h = Node(\"h\", parent=i)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(f, style=AsciiStyle()).by_attr())\n",
+        "want": "f\n|-- b\n|   |-- a\n|   +-- d\n|       |-- c\n|       +-- e\n+-- g\n    +-- i\n        +-- h\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "findall(f, filter_=lambda node: node.name in (\"a\", \"b\"))\n",
+        "want": "(Node('/f/b'), Node('/f/b/a'))\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "findall(f, filter_=lambda node: d in node.path)\n",
+        "want": "(Node('/f/b/d'), Node('/f/b/d/c'), Node('/f/b/d/e'))\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "findall(f, filter_=lambda node: d in node.path, mincount=4)  # doctest: +ELLIPSIS\n",
+        "want": "Traceback (most recent call last):\n  ...\nanytree.search.CountError: Expecting at least 4 elements, but found 3. ... Node('/f/b/d/e'))\n",
+        "exc_msg": "anytree.search.CountError: Expecting at least 4 elements, but found 3. ... Node('/f/b/d/e'))\n",
+        "options": {
+          "8": true
+        }
+      },
+      {
+        "source": "findall(f, filter_=lambda node: d in node.path, maxcount=2)  # doctest: +ELLIPSIS\n",
+        "want": "Traceback (most recent call last):\n  ...\nanytree.search.CountError: Expecting 2 elements at maximum, but found 3. ... Node('/f/b/d/e'))\n",
+        "exc_msg": "anytree.search.CountError: Expecting 2 elements at maximum, but found 3. ... Node('/f/b/d/e'))\n",
+        "options": {
+          "8": true
+        }
+      }
+    ]
+  },
+  {
+    "module": "anytree.search",
+    "name": "anytree.search.findall_by_attr",
+    "examples": [
+      {
+        "source": "from anytree import Node, RenderTree, AsciiStyle\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "f = Node(\"f\")\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "b = Node(\"b\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "a = Node(\"a\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "d = Node(\"d\", parent=b)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "c = Node(\"c\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "e = Node(\"e\", parent=d)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "g = Node(\"g\", parent=f)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "i = Node(\"i\", parent=g)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "h = Node(\"h\", parent=i)\n",
+        "want": "",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "print(RenderTree(f, style=AsciiStyle()).by_attr())\n",
+        "want": "f\n|-- b\n|   |-- a\n|   +-- d\n|       |-- c\n|       +-- e\n+-- g\n    +-- i\n        +-- h\n",
+        "exc_msg": null,
+        "options": {}
+      },
+      {
+        "source": "findall_by_attr(f, \"d\")\n",
+        "want": "(Node('/f/b/d'),)\n",
+        "exc_msg": null,
+        "options": {}
+      }
+    ]
+  }
+]

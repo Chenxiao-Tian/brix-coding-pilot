@@ -1,0 +1,20 @@
+{
+  "recorded_at_utc": "2026-12-03T02:17:27.799179+00:00",
+  "source_archives": [
+    {
+      "name": "Brix_FrontierCode_Candidate.zip",
+      "bytes": 47163,
+      "sha256": "ec537c1db230870485cffefdc4011682e7924f88be678dadcef0bf4d7567475b"
+    },
+    {
+      "name": "Brix_FrontierCode_Pilot_CN.pdf",
+      "bytes": 515636,
+      "sha256": "4202c7e68b47c9b8160bd686dbf86a86909e701ba955b3ba0144e7a06eb13bb2"
+    },
+    {
+      "name": "Brix_FrontierCode_Review_Kit.zip",
+      "bytes": 291564,
+      "sha256": "f0453f4efdc43a74b5d3f55b706dde2b3f5b14958fe25742b3fbdddc530c75f5"
+    }
+  ]
+}

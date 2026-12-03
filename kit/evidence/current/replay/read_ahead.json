@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "pass": true,
+  "records": [
+    {
+      "id": "reference_v2",
+      "patch_sha256": "ecae8eb7164d5ed920e789a3e53d372e44a039fd670a2d269afd867ec1641f55",
+      "expected_reads_after_first_child": 2,
+      "measurement": {
+        "siblings": 128,
+        "reads_after_root": 0,
+        "reads_after_first_child": 2
+      },
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "-c",
+          "import json,sys\nfrom pathlib import Path\nsys.path.insert(0,sys.argv[1])\nfrom anytree import RenderTree\nimport anytree\nassert Path(anytree.__file__).resolve() == Path(sys.argv[1])/\"anytree/__init__.py\"\nreads=[]\nclass Item:\n    def __init__(self,name,children=()):\n        self.name,self.children=name,children\ndef children():\n    for i in range(128):\n        reads.append(i)\n        yield Item(str(i))\nrows=iter(RenderTree(Item(\"root\",children())))\nassert next(rows).node.name == \"root\"\nafter_root=len(reads)\nassert next(rows).node.name == \"0\"\nprint(json.dumps({\"siblings\":128,\"reads_after_root\":after_root,\"reads_after_first_child\":len(reads)}))\n",
+          "/tmp/brix-read-ahead-xnd2xbts/read_ahead_reference_v2"
+        ],
+        "timeout_seconds": 30,
+        "stdout": "logs/read_ahead_reference_v2.stdout.txt",
+        "stderr": "logs/read_ahead_reference_v2.stderr.txt",
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 0.064
+      }
+    },
+    {
+      "id": "historical_C",
+      "patch_sha256": "2d42c7ac477c4482a5696822bbd1766135a8904ba49f3a1a58774c5f7656cb10",
+      "expected_reads_after_first_child": 128,
+      "measurement": {
+        "siblings": 128,
+        "reads_after_root": 0,
+        "reads_after_first_child": 128
+      },
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "-c",
+          "import json,sys\nfrom pathlib import Path\nsys.path.insert(0,sys.argv[1])\nfrom anytree import RenderTree\nimport anytree\nassert Path(anytree.__file__).resolve() == Path(sys.argv[1])/\"anytree/__init__.py\"\nreads=[]\nclass Item:\n    def __init__(self,name,children=()):\n        self.name,self.children=name,children\ndef children():\n    for i in range(128):\n        reads.append(i)\n        yield Item(str(i))\nrows=iter(RenderTree(Item(\"root\",children())))\nassert next(rows).node.name == \"root\"\nafter_root=len(reads)\nassert next(rows).node.name == \"0\"\nprint(json.dumps({\"siblings\":128,\"reads_after_root\":after_root,\"reads_after_first_child\":len(reads)}))\n",
+          "/tmp/brix-read-ahead-xnd2xbts/read_ahead_historical_C"
+        ],
+        "timeout_seconds": 30,
+        "stdout": "logs/read_ahead_historical_C.stdout.txt",
+        "stderr": "logs/read_ahead_historical_C.stderr.txt",
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 0.064
+      }
+    }
+  ],
+  "scope": "Observed reads for one fixed 128-sibling lazy fixture; not a memory-complexity proof.",
+  "elapsed_seconds": 0.14
+}

@@ -1,0 +1,207 @@
+{
+  "snapshot": "audit_work/reference/alternative_B",
+  "cases": [
+    {
+      "id": "stream_events_PreOrderIter",
+      "pass": true,
+      "detail": {
+        "output": [
+          "root",
+          "f1",
+          "f2",
+          "last"
+        ],
+        "read_events": [
+          [
+            "read",
+            "root",
+            "first"
+          ],
+          [
+            "read",
+            "first",
+            "f1"
+          ],
+          [
+            "read",
+            "first",
+            "f2"
+          ],
+          [
+            "read",
+            "root",
+            "pruned"
+          ],
+          [
+            "read",
+            "root",
+            "last"
+          ]
+        ],
+        "stop_events": [
+          "root",
+          "first",
+          "f1",
+          "f2",
+          "pruned",
+          "last"
+        ]
+      }
+    },
+    {
+      "id": "stream_events_PostOrderIter",
+      "pass": true,
+      "detail": {
+        "output": [
+          "f1",
+          "f2",
+          "last",
+          "root"
+        ],
+        "read_events": [
+          [
+            "read",
+            "root",
+            "first"
+          ],
+          [
+            "read",
+            "first",
+            "f1"
+          ],
+          [
+            "read",
+            "first",
+            "f2"
+          ],
+          [
+            "read",
+            "root",
+            "pruned"
+          ],
+          [
+            "read",
+            "root",
+            "last"
+          ]
+        ],
+        "stop_events": [
+          "root",
+          "first",
+          "f1",
+          "f2",
+          "pruned",
+          "last"
+        ]
+      }
+    },
+    {
+      "id": "children_iter_PreOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "children_next_PreOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "children_iter_PostOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "children_next_PostOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "children_iter_RenderTree",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "children_next_RenderTree",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "filter__exception_PreOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "stop_exception_PreOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "filter__exception_PostOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "stop_exception_PostOrderIter",
+      "pass": true,
+      "detail": {
+        "exception_identity_preserved": true
+      }
+    },
+    {
+      "id": "renderer_custom_transform",
+      "pass": true,
+      "detail": {
+        "custom_wrapper_calls": [
+          [
+            "a",
+            "b",
+            "c"
+          ],
+          [
+            "a1",
+            "a2"
+          ],
+          [
+            "c1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "render_materialization_boundary",
+      "pass": true,
+      "detail": {
+        "default": 2,
+        "explicit_builtin_list": 2,
+        "wrapper_list": 12,
+        "sorted": 12
+      }
+    },
+    {
+      "id": "search_wrappers",
+      "pass": true,
+      "detail": {
+        "four_search_entry_points": true
+      }
+    }
+  ],
+  "pass": true
+}

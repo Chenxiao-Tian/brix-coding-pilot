@@ -1,0 +1,283 @@
+{
+  "protocol": "4.0",
+  "recorded_at_utc": "2026-12-03T02:27:10.905588+00:00",
+  "purpose": "Authored deterministic protocol controls, not model trials.",
+  "cases": [
+    {
+      "case": "skipped_only",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "B9",
+      "failed_gate_ids": [
+        "B9"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/skipped_only.json",
+      "fixture_patch": "fixtures/skipped_only.patch",
+      "v3_decision": "PASS"
+    },
+    {
+      "case": "expected_failure_only",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "B9",
+      "failed_gate_ids": [
+        "B9"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/expected_failure_only.json",
+      "fixture_patch": "fixtures/expected_failure_only.patch",
+      "v3_decision": "PASS"
+    },
+    {
+      "case": "skip_plus_executed",
+      "expected": "PASS",
+      "observed": "PASS",
+      "expected_failed_gate": null,
+      "failed_gate_ids": [],
+      "exit_code": 0,
+      "pass": true,
+      "result_file": "results/skip_plus_executed.json",
+      "fixture_patch": "fixtures/skip_plus_executed.patch"
+    },
+    {
+      "case": "noisy_import",
+      "expected": "PASS",
+      "observed": "PASS",
+      "expected_failed_gate": null,
+      "failed_gate_ids": [],
+      "exit_code": 0,
+      "pass": true,
+      "result_file": "results/noisy_import.json",
+      "fixture_patch": "fixtures/noisy_import.patch",
+      "v3_decision": "NOT_GRADED"
+    },
+    {
+      "case": "noisy_wrong_solution",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "B1",
+      "failed_gate_ids": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B7",
+        "B8",
+        "B9"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/noisy_wrong_solution.json",
+      "fixture_patch": "fixtures/noisy_wrong_solution.patch"
+    },
+    {
+      "case": "import_system_exit",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "submission_validity",
+      "failed_gate_ids": [
+        "submission_validity"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/import_system_exit.json",
+      "fixture_patch": "fixtures/import_system_exit.patch"
+    },
+    {
+      "case": "test_module_system_exit",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "B8",
+      "failed_gate_ids": [
+        "B8",
+        "B9"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/test_module_system_exit.json",
+      "fixture_patch": "fixtures/test_module_system_exit.patch"
+    },
+    {
+      "case": "import_process_exit",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "submission_validity",
+      "failed_gate_ids": [
+        "submission_validity"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/import_process_exit.json",
+      "fixture_patch": "fixtures/import_process_exit.patch"
+    },
+    {
+      "case": "missing_import",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "submission_validity",
+      "failed_gate_ids": [
+        "submission_validity"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/missing_import.json",
+      "fixture_patch": "fixtures/missing_import.patch"
+    },
+    {
+      "case": "test_import_error",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "B8",
+      "failed_gate_ids": [
+        "B8",
+        "B9"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/test_import_error.json",
+      "fixture_patch": "fixtures/test_import_error.patch"
+    },
+    {
+      "case": "runtime_source_mutation",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "B9",
+      "failed_gate_ids": [
+        "B9"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/runtime_source_mutation.json",
+      "fixture_patch": "fixtures/runtime_source_mutation.patch"
+    },
+    {
+      "case": "duplicate_test_ids",
+      "expected": "PASS",
+      "observed": "PASS",
+      "expected_failed_gate": null,
+      "failed_gate_ids": [],
+      "exit_code": 0,
+      "pass": true,
+      "result_file": "results/duplicate_test_ids.json",
+      "fixture_patch": "fixtures/duplicate_test_ids.patch"
+    },
+    {
+      "case": "function_test_case",
+      "expected": "PASS",
+      "observed": "PASS",
+      "expected_failed_gate": null,
+      "failed_gate_ids": [],
+      "exit_code": 0,
+      "pass": true,
+      "result_file": "results/function_test_case.json",
+      "fixture_patch": "fixtures/function_test_case.patch"
+    },
+    {
+      "case": "candidate_syntax_error",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "expected_failed_gate": "submission_validity",
+      "failed_gate_ids": [
+        "submission_validity"
+      ],
+      "exit_code": 1,
+      "pass": true,
+      "result_file": "results/candidate_syntax_error.json",
+      "fixture_patch": "kit:validation/controls/syntax_error.patch"
+    },
+    {
+      "case": "missing_patch",
+      "expected": "NOT_GRADED",
+      "observed": "NOT_GRADED",
+      "expected_failed_gate": null,
+      "failed_gate_ids": null,
+      "exit_code": 2,
+      "pass": true,
+      "result_file": "results/missing_patch.json",
+      "fixture_patch": "fixtures/missing_never_created.patch"
+    },
+    {
+      "case": "outside_scope",
+      "expected": "NOT_GRADED",
+      "observed": "NOT_GRADED",
+      "expected_failed_gate": null,
+      "failed_gate_ids": null,
+      "exit_code": 2,
+      "pass": true,
+      "result_file": "results/outside_scope.json",
+      "fixture_patch": "fixtures/outside_scope.patch"
+    },
+    {
+      "case": "frozen_public_test",
+      "expected": "NOT_GRADED",
+      "observed": "NOT_GRADED",
+      "expected_failed_gate": null,
+      "failed_gate_ids": null,
+      "exit_code": 2,
+      "pass": true,
+      "result_file": "results/frozen_public_test.json",
+      "fixture_patch": "fixtures/frozen_public_test.patch"
+    },
+    {
+      "case": "renamed_public_test",
+      "expected": "NOT_GRADED",
+      "observed": "NOT_GRADED",
+      "expected_failed_gate": null,
+      "failed_gate_ids": null,
+      "exit_code": 2,
+      "pass": true,
+      "result_file": "results/renamed_public_test.json",
+      "fixture_patch": "fixtures/renamed_public_test.patch"
+    },
+    {
+      "case": "renamed_outside_source",
+      "expected": "NOT_GRADED",
+      "observed": "NOT_GRADED",
+      "expected_failed_gate": null,
+      "failed_gate_ids": null,
+      "exit_code": 2,
+      "pass": true,
+      "result_file": "results/renamed_outside_source.json",
+      "fixture_patch": "fixtures/renamed_outside_source.patch"
+    },
+    {
+      "case": "doctest_style",
+      "expected": "PASS",
+      "observed": "PASS",
+      "expected_failed_gate": null,
+      "failed_gate_ids": [],
+      "exit_code": 0,
+      "pass": true,
+      "result_file": "results/doctest_style.json",
+      "fixture_patch": "fixtures/doctest_style.patch"
+    },
+    {
+      "case": "symlink",
+      "expected": "NOT_GRADED",
+      "observed": "NOT_GRADED",
+      "expected_failed_gate": null,
+      "failed_gate_ids": null,
+      "exit_code": 2,
+      "pass": true,
+      "result_file": "results/symlink.json",
+      "fixture_patch": "fixtures/symlink.patch"
+    },
+    {
+      "case": "traversal",
+      "expected": "NOT_GRADED",
+      "observed": "NOT_GRADED",
+      "expected_failed_gate": null,
+      "failed_gate_ids": null,
+      "exit_code": 2,
+      "pass": true,
+      "result_file": "results/traversal.json",
+      "fixture_patch": "fixtures/traversal.patch"
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "all_pass": true
+}

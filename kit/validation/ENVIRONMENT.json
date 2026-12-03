@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "git": "git version 2.56.1",
+  "core_dependencies": "Python standard library and Git; no network required",
+  "optional_upstream_dependencies": "upstream_audit/test-requirements.txt",
+  "supported_claim": "Verified on this environment; other Python/OS configurations not measured in this release."
+}

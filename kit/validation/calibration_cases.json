@@ -1,0 +1,10 @@
+[
+  {"id":"unchanged","patch":null,"expected_decision":"FAIL","must_fail_gate":"B1"},
+  {"id":"reference_v1","patch":"reference/patch.diff","expected_decision":"FAIL","must_fail_gate":"B7"},
+  {"id":"historical_A","patch":"runs/A/submission.patch","expected_decision":"FAIL","must_fail_gate":"B7"},
+  {"id":"historical_B","patch":"runs/B/submission.patch","expected_decision":"PASS"},
+  {"id":"reference_v2","patch":"reference/patch_v2.diff","expected_decision":"PASS"},
+  {"id":"eager_dfs_children","patch":"validation/controls/eager_dfs_children.patch","expected_decision":"FAIL","must_fail_gate":"B7"},
+  {"id":"suppressed_filter_stopiteration","patch":"validation/controls/suppressed_filter_stopiteration.patch","expected_decision":"FAIL","must_fail_gate":"B7"},
+  {"id":"failed_submitted_test","patch":"validation/controls/failed_submitted_test.patch","expected_decision":"FAIL","must_fail_gate":"B8"}
+]

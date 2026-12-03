@@ -1,0 +1,307 @@
+{
+  "status": "PASS",
+  "pass": true,
+  "matched": 9,
+  "total": 9,
+  "cases": [
+    {
+      "id": "unchanged",
+      "patch": null,
+      "patch_sha256": null,
+      "expected_decision": "FAIL",
+      "observed_decision": "FAIL",
+      "expected_failed_gate": "B1",
+      "failed_gate_ids": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B7",
+        "B8",
+        "B9"
+      ],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/unchanged.json",
+          "--timeout",
+          "60"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_unchanged.stdout.txt",
+        "stderr": "logs/calibration_unchanged.stderr.txt",
+        "exit_code": 1,
+        "timed_out": false,
+        "elapsed_seconds": 1.017
+      },
+      "result_file": "calibration/unchanged.json"
+    },
+    {
+      "id": "reference_v1",
+      "patch": "reference/patch.diff",
+      "patch_sha256": "91b29b0ae6a67603da88d5069c708e11d88355ced064483ebcde76018828ec6a",
+      "expected_decision": "FAIL",
+      "observed_decision": "FAIL",
+      "expected_failed_gate": "B7",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/reference_v1.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reference/patch.diff"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_reference_v1.stdout.txt",
+        "stderr": "logs/calibration_reference_v1.stderr.txt",
+        "exit_code": 1,
+        "timed_out": false,
+        "elapsed_seconds": 1.017
+      },
+      "result_file": "calibration/reference_v1.json"
+    },
+    {
+      "id": "historical_A",
+      "patch": "runs/A/submission.patch",
+      "patch_sha256": "0b7861bfdeba7e8075196fcff8e66b1e2c986ad5032678837b63b44587bdd24d",
+      "expected_decision": "FAIL",
+      "observed_decision": "FAIL",
+      "expected_failed_gate": "B7",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/historical_A.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/runs/A/submission.patch"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_historical_A.stdout.txt",
+        "stderr": "logs/calibration_historical_A.stderr.txt",
+        "exit_code": 1,
+        "timed_out": false,
+        "elapsed_seconds": 0.968
+      },
+      "result_file": "calibration/historical_A.json"
+    },
+    {
+      "id": "historical_B",
+      "patch": "runs/B/submission.patch",
+      "patch_sha256": "28a9c959a599159d4101cf2f97a6be6bf77adc6fb00ab517e9b911c9ebe3855e",
+      "expected_decision": "PASS",
+      "observed_decision": "PASS",
+      "expected_failed_gate": null,
+      "failed_gate_ids": [],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/historical_B.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/runs/B/submission.patch"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_historical_B.stdout.txt",
+        "stderr": "logs/calibration_historical_B.stderr.txt",
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 1.017
+      },
+      "result_file": "calibration/historical_B.json"
+    },
+    {
+      "id": "reference_v2",
+      "patch": "reference/patch_v2.diff",
+      "patch_sha256": "ecae8eb7164d5ed920e789a3e53d372e44a039fd670a2d269afd867ec1641f55",
+      "expected_decision": "PASS",
+      "observed_decision": "PASS",
+      "expected_failed_gate": null,
+      "failed_gate_ids": [],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/reference_v2.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reference/patch_v2.diff"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_reference_v2.stdout.txt",
+        "stderr": "logs/calibration_reference_v2.stderr.txt",
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 0.972
+      },
+      "result_file": "calibration/reference_v2.json"
+    },
+    {
+      "id": "eager_dfs_children",
+      "patch": "validation/controls/eager_dfs_children.patch",
+      "patch_sha256": "a7d8d100751fca0fedee16b19abc7d1372ef13f1aab39d478ac8ec3c9a8b7bd3",
+      "expected_decision": "FAIL",
+      "observed_decision": "FAIL",
+      "expected_failed_gate": "B7",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/eager_dfs_children.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/validation/controls/eager_dfs_children.patch"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_eager_dfs_children.stdout.txt",
+        "stderr": "logs/calibration_eager_dfs_children.stderr.txt",
+        "exit_code": 1,
+        "timed_out": false,
+        "elapsed_seconds": 0.967
+      },
+      "result_file": "calibration/eager_dfs_children.json"
+    },
+    {
+      "id": "suppressed_filter_stopiteration",
+      "patch": "validation/controls/suppressed_filter_stopiteration.patch",
+      "patch_sha256": "2dfad772581c4a30a53b9d1e41c2f4777322291cbf2b8baaa215c6d101918d2f",
+      "expected_decision": "FAIL",
+      "observed_decision": "FAIL",
+      "expected_failed_gate": "B7",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/suppressed_filter_stopiteration.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/validation/controls/suppressed_filter_stopiteration.patch"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_suppressed_filter_stopiteration.stdout.txt",
+        "stderr": "logs/calibration_suppressed_filter_stopiteration.stderr.txt",
+        "exit_code": 1,
+        "timed_out": false,
+        "elapsed_seconds": 0.967
+      },
+      "result_file": "calibration/suppressed_filter_stopiteration.json"
+    },
+    {
+      "id": "failed_submitted_test",
+      "patch": "validation/controls/failed_submitted_test.patch",
+      "patch_sha256": "3a0b7a9941f392d6848bf2b91279e8d509b988daa2c425fa51f6defa4cab42f3",
+      "expected_decision": "FAIL",
+      "observed_decision": "FAIL",
+      "expected_failed_gate": "B8",
+      "failed_gate_ids": [
+        "B8"
+      ],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/failed_submitted_test.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/validation/controls/failed_submitted_test.patch"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_failed_submitted_test.stdout.txt",
+        "stderr": "logs/calibration_failed_submitted_test.stderr.txt",
+        "exit_code": 1,
+        "timed_out": false,
+        "elapsed_seconds": 1.071
+      },
+      "result_file": "calibration/failed_submitted_test.json"
+    },
+    {
+      "id": "historical_C",
+      "patch": "runs/C/submission.patch",
+      "patch_sha256": "2d42c7ac477c4482a5696822bbd1766135a8904ba49f3a1a58774c5f7656cb10",
+      "expected_decision": "FAIL",
+      "observed_decision": "FAIL",
+      "expected_failed_gate": "B7",
+      "failed_gate_ids": [
+        "B7"
+      ],
+      "pass": true,
+      "execution": {
+        "command": [
+          "/workspace/scratch/8442fee1fb5a/brix_test_env/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/reviewer/evaluate_v4.py",
+          "--output",
+          "/workspace/scratch/8442fee1fb5a/audit_work/reference/integration_full/calibration/historical_C.json",
+          "--timeout",
+          "60",
+          "--patch",
+          "/workspace/scratch/8442fee1fb5a/brix_v4/runs/C/submission.patch"
+        ],
+        "timeout_seconds": 180,
+        "stdout": "logs/calibration_historical_C.stdout.txt",
+        "stderr": "logs/calibration_historical_C.stderr.txt",
+        "exit_code": 1,
+        "timed_out": false,
+        "elapsed_seconds": 1.975
+      },
+      "result_file": "calibration/historical_C.json"
+    }
+  ],
+  "scope": "Eight fixed calibration controls plus a retrospective replay of historical C; not new model trials.",
+  "elapsed_seconds": 9.981
+}
