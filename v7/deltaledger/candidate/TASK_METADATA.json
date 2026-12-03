@@ -1,0 +1,15 @@
+{
+  "task_id": "deltaledger-v7-graph",
+  "version": "7.0.0-graph",
+  "origin": "original_synthetic_ai_assisted",
+  "task_count": 1,
+  "runtime": "CPython 3.11+; calibrated on CPython 3.12 Linux x86-64",
+  "solver_scope": [
+    "ivm/**",
+    "submission_tests/**"
+  ],
+  "target_difficulty": "not_calibrated_fresh_model_probes_pending",
+  "reference_included": false,
+  "private_grader_included": false,
+  "supersedes": "deltaledger-v6"
+}

@@ -1,0 +1,54 @@
+{
+  "version": "v7",
+  "state": "screened_all_pass_continue_development",
+  "tasks": [
+    {
+      "task": "deltaledger",
+      "title": "DeltaLedger",
+      "screening_attempts": 1,
+      "automatic_passes": 1,
+      "automatic_failures": 0,
+      "artifact_integrity_review": "no_violation_found",
+      "formal_brix_qualified": false,
+      "formal_pass_at_3": null,
+      "freeze_sha256": "3bcac3fc7428c962725aba8400d7a59299208e45e6d92463603e135bb288c953",
+      "result_sha256": "abceb954e1dea82fd0f8d07263e63fe5a94dc16e9a355d2cd3e4a438217940a2"
+    },
+    {
+      "task": "spanweave",
+      "title": "SpanWeave",
+      "screening_attempts": 1,
+      "automatic_passes": 1,
+      "automatic_failures": 0,
+      "artifact_integrity_review": "no_violation_found",
+      "formal_brix_qualified": false,
+      "formal_pass_at_3": null,
+      "freeze_sha256": "2deaaf818429d8275179fa4b97c8d72dd1eb2cc679480b8032eb6219751b40b7",
+      "result_sha256": "4277581943508048bcd96b84b34bd2583e43755d650a488148d07421969371e6"
+    },
+    {
+      "task": "asterscope",
+      "title": "AsterScope",
+      "screening_attempts": 1,
+      "automatic_passes": 1,
+      "automatic_failures": 0,
+      "artifact_integrity_review": "no_violation_found",
+      "formal_brix_qualified": false,
+      "formal_pass_at_3": null,
+      "freeze_sha256": "542aa772b3082688ae23d2fd30f86e57555273883f8322d173d3cc9b2d7d35e4",
+      "result_sha256": "b19287a1e1953e577651739b9b2dad21115b7fa8a7c44d056917c5c9fdc4f8ce"
+    }
+  ],
+  "requested_solver_model_option": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "provider_resolved_model": null,
+  "fresh_context_per_attempt": true,
+  "private_grader_feedback_during_solving": false,
+  "orchestrator_imposed_short_coding_deadline": null,
+  "shared_workspace_instructional_read_boundary": true,
+  "enforced_filesystem_isolation": false,
+  "formal_eight_hour_token_budget_verified": false,
+  "formal_brix_model_harness_verified": false,
+  "formal_pass_at_3": null,
+  "note": "Three different tasks, one screening attempt each. Never pool these as a three-attempt pass@3 batch. All passes are retained. No task is claimed to meet the Brix difficulty threshold."
+}

@@ -1,6 +1,15 @@
 # Brix Coding Pilot
 
-## 当前版本：DeltaLedger v6
+## 最新已完成筛选：v7 三条独立路线
+
+**v7 的 DeltaLedger、SpanWeave、AsterScope 各完成一次全新模型筛选，均通过独立自动评分。已保留全部结果，继续开发更有挑战的版本；当前没有任务被宣称达到 Brix 的目标难度。**
+
+- [v7 完整说明与候选包下载](v7/README.md)
+- [实际筛选状态](v7/STATUS.json) · [英文样本卡](v7/SAMPLE_CARD_EN.md) · [压缩包校验](v7/downloads/SHA256SUMS.txt)
+
+三道不同任务各跑一次，不是同一道题的三轮 pass@3。客户指定模型、8 小时 token 预算和正式隔离条件仍需按实际配置核对。新版参考解及原始模型提交保留在单独的评审包中。
+
+## 上一轮：DeltaLedger v6
 
 已根据实际试跑反馈，将样本改为包含递归图关系、增量查询、原子事务、精确重试及恢复的原创工程任务。**参考实现通过 45 项测试和 7 组资源检查；目标模型难度仍需按真实部署与预算校准。**
 
@@ -91,3 +100,4 @@ python3 -m venv .venv
 上游 Apache-2.0 [许可证](kit/candidate/LICENSE) 和 [来源说明](kit/candidate/PROVENANCE.md) 已保留。原创 pilot 的商业条款另行约定。本仓库不代表官方 FrontierCode 结果、上游维护者签收或 Brix/Google 接收决定。
 
 历史日志中的工作区绝对路径是原始执行记录；当前入口按自身文件位置解析路径，可在其他目录运行。GitHub 根目录仅增加导航及忽略规则，冻结评审材料保持原样。
+
