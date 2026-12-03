@@ -1,0 +1,33 @@
+{
+  "task_id": "deltaledger-v6",
+  "version": "6.0.0",
+  "task_count": 1,
+  "reference_automatic_tests": {
+    "passed": 45,
+    "total": 45
+  },
+  "reference_resource_workloads": {
+    "passed": 7,
+    "total": 7
+  },
+  "incorrect_behavior_controls": {
+    "rejected": 14,
+    "total": 14
+  },
+  "clean_extraction_replay": "pass",
+  "local_exploratory_batch_status": "completed",
+  "formal_target_model_runs": 0,
+  "formal_pass_at_3": null,
+  "target_difficulty_certified": false,
+  "client_manual_acceptance": "pending",
+  "superseded_v5_automatic_successes": 3,
+  "distribution": "candidate-only public; complete reviewer package private",
+  "local_automatic_passes": 3,
+  "local_automatic_failures": 0,
+  "requested_model_option": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "actual_deployment_equivalence_verified": false,
+  "eight_hour_token_budget_verified": false,
+  "enforced_candidate_only_isolation": false,
+  "disposition": "engineering_sample_not_difficulty_qualified"
+}

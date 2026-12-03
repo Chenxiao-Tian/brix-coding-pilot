@@ -1,0 +1,2 @@
+3d3ac3b9d05c0b00112b93328b2c6ae180425d87ceb624b2fa113317723de863  Brix_Candidate_v6.zip
+2bcb73e85aeb93fb82952e89dfa32cce61176bab38fc02626a97e9263562478b  Brix_Candidate_v6.tar.gz
