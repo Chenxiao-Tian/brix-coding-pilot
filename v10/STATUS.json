@@ -1,8 +1,8 @@
 {
   "version": "v10",
-  "recorded_at_utc": "2026-12-03T10:00:21+00:00",
+  "recorded_at_utc": "2026-12-03T10:33:20.056031+00:00",
   "record_kind": "public_candidate_and_screening_snapshot",
-  "state": "frozen_fresh_screen_running",
+  "state": "one_successful_fresh_final_screen",
   "task_id": "patchflux-t-v10",
   "candidate": "patchflux-t/candidate",
   "freeze_sha256": "da10ac62c783671b799809577af2dce09646c222011c13cf55822d8f8a6b3674",
@@ -67,9 +67,9 @@
   },
   "fresh_screening_attempts_launched": 1,
   "screen_launched_at_utc": "2026-12-03T09:58:07.017471+00:00",
-  "final_screening_submissions": 0,
-  "screening_result": null,
-  "artifact_integrity_review": null,
+  "final_screening_submissions": 1,
+  "screening_result": "PASS",
+  "artifact_integrity_review": "no_violation_found",
   "requested_difficulty_demonstrated": false,
   "formal_brix_qualified": false,
   "requested_model_option": "gpt-6.2-astra",
@@ -102,9 +102,42 @@
   "public_export": "candidate inputs and summary status only",
   "private_review_bundle": "provided separately to reviewers",
   "notes": [
-    "The numerical preflight and focused wrapper controls are separate evidence.",
-    "No model verdict, difficulty qualification or formal Brix configuration is established.",
-    "The screen state is the approved preparation snapshot, not a live monitor.",
+    "One final fresh local screen passed; its success is preserved and does not demonstrate the requested difficulty.",
+    "Historical prefreeze numerical validation, focused wrapper repairs and the later complete model grade are separate evidence.",
+    "The model grade reran all reference controls with the unchanged frozen final wrapper.",
+    "Formal deployment, token-budget equivalence, historical access compliance and enforced isolation remain unverified.",
     "Different tasks, revisions, invalid setups and engineering controls are not pooled into pass@3."
-  ]
+  ],
+  "screening_validation": {
+    "passing_numerical_or_resource_gates": 24,
+    "clean_scope_gate": true,
+    "total_gate_records": 25,
+    "semantic_groups": 21,
+    "valid_semantic_calls": 25,
+    "invalid_semantic_calls": 28,
+    "full_resource_families": 3,
+    "independently_replayed_public_test_methods": 3,
+    "raw_artifact_hashes_verified": 192
+  },
+  "screening_resource_runs": [
+    {
+      "family": "remesh_history",
+      "process_cpu_s": 1.440836,
+      "peak_rss_kib": 116544
+    },
+    {
+      "family": "closed_storage",
+      "process_cpu_s": 0.877013,
+      "peak_rss_kib": 91148
+    },
+    {
+      "family": "coupled_scale",
+      "process_cpu_s": 3.3500439999999996,
+      "peak_rss_kib": 265532
+    }
+  ],
+  "final_wrapper_reference_controls_reexecuted_during_model_grade": 24,
+  "result_record_sha256": "930aa9196259b5e8d54356e749f3cd576a13b34fe95f2ff9dca8d82a2c2ab050",
+  "grade_report_sha256": "316625381924d2e7edd9e247561c8992e134d8e6b1474c2517cb9b56f81671e0",
+  "source_audit_sha256": "e3a481b65cb38048c68b546f0f08ef21e877101a7c38e401027693ea439d324d"
 }

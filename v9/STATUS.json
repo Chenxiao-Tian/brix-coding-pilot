@@ -1,6 +1,6 @@
 {
   "version": "v9",
-  "recorded_at_utc": "2026-12-03T10:15:51.338650+00:00",
+  "recorded_at_utc": "2026-12-03T10:33:20.056031+00:00",
   "record_kind": "public_candidate_and_screening_snapshot",
   "state": "both_tasks_have_one_successful_fresh_final_screen",
   "public_export": "candidate inputs and summary status only",
@@ -159,11 +159,11 @@
     }
   ],
   "prospective_v10": {
-    "state": "frozen_screening_in_progress",
+    "state": "one_successful_fresh_final_screen",
     "ready_for_candidate_screening": true,
     "public_candidate": "../v10/patchflux-t/candidate",
     "freeze_sha256": "da10ac62c783671b799809577af2dce09646c222011c13cf55822d8f8a6b3674",
-    "screening_result": null,
+    "screening_result": "PASS",
     "formal_brix_qualified": false
   },
   "prospective_confirmation_policy": {

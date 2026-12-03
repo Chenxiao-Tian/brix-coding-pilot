@@ -110,8 +110,8 @@ qualification to the public profiles; arbitrary structurally valid 96-bit
 circuits are not promised to fit these bounds. The mathematical semantics
 remain unchanged outside the timed profiles.
 
-[PatchFlux-T v10](../v10/README.md) is now frozen and its fresh screen is
-running. No v10 model verdict or difficulty qualification is claimed.
+[PatchFlux-T v10](../v10/README.md) also has one successful fresh final screen,
+with complete grading and source review. No difficulty qualification is claimed.
 
 ## Review and calibration boundary
 

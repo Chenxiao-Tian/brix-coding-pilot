@@ -43,7 +43,7 @@ For a future confirmation stage when warranted, the selected local policy is thr
 
 The actual provider deployment, token usage, formal Brix runner, token-budget equivalence and enforced filesystem isolation remain unverified. Formal per-task pass@3 remains null; different tasks, revisions and invalid setups are not pooled.
 
-[PatchFlux-T v10](../v10/README.md) is now frozen and its fresh screen is running; no v10 verdict or difficulty qualification is claimed. These are original benchmark candidates, not official FrontierCode results or a Brix/Google acceptance decision.
+[PatchFlux-T v10](../v10/README.md) also has one successful fresh final screen with complete grading and source review; no difficulty qualification is claimed. These are original benchmark candidates, not official FrontierCode results or a Brix/Google acceptance decision.
 
 ## Historical worker erratum
 
