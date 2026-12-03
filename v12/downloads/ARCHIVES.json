@@ -1,0 +1,20 @@
+[
+  {
+    "task_id": "sympy-let-v12",
+    "file": "Brix_Candidate_SymPy_Let_v12.zip",
+    "bytes": 6530230,
+    "sha256": "19419516aaa07564f2b53832e57395474ee498cf750c171656a01b2c566c923b",
+    "candidate_files": 1581,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "a79893e7b830d170b360e8689635e941c0f04b3d42135544662b609626d34279"
+  },
+  {
+    "task_id": "sympy-let-v12",
+    "file": "Brix_Candidate_SymPy_Let_v12.tar.gz",
+    "bytes": 5773764,
+    "sha256": "704d86a11cb7fb2954be6bfd917c317b257e7c14e07b9a6f79cec854077fe197",
+    "candidate_files": 1581,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "a79893e7b830d170b360e8689635e941c0f04b3d42135544662b609626d34279"
+  }
+]
