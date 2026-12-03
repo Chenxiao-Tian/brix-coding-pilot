@@ -16,5 +16,23 @@
     "candidate_files": 8,
     "extraction_hashes_match_freeze": true,
     "freeze_sha256": "50c5fbe7b7c7f13c9ba9be140feaa61accc9e1615d7036d7916ba8a97ab51e9c"
+  },
+  {
+    "task_id": "stratagame-v9",
+    "file": "Brix_StrataGame_v9_Candidate.zip",
+    "bytes": 14649,
+    "sha256": "2b26249c7bcd5737f1743cb560c34dd60a896a074e62268c628513cba0c0e244",
+    "candidate_files": 7,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "3ba945262203fe84bff67a766411b8888605337da997414868af90cf0d6afaed"
+  },
+  {
+    "task_id": "stratagame-v9",
+    "file": "Brix_StrataGame_v9_Candidate.tar.gz",
+    "bytes": 13329,
+    "sha256": "c2eb9584477d10a5b04186ea529e3d882247de48056cd87a14a77c2adbab88cb",
+    "candidate_files": 7,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "3ba945262203fe84bff67a766411b8888605337da997414868af90cf0d6afaed"
   }
 ]

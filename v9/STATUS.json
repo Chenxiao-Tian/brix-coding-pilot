@@ -1,23 +1,90 @@
 {
   "version": "v9",
-  "recorded_at_utc": "2026-12-03T08:32:19.145936+00:00",
-  "state": "calibration_in_progress",
+  "recorded_at_utc": "2026-12-03T09:33:21+00:00",
+  "record_kind": "public_candidate_and_screening_snapshot",
+  "state": "patchflux_screen_passed_stratagame_screen_running",
+  "public_export": "candidate inputs and summary status only",
+  "private_review_bundle": "provided separately to reviewers",
   "tasks": [
     {
       "task_id": "patchflux-n-v9.1",
       "candidate": "patchflux-v9.1/candidate",
       "freeze_sha256": "50c5fbe7b7c7f13c9ba9be140feaa61accc9e1615d7036d7916ba8a97ab51e9c",
-      "engineering_reference_full_gates": 28,
       "engineering_status": "PASS",
+      "engineering_reference_full_gates": 28,
+      "public_test_methods": 9,
       "fresh_screening_attempts_launched": 1,
+      "final_screening_submissions": 1,
+      "screening_result": "PASS",
+      "passing_numerical_or_resource_gates": 28,
+      "clean_scope_gate": true,
+      "total_gate_records": 29,
+      "screening_resource_runs": [
+        {
+          "family": "mixed",
+          "process_cpu_s": 0.719084,
+          "peak_rss_kib": 78768
+        },
+        {
+          "family": "derivatives",
+          "process_cpu_s": 0.758028,
+          "peak_rss_kib": 95040
+        },
+        {
+          "family": "neumann",
+          "process_cpu_s": 1.497619,
+          "peak_rss_kib": 137884
+        }
+      ],
+      "artifact_integrity_review": "no_violation_found",
+      "historical_access_scope_verified": false,
+      "enforced_filesystem_isolation": false,
+      "requested_difficulty_demonstrated": false,
+      "formal_brix_qualified": false,
+      "formal_pass_at_3": null
+    },
+    {
+      "task_id": "stratagame-v9",
+      "candidate": "stratagame/candidate",
+      "freeze_sha256": "3ba945262203fe84bff67a766411b8888605337da997414868af90cf0d6afaed",
+      "frozen_at_utc": "2026-12-03T09:24:56.068201+00:00",
+      "engineering_status": "PASS",
+      "engineering_validation": {
+        "batches_or_cases": 35,
+        "valid_small_inputs": 1630,
+        "invalid_inputs": 42,
+        "full_inputs": 8,
+        "public_test_methods": 10
+      },
+      "engineering_24_bit_reference": {
+        "states": 16777216,
+        "process_cpu_s": 244.658272,
+        "peak_rss_kib": 2592784,
+        "separate_checker_cpu_s": 223.250781
+      },
+      "public_process_limits": {
+        "small_and_first_three_full_families": {
+          "cpu_seconds": 120,
+          "peak_rss_mib": 3072
+        },
+        "coupled_register_full_cases": {
+          "cpu_seconds": 1200,
+          "peak_rss_mib": 6144
+        }
+      },
+      "complexity_disclosure": "The original 64/80/96-bit arenas have small exact strategic quotients. The 24-bit feedback case has same-controller winner-flip witnesses; no strategic or model-difficulty lower bound is claimed.",
+      "fresh_screening_attempts_launched": 1,
+      "screen_launched_at_utc": "2026-12-03T09:25:17.688772+00:00",
+      "screening_state": "running_at_snapshot",
       "final_screening_submissions": 0,
       "screening_result": null,
+      "artifact_integrity_review": null,
+      "historical_access_scope_verified": false,
+      "enforced_filesystem_isolation": false,
+      "requested_difficulty_demonstrated": false,
       "formal_brix_qualified": false,
       "formal_pass_at_3": null
     }
-  ],
-  "authoring_in_progress": [
-    "stratagame-v9"
   ],
   "invalidated_setups": [
     {
@@ -28,11 +95,31 @@
       "model_failures": 0
     }
   ],
+  "prospective_v10": {
+    "state": "authoring_in_progress",
+    "ready": false,
+    "public_candidate": null
+  },
+  "prospective_confirmation_policy": {
+    "activation": "when a separate confirmation stage is warranted",
+    "attempts_per_unchanged_frozen_task": 3,
+    "fresh_context_per_attempt": true,
+    "independent_attempts_requested": true,
+    "requested_model_option": "gpt-6.2-astra",
+    "requested_reasoning_effort": "max",
+    "same_tools_per_attempt": true,
+    "coding_wall_clock_ceiling_seconds_per_attempt": 28800,
+    "budget_kind": "selected local wall-clock convention",
+    "retroactive_change_to_existing_screens": false,
+    "token_usage_available": false,
+    "brix_token_budget_equivalence_verified": false,
+    "formal_brix_equivalence_claimed": false
+  },
   "requested_model_option": "gpt-6.2-astra",
   "requested_reasoning_effort": "max",
-  "fresh_context": true,
-  "private_feedback_before_final": false,
-  "short_coding_deadline_imposed": null,
+  "fresh_context_requested": true,
+  "private_feedback_before_final_per_protocol": false,
+  "coding_time_limit_imposed_by_orchestrator": null,
   "provider_resolved_model": null,
   "provider_token_usage": null,
   "enforced_filesystem_isolation": false,
@@ -40,8 +127,10 @@
   "formal_eight_hour_budget_verified": false,
   "formal_pass_at_3": null,
   "notes": [
-    "Engineering controls are not model attempts.",
-    "Interrupted invalid setup is not a model failure.",
-    "No formal difficulty qualification is claimed."
+    "The PatchFlux success is retained and has not demonstrated the requested difficulty.",
+    "The StrataGame running status is the approved preparation snapshot, not a live model outcome.",
+    "Reference validations and incorrect-algorithm controls are not model attempts.",
+    "No formal deployment, token-budget, isolation or Brix difficulty qualification is claimed.",
+    "Different tasks, revisions and invalid setups are not pooled into pass@3."
   ]
 }

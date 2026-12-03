@@ -1,0 +1,86 @@
+{
+  "task_id": "stratagame-v9",
+  "schema": "stratagame/1",
+  "full_cases": [
+    {
+      "name": "switchyard-s0",
+      "bits": 64,
+      "input_gates": 739,
+      "problem_canonical_sha256": "81cc7ebbc1c0c21a60b4cc85c23d8af79371d6e19d6fa2061ca9e5e39a238254",
+      "grader_input_sha256": "f6524660fe7032ebffb482a99c2ba20f787aa5af5a4465345995dbde3e0e0d40",
+      "resource_profile": "solver"
+    },
+    {
+      "name": "switchyard-s991-reencoded",
+      "bits": 64,
+      "input_gates": 819,
+      "problem_canonical_sha256": "97db5fb372f870ac7a3de7bb18e33a094fa3b7d56ffa34a71fbb53a9e7f95de1",
+      "grader_input_sha256": "7818ebc3a77ef73adb54427cc35f244fff9012772a39b1627bc8e062d6017492",
+      "resource_profile": "solver"
+    },
+    {
+      "name": "nested_requests-s0",
+      "bits": 80,
+      "input_gates": 1252,
+      "problem_canonical_sha256": "4f5a90e069f4e02021b594f19fb565a77deeafabb39f9315adf358cad3f4123d",
+      "grader_input_sha256": "31d7a8536fe1a7449ff3c6715e2d86ab5f2ba14988c6c567cda17d16f90dcc9b",
+      "resource_profile": "solver"
+    },
+    {
+      "name": "nested_requests-s991-reencoded",
+      "bits": 80,
+      "input_gates": 1396,
+      "problem_canonical_sha256": "5c7c75140965f7f5b8f77dce8bafb6c7eaf8391149f3f23e3992f7485a1c9f22",
+      "grader_input_sha256": "7566b31517f605a3400d9def0eeb34c222373ea4d37aa81c91931341757a15c3",
+      "resource_profile": "solver"
+    },
+    {
+      "name": "masked_arbitration-s0",
+      "bits": 96,
+      "input_gates": 2357,
+      "problem_canonical_sha256": "aaf11e017b44fdc031126744b4928cda0b8f325f49ccf9b0b136bd302a173fb7",
+      "grader_input_sha256": "864e1340aefcc8df06993710f9cb480201f04949e440a4ca3cfeac5175484c6d",
+      "resource_profile": "solver"
+    },
+    {
+      "name": "masked_arbitration-s991-reencoded",
+      "bits": 96,
+      "input_gates": 2555,
+      "problem_canonical_sha256": "20a79aab92c3480efb2fd51b7a870b3216bc907c97827cc602662480de588474",
+      "grader_input_sha256": "9640a01522d82da396db9068f34a27d79d80859997703a5bdf156415c565fa87",
+      "resource_profile": "solver"
+    },
+    {
+      "name": "coupled_register-20-s27-reencoded",
+      "bits": 20,
+      "input_gates": 256,
+      "problem_canonical_sha256": "b462efa89dab492132b8f51eb2ae2d66563cd83f77f2b47d89acd02f780b5772",
+      "grader_input_sha256": "70f3685622226d2ee83a4e8c63e475b4ac64b0f48671d6ef160abe306aa15d55",
+      "resource_profile": "feedback_solver"
+    },
+    {
+      "name": "coupled_register-24-s27",
+      "bits": 24,
+      "input_gates": 351,
+      "problem_canonical_sha256": "1e0acefa000b4b1d35300c54bce9ab3b5f024e0be8942f6aac5cf5d809d82c7e",
+      "grader_input_sha256": "b34d4d61ff4e479cb846ac26a8937765e9cc1bf290a27c8391da6f644042afae",
+      "resource_profile": "feedback_solver"
+    }
+  ],
+  "small_profile": {
+    "max_bits": 8,
+    "max_gates": 16384,
+    "max_calls_per_batch": 64
+  },
+  "immutable_files_sha256": {
+    "TASK.md": "45f7dea140afed55a9e749a9fd0e9edf543cae15eb4aece15c2d7b5608123b13",
+    "README.md": "62b418206bd54d9c32ecc7cd58953fc3635409b14011894c0d313ef8feca69ad",
+    "public_tests.py": "9c872fe8b7e110487ceb043b6002159a54dc9db021c4a10e20bcbf3aeba64ccc",
+    "workloads.py": "9c52e450554406de4f30aa20e56326156f22e6ca97d05d48d56bfaf13ec83bf1",
+    "LICENSE": "b7c81d867c80e500bb86d27ef1d605ca5a4a482b9265632ba39f50c07f4d1326"
+  },
+  "notes": [
+    "No expected answers or preferred policies are included.",
+    "This manifest is candidate-visible and immutable within an attempt."
+  ]
+}

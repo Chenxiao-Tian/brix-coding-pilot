@@ -1,33 +1,46 @@
-# v9：非线性工程任务与新一轮校准
+# v9: frozen candidates and observed screening
 
-**PatchFlux-N v9.1 已完成工程验证并冻结；一个全新上下文的模型尝试正在运行，尚无最终成绩。** 本页是开发检查点，不表示已满足 Brix 的难度门槛。机器可读记录见 [STATUS.json](STATUS.json)。
+**PatchFlux-N v9.1 has one successful fresh final screen. StrataGame v9 is frozen and its first fresh screen is running in this snapshot, with no final submission or result. Neither task has demonstrated the requested difficulty.**
 
-## 当前可用候选包
+[Machine-readable status](STATUS.json) · [English sample cards](SAMPLE_CARDS_EN.md) · [Archive verification](ARCHIVES.json) · [SHA-256 sums](downloads/SHA256SUMS.txt)
 
-[完整题面](patchflux-v9.1/candidate/TASK.md) · [运行说明](patchflux-v9.1/candidate/README.md) · [ZIP](downloads/Brix_PatchFlux_N_v9_1_Candidate.zip) · [tar.gz](downloads/Brix_PatchFlux_N_v9_1_Candidate.tar.gz)
+## Candidate downloads
 
-该任务要求实现非线性混合有限元逆问题：三次材料响应、每个单元四个材料参数、几何变形、悬挂与不同阶数的界面，以及完整材料/几何梯度和 Hessian 向量积。公开题面给出数学方程、接口、误差容限和可复现工作负载，不指定实现算法。
+| Task | Contract and instructions | ZIP | tar.gz |
+|---|---|---|---|
+| PatchFlux-N v9.1 | [Task](patchflux-v9.1/candidate/TASK.md) · [README](patchflux-v9.1/candidate/README.md) | [ZIP](downloads/Brix_PatchFlux_N_v9_1_Candidate.zip) | [tar.gz](downloads/Brix_PatchFlux_N_v9_1_Candidate.tar.gz) |
+| StrataGame v9 | [Task](stratagame/candidate/TASK.md) · [README](stratagame/candidate/README.md) | [ZIP](downloads/Brix_StrataGame_v9_Candidate.zip) | [tar.gz](downloads/Brix_StrataGame_v9_Candidate.tar.gz) |
 
-三个完整工作负载沿用上一版的网格规模。修订版参考进程实测 CPU 时间为 6.701166、9.406481、14.278519 秒，峰值 RSS 为 298928、630188、960748 KiB。每个完整输入的公开额度是 120 进程 CPU 秒、3072 MiB RSS；这些额度与模型编程时间/token预算分开。
+Both source trees and all four extracted archives match the candidate portions of their frozen manifests byte for byte. Only candidate inputs and summary records are public in this update. References, private evaluators, submitted solutions and detailed review evidence are provided separately in the private review bundle. Give a solver only its Candidate export; earlier repository history contains answers.
 
-工程证据包括 25 组独立数值 oracle / 50 次调用、9 个公开测试方法及 12 类错误算法对照。v9.1 通过一次新的 28 项完整参考评测，并将 12 份已核对哈希的错误算法历史输出在新版评分路径重放，全部仍被拒绝。错误算法对照和历史输出重放不计为模型失败。
+## PatchFlux-N v9.1
 
-两个压缩包均已实际解压并逐文件比对冻结清单：[SHA-256](downloads/SHA256SUMS.txt) · [校验记录](ARCHIVES.json)。求解者只接收对应 Candidate 导出，参考解与私有评分材料不在公开候选包内。
+Implement a nonlinear mixed finite-element inverse problem with material and geometry parameters, nonconforming interfaces, physical constraints, observations, a full gradient and joint Hessian–vector products. The frozen contract states the numerical tolerances and resource limits.
 
-## 公平性修订与保留记录
+The fresh final submission passed 28 numerical/resource gates and a clean scope check, for 29 gate records. Its three full processes used 0.719084, 0.758028 and 1.497619 CPU seconds, with peak RSS of 78768, 95040 and 137884 KiB. Independent source review found no prohibited implementation pattern. Historical file-access compliance and enforced isolation remain unverified. This successful outcome is retained; it does not demonstrate the requested difficulty.
 
-原 v9 的一次启动因审阅发现评分规则说明不完整而被中断，尚未进行私有评分，记录为评测设置无效。它不是模型失败。v9.1 使用全新冻结清单和全新上下文。
+Freeze SHA-256: **50c5fbe7b7c7f13c9ba9be140feaa61accc9e1615d7036d7916ba8a97ab51e9c**
 
-v9.1 将额外 Hessian 对称性检查改为诊断，并明确公布已有的压力积分、纯 Neumann 规范和单元守恒一致性容差。数学问题、参考实现、oracle答案、数值分量容差、工作负载和资源额度未改动。这是验收修复，不是难度增加证据。
+The original v9 screen was interrupted before private grading because of an acceptance-contract mismatch. It remains one invalid setup and zero model failures. The v9.1 correction makes an extra HVP symmetry check diagnostic and explicitly states the pressure-integral, gauge and balance tolerances; it is not evidence of increased difficulty. The historical v8/v8.1 errata and original outcomes remain preserved.
 
-历史 PatchFlux v8/v8.1 中也存在同一个额外对称性拒绝分支；原 v8 的实际 PASS 结果保持原样，v8.1 没有模型结果。后续验收使用修订后的版本；旧包保留作历史证据。
+## StrataGame v9
 
-## 下一条路线
+Implement exact two-player max-parity game synthesis from Boolean circuits, returning both winning regions, positional policies and exact aggregate values in a decision-DAG certificate. Every correct policy and conforming serialization is accepted.
 
-StrataGame 双人符号博弈任务仍在完成参考验证和独立策略检查，尚未发布候选包。大状态编码本身不被当作模型难度证据。
+The freeze was recorded at 2026-12-03 09:24:56 UTC; a fresh screen launched at 09:25:17 UTC. No final model result is included in this snapshot. Engineering validation passed 35 batches/cases covering 1,630 valid small inputs, 42 invalid inputs and eight full inputs, plus ten public test methods. These are reference and validation results, not model attempts.
 
-## 试跑边界
+The original 64/80/96-bit encoded arenas admit small strategic quotients. Their nominal state-space sizes do not establish strategic difficulty. The 24-bit feedback case has 16,777,216 states and recorded same-controller winner-flip witnesses. This is meaningful feedback evidence, not a lower bound on model difficulty.
 
-探索调用请求 `gpt-6.2-astra / max`，不设人为短编程期限，不在最终提交前提供私有评分反馈。实际 provider 部署、token用量、Brix runner、“8小时 token预算”及强制读取隔离尚未验证，正式 `pass@3` 保持 null。不能把不同任务、修订版或无效启动拼为同一批成功率。
+The public limit is 1,200 process CPU seconds and 6,144 MiB peak RSS for coupled-register full cases, and 120 CPU seconds and 3,072 MiB for the other stated profiles. The complete 24-bit reference process used 244.658272 CPU seconds and 2,592,784 KiB peak RSS; its separate checker used 223.250781 CPU seconds.
 
-本项目提供原创工程任务，不代表官方 FrontierCode 内容或 Brix/Google 的接收决定。完整参考与审阅证据由单独的私有评审包提供。
+Freeze SHA-256: **3ba945262203fe84bff67a766411b8888605337da997414868af90cf0d6afaed**
+
+## Calibration boundary
+
+The existing local screens requested the gpt-6.2-astra option with max reasoning and a new context. Their protocols provide no private evaluator feedback before the final submission and impose no artificially short coding deadline.
+
+For a future confirmation stage when warranted, the selected local policy is three independent fresh attempts on the same unchanged freeze, requesting gpt-6.2-astra/max with the same tools and an eight-hour (28,800-second) coding wall-clock ceiling per attempt. This prospective convention does not change existing screens and is not asserted to equal Brix's ambiguous token-budget label.
+
+The actual provider deployment, token usage, formal Brix runner, token-budget equivalence and enforced filesystem isolation remain unverified. Formal per-task pass@3 remains null; different tasks, revisions and invalid setups are not pooled.
+
+Prospective v10 authoring is in progress; this snapshot makes no readiness or difficulty claim for it. These are original benchmark candidates, not official FrontierCode results or a Brix/Google acceptance decision.
