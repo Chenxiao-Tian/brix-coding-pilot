@@ -1,7 +1,28 @@
 {
+  "active_attempt_id": null,
   "candidate_files": 12,
+  "confirmation": {
+    "reason": "Predeclared policy triggers a confirmation cohort only after a reviewed valid screening failure; this screen passed.",
+    "started": false
+  },
   "customer_acceptance": null,
+  "difficulty_demonstrated": false,
   "enforced_filesystem_isolation": false,
+  "exploratory": {
+    "final_attempt_id": "contactflux_screen_01",
+    "fork_turns": "none",
+    "fresh_initial_context": true,
+    "private_feedback_before_final": false,
+    "recorded_at_utc": "2026-12-03T13:06:43.478460+00:00",
+    "requested_model_option": "gpt-6.2-astra",
+    "requested_reasoning_effort": "max",
+    "result": "PASS",
+    "resumed_same_solver_after_user_continuation": true,
+    "resumption_counted_as_new_attempt": false,
+    "short_coding_deadline_imposed": null,
+    "spawn_request_at_utc": "2026-12-03T12:21:22.902046+00:00",
+    "spawn_return_recorded_at_utc": "2026-12-03T12:21:50.086912+00:00"
+  },
   "formal_brix_configuration_verified": false,
   "formal_brix_pass_at_3": null,
   "freeze_sha256": "8a3a55134dcda9cb170f53b9cf0b01d13910efb32f1a00a2125eacd36f26b994",
@@ -30,7 +51,69 @@
     "status": "pass",
     "wall_seconds": 535.9535816559946
   },
-  "model_screens_completed": 0,
+  "independent_wrapper_review": {
+    "full_preflight_artifacts_hash_verified": 60,
+    "protocol_control_artifacts_hash_verified": 65,
+    "recorded_calls_origin_and_end_batch_input_checks_verified": 47,
+    "report_sha256": "26d5c8a48a94286d602e22b5c3607b74dc579b4f4fb17a9cdc475b5496945e01",
+    "status": "no_open_concrete_blocker_found"
+  },
+  "interpretation": "One completed final local screening attempt passed on the unchanged frozen task. This provides no evidence for pass@3 < 1. Different tasks and versions are not pooled. Formal Brix model/budget equivalence, strong isolation and customer acceptance remain unverified.",
+  "local_exploratory_result": "PASS",
+  "local_screening": {
+    "artifact_integrity_review": "no_violation_found",
+    "artifact_review_sha256": "31a710548195d7157cebe144a802ae7da75a50a8ccc06bc61659517d219a21e8",
+    "attempt_id": "contactflux_screen_01",
+    "automatic_result": "PASS",
+    "candidate_calls": {
+      "calls": 47,
+      "exception": 29,
+      "return": 18,
+      "unchanged_input_after_call_and_batch": 47,
+      "verified_top_level_module_origins": 47
+    },
+    "candidate_full_workloads": [
+      {
+        "cpu_seconds": 1.532132,
+        "max_tolerance_units": 1.8730829771848472e-08,
+        "name": "full_16x12_8",
+        "peak_rss_kib": 88932,
+        "wall_seconds": 1.5485556249914225
+      },
+      {
+        "cpu_seconds": 1.7819739999999997,
+        "max_tolerance_units": 3.181282074848748e-09,
+        "name": "full_16x16_8",
+        "peak_rss_kib": 98100,
+        "wall_seconds": 1.8121379329968477
+      }
+    ],
+    "candidate_peak_worker_rss_kib": 98100,
+    "candidate_worker_cpu_seconds_sum": 9.719097,
+    "final_local_result": "PASS",
+    "full_evaluation_wall_seconds_including_reference_controls": 566.8118002470001,
+    "full_workloads_passed": 2,
+    "gate_records": 16,
+    "grade_sha256": "25e4bd5822350c49cde6c5bcab52158945585d76d076a0f3f4d963a52dfc7a3a",
+    "integrity_counts": {
+      "captured_files": 26,
+      "changed_paths_reviewed": 15,
+      "production_source_files_reviewed": 7,
+      "protected_original_violations": 0,
+      "raw_worker_artifacts_hash_verified": 120,
+      "source_unchanged": true,
+      "trusted_tools_unchanged": true
+    },
+    "maximum_candidate_tolerance_units": 1.8730829771848472e-08,
+    "phase": "exploratory_screening",
+    "post_grade_integrity_sha256": "0140c8e6e5f983fe802e22b02d41a9869fc6fe20984373853f844429f959a42b",
+    "private_artifact_contents_published": false,
+    "result_sha256": "56e532ff41c79f1d4f5a10beecaa8bd4da5a1deb1ac49e42536df4a4dbe53c83",
+    "semantic_batches_passed": 13,
+    "submission_scope_passed": true,
+    "time_scope": "Execution of the submitted program/evaluator only; these are not coding or model inference times."
+  },
+  "model_screens_completed": 1,
   "model_screens_started": 1,
   "numerical_evidence_replay": {
     "certificates_reproduced_exactly": 2,
@@ -60,29 +143,12 @@
   "prior_independent_math_snapshot_sources_unchanged": true,
   "provider_resolved_model": null,
   "provider_token_usage": null,
+  "second_state_bound_scope": "Author reference second-state components only; not a uniform error bound for every output or for the model submission.",
   "second_state_returned_error_bound_max": {
     "full_16x12_8": 1.4374508520836984e-11,
     "full_16x16_8": 1.1992347003010234e-11
   },
-  "status": "frozen_engineering_pass_model_screen_running",
+  "status": "frozen_engineering_and_final_local_screen_pass",
   "task_id": "contactflux-v11",
-  "updated_at_utc": "2026-12-03T12:23:30.395425+00:00",
-  "active_attempt_id": "contactflux_screen_01",
-  "exploratory": {
-    "requested_model_option": "gpt-6.2-astra",
-    "requested_reasoning_effort": "max",
-    "fork_turns": "none",
-    "short_coding_deadline_imposed": null,
-    "private_feedback_before_final": false,
-    "spawn_request_at_utc": "2026-12-03T12:21:22.902046+00:00",
-    "spawn_return_recorded_at_utc": "2026-12-03T12:21:50.086912+00:00",
-    "result": null
-  },
-  "independent_wrapper_review": {
-    "status": "no_open_concrete_blocker_found",
-    "report_sha256": "26d5c8a48a94286d602e22b5c3607b74dc579b4f4fb17a9cdc475b5496945e01",
-    "full_preflight_artifacts_hash_verified": 60,
-    "protocol_control_artifacts_hash_verified": 65,
-    "recorded_calls_origin_and_end_batch_input_checks_verified": 47
-  }
+  "updated_at_utc": "2026-12-03T13:06:43.478460+00:00"
 }
