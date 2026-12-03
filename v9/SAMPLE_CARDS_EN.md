@@ -64,9 +64,13 @@ bundle.
 **Frozen manifest SHA-256:**
 `3ba945262203fe84bff67a766411b8888605337da997414868af90cf0d6afaed`.
 The manifest pins the candidate, reference and evaluator files. One fresh
-screen was launched at 2026-12-03 09:25:17 UTC. Its final submission is now
-captured and the full private grade is running. Final review is pending;
-no model verdict is asserted.
+screen launched at 2026-12-03 09:25:17 UTC; its final submission was captured
+at 09:54:52 UTC and passed all 35 private batches/cases and ten public tests.
+Source and artifact review found no violation. The 24-bit case used 62.915706
+process CPU seconds and 1,160,932 KiB peak RSS; its separate checker used
+215.427457 CPU seconds. This successful screen is retained and does not
+demonstrate the requested difficulty. Historical access and isolation remain
+unverified. This result is distinct from the reference evidence below.
 
 Implement `stratagame.solve(problem)` using the Python 3.12 standard library.
 Boolean circuits specify the active states, owner, priority, enabled actions

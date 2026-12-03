@@ -1,6 +1,6 @@
 # v9: frozen candidates and observed screening
 
-**PatchFlux-N v9.1 has one successful fresh final screen. StrataGame v9's final submission has been captured and its full private grade is running; final review is pending and no verdict is asserted. Neither task has demonstrated the requested difficulty.**
+**PatchFlux-N v9.1 and StrataGame v9 each have one successful fresh final screen, with complete private grading and source review. Every success is retained. Neither task has demonstrated the requested difficulty.**
 
 [Machine-readable status](STATUS.json) · [English sample cards](SAMPLE_CARDS_EN.md) · [Archive verification](ARCHIVES.json) · [SHA-256 sums](downloads/SHA256SUMS.txt)
 
@@ -27,7 +27,7 @@ The original v9 screen was interrupted before private grading because of an acce
 
 Implement exact two-player max-parity game synthesis from Boolean circuits, returning both winning regions, positional policies and exact aggregate values in a decision-DAG certificate. Every correct policy and conforming serialization is accepted.
 
-The freeze was recorded at 2026-12-03 09:24:56 UTC; a fresh screen launched at 09:25:17 UTC. The final submission has now been captured and is pending final review while the full private grade runs; no verdict is included. Engineering validation passed 35 batches/cases covering 1,630 valid small inputs, 42 invalid inputs and eight full inputs, plus ten public test methods. These are reference and validation results, not model attempts.
+The freeze was recorded at 2026-12-03 09:24:56 UTC; a fresh screen launched at 09:25:17 UTC and its final submission was captured at 09:54:52 UTC. The model submission passed all 35 batches/cases, covering 1,630 valid small inputs, 42 invalid inputs and eight full inputs, plus ten public test methods. Its 20-bit and 24-bit coupled cases used 6.230938 and 62.915706 process CPU seconds, with peak RSS 141,408 and 1,160,932 KiB. The separate 24-bit certificate checker used 215.427457 CPU seconds. Independent static review found general exact algorithms with structurally verified optimizations and no prohibited implementation pattern. All 20 captured files, the frozen task and 141 graded result artifacts were hash-verified after grading. This is one successful local screening attempt, not three attempts or a Brix difficulty qualification. Historical file-access compliance and enforced isolation remain unverified.
 
 The original 64/80/96-bit encoded arenas admit small strategic quotients. Their nominal state-space sizes do not establish strategic difficulty. The 24-bit feedback case has 16,777,216 states and recorded same-controller winner-flip witnesses. This is meaningful feedback evidence, not a lower bound on model difficulty.
 

@@ -13,7 +13,7 @@
 
 ## 上一轮：v9 两条独立路线
 
-**PatchFlux-N v9.1 的一次全新最终提交已通过；StrataGame v9 的最终提交已捕获，完整私有评分进行中，当前快照尚无最终结论。两题均未被宣称达到目标难度。**
+**PatchFlux-N v9.1 与 StrataGame v9 各一次全新最终提交均通过完整评分与代码审阅。StrataGame 35 组检查全部通过，最大 24 位实例用时 62.916 CPU 秒。所有成功结果保留；两题均未证明达到目标难度。**
 
 - [v9 题面、下载与实际状态](v9/README.md)
 - [机器可读状态](v9/STATUS.json) · [英文样本卡](v9/SAMPLE_CARDS_EN.md) · [压缩包校验](v9/downloads/SHA256SUMS.txt)

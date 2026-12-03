@@ -1,8 +1,8 @@
 {
   "version": "v9",
-  "recorded_at_utc": "2026-12-03T10:00:21+00:00",
+  "recorded_at_utc": "2026-12-03T10:15:51.338650+00:00",
   "record_kind": "public_candidate_and_screening_snapshot",
-  "state": "patchflux_screen_passed_stratagame_pending_final_review",
+  "state": "both_tasks_have_one_successful_fresh_final_screen",
   "public_export": "candidate inputs and summary status only",
   "private_review_bundle": "provided separately to reviewers",
   "tasks": [
@@ -75,17 +75,78 @@
       "complexity_disclosure": "The original 64/80/96-bit arenas have small exact strategic quotients. The 24-bit feedback case has same-controller winner-flip witnesses; no strategic or model-difficulty lower bound is claimed.",
       "fresh_screening_attempts_launched": 1,
       "screen_launched_at_utc": "2026-12-03T09:25:17.688772+00:00",
-      "screening_state": "pending_final_review",
+      "screening_state": "final_recorded",
       "final_screening_submissions": 1,
-      "screening_result": null,
-      "artifact_integrity_review": null,
+      "screening_result": "PASS",
+      "artifact_integrity_review": "no_violation_found",
       "historical_access_scope_verified": false,
       "enforced_filesystem_isolation": false,
       "requested_difficulty_demonstrated": false,
       "formal_brix_qualified": false,
       "formal_pass_at_3": null,
       "final_submission_captured": true,
-      "full_private_grade_state": "running_at_snapshot"
+      "full_private_grade_state": "complete",
+      "screening_validation": {
+        "passing_batches_or_cases": 35,
+        "small_valid_inputs": 1630,
+        "small_invalid_inputs": 42,
+        "full_inputs": 8,
+        "public_test_methods": 10,
+        "clean_scope_gate": true
+      },
+      "screening_resource_runs": [
+        {
+          "family": "switchyard-s0",
+          "process_cpu_s": 0.057631,
+          "peak_rss_kib": 20608,
+          "independent_checker_cpu_s": 0.287419
+        },
+        {
+          "family": "switchyard-s991-reencoded",
+          "process_cpu_s": 0.161187,
+          "peak_rss_kib": 31408,
+          "independent_checker_cpu_s": 2.047569
+        },
+        {
+          "family": "nested_requests-s0",
+          "process_cpu_s": 0.103969,
+          "peak_rss_kib": 24892,
+          "independent_checker_cpu_s": 0.907265
+        },
+        {
+          "family": "nested_requests-s991-reencoded",
+          "process_cpu_s": 0.38173699999999994,
+          "peak_rss_kib": 62372,
+          "independent_checker_cpu_s": 4.649635999999999
+        },
+        {
+          "family": "masked_arbitration-s0",
+          "process_cpu_s": 0.212969,
+          "peak_rss_kib": 29664,
+          "independent_checker_cpu_s": 1.9187249999999998
+        },
+        {
+          "family": "masked_arbitration-s991-reencoded",
+          "process_cpu_s": 0.9934359999999999,
+          "peak_rss_kib": 125348,
+          "independent_checker_cpu_s": 12.697614999999999
+        },
+        {
+          "family": "coupled_register-20-s27-reencoded",
+          "process_cpu_s": 6.230938,
+          "peak_rss_kib": 141408,
+          "independent_checker_cpu_s": 12.055066
+        },
+        {
+          "family": "coupled_register-24-s27",
+          "process_cpu_s": 62.915706,
+          "peak_rss_kib": 1160932,
+          "independent_checker_cpu_s": 215.427457
+        }
+      ],
+      "result_record_sha256": "9243d79ee309a20175a39faaf464db243509ba0eb8b94135e16938695613abee",
+      "grade_report_sha256": "9b87b23761f37f757d4f80194185b64482109f9e9fa7cbe393ea28ac4c0e1343",
+      "source_audit_sha256": "8bc02d721772d1f4c670c6e31dbf84423684a8e8bb6c3ed2254ec571c400ccef"
     }
   ],
   "invalidated_setups": [
@@ -132,8 +193,8 @@
   "formal_eight_hour_budget_verified": false,
   "formal_pass_at_3": null,
   "notes": [
-    "The PatchFlux success is retained and has not demonstrated the requested difficulty.",
-    "StrataGame's final submission is captured and its full private grade is running; no verdict is asserted.",
+    "Both tasks have one successful fresh final screen; all successes are retained and neither demonstrates the requested difficulty.",
+    "StrataGame passed 35 private batches/cases and ten public tests; final source and artifact review found no violation.",
     "Reference validations and incorrect-algorithm controls are not model attempts.",
     "No formal deployment, token-budget, isolation or Brix difficulty qualification is claimed.",
     "Different tasks, revisions and invalid setups are not pooled into pass@3."
