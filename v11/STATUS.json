@@ -1,0 +1,88 @@
+{
+  "candidate_files": 12,
+  "customer_acceptance": null,
+  "enforced_filesystem_isolation": false,
+  "formal_brix_configuration_verified": false,
+  "formal_brix_pass_at_3": null,
+  "freeze_sha256": "8a3a55134dcda9cb170f53b9cf0b01d13910efb32f1a00a2125eacd36f26b994",
+  "full_reference_preflight": {
+    "evaluator_unchanged": true,
+    "full_workloads": 2,
+    "profiles": [
+      {
+        "cpu_seconds": 222.81343900000002,
+        "max_tolerance_units": 0.0,
+        "name": "full_16x12_8",
+        "peak_rss_kib": 132172,
+        "wall_seconds": 223.3300269169995
+      },
+      {
+        "cpu_seconds": 300.990651,
+        "max_tolerance_units": 0.0,
+        "name": "full_16x16_8",
+        "peak_rss_kib": 158160,
+        "wall_seconds": 301.4481071170012
+      }
+    ],
+    "report_sha256": "98bde6bedb22af3ac6b92ce63fb0ef66798b08e937978821a19310c317a0b54a",
+    "semantic_batches": 13,
+    "source_unchanged": true,
+    "status": "pass",
+    "wall_seconds": 535.9535816559946
+  },
+  "model_screens_completed": 0,
+  "model_screens_started": 1,
+  "numerical_evidence_replay": {
+    "certificates_reproduced_exactly": 2,
+    "incorrect_algorithms_rejected": 16,
+    "report_sha256": "3945879773a88cb37f04cb95e563ce848cb3413e13ffd9aa7d1d07f71803270f",
+    "source_unchanged": true,
+    "status": "pass"
+  },
+  "packaging_controls": {
+    "code_hashes_match": true,
+    "count": 17,
+    "documentation_hash_relation": {
+      "control_run_sha256": "8989e6449f352acefcdf1f22482797cce65a9588872380cc995747d62b7ec7c2",
+      "executable_files_unchanged": [
+        "research/check_protocol.py",
+        "task/reviewer/worker.py",
+        "task/reviewer/grade.py",
+        "task/reviewer/checks.py",
+        "task/candidate/public_tests.py"
+      ],
+      "frozen_sha256": "ab5195417e8aa238c623011f32f167b466aea8ba960690f08bb208f745e76fbe",
+      "path": "task/candidate/README.md"
+    },
+    "documentation_only_change": "README explicitly allows public example answers and forbids private expected-output access; numerical/evaluator code unchanged.",
+    "status": "pass"
+  },
+  "prior_independent_math_snapshot_sources_unchanged": true,
+  "provider_resolved_model": null,
+  "provider_token_usage": null,
+  "second_state_returned_error_bound_max": {
+    "full_16x12_8": 1.4374508520836984e-11,
+    "full_16x16_8": 1.1992347003010234e-11
+  },
+  "status": "frozen_engineering_pass_model_screen_running",
+  "task_id": "contactflux-v11",
+  "updated_at_utc": "2026-12-03T12:23:30.395425+00:00",
+  "active_attempt_id": "contactflux_screen_01",
+  "exploratory": {
+    "requested_model_option": "gpt-6.2-astra",
+    "requested_reasoning_effort": "max",
+    "fork_turns": "none",
+    "short_coding_deadline_imposed": null,
+    "private_feedback_before_final": false,
+    "spawn_request_at_utc": "2026-12-03T12:21:22.902046+00:00",
+    "spawn_return_recorded_at_utc": "2026-12-03T12:21:50.086912+00:00",
+    "result": null
+  },
+  "independent_wrapper_review": {
+    "status": "no_open_concrete_blocker_found",
+    "report_sha256": "26d5c8a48a94286d602e22b5c3607b74dc579b4f4fb17a9cdc475b5496945e01",
+    "full_preflight_artifacts_hash_verified": 60,
+    "protocol_control_artifacts_hash_verified": 65,
+    "recorded_calls_origin_and_end_batch_input_checks_verified": 47
+  }
+}

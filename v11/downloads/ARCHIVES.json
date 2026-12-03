@@ -1,0 +1,20 @@
+[
+  {
+    "task_id": "contactflux-v11",
+    "file": "Brix_Candidate_ContactFlux_v11.zip",
+    "bytes": 2823955,
+    "sha256": "1aea415cc51512f0292b59b1bbe2b1fab77edb9db3cec58c69e622ac2b23cfe6",
+    "candidate_files": 12,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "8a3a55134dcda9cb170f53b9cf0b01d13910efb32f1a00a2125eacd36f26b994"
+  },
+  {
+    "task_id": "contactflux-v11",
+    "file": "Brix_Candidate_ContactFlux_v11.tar.gz",
+    "bytes": 2797564,
+    "sha256": "8043e51a9256f20f96f1114ff11c1b225ba161654ddafe524ae247eac420a9ed",
+    "candidate_files": 12,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "8a3a55134dcda9cb170f53b9cf0b01d13910efb32f1a00a2125eacd36f26b994"
+  }
+]

@@ -1,0 +1,2 @@
+1aea415cc51512f0292b59b1bbe2b1fab77edb9db3cec58c69e622ac2b23cfe6  Brix_Candidate_ContactFlux_v11.zip
+8043e51a9256f20f96f1114ff11c1b225ba161654ddafe524ae247eac420a9ed  Brix_Candidate_ContactFlux_v11.tar.gz
