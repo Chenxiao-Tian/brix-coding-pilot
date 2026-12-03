@@ -1,0 +1,20 @@
+[
+  {
+    "task_id": "patchflux-t-v10",
+    "file": "Brix_PatchFlux_T_v10_Candidate.zip",
+    "bytes": 1777395,
+    "sha256": "3f0dfe79e980334877aedf93ebc77606051678f832ccce0dcdfae7adee9297b4",
+    "candidate_files": 10,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "da10ac62c783671b799809577af2dce09646c222011c13cf55822d8f8a6b3674"
+  },
+  {
+    "task_id": "patchflux-t-v10",
+    "file": "Brix_PatchFlux_T_v10_Candidate.tar.gz",
+    "bytes": 1760057,
+    "sha256": "4037b21a02802689b660c1063f395376b62da260e66073edc76cecbc90196429",
+    "candidate_files": 10,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "da10ac62c783671b799809577af2dce09646c222011c13cf55822d8f8a6b3674"
+  }
+]

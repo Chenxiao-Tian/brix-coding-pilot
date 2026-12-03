@@ -1,0 +1,83 @@
+{
+  "task_id": "patchflux-t-v10",
+  "schema": "patchflux-t-workloads/1",
+  "workloads": [
+    {
+      "file": "remesh_history.json",
+      "sha256": "20663661d60cba18a27a6cf68a25b374a228d19d0b0852427da6e3d43863e0e3",
+      "bytes": 1044998,
+      "steps": 8,
+      "initial_cells": 64,
+      "step_cells": [
+        112,
+        112,
+        64,
+        112,
+        112,
+        64,
+        112,
+        112
+      ],
+      "parameters": 4026,
+      "directions": 8,
+      "generator": {
+        "seed": 218,
+        "base_level": 3,
+        "steps": 8,
+        "direction_count": 8,
+        "closed": false,
+        "max_degree": 3
+      }
+    },
+    {
+      "file": "closed_storage.json",
+      "sha256": "c82e102455baa94e27d4fda5939c8aae12e590c682c38b9d9b0e21191000ce59",
+      "bytes": 638235,
+      "steps": 6,
+      "initial_cells": 64,
+      "step_cells": [
+        112,
+        112,
+        64,
+        112,
+        112,
+        64
+      ],
+      "parameters": 2900,
+      "directions": 6,
+      "generator": {
+        "seed": 917,
+        "base_level": 3,
+        "steps": 6,
+        "direction_count": 6,
+        "closed": true,
+        "max_degree": 3
+      }
+    },
+    {
+      "file": "coupled_scale.json",
+      "sha256": "ff04635f0b6cc7e225c0f2dd581ca53c2c20f582427a2950909a849b311a2ced",
+      "bytes": 3023445,
+      "steps": 6,
+      "initial_cells": 256,
+      "step_cells": [
+        448,
+        448,
+        256,
+        448,
+        448,
+        256
+      ],
+      "parameters": 11540,
+      "directions": 8,
+      "generator": {
+        "seed": 4307,
+        "base_level": 4,
+        "steps": 6,
+        "direction_count": 8,
+        "closed": false,
+        "max_degree": 3
+      }
+    }
+  ]
+}

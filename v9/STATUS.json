@@ -1,8 +1,8 @@
 {
   "version": "v9",
-  "recorded_at_utc": "2026-12-03T09:33:21+00:00",
+  "recorded_at_utc": "2026-12-03T10:00:21+00:00",
   "record_kind": "public_candidate_and_screening_snapshot",
-  "state": "patchflux_screen_passed_stratagame_screen_running",
+  "state": "patchflux_screen_passed_stratagame_pending_final_review",
   "public_export": "candidate inputs and summary status only",
   "private_review_bundle": "provided separately to reviewers",
   "tasks": [
@@ -75,15 +75,17 @@
       "complexity_disclosure": "The original 64/80/96-bit arenas have small exact strategic quotients. The 24-bit feedback case has same-controller winner-flip witnesses; no strategic or model-difficulty lower bound is claimed.",
       "fresh_screening_attempts_launched": 1,
       "screen_launched_at_utc": "2026-12-03T09:25:17.688772+00:00",
-      "screening_state": "running_at_snapshot",
-      "final_screening_submissions": 0,
+      "screening_state": "pending_final_review",
+      "final_screening_submissions": 1,
       "screening_result": null,
       "artifact_integrity_review": null,
       "historical_access_scope_verified": false,
       "enforced_filesystem_isolation": false,
       "requested_difficulty_demonstrated": false,
       "formal_brix_qualified": false,
-      "formal_pass_at_3": null
+      "formal_pass_at_3": null,
+      "final_submission_captured": true,
+      "full_private_grade_state": "running_at_snapshot"
     }
   ],
   "invalidated_setups": [
@@ -96,9 +98,12 @@
     }
   ],
   "prospective_v10": {
-    "state": "authoring_in_progress",
-    "ready": false,
-    "public_candidate": null
+    "state": "frozen_screening_in_progress",
+    "ready_for_candidate_screening": true,
+    "public_candidate": "../v10/patchflux-t/candidate",
+    "freeze_sha256": "da10ac62c783671b799809577af2dce09646c222011c13cf55822d8f8a6b3674",
+    "screening_result": null,
+    "formal_brix_qualified": false
   },
   "prospective_confirmation_policy": {
     "activation": "when a separate confirmation stage is warranted",
@@ -128,9 +133,20 @@
   "formal_pass_at_3": null,
   "notes": [
     "The PatchFlux success is retained and has not demonstrated the requested difficulty.",
-    "The StrataGame running status is the approved preparation snapshot, not a live model outcome.",
+    "StrataGame's final submission is captured and its full private grade is running; no verdict is asserted.",
     "Reference validations and incorrect-algorithm controls are not model attempts.",
     "No formal deployment, token-budget, isolation or Brix difficulty qualification is claimed.",
     "Different tasks, revisions and invalid setups are not pooled into pass@3."
-  ]
+  ],
+  "historical_worker_erratum": {
+    "public_note": "HISTORICAL_WORKER_ERRATUM.md",
+    "task_id": "patchflux-n-v9.1",
+    "historical_result_unchanged": "PASS",
+    "direct_semantic_calls_rechecked": 50,
+    "invalid_calls_raising_valueerror_inside_solve": 23,
+    "all_calls_preserved_input_types_and_values": true,
+    "submission_hashes_unchanged": true,
+    "new_model_attempt": false,
+    "new_full_numerical_or_resource_grade": false
+  }
 }

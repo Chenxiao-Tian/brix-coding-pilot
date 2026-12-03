@@ -64,8 +64,9 @@ bundle.
 **Frozen manifest SHA-256:**
 `3ba945262203fe84bff67a766411b8888605337da997414868af90cf0d6afaed`.
 The manifest pins the candidate, reference and evaluator files. One fresh
-screen was launched at 2026-12-03 09:25:17 UTC and is running in this snapshot;
-there is no final submission or model result yet.
+screen was launched at 2026-12-03 09:25:17 UTC. Its final submission is now
+captured and the full private grade is running. Final review is pending;
+no model verdict is asserted.
 
 Implement `stratagame.solve(problem)` using the Python 3.12 standard library.
 Boolean circuits specify the active states, owner, priority, enabled actions
@@ -105,8 +106,8 @@ qualification to the public profiles; arbitrary structurally valid 96-bit
 circuits are not promised to fit these bounds. The mathematical semantics
 remain unchanged outside the timed profiles.
 
-Further v10 authoring is in progress. No v10 candidate is frozen or released
-by this snapshot, and no readiness or difficulty claim is made for it.
+[PatchFlux-T v10](../v10/README.md) is now frozen and its fresh screen is
+running. No v10 model verdict or difficulty qualification is claimed.
 
 ## Review and calibration boundary
 
@@ -131,3 +132,7 @@ token-budget label. All outcomes are retained.
 For standard per-task pass@3 with exactly three valid attempts, any success
 gives an observed value of 1; three failures give 0. Different tasks, versions,
 invalid setups and selected failures are never pooled into that statistic.
+
+## Historical protocol clarification
+
+The [worker erratum](HISTORICAL_WORKER_ERRATUM.md) records a narrow direct recheck of 50 existing calls, including 23 malformed calls. Every call preserved exact input types and values, all malformed calls raised ValueError inside solve, and submission hashes were unchanged. The historical PatchFlux-N v9.1 PASS is retained; this is not another model attempt or full grade.

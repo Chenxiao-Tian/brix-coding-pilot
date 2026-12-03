@@ -1,6 +1,6 @@
 # v9: frozen candidates and observed screening
 
-**PatchFlux-N v9.1 has one successful fresh final screen. StrataGame v9 is frozen and its first fresh screen is running in this snapshot, with no final submission or result. Neither task has demonstrated the requested difficulty.**
+**PatchFlux-N v9.1 has one successful fresh final screen. StrataGame v9's final submission has been captured and its full private grade is running; final review is pending and no verdict is asserted. Neither task has demonstrated the requested difficulty.**
 
 [Machine-readable status](STATUS.json) · [English sample cards](SAMPLE_CARDS_EN.md) · [Archive verification](ARCHIVES.json) · [SHA-256 sums](downloads/SHA256SUMS.txt)
 
@@ -27,7 +27,7 @@ The original v9 screen was interrupted before private grading because of an acce
 
 Implement exact two-player max-parity game synthesis from Boolean circuits, returning both winning regions, positional policies and exact aggregate values in a decision-DAG certificate. Every correct policy and conforming serialization is accepted.
 
-The freeze was recorded at 2026-12-03 09:24:56 UTC; a fresh screen launched at 09:25:17 UTC. No final model result is included in this snapshot. Engineering validation passed 35 batches/cases covering 1,630 valid small inputs, 42 invalid inputs and eight full inputs, plus ten public test methods. These are reference and validation results, not model attempts.
+The freeze was recorded at 2026-12-03 09:24:56 UTC; a fresh screen launched at 09:25:17 UTC. The final submission has now been captured and is pending final review while the full private grade runs; no verdict is included. Engineering validation passed 35 batches/cases covering 1,630 valid small inputs, 42 invalid inputs and eight full inputs, plus ten public test methods. These are reference and validation results, not model attempts.
 
 The original 64/80/96-bit encoded arenas admit small strategic quotients. Their nominal state-space sizes do not establish strategic difficulty. The 24-bit feedback case has 16,777,216 states and recorded same-controller winner-flip witnesses. This is meaningful feedback evidence, not a lower bound on model difficulty.
 
@@ -43,4 +43,8 @@ For a future confirmation stage when warranted, the selected local policy is thr
 
 The actual provider deployment, token usage, formal Brix runner, token-budget equivalence and enforced filesystem isolation remain unverified. Formal per-task pass@3 remains null; different tasks, revisions and invalid setups are not pooled.
 
-Prospective v10 authoring is in progress; this snapshot makes no readiness or difficulty claim for it. These are original benchmark candidates, not official FrontierCode results or a Brix/Google acceptance decision.
+[PatchFlux-T v10](../v10/README.md) is now frozen and its fresh screen is running; no v10 verdict or difficulty qualification is claimed. These are original benchmark candidates, not official FrontierCode results or a Brix/Google acceptance decision.
+
+## Historical worker erratum
+
+The [protocol erratum](HISTORICAL_WORKER_ERRATUM.md) records a direct recheck of all 50 existing semantic calls, including 23 malformed calls. The PatchFlux-N v9.1 PASS and immutable historical records remain unchanged; this was not a new model attempt or full numerical/resource grade.

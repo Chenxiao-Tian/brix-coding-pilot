@@ -1,0 +1,110 @@
+{
+  "version": "v10",
+  "recorded_at_utc": "2026-12-03T10:00:21+00:00",
+  "record_kind": "public_candidate_and_screening_snapshot",
+  "state": "frozen_fresh_screen_running",
+  "task_id": "patchflux-t-v10",
+  "candidate": "patchflux-t/candidate",
+  "freeze_sha256": "da10ac62c783671b799809577af2dce09646c222011c13cf55822d8f8a6b3674",
+  "frozen_at_utc": "2026-12-03T09:57:40.379795+00:00",
+  "candidate_files": 10,
+  "candidate_archives": 2,
+  "engineering_preflight": {
+    "status": "PASS",
+    "total_gates": 24,
+    "semantic_groups": 21,
+    "valid_calls": 25,
+    "invalid_calls": 28,
+    "full_resource_gates": 3,
+    "independently_verified_recorded_artifact_hashes": 96,
+    "full_resource_runs": [
+      {
+        "workload": "remesh_history.json",
+        "process_cpu_s": 11.538069,
+        "peak_rss_kib": 472992
+      },
+      {
+        "workload": "closed_storage.json",
+        "process_cpu_s": 6.829982,
+        "peak_rss_kib": 329068
+      },
+      {
+        "workload": "coupled_scale.json",
+        "process_cpu_s": 38.17211,
+        "peak_rss_kib": 1258364
+      }
+    ],
+    "wrapper_at_run": "earlier wrapper, before the final protocol corrections",
+    "final_wrapper_full_numerical_preflight_repeated": false,
+    "reference_math_oracle_numeric_checks_and_workloads_unchanged": true
+  },
+  "final_wrapper_validation": {
+    "status": "PASS",
+    "focused_author_controls": 8,
+    "actual_invalid_reference_calls": 28,
+    "independently_verified_focused_artifact_hashes": 40,
+    "largest_recorded_result_transport_byte_identical": true,
+    "transport_replay_is_new_numerical_solve": false,
+    "public_test_methods_passed": 3
+  },
+  "independent_audit": {
+    "status": "NO_REMAINING_REVIEWED_BLOCKER",
+    "resolved_findings": 5,
+    "mapped_acceptance_resource_integrity_branches": 18,
+    "model_attempt": false,
+    "enforced_isolation_attestation": false
+  },
+  "engineering_controls": {
+    "saved_incorrect_algorithm_outputs_replayed": 12,
+    "rejected": 12,
+    "model_attempts": 0
+  },
+  "public_execution_limits": {
+    "process_cpu_seconds": 600,
+    "peak_rss_mib": 4096,
+    "address_space_mib": 8192,
+    "infrastructure_wall_watchdog_seconds": 1800
+  },
+  "fresh_screening_attempts_launched": 1,
+  "screen_launched_at_utc": "2026-12-03T09:58:07.017471+00:00",
+  "final_screening_submissions": 0,
+  "screening_result": null,
+  "artifact_integrity_review": null,
+  "requested_difficulty_demonstrated": false,
+  "formal_brix_qualified": false,
+  "requested_model_option": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "fresh_context_requested": true,
+  "private_feedback_before_final_per_protocol": false,
+  "coding_time_limit_imposed_by_orchestrator": null,
+  "prospective_confirmation_policy": {
+    "activation": "when a separate confirmation stage is warranted",
+    "attempts_per_unchanged_frozen_task": 3,
+    "fresh_context_per_attempt": true,
+    "independent_attempts_requested": true,
+    "requested_model_option": "gpt-6.2-astra",
+    "requested_reasoning_effort": "max",
+    "same_tools_per_attempt": true,
+    "coding_wall_clock_ceiling_seconds_per_attempt": 28800,
+    "budget_kind": "selected local wall-clock convention",
+    "retroactive_change_to_existing_screens": false,
+    "token_usage_available": false,
+    "brix_token_budget_equivalence_verified": false,
+    "formal_brix_equivalence_claimed": false
+  },
+  "provider_resolved_model": null,
+  "provider_token_usage": null,
+  "historical_access_scope_verified": false,
+  "enforced_filesystem_isolation": false,
+  "formal_brix_harness_verified": false,
+  "formal_eight_hour_budget_verified": false,
+  "formal_pass_at_3": null,
+  "public_export": "candidate inputs and summary status only",
+  "private_review_bundle": "provided separately to reviewers",
+  "notes": [
+    "The numerical preflight and focused wrapper controls are separate evidence.",
+    "No model verdict, difficulty qualification or formal Brix configuration is established.",
+    "The screen state is the approved preparation snapshot, not a live monitor.",
+    "Different tasks, revisions, invalid setups and engineering controls are not pooled into pass@3."
+  ]
+}
