@@ -1,0 +1,20 @@
+[
+  {
+    "task_id": "patchflux-n-v9.1",
+    "file": "Brix_PatchFlux_N_v9_1_Candidate.zip",
+    "bytes": 13824,
+    "sha256": "f58736851a974504ca1e369b0d56a425893ad41b8f1658d59fdbe380e7ac7bec",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "50c5fbe7b7c7f13c9ba9be140feaa61accc9e1615d7036d7916ba8a97ab51e9c"
+  },
+  {
+    "task_id": "patchflux-n-v9.1",
+    "file": "Brix_PatchFlux_N_v9_1_Candidate.tar.gz",
+    "bytes": 12061,
+    "sha256": "c1ffb2f2ac26e223ab455cf3772454e333cd2a5fc911f00fb9885761a489438d",
+    "candidate_files": 8,
+    "extraction_hashes_match_freeze": true,
+    "freeze_sha256": "50c5fbe7b7c7f13c9ba9be140feaa61accc9e1615d7036d7916ba8a97ab51e9c"
+  }
+]

@@ -1,5 +1,9 @@
 # v8：三条路线的独立筛查
 
+## 后续审阅勘误（2026-12-03）
+
+PatchFlux v8/v8.1 的私有评分器还存在一个题面未声明的额外 Hessian 对称性拒绝条件。原 v8 模型实际通过所有检查，该 PASS 记录保持不变；v8.1 没有独立模型成绩。旧版本作为历史证据保留，后续验收请使用 [PatchFlux-N v9.1](../v9/README.md) 的明确验收合同。该新版已完成工程验证，模型校准仍在进行，不能视为难度合格结论。
+
 三道不同任务各完成一次新的模型尝试，独立自动评分中有 **3/3 个任务通过**。完整逐项状态见 [STATUS.json](STATUS.json)。不同任务不能拼成同一道题的三轮 pass@3。继续开发更有挑战的版本，当前不声称任何任务达到 Brix 的正式难度要求。
 
 | 任务 | 本次冻结提交的自动评分 | 题面 |
@@ -23,7 +27,7 @@
 | DeltaLedger v8 | [ZIP](downloads/Brix_DeltaLedger_v8_Candidate.zip) | [tar.gz](downloads/Brix_DeltaLedger_v8_Candidate.tar.gz) |
 | ReplicaTree v8 | [ZIP](downloads/Brix_ReplicaTree_v8_Candidate.zip) | [tar.gz](downloads/Brix_ReplicaTree_v8_Candidate.tar.gz) |
 | PatchFlux v8，保留原筛查输入 | [ZIP](downloads/Brix_PatchFlux_v8_Candidate.zip) | [tar.gz](downloads/Brix_PatchFlux_v8_Candidate.tar.gz) |
-| PatchFlux v8.1，后续评测用修订包 | [ZIP](downloads/Brix_PatchFlux_v8_1_Candidate.zip) | [tar.gz](downloads/Brix_PatchFlux_v8_1_Candidate.tar.gz) |
+| PatchFlux v8.1，历史修订包 | [ZIP](downloads/Brix_PatchFlux_v8_1_Candidate.zip) | [tar.gz](downloads/Brix_PatchFlux_v8_1_Candidate.tar.gz) |
 
 [SHA-256](downloads/SHA256SUMS.txt) · [实际解压校验](ARCHIVES.json) · [英文样本说明](SAMPLE_CARD_EN.md)
 

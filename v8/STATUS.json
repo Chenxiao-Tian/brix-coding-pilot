@@ -66,5 +66,18 @@
     "Different tasks are not a pass@3 cohort.",
     "Original screen results retain their original version; the review correction is not a fresh model result.",
     "All passes and failures are retained. No task is claimed formally difficulty-qualified."
+  ],
+  "subsequent_errata": [
+    {
+      "recorded_at_utc": "2026-12-03T08:32:19.145936+00:00",
+      "affected_versions": [
+        "patchflux-v8",
+        "patchflux-v8.1"
+      ],
+      "issue": "Additional Hessian bilinear-symmetry rejection threshold not stated in public componentwise tolerance contract.",
+      "historical_results_changed": false,
+      "future_acceptance_revision": "patchflux-n-v9.1",
+      "revision_difficulty_qualified": false
+    }
   ]
 }
