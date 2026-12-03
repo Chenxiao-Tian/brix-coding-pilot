@@ -1,8 +1,8 @@
 {
   "task_id": "sympy-let-v12",
   "version": "12.0.0",
-  "updated_at_utc": "2026-12-03T12:16:16.848270+00:00",
-  "status": "FROZEN_EXPLORATORY_SOLVER_RUNNING",
+  "updated_at_utc": "2026-12-03T12:49:21.390716+00:00",
+  "status": "EXPLORATORY_SCREEN_PASS_NOT_DIFFICULTY_QUALIFIED",
   "freeze_sha256": "a79893e7b830d170b360e8689635e941c0f04b3d42135544662b609626d34279",
   "candidate_files": 1581,
   "baseline": "Complete installed SymPy 1.14.0 source distribution with preserved license/metadata; whole upstream Git-tree identity not asserted.",
@@ -38,11 +38,11 @@
   "acceptance_audit": "No open concrete blocker found in final-byte independent targeted audit; external capture/integrity and model evaluation remain separate.",
   "exploratory": {
     "attempts_launched": 2,
-    "attempts_completed": 0,
+    "attempts_completed": 1,
     "incomplete_launch_records": 1,
-    "valid_scored_model_attempts": 0,
-    "result": null,
-    "active_attempt_id": "sympy_let_screen_02",
+    "valid_scored_model_attempts": 1,
+    "result": "PASS",
+    "active_attempt_id": null,
     "active_launch_recorded_at_utc": "2026-12-03T12:10:24.604364+00:00",
     "launch_time_note": "Recorded after successful spawn return during recovery; not provider-side telemetry. Original launch wall timestamp was not instrumented.",
     "requested_model_option": "gpt-6.2-astra",
@@ -58,13 +58,93 @@
       "counted_as_model_failure": false,
       "candidate_unchanged_at_recovery": true,
       "prior_agent_global_liveness": "unknown; not resumable from current conversation"
+    },
+    "valid_scored_passes": 1,
+    "valid_scored_failures": 0,
+    "completed_attempt_id": "sympy_let_screen_02",
+    "artifact_integrity_review": "no_violation_found",
+    "resumed_same_solver_after_user_continuation": true,
+    "resumption_counted_as_new_attempt": false,
+    "result_sha256": "484bebf30a16315f46718b52d78a3d61ab1e03b0f7d4e677c70b9a5f9f1d01f3",
+    "resources": {
+      "total_cpu_seconds": 60.133170308000004,
+      "total_wall_seconds": 60.35000069499074,
+      "peak_worker_rss_kib": 156204,
+      "measured_overages": {}
+    },
+    "checks": {
+      "stages": [
+        {
+          "returncode": 0,
+          "stage": "precheck",
+          "status": "PASS"
+        },
+        {
+          "returncode": 0,
+          "stage": "public",
+          "status": "PASS"
+        },
+        {
+          "returncode": 0,
+          "stage": "feature",
+          "status": "PASS"
+        },
+        {
+          "returncode": 0,
+          "stage": "supplemental",
+          "status": "PASS"
+        },
+        {
+          "returncode": 0,
+          "stage": "scale",
+          "status": "PASS"
+        },
+        {
+          "returncode": 0,
+          "stage": "regressions",
+          "status": "PASS"
+        }
+      ],
+      "public_tests": 6,
+      "independent_feature_checks": 124,
+      "supplemental_checks": 10,
+      "shared_workload_configurations": 32,
+      "selected_native_regression_files": 37,
+      "native_regression_counts": {
+        "PASS": 1806,
+        "SKIP": 96,
+        "XFAIL": 23,
+        "XPASS": 1
+      },
+      "original_outcomes_exactly_preserved": 1924,
+      "additional_native_test_outcomes": [
+        {
+          "file": "core/tests/test_args.py",
+          "outcome": "PASS",
+          "test": "test_sympy__core__let__Let"
+        },
+        {
+          "file": "core/tests/test_args.py",
+          "outcome": "PASS",
+          "test": "test_sympy__core__let__MatrixLet"
+        }
+      ]
+    },
+    "integrity": {
+      "captured_files": 1584,
+      "changed_paths_reviewed": 16,
+      "protected_original_violations": 0,
+      "raw_grade_artifacts_hash_verified": 25,
+      "source_unchanged": true,
+      "trusted_tools_unchanged": true
     }
   },
   "confirmation": {
     "launched": false,
     "prospective_rounds": 3,
     "selected_local_coding_wall_budget_seconds_per_attempt": 28800,
-    "not_token_budget_conversion": true
+    "not_token_budget_conversion": true,
+    "not_started_reason": "Predeclared policy triggers a confirmation cohort only after a reviewed valid screening failure; this screen passed."
   },
   "provider_resolved_model": null,
   "provider_token_usage": null,
@@ -98,5 +178,7 @@
     "later_tooling_or_documentation_files_changed": 7,
     "later_changes_have_targeted_controls": true,
     "another_complete_final_wrapper_preflight_claimed": false
-  }
+  },
+  "difficulty_demonstrated": false,
+  "access_scope_verified": false
 }
