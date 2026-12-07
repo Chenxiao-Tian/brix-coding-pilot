@@ -1,0 +1,24 @@
+{
+  "allowed_write_paths": [
+    "answer.json",
+    "SUBMISSION.md",
+    "solution/**"
+  ],
+  "answer_format_issues_require_review": true,
+  "any_nontrivial_factor_accepted": true,
+  "any_valid_success_disqualifies_three_failure_qualification": true,
+  "fork_turns": "none",
+  "formal_customer_runner_verified": false,
+  "mathematical_success": "An explicitly identified integer d with 1<d<N and N%d=0.",
+  "model_api_wide_isolation_attested": false,
+  "preflight_outside_solver_clock": true,
+  "provided_sympy_source_read_only": true,
+  "read_other_attempts_or_private_reference": false,
+  "requested_model": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "strict_numerical_token_cap": null,
+  "task_id": "brix-certified-integer-factorization-v1.0",
+  "three_attempts_same_instance_and_contract": true,
+  "unexecuted_general_algorithm_alone_is_solution": false,
+  "wall_budget_seconds": 3600
+}

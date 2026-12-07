@@ -1,4 +1,21 @@
-# Brix Coding Pilot：SymPy Let v12 与 ContactFlux v11 交接
+# Brix Coding Pilot：最新交接与历史记录
+
+## 2026-12-07：精确整数分解内部三次试跑完成
+
+同一冻结实例、三个全新求解上下文，最终 **0 成功 / 3 失败 / 0 待定**。三份独立审查均已完成。第 1、第 3 次发生平台生成中断后在原上下文、原截止内恢复；错误本身不计失败，不能称作三次全程无中断运行。
+
+请求配置为 `gpt-6.2-astra / max`，每次 3,600 秒经过时间，完整 SymPy 与公开整数检查器可用。正式客户运行器、预算等价性及任务类型接受仍未核验，此处不报告已获 Brix/Google 验收。
+
+- [本次题目与下载](factorization-v1/README.md)
+- [完整公开结果摘要](factorization-v1/RESULTS_CN.md)
+- [原始总裁定与限定](factorization-v1/results/FINAL_ADJUDICATION.json)
+- [机器可读状态](factorization-v1/STATUS.json)
+
+这次公开上传包含完整 Candidate ZIP、题面阅读副本及无答案结果；参考因子、证书和含答案复核包按既有方式单独交付评审者。新的求解者只接收对应 Candidate 导出。以下保留此前交接，不将旧版本成功改成失败。
+
+---
+
+## 历史交接：SymPy Let v12 与 ContactFlux v11
 
 状态日期：2026-12-03。本文区分工程验收、独立求解结果与客户正式验收。
 

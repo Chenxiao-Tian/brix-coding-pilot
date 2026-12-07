@@ -1,0 +1,111 @@
+{
+  "task_id": "brix-certified-integer-factorization-v1.0",
+  "prepared_at_utc": "2026-12-07T08:21:03.180427+00:00",
+  "repository": "Chenxiao-Tian/brix-coding-pilot",
+  "directory": "factorization-v1",
+  "scope": "public solver input and answer-free completed-result summaries",
+  "reference_and_full_review_materials_included": false,
+  "original_final_adjudication_sha256": "3d78b7d075bf6b6ba7f9089d83b461b36288a2aabdf01d17aeaabda1934ec1d9",
+  "original_frozen_manifest_sha256": "c028e24722a70251f70ab00609fa6b628c33846f57c117ce76ac70a8b42ed737",
+  "copy_origins": {
+    "downloads/Brix_Certified_Integer_Factorization_Candidate_v1_0_20261207.zip": {
+      "origin": "original frozen public Candidate ZIP",
+      "original_bytes_preserved": true,
+      "sha256": "c5d4f96b25aea319ce17794f3aa11bf451c9e176b4c0e277872d5da43ce02866"
+    },
+    "TASK_CN.md": {
+      "origin": "original Chinese reading version; not the frozen English task",
+      "original_bytes_preserved": true,
+      "sha256": "d36719b3776217518e87121696306bb7b193b1156fc4d5c3c653d9718bbf410e"
+    },
+    "task/TASK.md": {
+      "origin": "frozen candidate/TASK.md",
+      "original_bytes_preserved": true,
+      "sha256": "1f79475b35c018c6bfe41e11f12d1a77cf72070d8d82e0bb9c38842255421a19"
+    },
+    "task/instance.json": {
+      "origin": "frozen candidate/instance.json",
+      "original_bytes_preserved": true,
+      "sha256": "f6355e65f141f4d081bf70a0181be40a408f5f45241eec76fd280589a1b82a18"
+    },
+    "task/check_answer.py": {
+      "origin": "frozen candidate/check_answer.py",
+      "original_bytes_preserved": true,
+      "sha256": "be07b7e373257432cb49ec90d27f34dc019ed1a53c1a3bb4c303d817a00edf8d"
+    },
+    "task/FROZEN_PROTOCOL.json": {
+      "origin": "frozen candidate/FROZEN_PROTOCOL.json",
+      "original_bytes_preserved": true,
+      "sha256": "894be657ecbb349f904f08b3be1a2a89d3126e6af873401d2d8c8a47f5f85564"
+    },
+    "results/FINAL_ADJUDICATION.json": {
+      "origin": "original completed final adjudication",
+      "original_bytes_preserved": true,
+      "sha256": "3d78b7d075bf6b6ba7f9089d83b461b36288a2aabdf01d17aeaabda1934ec1d9"
+    },
+    "RUNNING_CANDIDATE.md": {
+      "origin": "original Candidate ZIP/Brix_Certified_Integer_Factorization_Candidate_v1_0/RUNNING_CANDIDATE.md",
+      "original_bytes_preserved": true,
+      "sha256": "0f21dc332b2a867c5cef2a25ea436b19238a38d1813c229f48a0f3332323c2a8"
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 4145,
+      "sha256": "bfba7b24d24eccb47beb3f99c3fa2c978b76cb64e36374b75ff52a0ea81b08cd"
+    },
+    "RESULTS_CN.md": {
+      "bytes": 7609,
+      "sha256": "d39c4d2f129d7736ac2a97902689f36b8d6b3779bd3c42280827a8c578b1e3e8"
+    },
+    "RUNNING_CANDIDATE.md": {
+      "bytes": 1299,
+      "sha256": "0f21dc332b2a867c5cef2a25ea436b19238a38d1813c229f48a0f3332323c2a8"
+    },
+    "STATUS.json": {
+      "bytes": 6092,
+      "sha256": "aa061ea2205d3634d48fa4776613a4e059d53684f37223c355e334c8bbf2d4ee"
+    },
+    "TASK_CN.md": {
+      "bytes": 3855,
+      "sha256": "d36719b3776217518e87121696306bb7b193b1156fc4d5c3c653d9718bbf410e"
+    },
+    "downloads/Brix_Certified_Integer_Factorization_Candidate_v1_0_20261207.zip": {
+      "bytes": 7177607,
+      "sha256": "c5d4f96b25aea319ce17794f3aa11bf451c9e176b4c0e277872d5da43ce02866"
+    },
+    "downloads/SHA256SUMS.txt": {
+      "bytes": 131,
+      "sha256": "ddee9faeae0c3c16f7077a4f0cce45cfb836edf6302d12e7448594822ba135c7"
+    },
+    "results/FINAL_ADJUDICATION.json": {
+      "bytes": 28997,
+      "sha256": "3d78b7d075bf6b6ba7f9089d83b461b36288a2aabdf01d17aeaabda1934ec1d9"
+    },
+    "results/PREVIOUS_VERSIONS.json": {
+      "bytes": 2408,
+      "sha256": "73403e1d47b74b90c4be18f1f149ef3ff230e2bd9c4c3bca09a675548d49a22e"
+    },
+    "results/REVIEW_REPORT_IDENTITIES.json": {
+      "bytes": 809,
+      "sha256": "1f68ed37b421828420be6a7dc505b9891316767dedc4555c5b228206ea4eb227"
+    },
+    "task/FROZEN_PROTOCOL.json": {
+      "bytes": 906,
+      "sha256": "894be657ecbb349f904f08b3be1a2a89d3126e6af873401d2d8c8a47f5f85564"
+    },
+    "task/TASK.md": {
+      "bytes": 4028,
+      "sha256": "1f79475b35c018c6bfe41e11f12d1a77cf72070d8d82e0bb9c38842255421a19"
+    },
+    "task/check_answer.py": {
+      "bytes": 2282,
+      "sha256": "be07b7e373257432cb49ec90d27f34dc019ed1a53c1a3bb4c303d817a00edf8d"
+    },
+    "task/instance.json": {
+      "bytes": 769,
+      "sha256": "f6355e65f141f4d081bf70a0181be40a408f5f45241eec76fd280589a1b82a18"
+    }
+  },
+  "manifest_self_hash_excluded": true
+}

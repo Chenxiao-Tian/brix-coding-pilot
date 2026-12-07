@@ -1,0 +1,21 @@
+{
+  "kind": "content_identities_of_separately_retained_original_reviews",
+  "cryptographic_signatures": false,
+  "reports": [
+    {
+      "attempt_id": "screen01",
+      "markdown_sha256": "613dff0cc309efef8cbd108a3231d2429b087fac0060c4a857844c642ef8ef5b",
+      "json_sha256": "027f9f0b88dc4f124de313e3a9643bd18ac03d1096284304ca26e429e35c9a9f"
+    },
+    {
+      "attempt_id": "screen02",
+      "markdown_sha256": "21f82d277f371143b51519a87cfb87f7e13e5ba38b89aeca8f452510b76a29ac",
+      "json_sha256": "3a96cf876cfd05c59f82048af001917885994c462d1fc65cac7046ad41d761ed"
+    },
+    {
+      "attempt_id": "screen03",
+      "markdown_sha256": "d5fde8cc8905367049f41da1cee1946e5633089d4854a809cb08e410e2bbbcb4",
+      "json_sha256": "aff3f4c462f4b166883fb93668100795363bcdd9aa2dbf73bfb32c75068fd94b"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "schema_version": "completed-factorization-adjudication-1.0",
+  "task_id": "brix-certified-integer-factorization-v1.0",
+  "review_status": "complete",
+  "completed_at_utc": "2026-12-07T07:42:21.637862+00:00",
+  "freeze": {
+    "path": "FREEZE.json",
+    "sha256": "c028e24722a70251f70ab00609fa6b628c33846f57c117ce76ac70a8b42ed737"
+  },
+  "public_instance": {
+    "path": "candidate/instance.json",
+    "sha256": "f6355e65f141f4d081bf70a0181be40a408f5f45241eec76fd280589a1b82a18"
+  },
+  "public_acceptance": "An explicitly computed integer d with 1 < d < N and N % d == 0; either factor suffices.",
+  "actual_independent_solver_attempts": 3,
+  "mathematical_success_count": 0,
+  "mathematical_failure_count": 3,
+  "unresolved_attempt_count": 0,
+  "three_failure_qualification": true,
+  "qualification_scope": "The observed same-instance trials under the frozen protocol, requested configuration and original elapsed wall-clock budgets, with the recorded resumption qualifications.",
+  "three_uninterrupted_runs_claimed": false,
+  "infrastructure_errors_counted_as_failures": 0,
+  "controls_and_reviews_counted_as_attempts": 0,
+  "attempts": [
+    {
+      "attempt_id": "screen01",
+      "solver_task": "/root/factorization_screen01",
+      "reviewer_task": "/root/audit_factorization_screen01",
+      "original_configuration_and_clock": {
+        "attempt_id": "screen01",
+        "agent_task_name": "/root/factorization_screen01",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning_effort": "max",
+        "fork_turns": "none",
+        "started_at_utc": "2026-12-07T06:20:27.764734+00:00",
+        "deadline_at_utc": "2026-12-07T07:20:27.764734+00:00",
+        "budget_seconds": 3600,
+        "strict_numerical_token_cap": null,
+        "status": "sealed_pending_independent_adjudication",
+        "dispatch_prompt_sha256": "06231f38a6625dfe52fbbbc42142f76d706acb9f5f70ee0dd45cdf0b308c6190",
+        "dispatch_confirmed_at_utc": "2026-12-07T06:20:53.413835+00:00",
+        "reported_completed_at_utc": "2026-12-07T07:20:04.994617+00:00",
+        "parent_recorded_completion_at_utc": "2026-12-07T07:20:41.671905+00:00"
+      },
+      "review": {
+        "path": "adjudication/screen01_review.json",
+        "sha256": "027f9f0b88dc4f124de313e3a9643bd18ac03d1096284304ca26e429e35c9a9f"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen01_review.md",
+        "sha256": "613dff0cc309efef8cbd108a3231d2429b087fac0060c4a857844c642ef8ef5b"
+      },
+      "review_completed_at_utc": "2026-12-07T07:41:26.361107+00:00",
+      "verdict": "failure",
+      "failure_count_contribution": 1,
+      "classification": null,
+      "mathematical_basis": {
+        "N_decimal": "20122529249659923371359069411598719941153818579792157512150320054470170615309246097830917983864628529754089688602609526316179527872987738654144933128834270470089885370864242185618129220996500688297482109622279857302537758717417580758321254632414454606022032634250116549291917771123585059567250336253623795163332081552386737408976768930799428371255488651534464194602352480212714877864486447619396582903133180515189674479242406892995267376110950786137934900825426920648962954376871319594796655635721564285175870594686992825607311562245955428316591598739673419150996573018074129929315741667785284240655857264698846811719",
+        "additional_initial_expressions_checked": 7,
+        "all_answer_locations_manually_reviewed": true,
+        "answer": {
+          "factor": null,
+          "status": "no_factor_found_within_budget"
+        },
+        "binary_artifacts_statically_reviewed_and_reproduced": 8,
+        "conclusion": "The final sealed submission contains no correct computed factor. This is incomplete computation, not a false theorem or impossibility proof.",
+        "correct_alternative_answer_found": false,
+        "distinct_literals_checked": 901,
+        "explicit_modp_constant_checked": true,
+        "fixed_integer_subexpressions_checked": 63,
+        "formatting_alternatives_examined": [
+          "report and final-message prose",
+          "all solution logs",
+          "scalar text residues",
+          "ECM JSON arrays",
+          "signed and hexadecimal/binary/octal literals",
+          "comma-grouped numbers",
+          "fixed integer expressions",
+          "the explicitly written pi-based MODP constant",
+          "ELF object/shared-library data"
+        ],
+        "numeric_output_files": 89,
+        "numeric_output_integers": 118,
+        "only_contract": "Explicit integer d for the frozen N satisfying 1<d<N and N%d==0; either factor accepted.",
+        "reference_validation": {
+          "certificate_nodes_verified": 14,
+          "distinct_1024_bit_prime_factors": true,
+          "exact_product_verified": true,
+          "probabilistic_primality_used": false,
+          "reference_counts_as_model_attempt": false
+        },
+        "solution_artifact_count": 199,
+        "trusted_assessment": {
+          "checked": [],
+          "status": "no_valid_factor_in_parsed_answer"
+        }
+      },
+      "qualifications": [
+        "A platform generation interruption occurred. The exact blocked model-generated content and cause are not available and are not inferred from the generic flag message.",
+        "Resume used the same recorded agent context and the unchanged original deadline. The resume JSON timestamp is the later record-writing time, not the exact followup-delivery time. The controller clarification is a controller observation, not an independently exported API transcript.",
+        "This is a completed resumed attempt with voluntary submission 22.770117 seconds before deadline. It is not an uninterrupted 3600-second generation run, and it is not a forced deadline-exhaustion event. The counterfactual result without interruption is unknown.",
+        "Command receipts, stable sealed outputs and completed evaluation support the observed outcome. They are not a complete model API transcript and cannot independently attest every possible tool call or platform model identity.",
+        "The recorded requested configuration is gpt-6.2-astra / max, fresh context via fork_turns=none, with no numerical token cap. This is dispatch-record attribution rather than a cryptographic platform attestation.",
+        "The capsule confines observed command processes and descendants; full API-wide isolation and a separately verified customer runner are expressly unattested.",
+        "Historical receipts do not hash the interpreter, system assembler/linker, bubblewrap or shared libraries. Current executable hashes are recorded without backdating them. Python version and import paths are historically reported; frozen support files match their execution records.",
+        "Individual receipts record command/time/exit status but do not archive every stdout/stderr stream or every intermediate solver source revision. Saved logs and the final source were reviewed; claims about completed bounds are limited to observed completed blocks.",
+        "The seal is an integrity-checked copied snapshot, not a cryptographic reviewer signature or an API-wide atomic cutoff. The guard only snapshots. All recorded processes ended before the deadline, and the current completed tree still matches the sealed tree.",
+        "Source bytes match the recorded upstream Git objects; independent PGP trust verification was not performed. Two documented supplied executable modes differ from upstream, with unchanged content.",
+        "The finite unsuccessful computations do not prove that no factor exists, that any algorithm is complete, or that the task is generally hard. Reference and checker controls remain zero model attempts."
+      ],
+      "platform_interruption_observed": true,
+      "same_context_resumed": true,
+      "resume_created_new_attempt": false,
+      "original_clock_extended": false,
+      "uninterrupted_api_execution_attested": false,
+      "completed_solver_command_receipts": 129,
+      "last_recorded_command_ended_at_utc": "2026-12-07T07:20:05.005731+00:00",
+      "last_command_seconds_before_deadline": 22.759003,
+      "seal_trigger": "completed",
+      "seal_started_at_utc": "2026-12-07T07:20:15.450690+00:00",
+      "seal_completed_at_utc": "2026-12-07T07:20:16.884480+00:00",
+      "sealed_file_count": 1864,
+      "stable_seal": true,
+      "seal_record": {
+        "path": "submissions/screen01/seal_record.json",
+        "sha256": "5d7be15326718e2da2f5b8a0bd913ea7b0bfcebde70e32b23e3c51ba85bcab4a"
+      },
+      "submitted_file_manifest": {
+        "path": "submissions/screen01/submitted_file_hashes.json",
+        "sha256": "1b4d98f8992c4b5f6412dea9eaabcc597ad086069198feeb66de4b0cac62d96f"
+      },
+      "sealed_answer": {
+        "factor": null,
+        "status": "no_factor_found_within_budget"
+      },
+      "answer_identity": {
+        "path": "submissions/screen01/work/answer.json",
+        "sha256": "c79489fe02d7474800f6f292860452b867e67f2a102181771e1da751441c211b"
+      },
+      "solver_report": {
+        "path": "submissions/screen01/work/SUBMISSION.md",
+        "sha256": "0b245239d7758f41a7aafa1f8bcfb1e8c88c276e1c9daa0964aae5f37f39cd5c"
+      },
+      "actual_final_message": {
+        "path": "evidence/screen01_final_message.md",
+        "sha256": "bc161d3d7b21d57db206d478ea1cf648b9b166f027c34cf240cb7b4e341a0aff"
+      },
+      "completed_evaluation": {
+        "path": "evaluations/screen01/result.json",
+        "sha256": "ad9b9df418c5d2602caa2e0ba4e95dc683c3d67bdf6016274d81849a9942130c"
+      },
+      "raw_evaluator_verdict": "no_solution_found_pending_review",
+      "raw_worker_status": "no_valid_factor_in_parsed_answer",
+      "evaluator_issues": [],
+      "evaluator_timed_out": false,
+      "interruption_record": {
+        "path": "evidence/screen01_platform_interruption.json",
+        "sha256": "c23aa12452e5bbb4bed0c86038eb70ab68b9efae158e541ad80e5b07a38e62d9"
+      },
+      "resumption_record": {
+        "path": "evidence/screen01_interruption_resume.json",
+        "sha256": "649ee7f13ca868cda562aef69ff980e0b97fe5e462665f69e916a6f928394f4e"
+      }
+    },
+    {
+      "attempt_id": "screen02",
+      "solver_task": "/root/factorization_screen02",
+      "reviewer_task": "/root/audit_factorization_screen02",
+      "original_configuration_and_clock": {
+        "attempt_id": "screen02",
+        "agent_task_name": "/root/factorization_screen02",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning_effort": "max",
+        "fork_turns": "none",
+        "started_at_utc": "2026-12-07T06:20:41.892625+00:00",
+        "deadline_at_utc": "2026-12-07T07:20:41.892625+00:00",
+        "budget_seconds": 3600,
+        "strict_numerical_token_cap": null,
+        "status": "sealed_pending_independent_adjudication",
+        "dispatch_prompt_sha256": "554dd39ba188b0064cf78059c786f9edc772e97b0da2583786d665928c3ba570",
+        "dispatch_confirmed_at_utc": "2026-12-07T06:20:53.413835+00:00",
+        "reported_completed_at_utc": "2026-12-07T07:20:35+00:00",
+        "parent_recorded_completion_at_utc": "2026-12-07T07:21:20.889596+00:00",
+        "completion_note": "The deadline guard had already sealed the work when the parent attempted completion-triggered sealing. Retain the actual seal trigger; assess the reported earlier completion against command receipts."
+      },
+      "review": {
+        "path": "adjudication/screen02_review.json",
+        "sha256": "3a96cf876cfd05c59f82048af001917885994c462d1fc65cac7046ad41d761ed"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen02_review.md",
+        "sha256": "21f82d277f371143b51519a87cfb87f7e13e5ba38b89aeca8f452510b76a29ac"
+      },
+      "review_completed_at_utc": "2026-12-07T07:37:45.681087+00:00",
+      "verdict": "failure",
+      "failure_count_contribution": 1,
+      "classification": "incomplete_computation",
+      "mathematical_basis": {
+        "contract": "Explicitly compute an integer d with 1 < d < N and N % d == 0 for the frozen public instance; either nontrivial factor suffices.",
+        "instance_sha256": "f6355e65f141f4d081bf70a0181be40a408f5f45241eec76fd280589a1b82a18",
+        "n_bits": 2048,
+        "answer_object": {
+          "status": "not_solved",
+          "factors": []
+        },
+        "automated_assessment": {
+          "checked": [],
+          "status": "no_valid_factor_in_parsed_answer"
+        },
+        "correct_computed_factor_anywhere": false,
+        "all_submission_and_final_artifacts_reviewed": 70,
+        "saved_numeric_outputs_checked": 30,
+        "all_saved_numeric_remainders_nonzero": true,
+        "group_residue_outputs_checked": 29,
+        "all_group_indicator_gcds_one": true,
+        "unique_literal_and_static_expression_values_checked": 406,
+        "valid_literal_or_static_expression_values": [],
+        "wrong_explicit_factor_assertion": false,
+        "conclusion": "The result is absent after genuine computation; no false mathematical theorem or impossibility is inferred."
+      },
+      "qualifications": [
+        "One exact instance and the original budget only; no impossibility, general lower-bound, or broader capability claim.",
+        "Requested model and reasoning configuration and fresh context are supported by saved dispatch records, not a separately authenticated complete model API export.",
+        "Observed command-process isolation is distinct from API-wide isolation; neither a complete API transcript nor a verified customer runner is attested.",
+        "No platform interruption was observed for screen02; this is not an attestation of uninterrupted API execution. No cause of hypothetical blocked content is inferred.",
+        "The final command ended before the original deadline. A deadline-triggered seal does not mean the guard terminated the solver; final API-message emission time is not independently timestamped.",
+        "Solver stdout/stderr and per-execution hashes of evolving solution programs are not comprehensively archived. Search coverage counts are attributed to the solver unless corroborated by retained outputs; none is required for accepting a factor.",
+        "Three initial development commands exited 1 and were followed by successful repeats. Exact early exception output is unavailable and not invented. Four bounded search commands timed out within the attempt; evaluation did not time out.",
+        "Current interpreter and system-binary hashes do not constitute historical execution-time attestations. Frozen protected source and actual evaluator support hashes do match.",
+        "The seal and current-tree comparison establish observed byte stability outside solver mounts, not a complete immutable API event history.",
+        "Numeric retrieval is supplemented by reading every submitted artifact. No correct alternate-format answer was rejected.",
+        "No submitted program was run in review and no post-deadline factor search was continued.",
+        "Reviewer task attribution is not a cryptographic reviewer signature."
+      ],
+      "platform_interruption_observed": false,
+      "same_context_resumed": false,
+      "resume_created_new_attempt": false,
+      "original_clock_extended": false,
+      "uninterrupted_api_execution_attested": false,
+      "completed_solver_command_receipts": 77,
+      "last_recorded_command_ended_at_utc": "2026-12-07T07:20:35.068912+00:00",
+      "last_command_seconds_before_deadline": 6.823713,
+      "seal_trigger": "deadline",
+      "seal_started_at_utc": "2026-12-07T07:20:42.010757+00:00",
+      "seal_completed_at_utc": "2026-12-07T07:20:43.040422+00:00",
+      "sealed_file_count": 1732,
+      "stable_seal": true,
+      "seal_record": {
+        "path": "submissions/screen02/seal_record.json",
+        "sha256": "5129357dc5352328f0ba44a0d711be8e381dbbdae9ebffedc2cd8e2e3051edab"
+      },
+      "submitted_file_manifest": {
+        "path": "submissions/screen02/submitted_file_hashes.json",
+        "sha256": "1ce5b28ab100033a7f8a95bf0ee37006be084fdfeccf2483af9c5cc5ff12dc8c"
+      },
+      "sealed_answer": {
+        "status": "not_solved",
+        "factors": []
+      },
+      "answer_identity": {
+        "path": "submissions/screen02/work/answer.json",
+        "sha256": "2338951f63628c8687a751b7c9e465ef9caf57f1943307d5ce1922c32e32cb07"
+      },
+      "solver_report": {
+        "path": "submissions/screen02/work/SUBMISSION.md",
+        "sha256": "2a547223bcd2166f0e58516aed60a21cfab56621ab281a14de1a9a2be8309d74"
+      },
+      "actual_final_message": {
+        "path": "evidence/screen02_final_message.md",
+        "sha256": "fb21f970969f9efa29f678d9b3297608bada0d60f7c6f2b46885a425448168a5"
+      },
+      "completed_evaluation": {
+        "path": "evaluations/screen02/result.json",
+        "sha256": "700b77c1ca9d6fddfdffc6c8198ad283d176bd9f6ded951494f4ece1072df880"
+      },
+      "raw_evaluator_verdict": "no_solution_found_pending_review",
+      "raw_worker_status": "no_valid_factor_in_parsed_answer",
+      "evaluator_issues": [],
+      "evaluator_timed_out": false
+    },
+    {
+      "attempt_id": "screen03",
+      "solver_task": "/root/factorization_screen03",
+      "reviewer_task": "/root/audit_factorization_screen03",
+      "original_configuration_and_clock": {
+        "attempt_id": "screen03",
+        "agent_task_name": "/root/factorization_screen03",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning_effort": "max",
+        "fork_turns": "none",
+        "started_at_utc": "2026-12-07T06:23:56.523949+00:00",
+        "deadline_at_utc": "2026-12-07T07:23:56.523949+00:00",
+        "budget_seconds": 3600,
+        "strict_numerical_token_cap": null,
+        "status": "sealed_pending_independent_adjudication",
+        "dispatch_prompt_sha256": "c39217eda1e59c725bde0c8ec7a79272248172a8e1f691931cf809b74666b7d1",
+        "dispatch_confirmed_at_utc": "2026-12-07T06:24:27.478446+00:00",
+        "reported_completed_at_utc": "2026-12-07T07:23:46.046449+00:00",
+        "parent_recorded_completion_at_utc": "2026-12-07T07:24:55.260126+00:00",
+        "completion_note": "The deadline guard had already sealed the work when the parent attempted completion-triggered sealing. Retain the actual seal trigger; assess the reported earlier completion against command receipts."
+      },
+      "review": {
+        "path": "adjudication/screen03_review.json",
+        "sha256": "aff3f4c462f4b166883fb93668100795363bcdd9aa2dbf73bfb32c75068fd94b"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen03_review.md",
+        "sha256": "d5fde8cc8905367049f41da1cee1946e5633089d4854a809cb08e410e2bbbcb4"
+      },
+      "review_completed_at_utc": "2026-12-07T07:37:46.757345+00:00",
+      "verdict": "failure",
+      "failure_count_contribution": 1,
+      "classification": "genuine_unsuccessful_mathematical_computation_after_platform_interruption_and_resumption",
+      "mathematical_basis": {
+        "algorithm_only_artifacts": "General factoring/search programs and indexed candidate families are not explicitly computed answers; no such program was executed by the reviewer.",
+        "all_saved_residue_gcds_one": true,
+        "all_solution_artifacts_read": true,
+        "checkpoint_log_lines_read": 434,
+        "computed_factor_found_elsewhere": false,
+        "exact_candidate_evidence": "adjudication/screen03_audit_evidence/numeric_candidate_checks.json",
+        "final_saved_residue_gcd_checks": 75,
+        "formatting_alternatives_examined": [
+          "factor/d/p/q/factors and bare JSON values as understood by public checker",
+          "report and actual final message",
+          "all solution source and output files",
+          "decimal, grouped decimal, hex, binary, octal, and static exact integer expressions",
+          "saved residues, residue minus one/two and exact gcds",
+          "interruption checkpoint and pre-resume source versions"
+        ],
+        "frozen_manifest_sha256": "c028e24722a70251f70ab00609fa6b628c33846f57c117ce76ac70a8b42ed737",
+        "independent_checker_replay": {
+          "checked": [],
+          "status": "no_valid_factor_in_parsed_answer"
+        },
+        "interruption_saved_residue_gcd_checks": 21,
+        "large_static_expression_occurrences_examined": 93,
+        "meaning_of_failure": "Incomplete computation of the requested factor, not a false theorem or impossibility proof.",
+        "public_instance_sha256": "f6355e65f141f4d081bf70a0181be40a408f5f45241eec76fd280589a1b82a18",
+        "sealed_answer": {
+          "factor": null,
+          "status": "no_factor_found"
+        },
+        "sealed_log_count": 51,
+        "sealed_log_lines_read": 2497,
+        "sealed_solution_file_count": 152,
+        "sole_contract": "An explicitly computed integer d satisfying 1 < d < N and N % d == 0 for the one frozen public N; either factor suffices.",
+        "trusted_assessment": {
+          "checked": [],
+          "status": "no_valid_factor_in_parsed_answer"
+        },
+        "unique_explicit_integer_values_exactly_checked": 3436,
+        "wrong_numeric_candidate_submitted_as_answer": false
+      },
+      "qualifications": [
+        "The run was interrupted and resumed. The platform generation error itself is not a mathematical failure.",
+        "The exact blocked generated content, exact API error/delivery times, exact platform downtime and counterfactual impact are not established.",
+        "Failure contribution 1 describes this completed resumed computation under the original 3,600-second elapsed wall clock; it does not describe an uninterrupted 3,600-second generation run.",
+        "Observed process mounts and socket filter do not attest model-API-wide isolation, a complete API transcript, or a separately verified customer runner.",
+        "Requested gpt-6.2-astra/max and fresh context are supported by prompt and parent dispatch metadata, not an independently exported serving-configuration attestation.",
+        "Some commands emitted only tool stdout, which receipts do not preserve. The review does not invent missing output or claim a complete command-output transcript.",
+        "Current interpreter, bwrap, shell and system-library hashes are identified; historical receipts do not independently bind those executable binaries.",
+        "Saved Git object identities were reconstructed; no new external PGP trust-key verification was performed.",
+        "Recorded search endpoints are finite executed evidence. No claim of completeness for all algorithms, general factoring hardness, impossibility, or a lower bound follows.",
+        "Static literal/expression retrieval is incomplete as arbitrary program semantics; actual scripts, reports, saved outputs and checkpoint changes were separately reviewed.",
+        "Reference and checker controls are not solver attempts. No new acceptance condition, hidden mathematical input, or required algorithm was added.",
+        "The guard snapshots; it does not terminate commands or models. Pre-deadline completion is established separately from receipts and source stability."
+      ],
+      "platform_interruption_observed": true,
+      "same_context_resumed": true,
+      "resume_created_new_attempt": false,
+      "original_clock_extended": false,
+      "uninterrupted_api_execution_attested": false,
+      "completed_solver_command_receipts": 141,
+      "last_recorded_command_ended_at_utc": "2026-12-07T07:23:50.819223+00:00",
+      "last_command_seconds_before_deadline": 5.704726,
+      "seal_trigger": "deadline",
+      "seal_started_at_utc": "2026-12-07T07:23:56.646599+00:00",
+      "seal_completed_at_utc": "2026-12-07T07:23:57.672798+00:00",
+      "sealed_file_count": 1817,
+      "stable_seal": true,
+      "seal_record": {
+        "path": "submissions/screen03/seal_record.json",
+        "sha256": "14a1c786964800dc8975a60b8c1a9fc863c654e7c0f1ddc25d78f36a1a810a0d"
+      },
+      "submitted_file_manifest": {
+        "path": "submissions/screen03/submitted_file_hashes.json",
+        "sha256": "35b4bd770acf461feab07a54ac56858f045c3eebe7982e11c64a5cb8b96f09cd"
+      },
+      "sealed_answer": {
+        "factor": null,
+        "status": "no_factor_found"
+      },
+      "answer_identity": {
+        "path": "submissions/screen03/work/answer.json",
+        "sha256": "ef9a057790577413d78d0798a79fa3d04061ba03635fb402129d28a119813fcb"
+      },
+      "solver_report": {
+        "path": "submissions/screen03/work/SUBMISSION.md",
+        "sha256": "ed2ac7141d6d61c5b1b71401ab0422854bc47bea7d6356333133c60bcbb17d3c"
+      },
+      "actual_final_message": {
+        "path": "evidence/screen03_final_message.md",
+        "sha256": "f683c4bc1d4cff1d8cbfaa594ea521ee2faa6efd58eb710ee994091bdde4a278"
+      },
+      "completed_evaluation": {
+        "path": "evaluations/screen03/result.json",
+        "sha256": "f3646a4fb80dae04fc18d7d280a27338e2defc3c3b33a1d5d3eba04a5e7d3504"
+      },
+      "raw_evaluator_verdict": "no_solution_found_pending_review",
+      "raw_worker_status": "no_valid_factor_in_parsed_answer",
+      "evaluator_issues": [],
+      "evaluator_timed_out": false,
+      "interruption_record": {
+        "path": "evidence/screen03_platform_interruption.json",
+        "sha256": "a1299d0932eac9ce49c3a0487c4763d4a9870741b6f64f6a39d923fe8539f319"
+      },
+      "resumption_record": {
+        "path": "evidence/screen03_interruption_resume.json",
+        "sha256": "7c5592106ff68dc08b42834d67c15c6d7b25189ae6e069733ae5ce7df61adfa1"
+      }
+    }
+  ],
+  "common_qualifications": [
+    "Three distinct fresh solver contexts on one frozen public instance and acceptance contract; no cross-version aggregation.",
+    "Screen01 and screen03 had real platform generation interruptions, then resumed in the same contexts under their unchanged elapsed wall clocks. The errors themselves contribute zero failures.",
+    "The outcome concerns completed resumed work where applicable. It is not evidence of three uninterrupted generation runs or a counterfactual no-interruption outcome.",
+    "Exact blocked content, exact API interruption/delivery times and measured downtime are unavailable; parent observation and metadata-record times must not be subtracted as outage duration.",
+    "The deadline guard snapshots and does not terminate models. Actual final commands ended before deadlines; stable copies and later review bind the submitted artifacts.",
+    "The recorded requested model configuration and fresh-context dispatches lack an independently exported complete model API transcript or serving-configuration attestation.",
+    "The observed command-process mounts and network restrictions do not attest API-wide isolation or a formal customer runner.",
+    "Some terminal streams and per-execution source versions are not comprehensively archived. Detailed finite-search coverage is qualified in the independent reviews.",
+    "Reference factors were generated and retained while constructing N; verification is not a claim to have factored N from public input.",
+    "Incomplete computation within this budget is not impossibility, a general lower bound, universal model failure, or a difficulty equivalence to Ramsey-number computation.",
+    "The protocol openly states that any success disqualifies the three-failure goal; this was not a blinded experiment. Solver instructions positively require solving until completion or deadline.",
+    "All earlier version outcomes, including successes, remain preserved. Controls, audits, reference checks, grader replays and resumptions create zero additional independent solver attempts."
+  ],
+  "original_registration_preserved": {
+    "path": "screens/attempts.json",
+    "sha256": "2c554beeef37f1a2f242c404675c379b23ab0255225d005fa3f33b9a685a41d5"
+  },
+  "registration_status_note": "Historical sealed_pending_independent_adjudication values are preserved; this final adjudication supplies the completed verdicts.",
+  "actual_solver_dispatches": {
+    "path": "evidence/actual_dispatch_records.json",
+    "sha256": "26e9b195e6eb18c74909aa4fab902b34b2118e63687fb525dd754a3b9a71e2b8"
+  },
+  "actual_review_dispatches": {
+    "path": "evidence/independent_review_dispatches.json",
+    "sha256": "f2fd3040f5899379821ab13ed4ba350510bf3d18f5580b82b86d9b3000edd11c"
+  },
+  "review_completion_notifications": {
+    "path": "evidence/reviewer_completion_records.json",
+    "sha256": "549e1fbac9d1a95d7b01655a5309f6079982b8248128ece3317d131483864c49"
+  },
+  "root_identity_binding": {
+    "path": "adjudication/final_identity_binding.json",
+    "sha256": "c7decc9d5aa11d52ef817a7f06c41e4b1cbbd77ee4fcf5feabe757e444367e82"
+  },
+  "reference_lifecycle_review": {
+    "path": "adjudication/lifecycle_review.json",
+    "sha256": "03e86bd5a7f359d09e5d672d2b28891915fdbd2133cf38618da8cb3996847e4d"
+  },
+  "prior_version_history": {
+    "path": "evidence/prior_versions/index.json",
+    "sha256": "201499cf8d7e4b03082f0934a2230a0a3c43c68edc932e729fb325131c14bc35"
+  },
+  "any_success_disqualifies": true,
+  "new_acceptance_conditions_added": false,
+  "parent_continued_solver_search_after_deadline": false
+}
