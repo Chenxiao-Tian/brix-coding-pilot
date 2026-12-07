@@ -20,27 +20,90 @@ jobs:
           set -euo pipefail
           docker version
           docker run --rm python:3.12-slim python -c 'import json,platform; print(json.dumps({"container_probe": "ok", "python": platform.python_version()}))'
-      - name: Install and identify official command line tools
+      - name: Install pinned official Harbor
         shell: bash
         run: |
           set -euo pipefail
           python3 -m venv "$RUNNER_TEMP/brix-harbor-venv"
-          "$RUNNER_TEMP/brix-harbor-venv/bin/python" -m pip install --disable-pip-version-check --quiet harbor
+          "$RUNNER_TEMP/brix-harbor-venv/bin/python" -m pip install --disable-pip-version-check --quiet harbor==0.28.0
           "$RUNNER_TEMP/brix-harbor-venv/bin/harbor" --version
-          npm install --global @openai/codex
-          codex --version
-          codex exec --help
-      - name: Report existing model authentication availability
+      - name: Exercise separate offline verification with harmless controls
         shell: bash
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          task = Path(os.environ["RUNNER_TEMP"]) / "brix-infrastructure-control"
+          files = {
+              "instruction.md": "Add the integers in /app/input.json and write the integer sum to /app/output/sum.txt. This is an infrastructure control, not a science benchmark.\n",
+              "task.toml": '''schema_version = "1.4"
+          artifacts = ["/app/output"]
+          [task]
+          name = "brix-infra/arithmetic-control"
+          description = "Harmless harness positive and negative controls; no model evaluation."
+          [agent]
+          timeout_sec = 120.0
+          [environment]
+          build_timeout_sec = 300.0
+          cpus = 1
+          memory_mb = 1024
+          network_mode = "no-network"
+          [verifier]
+          timeout_sec = 120.0
+          environment_mode = "separate"
+          network_mode = "no-network"
+          ''',
+              "environment/Dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nCOPY input.json /app/input.json\nRUN mkdir -p /app/output\n",
+              "environment/input.json": json.dumps([9,13])+"\n",
+              "solution/solve.sh": '''#!/bin/bash
+          set -euo pipefail
+          python3 - <<'SOLVE'
+          import json
+          from pathlib import Path
+          Path("/tmp/brix_agent_private_marker").write_text("must not appear in verifier")
+          Path("/app/output/sum.txt").write_text(str(sum(json.loads(Path("/app/input.json").read_text())))+"\\n")
+          SOLVE
+          ''',
+              "tests/test.sh": '''#!/bin/bash
+          set -euo pipefail
+          python3 - <<'VERIFY'
+          import json
+          from pathlib import Path
+          separate = not Path("/tmp/brix_agent_private_marker").exists()
+          path = Path("/app/output/sum.txt")
+          correct = path.is_file() and path.read_text().strip() == "22"
+          reward = int(separate and correct)
+          Path("/logs/verifier/reward.txt").write_text(str(reward)+"\\n")
+          print(json.dumps({"separate_verifier_confirmed":separate,"answer_correct":correct,"reward":reward}))
+          VERIFY
+          '''
+          }
+          for name, data in files.items():
+              p=task/name
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(data)
+          print(json.dumps({"control_task":str(task),"scientific_inputs_uploaded":False,"model_requests_made":0}))
+          PY
+          "$RUNNER_TEMP/brix-harbor-venv/bin/harbor" run --path "$RUNNER_TEMP/brix-infrastructure-control" --agent oracle --jobs-dir "$RUNNER_TEMP/brix-control-jobs" --job-name oracle-positive --n-concurrent 1
+          "$RUNNER_TEMP/brix-harbor-venv/bin/harbor" run --path "$RUNNER_TEMP/brix-infrastructure-control" --agent nop --jobs-dir "$RUNNER_TEMP/brix-control-jobs" --job-name nop-negative --n-concurrent 1
+      - name: Verify and report both control rewards
+        if: always()
+        shell: bash
         run: |
           python3 - <<'PY'
           import json, os
-          print(json.dumps({
-              "existing_openai_api_key_configured": bool(os.environ.get("OPENAI_API_KEY")),
-              "model_requests_made": 0,
-              "scientific_tasks_or_private_answers_uploaded": False,
-              "note": "Infrastructure preflight only; this is not a benchmark attempt."
-          }))
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"brix-control-jobs"
+          for p in sorted(root.rglob("result.json")):
+              print("RESULT",str(p.relative_to(root)),p.read_text())
+          for p in sorted(root.rglob("exception.txt")):
+              print("EXCEPTION",str(p.relative_to(root)),p.read_text())
+          rewards={}
+          for name in ["oracle-positive","nop-negative"]:
+              values=[p.read_text().strip() for p in (root/name).rglob("reward.txt")]
+              rewards[name]=values
+          print(json.dumps({"control_rewards":rewards,"is_science_benchmark":False,"official_model_trials":0}))
+          assert rewards["oracle-positive"] == ["1"], rewards
+          assert rewards["nop-negative"] == ["0"], rewards
           PY
