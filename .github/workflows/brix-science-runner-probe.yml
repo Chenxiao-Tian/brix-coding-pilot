@@ -1,0 +1,46 @@
+name: Brix Science runner preflight
+
+on:
+  push:
+    branches: [brix/science-runner-probe-20261207-0ce9cf8d]
+    paths: [.github/workflows/brix-science-runner-probe.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Verify a real Docker container
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker version
+          docker run --rm python:3.12-slim python -c 'import json,platform; print(json.dumps({"container_probe": "ok", "python": platform.python_version()}))'
+      - name: Install and identify official command line tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/brix-harbor-venv"
+          "$RUNNER_TEMP/brix-harbor-venv/bin/python" -m pip install --disable-pip-version-check --quiet harbor
+          "$RUNNER_TEMP/brix-harbor-venv/bin/harbor" --version
+          npm install --global @openai/codex
+          codex --version
+          codex exec --help
+      - name: Report existing model authentication availability
+        shell: bash
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          print(json.dumps({
+              "existing_openai_api_key_configured": bool(os.environ.get("OPENAI_API_KEY")),
+              "model_requests_made": 0,
+              "scientific_tasks_or_private_answers_uploaded": False,
+              "note": "Infrastructure preflight only; this is not a benchmark attempt."
+          }))
+          PY
