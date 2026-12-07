@@ -1,0 +1,7 @@
+STAT greedy64 t=260.009 runs=779522 last=16 best=20
+STAT greedy16 t=260.011 runs=988212 last=16 best=20
+STAT greedy64 t=280.009 runs=848620 last=16 best=20
+STAT greedy16 t=280.011 runs=1074852 last=16 best=20
+FINISHED 300 best=20
+{"vertices":[8118,1848,13811,1979,357,9856,9191,2074,3947,10077,12809,7571,5541,8640,7573,7559,7843,5624,9981,11617],"index_base":0}
+{"checked_pairs": 190, "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66", "is_clique": true, "missing_edge_count": 0, "missing_edges": [], "reason": "too_few_vertices", "required_size": 32, "size": 20, "success": false}

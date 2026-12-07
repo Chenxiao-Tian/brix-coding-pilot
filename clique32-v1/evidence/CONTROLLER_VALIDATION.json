@@ -1,0 +1,30 @@
+{
+  "all_pass": true,
+  "tests": [
+    {
+      "case": "timeout_receipt_closed",
+      "pass": true
+    },
+    {
+      "case": "external_sigterm_receipt_closed",
+      "pass": true
+    },
+    {
+      "case": "nonzero_exit_captured",
+      "pass": true
+    },
+    {
+      "case": "both_output_streams_archived",
+      "pass": true
+    },
+    {
+      "case": "seal_succeeds_without_active_receipts",
+      "pass": true
+    },
+    {
+      "case": "sealed_attempt_rejects_new_commands",
+      "pass": true
+    }
+  ],
+  "scope": "command-process isolation and lifecycle, not model API trace"
+}

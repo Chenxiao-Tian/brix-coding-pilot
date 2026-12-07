@@ -1,0 +1,3 @@
+STAT PEEL id=1 depth=5 q=64 t=20.0006 trials=15761 m=1176 best=21 build=0 amp=16.6827
+STAT PEEL id=0 depth=4 q=16 t=20.0014 trials=15577 m=1133 best=21 build=0 amp=16.6442
+FINISHED 40.0012 best=21

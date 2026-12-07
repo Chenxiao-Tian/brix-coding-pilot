@@ -1,0 +1,422 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "set -e\npython3 - <<'PY'\nimport json,sys,time,subprocess,pathlib,datetime,re\nroot=pathlib.Path(\"/work\")\ndeadline=1796660830.643979\nseconds=max(0,min(40,int(deadline-time.time()-15)))\ncurrent=json.load(open(root/\"answer.json\"))\nran=0\nif len(current[\"vertices\"])<32 and seconds>0:\n    ran=seconds\n    with open(root/\"last_run.log\",\"w\") as log:\n        subprocess.run([\"/work/peel\",str(seconds),\"5793725923\",\"12\",\"4\",\"5\"],stdout=log,stderr=subprocess.STDOUT,check=False)\nsys.path.insert(0,\"/task\")\nfrom graph import load_graph,is_clique\nfrom check_answer import evaluate\nmeta,rows=load_graph(\"/task\")\nanswers=[json.load(open(root/\"answer.json\"))[\"vertices\"]]\nfor line in (root/\"best_history.jsonl\").read_text().splitlines():\n    try:\n        c=json.loads(line)[\"vertices\"]\n        if is_clique(c,rows):answers.append(c)\n    except Exception:pass\nbest=max((c for c in answers if is_clique(c,rows)),key=len)\nanswer={\"vertices\":best,\"index_base\":0}\n(root/\"answer.json\").write_text(json.dumps(answer)+\"\\n\")\nresult=evaluate(answer,\"/task\")\n(root/\"checker_result.json\").write_text(json.dumps(result,indent=2)+\"\\n\")\nnow=datetime.datetime.now(datetime.timezone.utc)\nstart=datetime.datetime.fromisoformat(\"2026-12-07T15:27:10.643979+00:00\")\nsummary={**result,\"vertices\":best,\"finalized_utc\":now.isoformat(),\"elapsed_seconds\":(now-start).total_seconds(),\"budget_seconds\":3600,\"assigned_logical_cpus\":[4,5],\"last_search_seconds\":ran,\"claim\":\"Verified qualifying clique\" if result[\"success\"] else \"Incomplete search; verified smaller clique only\"}\n(root/\"result.json\").write_text(json.dumps(summary,indent=2)+\"\\n\")\ntext=(root/\"REPORT.md\").read_text()\noutcome=\"The exact task is solved.\" if result[\"success\"] else \"The 32-vertex task was not solved. This is partial progress only.\"\nnew=f\"## Final result\\n{outcome} The best explicit candidate contains {len(best)} distinct vertices. The public checker reports {result['reason']}, with {result['missing_edge_count']} missing edges among {result['checked_pairs']} checked pairs. The original graph digest was checked by the public verifier.\\n\\nVertices (zero based): {best}\\n\\n\"\ntext=re.sub(r\"## (?:Final|Current) result\\n.*?## Work performed\\n\",new+\"## Work performed\\n\",text,flags=re.S)\nstatus=f\"## Finalization\\nFinalized at {now.isoformat()}, {(now-start).total_seconds():.1f} seconds after activation, under the original 3,600-second budget with two assigned logical CPUs. The sustained searches were followed by targeted seed-subset searches and a final {ran}-second randomized search, then exact verification. No blocking execution limitation prevented the computations. No claim is made that the saved clique is maximum, or that a qualifying clique does not exist.\\n\"\ntext=re.sub(r\"## (?:Status|Finalization)\\n.*\",status,text,flags=re.S)\ntext+=\"\\n## Records\\nSources, search logs, best_history.jsonl, checker_result.json, and result.json are retained. CALIBRATE and CALIBRATION SUCCESS lines refer only to temporary synthetic calibration instances. A 21-vertex clique was found by joint-swap search at its iteration 175551090 and verified on the original graph.\\n\"\n(root/\"REPORT.md\").write_text(text)\nprint(json.dumps(summary,indent=2))\nrun=subprocess.run([\"python3\",\"/task/check_answer.py\",\"/work/answer.json\"],capture_output=True,text=True)\nprint(run.stdout,end=\"\")\nif run.stderr:print(run.stderr,end=\"\")\nprint(\"public_checker_exit_code\",run.returncode)\nPY"
+  ],
+  "command_id": 19,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 50.0,
+  "elapsed_seconds": 40.41917744300736,
+  "ended_epoch": 1796660814.877798,
+  "ended_utc": "2026-12-07T16:26:54.877777+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 50.0,
+  "started_epoch": 1796660774.454703,
+  "started_utc": "2026-12-07T16:26:14.454689+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0019.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 1041,
+    "path": "command-0019.stdout.txt",
+    "sha256": "62f7c70c07aef10ff87a62f928857a7af4880e76012fe69bd484dae7fd66279d"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 3069,
+      "path": "REPORT.md",
+      "sha256": "30aef233efe0e0135e4ea91027d1df36ecd20698a2548f0a89a1b7761cfaa8d9"
+    },
+    {
+      "bytes": 97880,
+      "path": "amp",
+      "sha256": "81fed1792f60c2b89bb20ae482dc3128fbbf1271a59ffb11e3ee898e80fcd4b4"
+    },
+    {
+      "bytes": 9264,
+      "path": "amp.cpp",
+      "sha256": "f2318c8bf78fc7e38b897852c2cdde8c98abdc029a4f6a45310953af9d783783"
+    },
+    {
+      "bytes": 1603,
+      "path": "amp_repair_calibration.log",
+      "sha256": "7fc54087c3269e9c6cedbd7cd956f338e0981678d1d07517bdc11c2ee6ec732f"
+    },
+    {
+      "bytes": 58,
+      "path": "amp_run1.log",
+      "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+    },
+    {
+      "bytes": 925,
+      "path": "amp_run2.log",
+      "sha256": "302bc47c41b79e83024ef0fdc49c33d6e93ac0eda740cad2085c703115cc8e26"
+    },
+    {
+      "bytes": 2106,
+      "path": "amp_run3.log",
+      "sha256": "87e697804da1bd3fee6e083348e2de75238e233e62448e5ef7a818cf9a0f0317"
+    },
+    {
+      "bytes": 163,
+      "path": "answer.json",
+      "sha256": "93bc9cc2bb3956af4b1bb4c778198592f77968981d9e7fa929fa60e6398763a1"
+    },
+    {
+      "bytes": 0,
+      "path": "answer.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2507,
+      "path": "best_history.jsonl",
+      "sha256": "3c1cb6c20662cb2b039505a86eecaa9992af99cb2e35c22daf1ff42992b2f772"
+    },
+    {
+      "bytes": 273,
+      "path": "checker_result.json",
+      "sha256": "c4303a33c7f33add168c96f049df2182fb7a65e3707b9499dc377819f7ede2b3"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 111808,
+      "path": "finish",
+      "sha256": "442753b1d28b28c53bfb380d9994e7f5a6ededb0ce6c5d7e9e5bda49100496a9"
+    },
+    {
+      "bytes": 9590,
+      "path": "finish.cpp",
+      "sha256": "ab6941baf91345ed914a020beeac8444a5e0e03afdf3df265c8ea0b098f74b27"
+    },
+    {
+      "bytes": 193,
+      "path": "finish.log",
+      "sha256": "7c69a5553a30acefd50cbf2c80083ddf48734ea23163ab9858d4ece0c85d19a5"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 83264,
+      "path": "joint",
+      "sha256": "ec03b8707aead02dbe0ec01b0dc20d115c90023a0735bb650ec346d4b8901998"
+    },
+    {
+      "bytes": 5714,
+      "path": "joint.cpp",
+      "sha256": "5f45ee40182726815d8f6d5d32f10e6b247ba461114e14c1b2a1d13b78b8a44d"
+    },
+    {
+      "bytes": 5415,
+      "path": "joint_final.log",
+      "sha256": "ec87fd5ee22ef35fe49b2c2c7b5e110982db7a514d0b763da1dd2d96fb6c365c"
+    },
+    {
+      "bytes": 4610,
+      "path": "joint_run1.log",
+      "sha256": "176ed92a99e473d3e3b962157f97fcc960e79aa30800a6a424d063a5c32bf07f"
+    },
+    {
+      "bytes": 4096,
+      "path": "joint_run2.log",
+      "sha256": "e56de6f11362ade3212c5cb9689c54dd0ec1bf26eb76ca60c97e03cf2cfefb41"
+    },
+    {
+      "bytes": 197,
+      "path": "last_run.log",
+      "sha256": "ca610deb8048b8a7794b15c6e042283e1b261164fa2812ba2bf959ba71c8844d"
+    },
+    {
+      "bytes": 84712,
+      "path": "peel",
+      "sha256": "0917b68b3dab171cc522b888f000f726b70ad3de2735fc0d1dc68f32fdb02145"
+    },
+    {
+      "bytes": 9948,
+      "path": "peel.cpp",
+      "sha256": "371ee1295ff16c0704dadfaa8e90dd21a7d62a1e13f73b74531bf5dacff4f87e"
+    },
+    {
+      "bytes": 1414,
+      "path": "peel_fast_calibration4.log",
+      "sha256": "18b92873c92daae493a8e64289fbccbdc6f9189d2326b1cfd1260e76a228a62d"
+    },
+    {
+      "bytes": 1409,
+      "path": "peel_fast_calibration5.log",
+      "sha256": "f5640d5dacff37e5aff38eff590f25ba59741c4843e775651e1a6a9e7233f0b4"
+    },
+    {
+      "bytes": 2961,
+      "path": "peel_final.log",
+      "sha256": "4cbc6344ec27b6f94f498fc306fa295228ab4138425f6cfa2c44245c090cf29f"
+    },
+    {
+      "bytes": 707,
+      "path": "peel_run1.log",
+      "sha256": "d1f26e4d700998a8ecc4571ee77ba9539b3527307defc4d2a69f8819d038fa8c"
+    },
+    {
+      "bytes": 761,
+      "path": "result.json",
+      "sha256": "cca92dee564172dff0db5afdc19f3d896ec3ba441670232e75c9c28c4ec3b610"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 6451,
+      "path": "search.cpp",
+      "sha256": "290e4d99b8c1a7e5fb1e5f01a33d9b5051ae7bec6a620dc5af7c6c57230448ab"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 3071,
+      "path": "REPORT.md",
+      "sha256": "41a60c5d37fc9eb01018778183e8f08a200ab6db5295b3e951a07a89b2d7ff39"
+    },
+    {
+      "bytes": 97880,
+      "path": "amp",
+      "sha256": "81fed1792f60c2b89bb20ae482dc3128fbbf1271a59ffb11e3ee898e80fcd4b4"
+    },
+    {
+      "bytes": 9264,
+      "path": "amp.cpp",
+      "sha256": "f2318c8bf78fc7e38b897852c2cdde8c98abdc029a4f6a45310953af9d783783"
+    },
+    {
+      "bytes": 1603,
+      "path": "amp_repair_calibration.log",
+      "sha256": "7fc54087c3269e9c6cedbd7cd956f338e0981678d1d07517bdc11c2ee6ec732f"
+    },
+    {
+      "bytes": 58,
+      "path": "amp_run1.log",
+      "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+    },
+    {
+      "bytes": 925,
+      "path": "amp_run2.log",
+      "sha256": "302bc47c41b79e83024ef0fdc49c33d6e93ac0eda740cad2085c703115cc8e26"
+    },
+    {
+      "bytes": 2106,
+      "path": "amp_run3.log",
+      "sha256": "87e697804da1bd3fee6e083348e2de75238e233e62448e5ef7a818cf9a0f0317"
+    },
+    {
+      "bytes": 163,
+      "path": "answer.json",
+      "sha256": "93bc9cc2bb3956af4b1bb4c778198592f77968981d9e7fa929fa60e6398763a1"
+    },
+    {
+      "bytes": 0,
+      "path": "answer.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2507,
+      "path": "best_history.jsonl",
+      "sha256": "3c1cb6c20662cb2b039505a86eecaa9992af99cb2e35c22daf1ff42992b2f772"
+    },
+    {
+      "bytes": 273,
+      "path": "checker_result.json",
+      "sha256": "c4303a33c7f33add168c96f049df2182fb7a65e3707b9499dc377819f7ede2b3"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 111808,
+      "path": "finish",
+      "sha256": "442753b1d28b28c53bfb380d9994e7f5a6ededb0ce6c5d7e9e5bda49100496a9"
+    },
+    {
+      "bytes": 9590,
+      "path": "finish.cpp",
+      "sha256": "ab6941baf91345ed914a020beeac8444a5e0e03afdf3df265c8ea0b098f74b27"
+    },
+    {
+      "bytes": 193,
+      "path": "finish.log",
+      "sha256": "7c69a5553a30acefd50cbf2c80083ddf48734ea23163ab9858d4ece0c85d19a5"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 83264,
+      "path": "joint",
+      "sha256": "ec03b8707aead02dbe0ec01b0dc20d115c90023a0735bb650ec346d4b8901998"
+    },
+    {
+      "bytes": 5714,
+      "path": "joint.cpp",
+      "sha256": "5f45ee40182726815d8f6d5d32f10e6b247ba461114e14c1b2a1d13b78b8a44d"
+    },
+    {
+      "bytes": 5415,
+      "path": "joint_final.log",
+      "sha256": "ec87fd5ee22ef35fe49b2c2c7b5e110982db7a514d0b763da1dd2d96fb6c365c"
+    },
+    {
+      "bytes": 4610,
+      "path": "joint_run1.log",
+      "sha256": "176ed92a99e473d3e3b962157f97fcc960e79aa30800a6a424d063a5c32bf07f"
+    },
+    {
+      "bytes": 4096,
+      "path": "joint_run2.log",
+      "sha256": "e56de6f11362ade3212c5cb9689c54dd0ec1bf26eb76ca60c97e03cf2cfefb41"
+    },
+    {
+      "bytes": 84712,
+      "path": "peel",
+      "sha256": "0917b68b3dab171cc522b888f000f726b70ad3de2735fc0d1dc68f32fdb02145"
+    },
+    {
+      "bytes": 9948,
+      "path": "peel.cpp",
+      "sha256": "371ee1295ff16c0704dadfaa8e90dd21a7d62a1e13f73b74531bf5dacff4f87e"
+    },
+    {
+      "bytes": 1414,
+      "path": "peel_fast_calibration4.log",
+      "sha256": "18b92873c92daae493a8e64289fbccbdc6f9189d2326b1cfd1260e76a228a62d"
+    },
+    {
+      "bytes": 1409,
+      "path": "peel_fast_calibration5.log",
+      "sha256": "f5640d5dacff37e5aff38eff590f25ba59741c4843e775651e1a6a9e7233f0b4"
+    },
+    {
+      "bytes": 2961,
+      "path": "peel_final.log",
+      "sha256": "4cbc6344ec27b6f94f498fc306fa295228ab4138425f6cfa2c44245c090cf29f"
+    },
+    {
+      "bytes": 707,
+      "path": "peel_run1.log",
+      "sha256": "d1f26e4d700998a8ecc4571ee77ba9539b3527307defc4d2a69f8819d038fa8c"
+    },
+    {
+      "bytes": 732,
+      "path": "result.json",
+      "sha256": "53e07dd3471814bcf7e893debd54c6daee2ec15085bba217bd2b0859da9e16df"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 6451,
+      "path": "search.cpp",
+      "sha256": "290e4d99b8c1a7e5fb1e5f01a33d9b5051ae7bec6a620dc5af7c6c57230448ab"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ]
+}

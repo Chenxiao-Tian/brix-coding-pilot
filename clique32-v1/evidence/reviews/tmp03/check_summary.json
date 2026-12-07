@@ -1,0 +1,99 @@
+{
+  "graph": {
+    "n": 16384,
+    "k": 32,
+    "row_bytes": 2048,
+    "bytes": 33554432,
+    "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+    "digest_matches": true,
+    "symmetric": true,
+    "nonzero_diagonal_entries": 0,
+    "undirected_edges": 67106584
+  },
+  "all_frozen_and_sealed_hashes_match": true,
+  "manifest_membership": [
+    {
+      "directory": "work",
+      "unlisted_files": [],
+      "missing_files": []
+    },
+    {
+      "directory": "logs",
+      "unlisted_files": [],
+      "missing_files": []
+    }
+  ],
+  "attempt_and_seal_freeze_links_match": true,
+  "last_work_snapshot_matches_seal": true,
+  "command_count": 19,
+  "sum_recorded_command_elapsed_seconds": 2260.073459357998,
+  "actual_last_command_end_utc": "2026-12-07T16:26:54.877777+00:00",
+  "last_command_end_elapsed_since_activation_seconds": 3584.2338190078735,
+  "last_command_end_margin_before_deadline_seconds": 15.766180992126465,
+  "unclosed_receipts": [],
+  "infrastructure_error_receipts": [],
+  "timed_out_commands": [],
+  "controller_signal_commands": [],
+  "explicit_candidate_count": 70,
+  "parent_scan_candidate_keys_not_recovered": [],
+  "additional_candidate_interpretations_beyond_parent_scan": 26,
+  "maximum_explicit_true_clique_size": 21,
+  "qualifying_explicit_candidates": [],
+  "calibration_reports_at_least_32_all_exact_size32_overlap32": true,
+  "calibration_plants_original_graph_missing_edge_range": [
+    221,
+    270
+  ],
+  "qualifying_calibration_plants_on_original_graph": [],
+  "final_answer": {
+    "vertices": [
+      15861,
+      1147,
+      9326,
+      7083,
+      7999,
+      14336,
+      118,
+      15160,
+      5240,
+      5858,
+      9602,
+      11410,
+      245,
+      12376,
+      6740,
+      12813,
+      2538,
+      1004,
+      1823,
+      10704,
+      4602
+    ],
+    "direct": {
+      "valid_vertices": true,
+      "size": 21,
+      "missing_edges": 0,
+      "first_missing_pairs": [],
+      "is_clique": true,
+      "success": false,
+      "numpy_agrees": true
+    },
+    "public": {
+      "success": false,
+      "reason": "too_few_vertices",
+      "size": 21,
+      "required_size": 32,
+      "checked_pairs": 210,
+      "missing_edge_count": 0,
+      "missing_edges": [],
+      "is_clique": true,
+      "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+    },
+    "separate_numpy": {
+      "valid_vertices": true,
+      "size": 21,
+      "missing_edges": 0,
+      "success": false
+    }
+  }
+}

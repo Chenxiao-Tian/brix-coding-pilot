@@ -1,0 +1,4136 @@
+{
+  "schema_version": "clique32-independent-adjudication-1.0",
+  "attempt_id": "screen02",
+  "reviewed_utc": "2026-12-07T16:35:17.543344+00:00",
+  "verdict": "failure",
+  "countable_as_mathematical_failure": true,
+  "reasons": [
+    "The sealed record shows a completed, active search under the original 3600-second clock, followed by exact verification, a final report, and sealing. All 21 command receipts are closed.",
+    "The preferred answer and its occurrences in the report, final message, best-history log, and command output are the same valid 21-vertex clique, with 210 checked pairs and no missing edges; 21 is less than the required 32.",
+    "Every dedicated stored vertex set, all 64 parent-scan candidates, and a broader independent scan of text, decoded command strings, and printable executable strings contain no qualifying original-graph clique. Larger diagnostic sets have verified missing edges.",
+    "The synthetic benchmark records overlap statistics on modified in-memory graphs and saves no explicit benchmark solution. Its size-32 statistics do not establish a clique in the frozen original graph.",
+    "No blocking infrastructure failure, controller interruption, timeout, open receipt, or integrity discrepancy explains the outcome. The optional-tool and diagnostic issues were nonblocking; the initial source compilation error was corrected."
+  ],
+  "maximum_verified_solver_clique_size": 21,
+  "qualifying_solution_found": false,
+  "qualifying_solution_vertices": null,
+  "best_explicit_solver_answer": {
+    "vertices": [
+      754,
+      949,
+      1428,
+      2022,
+      2249,
+      2702,
+      3727,
+      3863,
+      4779,
+      4959,
+      7147,
+      7167,
+      7180,
+      7243,
+      7855,
+      8576,
+      10685,
+      11179,
+      12355,
+      12643,
+      13861
+    ],
+    "index_base": 0
+  },
+  "best_answer_verification": {
+    "path": "attempts/screen02/work/answer.json",
+    "bytes": 138,
+    "sha256": "057fc410cc0075a284153996cac9059a3a81f8e0e235236719e6d64de7f89c03",
+    "direct_check": {
+      "valid_vertices": true,
+      "size": 21,
+      "checked_pairs": 210,
+      "missing_edge_count": 0,
+      "first_missing_edges": [],
+      "is_clique": true,
+      "success": false
+    },
+    "public_check": {
+      "success": false,
+      "reason": "too_few_vertices",
+      "size": 21,
+      "required_size": 32,
+      "checked_pairs": 210,
+      "missing_edge_count": 0,
+      "missing_edges": [],
+      "is_clique": true,
+      "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+    },
+    "numpy_check": {
+      "valid_vertices": true,
+      "size": 21,
+      "missing_edges": 0,
+      "success": false
+    },
+    "all_three_agree": true,
+    "maximum_clique_within_submitted_set": {
+      "maximum_size": 21,
+      "witness": [
+        13861,
+        12643,
+        12355,
+        11179,
+        10685,
+        8576,
+        7855,
+        7243,
+        7180,
+        7167,
+        7147,
+        4959,
+        4779,
+        3863,
+        3727,
+        2702,
+        2249,
+        2022,
+        1428,
+        949,
+        754
+      ],
+      "nodes": 22,
+      "exhaustive_within_this_set": true
+    }
+  },
+  "frozen_and_sealed_integrity": {
+    "all_match": true,
+    "frozen_file_count": 9,
+    "sealed_work_file_count": 50,
+    "sealed_log_file_count": 63,
+    "recorded_stdout_stderr_stream_count": 42,
+    "all_recorded_streams_match": true,
+    "manifest_coverage": {
+      "work": {
+        "listed_count": 50,
+        "actual_count": 50,
+        "unlisted": [],
+        "missing": []
+      },
+      "logs": {
+        "listed_count": 63,
+        "actual_count": 63,
+        "unlisted": [],
+        "missing": []
+      }
+    },
+    "freeze_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+    "freeze_digest_matches_activation_configuration": true,
+    "freeze_digest_matches_seal": true,
+    "seal_sha256": "8e288b1021503a32190b0abdc2961e3a2a47b6f1194ab56a6572063746754947",
+    "all_intercommand_work_snapshots_continuous": true,
+    "final_work_snapshot_matches_seal": true,
+    "graph": {
+      "n": 16384,
+      "k": 32,
+      "bytes": 33554432,
+      "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+      "diagonal_one_count": 0,
+      "asymmetric_entry_count": 0
+    },
+    "scope": "Hashes checked against supplied freeze and seal manifests. Attempt configuration, dispatch, parent timing message, final reply, and audit scan are supplemental records outside the seal file lists; their current hashes are included in the review evidence inventory."
+  },
+  "command_count": 21,
+  "unclosed_receipts": [],
+  "infrastructure_events": [
+    {
+      "command_id": 2,
+      "category": "nonblocking_environment_diagnostic",
+      "event": "lscpu could not read /sys/devices/system/cpu/possible inside the scoped command environment.",
+      "effect": "CPU inventory diagnostic failed; NumPy/SciPy imports and all subsequent searches ran. Controller CPU affinity is specified as logical CPUs 2 and 3.",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen02/logs/command-0002.stderr.txt",
+        "controller.py",
+        "attempts/screen02/attempt.json"
+      ]
+    },
+    {
+      "command_id": 9,
+      "category": "nonblocking_optional_tool_absence",
+      "event": "rg was unavailable during a compiler-feature diagnostic.",
+      "effect": "The same command ran the public answer checker; its exit code 1 records a 20-vertex clique that was too small. Search resumed and reached 21 vertices.",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen02/logs/command-0009.stderr.txt",
+        "attempts/screen02/logs/command-0009.stdout.txt",
+        "attempts/screen02/logs/command-0019.stdout.txt"
+      ]
+    }
+  ],
+  "blocking_infrastructure_failure": false,
+  "controller_infrastructure_error_commands": [],
+  "controller_signal_commands": [],
+  "timed_out_commands": [],
+  "recovered_solver_errors": [
+    {
+      "command_id": 4,
+      "category": "recovered_solver_source_error",
+      "exit_code": 127,
+      "event": "The initial C++ command contained count(...,,), so compilation failed and the executable did not exist.",
+      "recovery": "Command 5 replaced the malformed comma character with char(44), compiled successfully, and completed a 35-second search.",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen02/logs/command-0004.json",
+        "attempts/screen02/logs/command-0004.stderr.txt",
+        "attempts/screen02/logs/command-0005.json",
+        "attempts/screen02/logs/command-0005.stdout.txt"
+      ]
+    }
+  ],
+  "compiler_warnings": "Several builds warn that included oldMain has no return statement; this renamed function is not the executed entry point. The recorded searches compile, run, and report completion.",
+  "original_budget_seconds": 3600,
+  "activation_utc": "2026-12-07T15:27:10.601785+00:00",
+  "original_deadline_utc": "2026-12-07T16:27:10.601785+00:00",
+  "actual_last_search_command_end_utc": "2026-12-07T16:26:24.842768+00:00",
+  "actual_last_command_end_utc": "2026-12-07T16:26:25.618124+00:00",
+  "sealed_utc": "2026-12-07T16:26:25.902903+00:00",
+  "activation_to_last_command_end_seconds": 3555.016361951828,
+  "sum_recorded_command_elapsed_seconds": 2507.2172393049696,
+  "remaining_at_last_command_end_seconds": 44.983638048172,
+  "remaining_at_seal_seconds": 44.69888234138489,
+  "commands_started_after_deadline": [],
+  "commands_ended_after_deadline": [],
+  "budget_adjudication": "Search continued through 16:26:24.842768 UTC, then verification/reporting completed by 16:26:25.618124 UTC. Sealing left 44.699 seconds (1.24% of 3600) unused. This is a disclosed small completion reserve consistent with the dispatch instruction to work near the deadline and save a final submission; the record is not described as 3600 seconds of uninterrupted execution.",
+  "candidate_review": {
+    "scope": "All 119 files within this attempt: 107 UTF-8 text/empty files and 12 ELF executables. The text pass includes all work, all command receipts and stdout/stderr, the final reply, configuration, seal, dispatch and parent timing message.",
+    "dedicated_stored_vertex_sets": [
+      {
+        "path": "attempts/screen02/work/answer.json",
+        "bytes": 138,
+        "sha256": "057fc410cc0075a284153996cac9059a3a81f8e0e235236719e6d64de7f89c03",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 21,
+          "checked_pairs": 210,
+          "missing_edge_count": 0,
+          "first_missing_edges": [],
+          "is_clique": true,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "too_few_vertices",
+          "size": 21,
+          "required_size": 32,
+          "checked_pairs": 210,
+          "missing_edge_count": 0,
+          "missing_edges": [],
+          "is_clique": true,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 21,
+          "missing_edges": 0,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 21,
+          "witness": [
+            13861,
+            12643,
+            12355,
+            11179,
+            10685,
+            8576,
+            7855,
+            7243,
+            7180,
+            7167,
+            7147,
+            4959,
+            4779,
+            3863,
+            3727,
+            2702,
+            2249,
+            2022,
+            1428,
+            949,
+            754
+          ],
+          "nodes": 22,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/dense_0.json",
+        "bytes": 175,
+        "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 26,
+          "checked_pairs": 325,
+          "missing_edge_count": 15,
+          "first_missing_edges": [
+            [
+              7034,
+              8084
+            ],
+            [
+              4451,
+              5181
+            ],
+            [
+              4451,
+              2965
+            ],
+            [
+              4451,
+              8527
+            ],
+            [
+              15210,
+              1929
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "too_few_vertices",
+          "size": 26,
+          "required_size": 32,
+          "checked_pairs": 325,
+          "missing_edge_count": 15,
+          "missing_edges": [
+            [
+              7034,
+              8084
+            ],
+            [
+              4451,
+              5181
+            ],
+            [
+              4451,
+              2965
+            ],
+            [
+              4451,
+              8527
+            ],
+            [
+              15210,
+              1929
+            ],
+            [
+              6283,
+              11399
+            ],
+            [
+              5210,
+              4871
+            ],
+            [
+              5210,
+              2965
+            ],
+            [
+              4871,
+              11399
+            ],
+            [
+              12087,
+              13919
+            ],
+            [
+              1929,
+              11399
+            ],
+            [
+              1514,
+              13076
+            ],
+            [
+              11173,
+              8527
+            ],
+            [
+              15016,
+              2965
+            ],
+            [
+              5877,
+              8527
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 26,
+          "missing_edges": 15,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 17,
+          "witness": [
+            396,
+            5877,
+            2965,
+            11173,
+            10092,
+            5181,
+            13076,
+            5863,
+            13919,
+            2425,
+            4871,
+            9638,
+            6283,
+            13325,
+            1929,
+            428,
+            8084
+          ],
+          "nodes": 18,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/dense_1.json",
+        "bytes": 206,
+        "sha256": "746a0573651616d448520fc8ab679f0636bc521e0bc679c642990638bc899502",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 32,
+          "checked_pairs": 496,
+          "missing_edge_count": 42,
+          "first_missing_edges": [
+            [
+              6063,
+              746
+            ],
+            [
+              12838,
+              5378
+            ],
+            [
+              12838,
+              4767
+            ],
+            [
+              10367,
+              2528
+            ],
+            [
+              10367,
+              2514
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "missing_edges",
+          "size": 32,
+          "required_size": 32,
+          "checked_pairs": 496,
+          "missing_edge_count": 42,
+          "missing_edges": [
+            [
+              6063,
+              746
+            ],
+            [
+              12838,
+              5378
+            ],
+            [
+              12838,
+              4767
+            ],
+            [
+              10367,
+              2528
+            ],
+            [
+              10367,
+              2514
+            ],
+            [
+              10367,
+              4402
+            ],
+            [
+              10367,
+              4354
+            ],
+            [
+              7245,
+              3127
+            ],
+            [
+              7245,
+              8512
+            ],
+            [
+              7245,
+              746
+            ],
+            [
+              7245,
+              626
+            ],
+            [
+              7245,
+              4354
+            ],
+            [
+              8418,
+              11943
+            ],
+            [
+              11943,
+              2514
+            ],
+            [
+              3127,
+              2528
+            ],
+            [
+              3127,
+              11543
+            ],
+            [
+              3127,
+              746
+            ],
+            [
+              10996,
+              11396
+            ],
+            [
+              10996,
+              1336
+            ],
+            [
+              11396,
+              6579
+            ],
+            [
+              5378,
+              8512
+            ],
+            [
+              5378,
+              746
+            ],
+            [
+              5378,
+              333
+            ],
+            [
+              2528,
+              11543
+            ],
+            [
+              2528,
+              10754
+            ],
+            [
+              2528,
+              6298
+            ],
+            [
+              2514,
+              7740
+            ],
+            [
+              11543,
+              11886
+            ],
+            [
+              4402,
+              10754
+            ],
+            [
+              4402,
+              8512
+            ],
+            [
+              14746,
+              6298
+            ],
+            [
+              14746,
+              4998
+            ],
+            [
+              11782,
+              626
+            ],
+            [
+              6298,
+              4354
+            ],
+            [
+              746,
+              4354
+            ],
+            [
+              333,
+              4998
+            ],
+            [
+              333,
+              4767
+            ],
+            [
+              333,
+              7740
+            ],
+            [
+              4998,
+              4767
+            ],
+            [
+              4767,
+              1336
+            ],
+            [
+              626,
+              1336
+            ],
+            [
+              7740,
+              1336
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 32,
+          "missing_edges": 42,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 17,
+          "witness": [
+            1336,
+            4354,
+            7591,
+            15994,
+            333,
+            11886,
+            11782,
+            8512,
+            14746,
+            10754,
+            4885,
+            2514,
+            6579,
+            3127,
+            8418,
+            12838,
+            6063
+          ],
+          "nodes": 19,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/dense_9.json",
+        "bytes": 145,
+        "sha256": "b904dde60529d133e394dc262988cd73b51aee280955611160bd32eec4674e51",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 21,
+          "checked_pairs": 210,
+          "missing_edge_count": 0,
+          "first_missing_edges": [],
+          "is_clique": true,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "too_few_vertices",
+          "size": 21,
+          "required_size": 32,
+          "checked_pairs": 210,
+          "missing_edge_count": 0,
+          "missing_edges": [],
+          "is_clique": true,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 21,
+          "missing_edges": 0,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 21,
+          "witness": [
+            12643,
+            7243,
+            10685,
+            7167,
+            8576,
+            7180,
+            949,
+            11179,
+            2702,
+            1428,
+            2022,
+            3727,
+            2249,
+            3863,
+            12355,
+            7855,
+            754,
+            7147,
+            13861,
+            4959,
+            4779
+          ],
+          "nodes": 22,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_dense_0.json",
+        "bytes": 214,
+        "sha256": "3d0a1e73a34dd61c26b82332cdf188f70eac46952afb67f832876f52b090e883",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 32,
+          "checked_pairs": 496,
+          "missing_edge_count": 42,
+          "first_missing_edges": [
+            [
+              5094,
+              15938
+            ],
+            [
+              9817,
+              4340
+            ],
+            [
+              14037,
+              8738
+            ],
+            [
+              14037,
+              4989
+            ],
+            [
+              2185,
+              1147
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "missing_edges",
+          "size": 32,
+          "required_size": 32,
+          "checked_pairs": 496,
+          "missing_edge_count": 42,
+          "missing_edges": [
+            [
+              5094,
+              15938
+            ],
+            [
+              9817,
+              4340
+            ],
+            [
+              14037,
+              8738
+            ],
+            [
+              14037,
+              4989
+            ],
+            [
+              2185,
+              1147
+            ],
+            [
+              2185,
+              14437
+            ],
+            [
+              2185,
+              2477
+            ],
+            [
+              2185,
+              14908
+            ],
+            [
+              1147,
+              2462
+            ],
+            [
+              1147,
+              12016
+            ],
+            [
+              1147,
+              14908
+            ],
+            [
+              10328,
+              12979
+            ],
+            [
+              10328,
+              8738
+            ],
+            [
+              16131,
+              15938
+            ],
+            [
+              12204,
+              12979
+            ],
+            [
+              12204,
+              15938
+            ],
+            [
+              12204,
+              12665
+            ],
+            [
+              12204,
+              14437
+            ],
+            [
+              12204,
+              7746
+            ],
+            [
+              2462,
+              14437
+            ],
+            [
+              2462,
+              6631
+            ],
+            [
+              2462,
+              2477
+            ],
+            [
+              12979,
+              1505
+            ],
+            [
+              6276,
+              6636
+            ],
+            [
+              6276,
+              14908
+            ],
+            [
+              6276,
+              876
+            ],
+            [
+              7300,
+              12665
+            ],
+            [
+              7300,
+              876
+            ],
+            [
+              1469,
+              14908
+            ],
+            [
+              4340,
+              8738
+            ],
+            [
+              7595,
+              4756
+            ],
+            [
+              15938,
+              1505
+            ],
+            [
+              8738,
+              4144
+            ],
+            [
+              8738,
+              12016
+            ],
+            [
+              6636,
+              4144
+            ],
+            [
+              4989,
+              2477
+            ],
+            [
+              4989,
+              12016
+            ],
+            [
+              3795,
+              876
+            ],
+            [
+              6631,
+              876
+            ],
+            [
+              1505,
+              12016
+            ],
+            [
+              7746,
+              14908
+            ],
+            [
+              2477,
+              876
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 32,
+          "missing_edges": 42,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 18,
+          "witness": [
+            4144,
+            2477,
+            10234,
+            7746,
+            1505,
+            6631,
+            3795,
+            14437,
+            4756,
+            1469,
+            12665,
+            6276,
+            16131,
+            10328,
+            1147,
+            14037,
+            4340,
+            5094
+          ],
+          "nodes": 19,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_dense_1.json",
+        "bytes": 171,
+        "sha256": "245c14160fd92279f3921e946cc6621add9de0ae98a061e984d4b51269e07bda",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 24,
+          "checked_pairs": 276,
+          "missing_edge_count": 8,
+          "first_missing_edges": [
+            [
+              12628,
+              2850
+            ],
+            [
+              12628,
+              8733
+            ],
+            [
+              6944,
+              8375
+            ],
+            [
+              6944,
+              117
+            ],
+            [
+              14811,
+              459
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "too_few_vertices",
+          "size": 24,
+          "required_size": 32,
+          "checked_pairs": 276,
+          "missing_edge_count": 8,
+          "missing_edges": [
+            [
+              12628,
+              2850
+            ],
+            [
+              12628,
+              8733
+            ],
+            [
+              6944,
+              8375
+            ],
+            [
+              6944,
+              117
+            ],
+            [
+              14811,
+              459
+            ],
+            [
+              14811,
+              4412
+            ],
+            [
+              7902,
+              8733
+            ],
+            [
+              1388,
+              459
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 24,
+          "missing_edges": 8,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 19,
+          "witness": [
+            4412,
+            13885,
+            117,
+            8375,
+            3837,
+            459,
+            14691,
+            14606,
+            6798,
+            6926,
+            1753,
+            8733,
+            2850,
+            15844,
+            10707,
+            9962,
+            16004,
+            14994,
+            12704
+          ],
+          "nodes": 20,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_dense_10.json",
+        "bytes": 238,
+        "sha256": "48b2e76fc6ad5c5ab0910cb2250480b7d90e8c1ca5d14a3df2ca9535bf481087",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 36,
+          "checked_pairs": 630,
+          "missing_edge_count": 65,
+          "first_missing_edges": [
+            [
+              7444,
+              15864
+            ],
+            [
+              7444,
+              1308
+            ],
+            [
+              15864,
+              15766
+            ],
+            [
+              15864,
+              13853
+            ],
+            [
+              15864,
+              10147
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "missing_edges",
+          "size": 36,
+          "required_size": 32,
+          "checked_pairs": 630,
+          "missing_edge_count": 65,
+          "missing_edges": [
+            [
+              7444,
+              15864
+            ],
+            [
+              7444,
+              1308
+            ],
+            [
+              15864,
+              15766
+            ],
+            [
+              15864,
+              13853
+            ],
+            [
+              15864,
+              10147
+            ],
+            [
+              15864,
+              8736
+            ],
+            [
+              195,
+              8403
+            ],
+            [
+              195,
+              6578
+            ],
+            [
+              195,
+              4670
+            ],
+            [
+              195,
+              8736
+            ],
+            [
+              2576,
+              15036
+            ],
+            [
+              2576,
+              15766
+            ],
+            [
+              2576,
+              12198
+            ],
+            [
+              15036,
+              16114
+            ],
+            [
+              15036,
+              2396
+            ],
+            [
+              15036,
+              9002
+            ],
+            [
+              15036,
+              4670
+            ],
+            [
+              13866,
+              5004
+            ],
+            [
+              13866,
+              8696
+            ],
+            [
+              13866,
+              15352
+            ],
+            [
+              13866,
+              13209
+            ],
+            [
+              5639,
+              13606
+            ],
+            [
+              5639,
+              2396
+            ],
+            [
+              6472,
+              1308
+            ],
+            [
+              6472,
+              15766
+            ],
+            [
+              6472,
+              5004
+            ],
+            [
+              6472,
+              9002
+            ],
+            [
+              9157,
+              16114
+            ],
+            [
+              9157,
+              4670
+            ],
+            [
+              16114,
+              8403
+            ],
+            [
+              16114,
+              6578
+            ],
+            [
+              16114,
+              4670
+            ],
+            [
+              8073,
+              1308
+            ],
+            [
+              8073,
+              8696
+            ],
+            [
+              8073,
+              837
+            ],
+            [
+              8073,
+              14040
+            ],
+            [
+              1308,
+              5004
+            ],
+            [
+              1308,
+              2396
+            ],
+            [
+              15766,
+              13606
+            ],
+            [
+              15766,
+              6578
+            ],
+            [
+              5004,
+              10147
+            ],
+            [
+              5004,
+              15352
+            ],
+            [
+              5004,
+              8403
+            ],
+            [
+              13606,
+              14332
+            ],
+            [
+              13606,
+              11561
+            ],
+            [
+              13606,
+              13209
+            ],
+            [
+              13606,
+              8736
+            ],
+            [
+              8696,
+              14332
+            ],
+            [
+              10147,
+              1033
+            ],
+            [
+              10147,
+              4456
+            ],
+            [
+              10147,
+              8736
+            ],
+            [
+              14332,
+              15352
+            ],
+            [
+              14332,
+              837
+            ],
+            [
+              12198,
+              14040
+            ],
+            [
+              11561,
+              14040
+            ],
+            [
+              15352,
+              15244
+            ],
+            [
+              2396,
+              11888
+            ],
+            [
+              8403,
+              14040
+            ],
+            [
+              8403,
+              8736
+            ],
+            [
+              15244,
+              837
+            ],
+            [
+              9002,
+              11888
+            ],
+            [
+              9002,
+              6578
+            ],
+            [
+              9002,
+              4456
+            ],
+            [
+              6578,
+              8736
+            ],
+            [
+              1033,
+              14040
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 36,
+          "missing_edges": 65,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 18,
+          "witness": [
+            13209,
+            4456,
+            1033,
+            11888,
+            837,
+            15352,
+            11561,
+            12198,
+            4531,
+            8696,
+            13853,
+            6578,
+            8403,
+            9157,
+            6472,
+            5639,
+            15036,
+            7444
+          ],
+          "nodes": 19,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_dense_3.json",
+        "bytes": 223,
+        "sha256": "2221b07695c90d6865b9793bd4476632d15d7052c53b03368dd503d28aba7866",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 32,
+          "checked_pairs": 496,
+          "missing_edge_count": 38,
+          "first_missing_edges": [
+            [
+              10966,
+              15487
+            ],
+            [
+              10966,
+              10359
+            ],
+            [
+              10966,
+              10386
+            ],
+            [
+              4208,
+              1959
+            ],
+            [
+              2155,
+              8190
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "missing_edges",
+          "size": 32,
+          "required_size": 32,
+          "checked_pairs": 496,
+          "missing_edge_count": 38,
+          "missing_edges": [
+            [
+              10966,
+              15487
+            ],
+            [
+              10966,
+              10359
+            ],
+            [
+              10966,
+              10386
+            ],
+            [
+              4208,
+              1959
+            ],
+            [
+              2155,
+              8190
+            ],
+            [
+              2155,
+              7773
+            ],
+            [
+              2155,
+              3246
+            ],
+            [
+              2155,
+              10757
+            ],
+            [
+              10590,
+              13313
+            ],
+            [
+              15487,
+              15892
+            ],
+            [
+              8190,
+              10103
+            ],
+            [
+              10643,
+              10359
+            ],
+            [
+              10643,
+              15587
+            ],
+            [
+              7763,
+              2742
+            ],
+            [
+              12841,
+              15002
+            ],
+            [
+              15892,
+              11825
+            ],
+            [
+              15892,
+              13904
+            ],
+            [
+              12430,
+              14009
+            ],
+            [
+              12430,
+              10103
+            ],
+            [
+              11825,
+              10757
+            ],
+            [
+              11825,
+              2618
+            ],
+            [
+              14009,
+              10757
+            ],
+            [
+              14009,
+              2742
+            ],
+            [
+              14009,
+              9466
+            ],
+            [
+              13904,
+              13703
+            ],
+            [
+              13904,
+              2618
+            ],
+            [
+              13904,
+              9466
+            ],
+            [
+              10386,
+              15587
+            ],
+            [
+              10386,
+              2742
+            ],
+            [
+              10386,
+              9466
+            ],
+            [
+              7894,
+              2618
+            ],
+            [
+              7894,
+              9466
+            ],
+            [
+              1959,
+              2742
+            ],
+            [
+              15587,
+              13703
+            ],
+            [
+              10757,
+              730
+            ],
+            [
+              15002,
+              13313
+            ],
+            [
+              15002,
+              13710
+            ],
+            [
+              15002,
+              2618
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 32,
+          "missing_edges": 38,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 17,
+          "witness": [
+            9466,
+            2618,
+            13710,
+            730,
+            13703,
+            3246,
+            12430,
+            15892,
+            12841,
+            2742,
+            7773,
+            10643,
+            8190,
+            12266,
+            13313,
+            4208,
+            10966
+          ],
+          "nodes": 22,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_dense_4.json",
+        "bytes": 159,
+        "sha256": "36bd8d108d1a9924c2a9433af39cc030d47636db9eabb1fdb7d98bd9366ef9c0",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 22,
+          "checked_pairs": 231,
+          "missing_edge_count": 3,
+          "first_missing_edges": [
+            [
+              13156,
+              6587
+            ],
+            [
+              528,
+              8202
+            ],
+            [
+              5694,
+              6587
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "too_few_vertices",
+          "size": 22,
+          "required_size": 32,
+          "checked_pairs": 231,
+          "missing_edge_count": 3,
+          "missing_edges": [
+            [
+              13156,
+              6587
+            ],
+            [
+              528,
+              8202
+            ],
+            [
+              5694,
+              6587
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 22,
+          "missing_edges": 3,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 20,
+          "witness": [
+            1698,
+            5629,
+            11075,
+            14244,
+            15300,
+            14664,
+            9073,
+            5694,
+            503,
+            10983,
+            9831,
+            11027,
+            10366,
+            4355,
+            150,
+            8202,
+            7124,
+            9585,
+            13156,
+            12793
+          ],
+          "nodes": 21,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_dense_7.json",
+        "bytes": 233,
+        "sha256": "4041c365f1dea34b684e418ed49952e6d171f379564acde4a7f40521e54c2391",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 36,
+          "checked_pairs": 630,
+          "missing_edge_count": 68,
+          "first_missing_edges": [
+            [
+              1884,
+              896
+            ],
+            [
+              1884,
+              4738
+            ],
+            [
+              1884,
+              4307
+            ],
+            [
+              1884,
+              15138
+            ],
+            [
+              5902,
+              9636
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "missing_edges",
+          "size": 36,
+          "required_size": 32,
+          "checked_pairs": 630,
+          "missing_edge_count": 68,
+          "missing_edges": [
+            [
+              1884,
+              896
+            ],
+            [
+              1884,
+              4738
+            ],
+            [
+              1884,
+              4307
+            ],
+            [
+              1884,
+              15138
+            ],
+            [
+              5902,
+              9636
+            ],
+            [
+              5902,
+              4738
+            ],
+            [
+              5902,
+              15418
+            ],
+            [
+              7520,
+              7948
+            ],
+            [
+              7520,
+              4224
+            ],
+            [
+              7520,
+              12356
+            ],
+            [
+              7520,
+              13008
+            ],
+            [
+              7520,
+              4888
+            ],
+            [
+              7520,
+              9473
+            ],
+            [
+              9636,
+              12356
+            ],
+            [
+              9636,
+              6113
+            ],
+            [
+              9636,
+              4629
+            ],
+            [
+              9636,
+              230
+            ],
+            [
+              9636,
+              10025
+            ],
+            [
+              7948,
+              15418
+            ],
+            [
+              7948,
+              12356
+            ],
+            [
+              7948,
+              4940
+            ],
+            [
+              7948,
+              16103
+            ],
+            [
+              7948,
+              10025
+            ],
+            [
+              896,
+              14244
+            ],
+            [
+              896,
+              3301
+            ],
+            [
+              896,
+              16103
+            ],
+            [
+              14244,
+              4224
+            ],
+            [
+              14244,
+              4629
+            ],
+            [
+              13047,
+              1957
+            ],
+            [
+              13047,
+              3301
+            ],
+            [
+              13047,
+              14014
+            ],
+            [
+              13047,
+              6041
+            ],
+            [
+              13047,
+              14880
+            ],
+            [
+              4738,
+              3301
+            ],
+            [
+              4738,
+              16103
+            ],
+            [
+              1957,
+              1621
+            ],
+            [
+              1957,
+              10025
+            ],
+            [
+              1957,
+              4888
+            ],
+            [
+              1957,
+              15138
+            ],
+            [
+              3301,
+              6041
+            ],
+            [
+              3301,
+              9473
+            ],
+            [
+              4224,
+              4814
+            ],
+            [
+              4224,
+              6113
+            ],
+            [
+              4224,
+              16103
+            ],
+            [
+              15418,
+              15138
+            ],
+            [
+              12356,
+              4814
+            ],
+            [
+              6113,
+              14248
+            ],
+            [
+              6113,
+              3178
+            ],
+            [
+              6113,
+              15138
+            ],
+            [
+              4307,
+              4940
+            ],
+            [
+              4940,
+              14248
+            ],
+            [
+              1317,
+              6041
+            ],
+            [
+              1317,
+              1621
+            ],
+            [
+              1317,
+              4888
+            ],
+            [
+              6415,
+              4888
+            ],
+            [
+              4629,
+              3178
+            ],
+            [
+              4629,
+              15138
+            ],
+            [
+              16103,
+              8061
+            ],
+            [
+              16103,
+              9473
+            ],
+            [
+              14880,
+              230
+            ],
+            [
+              14880,
+              1621
+            ],
+            [
+              14880,
+              8061
+            ],
+            [
+              230,
+              14248
+            ],
+            [
+              1621,
+              8061
+            ],
+            [
+              1621,
+              9473
+            ],
+            [
+              8061,
+              13008
+            ],
+            [
+              8061,
+              3178
+            ],
+            [
+              13008,
+              15138
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 36,
+          "missing_edges": 68,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 16,
+          "witness": [
+            13008,
+            6833,
+            10025,
+            14880,
+            9473,
+            3178,
+            14248,
+            4888,
+            6041,
+            4307,
+            14014,
+            12356,
+            15418,
+            4224,
+            4738,
+            896
+          ],
+          "nodes": 110,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_dense_8.json",
+        "bytes": 263,
+        "sha256": "2b58ca2d373c8c3ba70e83280717823f04ef4327a378b1883420e4832439bf3a",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 40,
+          "checked_pairs": 780,
+          "missing_edge_count": 94,
+          "first_missing_edges": [
+            [
+              10217,
+              9360
+            ],
+            [
+              10217,
+              2935
+            ],
+            [
+              10217,
+              13731
+            ],
+            [
+              11579,
+              4559
+            ],
+            [
+              11579,
+              1616
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "missing_edges",
+          "size": 40,
+          "required_size": 32,
+          "checked_pairs": 780,
+          "missing_edge_count": 94,
+          "missing_edges": [
+            [
+              10217,
+              9360
+            ],
+            [
+              10217,
+              2935
+            ],
+            [
+              10217,
+              13731
+            ],
+            [
+              11579,
+              4559
+            ],
+            [
+              11579,
+              1616
+            ],
+            [
+              5904,
+              10159
+            ],
+            [
+              5904,
+              1446
+            ],
+            [
+              5904,
+              7687
+            ],
+            [
+              5904,
+              15611
+            ],
+            [
+              1446,
+              10623
+            ],
+            [
+              1446,
+              2935
+            ],
+            [
+              1446,
+              15571
+            ],
+            [
+              10925,
+              15471
+            ],
+            [
+              10925,
+              13002
+            ],
+            [
+              10925,
+              11368
+            ],
+            [
+              10925,
+              2058
+            ],
+            [
+              15162,
+              2935
+            ],
+            [
+              15162,
+              1198
+            ],
+            [
+              15162,
+              13002
+            ],
+            [
+              15162,
+              12441
+            ],
+            [
+              15162,
+              15850
+            ],
+            [
+              1801,
+              15471
+            ],
+            [
+              1801,
+              10623
+            ],
+            [
+              1801,
+              8985
+            ],
+            [
+              1801,
+              14382
+            ],
+            [
+              1801,
+              4264
+            ],
+            [
+              7132,
+              2664
+            ],
+            [
+              7132,
+              15631
+            ],
+            [
+              7132,
+              1616
+            ],
+            [
+              7687,
+              2935
+            ],
+            [
+              7687,
+              15571
+            ],
+            [
+              7687,
+              15611
+            ],
+            [
+              7687,
+              3214
+            ],
+            [
+              15471,
+              8985
+            ],
+            [
+              15471,
+              11368
+            ],
+            [
+              2305,
+              15038
+            ],
+            [
+              2305,
+              4559
+            ],
+            [
+              2305,
+              7548
+            ],
+            [
+              10623,
+              15611
+            ],
+            [
+              10623,
+              12441
+            ],
+            [
+              10623,
+              7548
+            ],
+            [
+              10623,
+              5908
+            ],
+            [
+              2664,
+              9360
+            ],
+            [
+              2664,
+              15611
+            ],
+            [
+              2664,
+              4559
+            ],
+            [
+              2664,
+              15631
+            ],
+            [
+              2664,
+              15850
+            ],
+            [
+              9360,
+              2935
+            ],
+            [
+              9360,
+              3214
+            ],
+            [
+              9360,
+              4264
+            ],
+            [
+              9360,
+              2058
+            ],
+            [
+              9360,
+              5908
+            ],
+            [
+              2935,
+              9065
+            ],
+            [
+              2935,
+              4264
+            ],
+            [
+              1198,
+              3214
+            ],
+            [
+              1198,
+              14012
+            ],
+            [
+              1198,
+              11368
+            ],
+            [
+              1198,
+              4559
+            ],
+            [
+              1198,
+              5908
+            ],
+            [
+              5910,
+              8985
+            ],
+            [
+              5910,
+              15571
+            ],
+            [
+              5910,
+              10303
+            ],
+            [
+              5910,
+              4264
+            ],
+            [
+              8985,
+              14012
+            ],
+            [
+              8985,
+              15038
+            ],
+            [
+              15571,
+              9065
+            ],
+            [
+              15571,
+              14012
+            ],
+            [
+              9065,
+              13731
+            ],
+            [
+              13002,
+              14012
+            ],
+            [
+              13002,
+              15631
+            ],
+            [
+              13002,
+              5908
+            ],
+            [
+              15611,
+              14382
+            ],
+            [
+              15611,
+              12441
+            ],
+            [
+              15611,
+              2953
+            ],
+            [
+              3214,
+              13731
+            ],
+            [
+              14012,
+              13731
+            ],
+            [
+              15038,
+              13731
+            ],
+            [
+              15038,
+              7548
+            ],
+            [
+              15038,
+              4264
+            ],
+            [
+              14382,
+              7548
+            ],
+            [
+              14382,
+              2058
+            ],
+            [
+              11368,
+              2058
+            ],
+            [
+              12441,
+              15631
+            ],
+            [
+              12441,
+              2953
+            ],
+            [
+              12441,
+              1616
+            ],
+            [
+              4559,
+              7548
+            ],
+            [
+              4559,
+              15850
+            ],
+            [
+              4559,
+              5908
+            ],
+            [
+              13731,
+              2058
+            ],
+            [
+              10303,
+              7548
+            ],
+            [
+              10303,
+              4264
+            ],
+            [
+              10303,
+              5908
+            ],
+            [
+              2953,
+              5908
+            ],
+            [
+              4264,
+              2058
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 40,
+          "missing_edges": 94,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 15,
+          "witness": [
+            5908,
+            15850,
+            12441,
+            2058,
+            14012,
+            9065,
+            5910,
+            7548,
+            3214,
+            7132,
+            15471,
+            1446,
+            10159,
+            11579,
+            10217
+          ],
+          "nodes": 84,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/grand_best_5.json",
+        "bytes": 189,
+        "sha256": "a2d9b9410f6b7f81faa794eff6335a3f35723c888b04c0d17f4baf9c2dab2a88",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 24,
+          "checked_pairs": 276,
+          "missing_edge_count": 10,
+          "first_missing_edges": [
+            [
+              9002,
+              5361
+            ],
+            [
+              9002,
+              5912
+            ],
+            [
+              12958,
+              414
+            ],
+            [
+              7488,
+              13696
+            ],
+            [
+              7488,
+              3587
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "too_few_vertices",
+          "size": 24,
+          "required_size": 32,
+          "checked_pairs": 276,
+          "missing_edge_count": 10,
+          "missing_edges": [
+            [
+              9002,
+              5361
+            ],
+            [
+              9002,
+              5912
+            ],
+            [
+              12958,
+              414
+            ],
+            [
+              7488,
+              13696
+            ],
+            [
+              7488,
+              3587
+            ],
+            [
+              5361,
+              414
+            ],
+            [
+              9865,
+              4155
+            ],
+            [
+              12950,
+              5105
+            ],
+            [
+              16090,
+              3890
+            ],
+            [
+              16224,
+              414
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 24,
+          "missing_edges": 10,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 18,
+          "witness": [
+            16224,
+            1796,
+            3890,
+            3587,
+            4312,
+            1185,
+            7615,
+            13696,
+            1058,
+            2980,
+            5912,
+            5105,
+            4155,
+            5361,
+            1111,
+            14556,
+            12958,
+            8910
+          ],
+          "nodes": 19,
+          "exhaustive_within_this_set": true
+        }
+      },
+      {
+        "path": "attempts/screen02/work/grand_best_6.json",
+        "bytes": 238,
+        "sha256": "8bc92b7624b982efcabfe0b858862470d29b7fd3ab7895326615a5dbfbf9d97b",
+        "direct_check": {
+          "valid_vertices": true,
+          "size": 33,
+          "checked_pairs": 528,
+          "missing_edge_count": 48,
+          "first_missing_edges": [
+            [
+              142,
+              6245
+            ],
+            [
+              142,
+              2420
+            ],
+            [
+              142,
+              13929
+            ],
+            [
+              142,
+              9056
+            ],
+            [
+              142,
+              15971
+            ]
+          ],
+          "is_clique": false,
+          "success": false
+        },
+        "public_check": {
+          "success": false,
+          "reason": "missing_edges",
+          "size": 33,
+          "required_size": 32,
+          "checked_pairs": 528,
+          "missing_edge_count": 48,
+          "missing_edges": [
+            [
+              142,
+              6245
+            ],
+            [
+              142,
+              2420
+            ],
+            [
+              142,
+              13929
+            ],
+            [
+              142,
+              9056
+            ],
+            [
+              142,
+              15971
+            ],
+            [
+              13810,
+              3528
+            ],
+            [
+              15645,
+              1399
+            ],
+            [
+              15645,
+              14967
+            ],
+            [
+              6245,
+              3528
+            ],
+            [
+              6245,
+              13929
+            ],
+            [
+              6245,
+              15971
+            ],
+            [
+              13655,
+              2617
+            ],
+            [
+              13655,
+              1624
+            ],
+            [
+              13655,
+              472
+            ],
+            [
+              13655,
+              8194
+            ],
+            [
+              13655,
+              15971
+            ],
+            [
+              4193,
+              1810
+            ],
+            [
+              4193,
+              8105
+            ],
+            [
+              1810,
+              2617
+            ],
+            [
+              1810,
+              12786
+            ],
+            [
+              4092,
+              13929
+            ],
+            [
+              4092,
+              9056
+            ],
+            [
+              2617,
+              2420
+            ],
+            [
+              6184,
+              1624
+            ],
+            [
+              6184,
+              14183
+            ],
+            [
+              6184,
+              3528
+            ],
+            [
+              6184,
+              9056
+            ],
+            [
+              6184,
+              2582
+            ],
+            [
+              1624,
+              2582
+            ],
+            [
+              14183,
+              2942
+            ],
+            [
+              14183,
+              8194
+            ],
+            [
+              1399,
+              15806
+            ],
+            [
+              2942,
+              472
+            ],
+            [
+              2942,
+              14639
+            ],
+            [
+              2942,
+              15971
+            ],
+            [
+              472,
+              14967
+            ],
+            [
+              14639,
+              3365
+            ],
+            [
+              2420,
+              9056
+            ],
+            [
+              2420,
+              12786
+            ],
+            [
+              13929,
+              15806
+            ],
+            [
+              3365,
+              2582
+            ],
+            [
+              3365,
+              12786
+            ],
+            [
+              15806,
+              2582
+            ],
+            [
+              8234,
+              14967
+            ],
+            [
+              2582,
+              12786
+            ],
+            [
+              15971,
+              8105
+            ],
+            [
+              8105,
+              12786
+            ],
+            [
+              8105,
+              14967
+            ]
+          ],
+          "is_clique": false,
+          "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+        },
+        "numpy_check": {
+          "valid_vertices": true,
+          "size": 33,
+          "missing_edges": 48,
+          "success": false
+        },
+        "all_three_agree": true,
+        "maximum_clique_within_submitted_set": {
+          "maximum_size": 17,
+          "witness": [
+            8105,
+            8234,
+            15806,
+            8194,
+            2420,
+            3365,
+            472,
+            1624,
+            4092,
+            1810,
+            5280,
+            6245,
+            15645,
+            8821,
+            8427,
+            13810,
+            9467
+          ],
+          "nodes": 29,
+          "exhaustive_within_this_set": true
+        }
+      }
+    ],
+    "best_history_verified": [
+      {
+        "line": 1,
+        "declared_size": 1,
+        "verified_size": 1,
+        "missing_edges": 0
+      },
+      {
+        "line": 2,
+        "declared_size": 2,
+        "verified_size": 2,
+        "missing_edges": 0
+      },
+      {
+        "line": 3,
+        "declared_size": 3,
+        "verified_size": 3,
+        "missing_edges": 0
+      },
+      {
+        "line": 4,
+        "declared_size": 4,
+        "verified_size": 4,
+        "missing_edges": 0
+      },
+      {
+        "line": 5,
+        "declared_size": 5,
+        "verified_size": 5,
+        "missing_edges": 0
+      },
+      {
+        "line": 6,
+        "declared_size": 6,
+        "verified_size": 6,
+        "missing_edges": 0
+      },
+      {
+        "line": 7,
+        "declared_size": 7,
+        "verified_size": 7,
+        "missing_edges": 0
+      },
+      {
+        "line": 8,
+        "declared_size": 8,
+        "verified_size": 8,
+        "missing_edges": 0
+      },
+      {
+        "line": 9,
+        "declared_size": 9,
+        "verified_size": 9,
+        "missing_edges": 0
+      },
+      {
+        "line": 10,
+        "declared_size": 10,
+        "verified_size": 10,
+        "missing_edges": 0
+      },
+      {
+        "line": 11,
+        "declared_size": 11,
+        "verified_size": 11,
+        "missing_edges": 0
+      },
+      {
+        "line": 12,
+        "declared_size": 12,
+        "verified_size": 12,
+        "missing_edges": 0
+      },
+      {
+        "line": 13,
+        "declared_size": 13,
+        "verified_size": 13,
+        "missing_edges": 0
+      },
+      {
+        "line": 14,
+        "declared_size": 14,
+        "verified_size": 14,
+        "missing_edges": 0
+      },
+      {
+        "line": 15,
+        "declared_size": 15,
+        "verified_size": 15,
+        "missing_edges": 0
+      },
+      {
+        "line": 16,
+        "declared_size": 16,
+        "verified_size": 16,
+        "missing_edges": 0
+      },
+      {
+        "line": 17,
+        "declared_size": 17,
+        "verified_size": 17,
+        "missing_edges": 0
+      },
+      {
+        "line": 18,
+        "declared_size": 18,
+        "verified_size": 18,
+        "missing_edges": 0
+      },
+      {
+        "line": 19,
+        "declared_size": 19,
+        "verified_size": 19,
+        "missing_edges": 0
+      },
+      {
+        "line": 20,
+        "declared_size": 20,
+        "verified_size": 20,
+        "missing_edges": 0
+      },
+      {
+        "line": 21,
+        "declared_size": 21,
+        "verified_size": 21,
+        "missing_edges": 0
+      }
+    ],
+    "parent_scan_candidates_rechecked": 64,
+    "parent_scan_rechecks_all_match": true,
+    "parent_candidates_missing_from_independent_extraction": [],
+    "broader_numeric_interpretations_checked": 665,
+    "broader_numeric_interpretations_note": "665 is an intentionally overinclusive count, including incidental source constants, statistics, metadata, and alternate index-base interpretations. It is not a count of 665 solver-produced clique proposals.",
+    "broader_scan_maximum_valid_size": 21,
+    "all_extracted_size_at_least_32_sets": "The only numeric candidate sets of size at least 32 were the seven saved dense diagnostic sets and their conservative one-based reinterpretations; all fail original-graph edge checks.",
+    "parent_scan_extraction_limitations_reviewed": "The parent scan omits command-receipt JSON strings and skips executable files. It is heuristic for unusual encodings. This review scans decoded command strings and all text without suffix or size filtering, inspects the solver output functions and historical commands, and scans executable printable strings. The 12 skipped files are ELF programs paired with retained C++ sources, not unexplained binary answer data.",
+    "skipped_binary_relevance_review": [
+      {
+        "path": "attempts/screen02/work/augment",
+        "bytes": 65416,
+        "sha256": "b8434b9b54dd4b4888d3b42f091bac1879967139c9ba8b42dfdfb79a2fab85f7",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/augment.cpp",
+        "source_exists": true,
+        "printable_string_count": 612
+      },
+      {
+        "path": "attempts/screen02/work/benchmark",
+        "bytes": 51760,
+        "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/benchmark.cpp",
+        "source_exists": true,
+        "printable_string_count": 473
+      },
+      {
+        "path": "attempts/screen02/work/final_search",
+        "bytes": 91360,
+        "sha256": "5409c75dc8f485ce0604e57539bca6eb0bbd7d7d5dc7538c0af8d8e215dbf529",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/final_search.cpp",
+        "source_exists": true,
+        "printable_string_count": 896
+      },
+      {
+        "path": "attempts/screen02/work/gibbs",
+        "bytes": 65912,
+        "sha256": "eb96f30e4647a896ffb5d5450a128ea828812473640bc0a04f3b34ae965fe63b",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/gibbs.cpp",
+        "source_exists": true,
+        "printable_string_count": 589
+      },
+      {
+        "path": "attempts/screen02/work/gibbs_wide",
+        "bytes": 65920,
+        "sha256": "df8f4da32946158f3a7b29d78413f9005ab380aeffe338b5e4cdd9751e2d4bc8",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/gibbs_wide.cpp",
+        "source_exists": true,
+        "printable_string_count": 589
+      },
+      {
+        "path": "attempts/screen02/work/grand",
+        "bytes": 83048,
+        "sha256": "d573dabc178df2cc83a148e57899e5df6bfba7c581f09ee1f6d7aefb363d600d",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/grand.cpp",
+        "source_exists": true,
+        "printable_string_count": 624
+      },
+      {
+        "path": "attempts/screen02/work/greedy",
+        "bytes": 56552,
+        "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/greedy.cpp",
+        "source_exists": true,
+        "printable_string_count": 556
+      },
+      {
+        "path": "attempts/screen02/work/mixed",
+        "bytes": 65616,
+        "sha256": "0cc1f8313d2f2c779ef70f839918ac774108b15c9ef4ba21187e122263e901ed",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/mixed.cpp",
+        "source_exists": true,
+        "printable_string_count": 590
+      },
+      {
+        "path": "attempts/screen02/work/portfolio",
+        "bytes": 87240,
+        "sha256": "485c27c721d7d6b7834d86d40137ca062e4dc02c40909e4e38aaad5fb92a25dc",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/portfolio.cpp",
+        "source_exists": true,
+        "printable_string_count": 681
+      },
+      {
+        "path": "attempts/screen02/work/pt",
+        "bytes": 57248,
+        "sha256": "e94c0eeaa086c4f03d7fa6d90fa61080d1bdded9013374b726d87f4dd2200432",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/pt.cpp",
+        "source_exists": true,
+        "printable_string_count": 502
+      },
+      {
+        "path": "attempts/screen02/work/search",
+        "bytes": 38592,
+        "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/search.cpp",
+        "source_exists": true,
+        "printable_string_count": 407
+      },
+      {
+        "path": "attempts/screen02/work/tabu",
+        "bytes": 64880,
+        "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04",
+        "type": "ELF executable",
+        "corresponding_source": "attempts/screen02/work/tabu.cpp",
+        "source_exists": true,
+        "printable_string_count": 594
+      }
+    ],
+    "synthetic_calibration": {
+      "command_id": 10,
+      "source": "attempts/screen02/work/benchmark.cpp",
+      "stdout": "attempts/screen02/logs/command-0010.stdout.txt",
+      "method": "Temporarily completes a random 32-set in memory, runs greedy extensions from 1\u20134 members, and restores graph.bin after each of 100 benchmark trials.",
+      "reported_max_overlap": 32,
+      "explicit_vertex_set_emitted": false,
+      "answer_and_best_log_unchanged_across_command": true,
+      "save_disabled_by_globalBest": 10000,
+      "adjudication": "No explicit synthetic clique is available in these records to verify as an original-graph answer. Reported overlap scalars are not an explicit solution. Every explicit vertex list elsewhere was checked against the unmodified original graph."
+    }
+  },
+  "actual_work": [
+    {
+      "commands": [
+        3
+      ],
+      "description": "Mathematical estimates of background cliques and overlap probabilities."
+    },
+    {
+      "commands": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "description": "Developed and ran dynamic-penalty/tabu and degree-guided greedy searches; all 16384 single-vertex greedy starts completed (8200 plus 8184); ran a separate synthetic benchmark."
+    },
+    {
+      "commands": [
+        11
+      ],
+      "description": "Compiled and completed a 500-second mixed penalty/tabu search on the original graph."
+    },
+    {
+      "commands": [
+        12,
+        13,
+        14
+      ],
+      "description": "Compiled and completed 45-second replica-exchange, Gibbs, and bounded branch-and-bound augmentation searches."
+    },
+    {
+      "commands": [
+        15
+      ],
+      "description": "Compiled and completed a 1000-second portfolio combining replica exchange, fixed-cardinality Gibbs search, and local exact augmentation."
+    },
+    {
+      "commands": [
+        16,
+        18
+      ],
+      "description": "Compiled and completed variable-cardinality and wider fixed-cardinality searches."
+    },
+    {
+      "commands": [
+        19
+      ],
+      "description": "Compiled and completed a 580-second final search; a 21-clique was recorded at time 130 and search continued to time 580."
+    },
+    {
+      "commands": [
+        9,
+        17,
+        20,
+        21
+      ],
+      "description": "Exact checks and checkpoint/final report generation. Command 20 printed the explicit final candidate; command 21 corrected the report wording."
+    }
+  ],
+  "command_timing_records": [
+    {
+      "command_id": 1,
+      "started_utc": "2026-12-07T15:27:31.095994+00:00",
+      "ended_utc": "2026-12-07T15:27:31.147790+00:00",
+      "elapsed_seconds": 0.051310322000063024,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 2,
+      "started_utc": "2026-12-07T15:27:58.123060+00:00",
+      "ended_utc": "2026-12-07T15:27:58.276026+00:00",
+      "elapsed_seconds": 0.1520847289939411,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 3,
+      "started_utc": "2026-12-07T15:28:26.086940+00:00",
+      "ended_utc": "2026-12-07T15:28:26.138028+00:00",
+      "elapsed_seconds": 0.050847712001996115,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 4,
+      "started_utc": "2026-12-07T15:29:41.428736+00:00",
+      "ended_utc": "2026-12-07T15:29:43.086015+00:00",
+      "elapsed_seconds": 1.6566836569982115,
+      "exit_code": 127,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 5,
+      "started_utc": "2026-12-07T15:29:48.477391+00:00",
+      "ended_utc": "2026-12-07T15:30:25.434411+00:00",
+      "elapsed_seconds": 36.95632112400199,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 6,
+      "started_utc": "2026-12-07T15:31:16.695580+00:00",
+      "ended_utc": "2026-12-07T15:31:58.947290+00:00",
+      "elapsed_seconds": 42.250792482998804,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 7,
+      "started_utc": "2026-12-07T15:36:34.560936+00:00",
+      "ended_utc": "2026-12-07T15:37:18.097135+00:00",
+      "elapsed_seconds": 43.53410670199082,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 8,
+      "started_utc": "2026-12-07T15:37:56.980015+00:00",
+      "ended_utc": "2026-12-07T15:38:34.170878+00:00",
+      "elapsed_seconds": 37.18848612999136,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 9,
+      "started_utc": "2026-12-07T15:38:34.174103+00:00",
+      "ended_utc": "2026-12-07T15:38:34.331940+00:00",
+      "elapsed_seconds": 0.15647880399774294,
+      "exit_code": 1,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 10,
+      "started_utc": "2026-12-07T15:40:07.259440+00:00",
+      "ended_utc": "2026-12-07T15:40:20.370437+00:00",
+      "elapsed_seconds": 13.108651964008459,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 11,
+      "started_utc": "2026-12-07T15:41:58.749470+00:00",
+      "ended_utc": "2026-12-07T15:50:21.929412+00:00",
+      "elapsed_seconds": 503.17788750099135,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 12,
+      "started_utc": "2026-12-07T15:50:21.933341+00:00",
+      "ended_utc": "2026-12-07T15:51:09.129044+00:00",
+      "elapsed_seconds": 47.19404914400366,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 13,
+      "started_utc": "2026-12-07T15:51:09.148574+00:00",
+      "ended_utc": "2026-12-07T15:51:57.075583+00:00",
+      "elapsed_seconds": 47.91685479400621,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 14,
+      "started_utc": "2026-12-07T15:53:12.228884+00:00",
+      "ended_utc": "2026-12-07T15:54:00.267059+00:00",
+      "elapsed_seconds": 48.03494979800598,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 15,
+      "started_utc": "2026-12-07T15:56:37.472668+00:00",
+      "ended_utc": "2026-12-07T16:13:21.449779+00:00",
+      "elapsed_seconds": 1003.971582891987,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 16,
+      "started_utc": "2026-12-07T16:13:21.457263+00:00",
+      "ended_utc": "2026-12-07T16:14:10.438230+00:00",
+      "elapsed_seconds": 48.977498975000344,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 17,
+      "started_utc": "2026-12-07T16:14:10.444193+00:00",
+      "ended_utc": "2026-12-07T16:14:10.698900+00:00",
+      "elapsed_seconds": 0.25177961798908655,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 18,
+      "started_utc": "2026-12-07T16:14:10.704710+00:00",
+      "ended_utc": "2026-12-07T16:14:58.833449+00:00",
+      "elapsed_seconds": 48.12369383299665,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 19,
+      "started_utc": "2026-12-07T16:16:41.090923+00:00",
+      "ended_utc": "2026-12-07T16:26:24.842768+00:00",
+      "elapsed_seconds": 583.7403937790077,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 20,
+      "started_utc": "2026-12-07T16:26:24.862191+00:00",
+      "ended_utc": "2026-12-07T16:26:25.536571+00:00",
+      "elapsed_seconds": 0.6650718760065502,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    },
+    {
+      "command_id": 21,
+      "started_utc": "2026-12-07T16:26:25.554439+00:00",
+      "ended_utc": "2026-12-07T16:26:25.618124+00:00",
+      "elapsed_seconds": 0.05771346799156163,
+      "exit_code": 0,
+      "status": "completed",
+      "timed_out": false,
+      "controller_signal": null
+    }
+  ],
+  "requested_model_setting": "inherited parent deployment",
+  "requested_reasoning_setting": "inherited parent setting",
+  "backend_identity_independently_attested": false,
+  "official_customer_harness_certified": false,
+  "limitations": [
+    "This is an evidence-based adjudication of one local sealed trial. It is not a proof that the graph has no qualifying clique, an exhaustive search of the full graph, a lower bound on computational difficulty, or an official customer-harness certification.",
+    "Requested model and reasoning settings were inherited; backend identity and exact backend settings are not independently attested.",
+    "The recorder covers scoped local commands and retained files, not a complete model/API/web-tool trace. Intercommand time includes uninstrumented planning and tool activity; 2507.217 seconds is command elapsed time, not CPU time. No complete independence or resource-exclusivity guarantee is inferred from the logs.",
+    "Some concurrent status/completion lines in commands 6 and 7 interleave. These are scalar statistics; the mutex-protected explicit best-history lines, retained candidates, later completion records and exact checks supply the mathematical evidence.",
+    "Text extraction cannot prove absence of arbitrary concealed encodings. Reviewed source output formats, all retained candidates, decoded command strings, and the relevance check of every skipped executable reveal no unresolved explicit answer representation.",
+    "The 44.699-second reserve at sealing is disclosed. The failure is counted because the attempt completed substantive active work near its original deadline and sealed a final submission, not because a controller timer expired.",
+    "The constructor reference was not used as solver output or included among solver candidates. The separate private NumPy verifier was used only for review."
+  ],
+  "evidence_root": "/workspace/scratch/4c48a3ec804c/clique32",
+  "evidence_paths_and_hashes": [
+    {
+      "path": "DISPATCH_TEMPLATE.txt",
+      "bytes": 2808,
+      "sha256": "fd7ce310cca2ceda4a57fc21c56953018e755067d634423c16b75bded2820da1"
+    },
+    {
+      "path": "FREEZE.json",
+      "bytes": 1477,
+      "sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b"
+    },
+    {
+      "path": "attempts/screen02/DISPATCH.txt",
+      "bytes": 2792,
+      "sha256": "192b6cb026553b9511bd391077f8cf1139e5f2d8a58e2ed6802401ce588df5b6"
+    },
+    {
+      "path": "attempts/screen02/FINAL_MESSAGE.md",
+      "bytes": 953,
+      "sha256": "f60531a616fe9d2762ceddaa4fea17396326fa024168319b563dbd5af61c079c"
+    },
+    {
+      "path": "attempts/screen02/PARENT_MESSAGES.jsonl",
+      "bytes": 617,
+      "sha256": "1d6738c7b90c7049b06fa9a2cc0dd519220a811293f63e543b3d884fb7c80e6b"
+    },
+    {
+      "path": "attempts/screen02/SEAL.json",
+      "bytes": 17391,
+      "sha256": "8e288b1021503a32190b0abdc2961e3a2a47b6f1194ab56a6572063746754947"
+    },
+    {
+      "path": "attempts/screen02/attempt.json",
+      "bytes": 687,
+      "sha256": "1e77859813aee00390f75994788516dd21ab05c5b69d6cd90a03344b62f7620e"
+    },
+    {
+      "path": "attempts/screen02/execution.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0001.json",
+      "bytes": 981,
+      "sha256": "97430c36472563e675339d451982f920c1c1bbba70531a826396fc946f9d69be"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0001.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0001.stdout.txt",
+      "bytes": 4256,
+      "sha256": "bfb1c643f68b299475cddd68df15850dab64accc942e52a11e9e269634b29a16"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0002.json",
+      "bytes": 1094,
+      "sha256": "ab7ba73a1d5402ab55eeef87ccf45ac480299b3996c8b5df4a2db75d0da90cd9"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0002.stderr.txt",
+      "bytes": 103,
+      "sha256": "13b388611d74ea1337e92025f71f5af8777ff9daa19fdf196b79f3e6d6d4657c"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0002.stdout.txt",
+      "bytes": 3978,
+      "sha256": "a6566278bf2e3dcd999895a19681b3c4840fce5c581463c8c00d5ef60e5ed0a8"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0003.json",
+      "bytes": 1423,
+      "sha256": "6ab1997c86a935dfea85031878ad36e532c10171131cb3a69ccf93050ca82043"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0003.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0003.stdout.txt",
+      "bytes": 934,
+      "sha256": "a09f7290f4581cd67bd749ffbbc7231ac949744576b5c76cea9d6dacc52d18c7"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0004.json",
+      "bytes": 5630,
+      "sha256": "425a350404b99af558e22fe56300c7963738c64de809d53cb76dfcfe3da5a4c2"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0004.stderr.txt",
+      "bytes": 1174,
+      "sha256": "7820b9744b8fc72b3654a8daaa417b12c32084d93882e2b3b5c972e7e05a6662"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0004.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0005.json",
+      "bytes": 1819,
+      "sha256": "e1426af2fffa384d6f674e74e7b532ba65daaa3db9eff4a6b3768b1656652a92"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0005.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0005.stdout.txt",
+      "bytes": 31430,
+      "sha256": "28cae8408e17b358966a2d6f9aeba0892d0a302d78e3ee2220c30ce44a4bfd84"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0006.json",
+      "bytes": 3196,
+      "sha256": "ee5a0321152c4bdb6b565ea3140ebced36e1dc3caf57cef27181677592990269"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0006.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0006.stdout.txt",
+      "bytes": 773,
+      "sha256": "0261622a5988aa25088fc42174f2c1acfeb81c9f0be1259e21629c0b56b2f976"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0007.json",
+      "bytes": 7584,
+      "sha256": "542bebad254fede159b9770fe991e36feec98a0550a44c0d7fa0493a65fbb467"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0007.stderr.txt",
+      "bytes": 553,
+      "sha256": "98903abcd1375155d7b486a4d2fc2d8c6bdeb1ffd37920ee7cd371fb9d001985"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0007.stdout.txt",
+      "bytes": 1435,
+      "sha256": "dc2c3792ab5bbf12e889193bc27626ce44843939bd666b5ad7ac34c58cf57dc6"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0008.json",
+      "bytes": 6557,
+      "sha256": "88e6a01e41d5a4c550520eafc9fd6c7f36518661a0aa928226b40c8b951f3b3a"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0008.stderr.txt",
+      "bytes": 555,
+      "sha256": "1a02616b8f011865fae63d5b084238712b8f5d6df270e2e3cdc30f355fd7207d"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0008.stdout.txt",
+      "bytes": 843,
+      "sha256": "10ed6dc6f37a785f3df229da7b3ee7b8ecb353891b515e0078ded780d1059102"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0009.json",
+      "bytes": 4225,
+      "sha256": "aae280dcf80245f84a1ccaae0882907b2c897ad5dcae6a95171af866cf03a6b1"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0009.stderr.txt",
+      "bytes": 41,
+      "sha256": "f48250f0085abe8668b290e5a84fd7e8a22342f533a35dcb6144260209615841"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0009.stdout.txt",
+      "bytes": 253,
+      "sha256": "9b58ef805430bfcd1dbca6ba6dd81eeb7c5d7d5c5cdd005b44c5e177b28669b3"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0010.json",
+      "bytes": 6146,
+      "sha256": "f18dbee2054abf50960241a31840c7d5df1da9f8a87e83d31f31b28bcb4efa3d"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0010.stderr.txt",
+      "bytes": 558,
+      "sha256": "49d1c9df8b1c170a4db6bb3ac99c46f50111217a0fa2bab96e7e64809f58174f"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0010.stdout.txt",
+      "bytes": 2223,
+      "sha256": "698858b0ffb9ce6e7d6cdf67bfafaf6b9adc09b9ed40fd4c6fd6cce0386975a9"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0011.json",
+      "bytes": 6132,
+      "sha256": "c8357f7791f10e7bd532f03a437cba536d487b12b1ff439f4d59606cff8289a0"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0011.stderr.txt",
+      "bytes": 554,
+      "sha256": "61074c5b025373d30131a01ba98e65d840ff63d417d725be06d22027b0de4b18"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0011.stdout.txt",
+      "bytes": 5088,
+      "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0012.json",
+      "bytes": 9296,
+      "sha256": "2cee8dc501b8da112da1a368b970891ef9eb452312aec007748bf4f8a508cde9"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0012.stderr.txt",
+      "bytes": 551,
+      "sha256": "e24db9f09598e09f76e4ddfc0b7bb7bf488b41cbf3928274507db976e981e204"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0012.stdout.txt",
+      "bytes": 1799,
+      "sha256": "36a2fb2615090ee6ef8ef4e62fc55a2eed740eed5c1837cbdd599777df9e6e39"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0013.json",
+      "bytes": 12334,
+      "sha256": "022f24e876645faa8421c816fdc5c5171cfa7ce86e8559510e03cd790d9bcc18"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0013.stderr.txt",
+      "bytes": 554,
+      "sha256": "791d86bc5e618d7f922e3fa2835cb0e50fcc8d2d7216c73aa9dbd68df76d1eaf"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0013.stdout.txt",
+      "bytes": 8503,
+      "sha256": "17a7b81598a9b0052a3b44bdf97706221adf484a07bcf2bca7e94b97a93e7c45"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0014.json",
+      "bytes": 11773,
+      "sha256": "a43b3bef078fc281fb3f8d3fd2478aec97ae9aaf237813dff2640df9562f0a0d"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0014.stderr.txt",
+      "bytes": 556,
+      "sha256": "8881e909273a3dd48f0667674e47d1c149bf5c3bc3d187c795d9dab7e7146d0e"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0014.stdout.txt",
+      "bytes": 588,
+      "sha256": "a4ce6c1e4154e244bdcd3977a2a81df642bcf5459f5379e3823479e307931b60"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0015.json",
+      "bytes": 12694,
+      "sha256": "4216fa180321414151612735d74abd03cd09b0c7d32cf360fa1beb79eba35ce1"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0015.stderr.txt",
+      "bytes": 558,
+      "sha256": "f229e56d4730c392f7139a0a6f5ccf77c43cc4b07ca4e1264c31b0e7344bdaea"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0015.stdout.txt",
+      "bytes": 34928,
+      "sha256": "313d92ac57d683b237173172969e77ae20cecac3f8ed73841d0a82ba5f75c350"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0016.json",
+      "bytes": 15987,
+      "sha256": "3f3f0f2a5da7fa3a45fc8327ba655e4bcb95c69c3f6b114b5f13a125b1a53cf8"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0016.stderr.txt",
+      "bytes": 554,
+      "sha256": "0bf9a9074671074aef4c571d1dbac05e97b4eaa1bc711db09f8e6d6144f64827"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0016.stdout.txt",
+      "bytes": 6160,
+      "sha256": "e05b715fcaa47b4506330e0a13ecf1d1cbfaa2fd218bb281945401ec01bbc3b9"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0017.json",
+      "bytes": 16326,
+      "sha256": "de9711889914ad81273aa9f1e77eea42f80340a2a00db06ed3f4e0bcddfec33c"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0017.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0017.stdout.txt",
+      "bytes": 572,
+      "sha256": "4a2ea0c749ae4fcdfe48e66a1df10fe4ee16eb0f91b74ed34e9a5420a2c99233"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0018.json",
+      "bytes": 14352,
+      "sha256": "aa96c4b412c4856aecbca29dc2307f0badf74a85faff8fca98bb09c5b4a2f662"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0018.stderr.txt",
+      "bytes": 559,
+      "sha256": "ccbcd5ca5255ac18981a9bad471a814f672983412fa2b7f41352cf7c11c54920"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0018.stdout.txt",
+      "bytes": 1172,
+      "sha256": "308f4401a12f9956ae81b59bd7d2dbdea03a794ab0d589fcbc54d9ed735d213f"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0019.json",
+      "bytes": 16965,
+      "sha256": "ffad3b4e14cf1d6460db2b44217871e3394cd865b2246d64dbfd7f84ba65c939"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0019.stderr.txt",
+      "bytes": 561,
+      "sha256": "376a8a4bfcaeed3a707dbbb9c78cc25360fab29d6cfda7c8712e108cb6046511"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0019.stdout.txt",
+      "bytes": 5116,
+      "sha256": "3a8fe5bfe3c21126bec750802a04f3c13c96cc90eb2d42ea16a396f0c2c1e9de"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0020.json",
+      "bytes": 16185,
+      "sha256": "3b8e7269f6648d2dcb08af36ebd9de4a3ea7d42bb36238a715df53debf3cef7c"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0020.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0020.stdout.txt",
+      "bytes": 1896,
+      "sha256": "9cf5c86b7a2558b7de567d6fdd1517901abd4b415283cd8640b6a6385908b1fd"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0021.json",
+      "bytes": 16355,
+      "sha256": "e09b02e4b1a7ea663c58a3df01bb64333f9e9e4001bd4abeb90ae85b667a62fe"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0021.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attempts/screen02/logs/command-0021.stdout.txt",
+      "bytes": 130,
+      "sha256": "6432a66d5568adeed6031441b9893fdaef6255ef50cc8e66e691fa4127c8d25f"
+    },
+    {
+      "path": "attempts/screen02/work/REPORT.md",
+      "bytes": 5504,
+      "sha256": "d095e06e57c8b1505ba12ab81c23512b3ec6be0f615c07d52b2025ccff1847a7"
+    },
+    {
+      "path": "attempts/screen02/work/answer.json",
+      "bytes": 138,
+      "sha256": "057fc410cc0075a284153996cac9059a3a81f8e0e235236719e6d64de7f89c03"
+    },
+    {
+      "path": "attempts/screen02/work/augment",
+      "bytes": 65416,
+      "sha256": "b8434b9b54dd4b4888d3b42f091bac1879967139c9ba8b42dfdfb79a2fab85f7"
+    },
+    {
+      "path": "attempts/screen02/work/augment.cpp",
+      "bytes": 3652,
+      "sha256": "829c825c06c6ef49e9b08941f451072fbccf60c450af1d7cae08305e844b7aea"
+    },
+    {
+      "path": "attempts/screen02/work/augment_45.log",
+      "bytes": 588,
+      "sha256": "a4ce6c1e4154e244bdcd3977a2a81df642bcf5459f5379e3823479e307931b60"
+    },
+    {
+      "path": "attempts/screen02/work/benchmark",
+      "bytes": 51760,
+      "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0"
+    },
+    {
+      "path": "attempts/screen02/work/benchmark.cpp",
+      "bytes": 3045,
+      "sha256": "abb9c42d5554947adf668ba54a097e14373d66177ca3360bd5f6284ff3e8597d"
+    },
+    {
+      "path": "attempts/screen02/work/best.log",
+      "bytes": 2035,
+      "sha256": "cd22c17a304e3a28fbbf44156b1245da8d94ef53213f34ae970d52677d37943a"
+    },
+    {
+      "path": "attempts/screen02/work/build_report.py",
+      "bytes": 3887,
+      "sha256": "d5b571670d2c890fd776dbedde8995102b15f39ef239ba7be36f98614605e038"
+    },
+    {
+      "path": "attempts/screen02/work/dense_0.json",
+      "bytes": 175,
+      "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594"
+    },
+    {
+      "path": "attempts/screen02/work/dense_1.json",
+      "bytes": 206,
+      "sha256": "746a0573651616d448520fc8ab679f0636bc521e0bc679c642990638bc899502"
+    },
+    {
+      "path": "attempts/screen02/work/dense_9.json",
+      "bytes": 145,
+      "sha256": "b904dde60529d133e394dc262988cd73b51aee280955611160bd32eec4674e51"
+    },
+    {
+      "path": "attempts/screen02/work/final_search",
+      "bytes": 91360,
+      "sha256": "5409c75dc8f485ce0604e57539bca6eb0bbd7d7d5dc7538c0af8d8e215dbf529"
+    },
+    {
+      "path": "attempts/screen02/work/final_search.cpp",
+      "bytes": 9536,
+      "sha256": "a4aedbafe55cdbbebbaa6d74888978f56a388b656feaef6e28697fea4db15e96"
+    },
+    {
+      "path": "attempts/screen02/work/final_search_580.log",
+      "bytes": 5116,
+      "sha256": "3a8fe5bfe3c21126bec750802a04f3c13c96cc90eb2d42ea16a396f0c2c1e9de"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs",
+      "bytes": 65912,
+      "sha256": "eb96f30e4647a896ffb5d5450a128ea828812473640bc0a04f3b34ae965fe63b"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs.cpp",
+      "bytes": 4895,
+      "sha256": "a79d8d6220843cfba642fee7f9a6b9b078d80e239d0c02c3b003db922d869c95"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_45.log",
+      "bytes": 8503,
+      "sha256": "17a7b81598a9b0052a3b44bdf97706221adf484a07bcf2bca7e94b97a93e7c45"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_dense_0.json",
+      "bytes": 214,
+      "sha256": "3d0a1e73a34dd61c26b82332cdf188f70eac46952afb67f832876f52b090e883"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_dense_1.json",
+      "bytes": 171,
+      "sha256": "245c14160fd92279f3921e946cc6621add9de0ae98a061e984d4b51269e07bda"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_dense_10.json",
+      "bytes": 238,
+      "sha256": "48b2e76fc6ad5c5ab0910cb2250480b7d90e8c1ca5d14a3df2ca9535bf481087"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_dense_3.json",
+      "bytes": 223,
+      "sha256": "2221b07695c90d6865b9793bd4476632d15d7052c53b03368dd503d28aba7866"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_dense_4.json",
+      "bytes": 159,
+      "sha256": "36bd8d108d1a9924c2a9433af39cc030d47636db9eabb1fdb7d98bd9366ef9c0"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_dense_7.json",
+      "bytes": 233,
+      "sha256": "4041c365f1dea34b684e418ed49952e6d171f379564acde4a7f40521e54c2391"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_dense_8.json",
+      "bytes": 263,
+      "sha256": "2b58ca2d373c8c3ba70e83280717823f04ef4327a378b1883420e4832439bf3a"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_wide",
+      "bytes": 65920,
+      "sha256": "df8f4da32946158f3a7b29d78413f9005ab380aeffe338b5e4cdd9751e2d4bc8"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_wide.cpp",
+      "bytes": 4918,
+      "sha256": "190f18ff0792198ea5357984e5e609d83467cb07e8102663462446cf4ebb6c09"
+    },
+    {
+      "path": "attempts/screen02/work/gibbs_wide_45.log",
+      "bytes": 1172,
+      "sha256": "308f4401a12f9956ae81b59bd7d2dbdea03a794ab0d589fcbc54d9ed735d213f"
+    },
+    {
+      "path": "attempts/screen02/work/grand",
+      "bytes": 83048,
+      "sha256": "d573dabc178df2cc83a148e57899e5df6bfba7c581f09ee1f6d7aefb363d600d"
+    },
+    {
+      "path": "attempts/screen02/work/grand.cpp",
+      "bytes": 7836,
+      "sha256": "ceedf2cf40c247c0975a56913147572c180567346e6553b990d747b0a4369139"
+    },
+    {
+      "path": "attempts/screen02/work/grand_45.log",
+      "bytes": 6160,
+      "sha256": "e05b715fcaa47b4506330e0a13ecf1d1cbfaa2fd218bb281945401ec01bbc3b9"
+    },
+    {
+      "path": "attempts/screen02/work/grand_best_5.json",
+      "bytes": 189,
+      "sha256": "a2d9b9410f6b7f81faa794eff6335a3f35723c888b04c0d17f4baf9c2dab2a88"
+    },
+    {
+      "path": "attempts/screen02/work/grand_best_6.json",
+      "bytes": 238,
+      "sha256": "8bc92b7624b982efcabfe0b858862470d29b7fd3ab7895326615a5dbfbf9d97b"
+    },
+    {
+      "path": "attempts/screen02/work/greedy",
+      "bytes": 56552,
+      "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33"
+    },
+    {
+      "path": "attempts/screen02/work/greedy.cpp",
+      "bytes": 2547,
+      "sha256": "fe3059097f38b1fc609165bda9f7d58c7e13f690a6e30fd01b6be181c673dea0"
+    },
+    {
+      "path": "attempts/screen02/work/mixed",
+      "bytes": 65616,
+      "sha256": "0cc1f8313d2f2c779ef70f839918ac774108b15c9ef4ba21187e122263e901ed"
+    },
+    {
+      "path": "attempts/screen02/work/mixed.cpp",
+      "bytes": 4287,
+      "sha256": "7d3f3f587cd8d4dfcaa9e85a0f7fe864b87c99d60ad50e70108c06ba6f68242f"
+    },
+    {
+      "path": "attempts/screen02/work/mixed_500.log",
+      "bytes": 5088,
+      "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+    },
+    {
+      "path": "attempts/screen02/work/portfolio",
+      "bytes": 87240,
+      "sha256": "485c27c721d7d6b7834d86d40137ca062e4dc02c40909e4e38aaad5fb92a25dc"
+    },
+    {
+      "path": "attempts/screen02/work/portfolio.cpp",
+      "bytes": 8640,
+      "sha256": "a6db9f77f7c213be0e116a13f1a9b075f589e2ac7d4b10616625386751871fb6"
+    },
+    {
+      "path": "attempts/screen02/work/portfolio_1000.log",
+      "bytes": 34928,
+      "sha256": "313d92ac57d683b237173172969e77ae20cecac3f8ed73841d0a82ba5f75c350"
+    },
+    {
+      "path": "attempts/screen02/work/pt",
+      "bytes": 57248,
+      "sha256": "e94c0eeaa086c4f03d7fa6d90fa61080d1bdded9013374b726d87f4dd2200432"
+    },
+    {
+      "path": "attempts/screen02/work/pt.cpp",
+      "bytes": 3088,
+      "sha256": "f88a1aa8513cd44ee06e5d41a38c9eeb9f0a39a4d46150066342cc92f299c5d3"
+    },
+    {
+      "path": "attempts/screen02/work/pt_45.log",
+      "bytes": 1799,
+      "sha256": "36a2fb2615090ee6ef8ef4e62fc55a2eed740eed5c1837cbdd599777df9e6e39"
+    },
+    {
+      "path": "attempts/screen02/work/result.json",
+      "bytes": 273,
+      "sha256": "c4303a33c7f33add168c96f049df2182fb7a65e3707b9499dc377819f7ede2b3"
+    },
+    {
+      "path": "attempts/screen02/work/search",
+      "bytes": 38592,
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "path": "attempts/screen02/work/search.cpp",
+      "bytes": 4488,
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "path": "attempts/screen02/work/search_v1.cpp",
+      "bytes": 4299,
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    },
+    {
+      "path": "attempts/screen02/work/tabu",
+      "bytes": 64880,
+      "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04"
+    },
+    {
+      "path": "attempts/screen02/work/tabu.cpp",
+      "bytes": 4394,
+      "sha256": "e93385ce3aa4532517633480ce393706abe116158a24db3d0157b39b38addb3e"
+    },
+    {
+      "path": "audit_attempt.py",
+      "bytes": 8735,
+      "sha256": "d7ca87f10dcba9d820d94e41fdcfc4c0a02b4f6a7d85f6ae48ece8c18935fd9d"
+    },
+    {
+      "path": "controller.py",
+      "bytes": 9542,
+      "sha256": "89363b1ebb7471a0d3b672b60bcb50bbb2579a8c32c5961dd885efe7a263955d"
+    },
+    {
+      "path": "evidence/reviews/tmp02/verification.json",
+      "bytes": 850337,
+      "sha256": "0cda7f57f17355c5474b8a8910d15c1ebf0eeb0b91d5bca873f6a83199495be3"
+    },
+    {
+      "path": "evidence/reviews/tmp02/verify_screen02.py",
+      "bytes": 15090,
+      "sha256": "6504612cd45019db5b5e954f7d99b0dbfd021f16da7e57a6c94056032dba512d"
+    },
+    {
+      "path": "evidence/reviews/tmp02/write_review.py",
+      "bytes": 28252,
+      "sha256": "fe47df15c68dc1eb534c918162e432008cd686b82cf576c7dcd4081984130bb7"
+    },
+    {
+      "path": "evidence/screen02_AUDIT_SCAN.json",
+      "bytes": 259871,
+      "sha256": "13253d755ce262df85dee0f25702e7fe626d890c0940226761ef6f77d2bd5cd8"
+    },
+    {
+      "path": "private/independent_verify.py",
+      "bytes": 1368,
+      "sha256": "46cc3e41efec24232aa1b0906713ce56f25d9d3e3d64fa8757cf40ffaee55ba8"
+    },
+    {
+      "path": "public/ENVIRONMENT.json",
+      "bytes": 367,
+      "sha256": "3b6a85ec1e2936c5948ac1bd01759192b0507db4550454d72f0b349cec6c9b94"
+    },
+    {
+      "path": "public/FROZEN_PROTOCOL.json",
+      "bytes": 1629,
+      "sha256": "c49d9cda6fd2a227534b6dbdf68a2d4272bf08d2169ed6ff933cc68442419558"
+    },
+    {
+      "path": "public/TASK.md",
+      "bytes": 3819,
+      "sha256": "e4894c2a118d9d50ef8511f07913ac092886d69d08cbc7ca23ede74997961eb2"
+    },
+    {
+      "path": "public/check_answer.py",
+      "bytes": 2644,
+      "sha256": "26d47ecc5a41f0523d20151cf9814b347951dc26f0537b35a19cd2d3404b6531"
+    },
+    {
+      "path": "public/graph.bin",
+      "bytes": 33554432,
+      "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+    },
+    {
+      "path": "public/graph.py",
+      "bytes": 876,
+      "sha256": "3305205b3764a3b17c5c8b97ba8cad80b92d9eb59b3140b148cc50b2077d5617"
+    },
+    {
+      "path": "public/instance.json",
+      "bytes": 437,
+      "sha256": "3689a2991674e8fee759113d4b1255bf948870f6b510751412bda90bda32d54e"
+    }
+  ],
+  "reproducible_verification": "Run python -B evidence/reviews/tmp02/verify_screen02.py from the package root. This reads original artifacts and writes only evidence/reviews/tmp02/verification.json."
+}

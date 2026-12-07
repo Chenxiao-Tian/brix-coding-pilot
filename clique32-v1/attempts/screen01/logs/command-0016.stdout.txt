@@ -1,0 +1,8 @@
+SIM 449 n 2024 lambda 0.644604 peak128 3 peak29 1
+SIM 450 n 2051 lambda 0.640347 peak128 1 peak29 0
+SIM 451 n 2024 lambda 0.644604 peak128 6 peak29 2
+SIMDONE total 451 >=17 49 >=22 40 iterations 9020
+SIM 1523 n 1013 lambda 0.879738 peak128 28 peak29 28
+SIM 1524 n 992 lambda 0.889001 peak128 28 peak29 28
+SIM 1525 n 1049 lambda 0.86451 peak128 28 peak29 28
+SIMDONE total 1525 >=17 1308 >=22 1266 iterations 30500

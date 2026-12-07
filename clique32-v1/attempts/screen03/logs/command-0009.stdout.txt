@@ -1,0 +1,87 @@
+DENSE_RECORD K=22 missing=92 t=0.0132926 step=1 extracted=13
+DENSE_RECORD K=22 missing=82 t=0.0134924 step=2 extracted=15
+DENSE_RECORD K=22 missing=72 t=0.0135074 step=3 extracted=13
+DENSE_RECORD K=22 missing=63 t=0.0135187 step=4 extracted=13
+DENSE_RECORD K=22 missing=56 t=0.0135305 step=5 extracted=14
+DENSE_RECORD K=22 missing=51 t=0.0135416 step=6 extracted=13
+DENSE_RECORD K=22 missing=45 t=0.0135528 step=7 extracted=14
+DENSE_RECORD K=22 missing=39 t=0.0135676 step=8 extracted=15
+DENSE_RECORD K=22 missing=36 t=0.0135817 step=9 extracted=15
+DENSE_RECORD K=22 missing=33 t=0.0135943 step=10 extracted=14
+DENSE_RECORD K=22 missing=30 t=0.0136071 step=11 extracted=15
+DENSE_RECORD K=22 missing=28 t=0.0136194 step=12 extracted=15
+DENSE_RECORD K=22 missing=27 t=0.013631 step=13 extracted=15
+DENSE_RECORD K=22 missing=25 t=0.0136437 step=14 extracted=13
+DENSE_RECORD K=22 missing=24 t=0.0136546 step=15 extracted=13
+DENSE_RECORD K=22 missing=21 t=0.013665 step=16 extracted=13
+DENSE_RECORD K=22 missing=20 t=0.0136745 step=17 extracted=13
+DENSE_RECORD K=22 missing=18 t=0.0136861 step=19 extracted=15
+DENSE_RECORD K=22 missing=17 t=0.013697 step=21 extracted=13
+DENSE_RECORD K=22 missing=16 t=0.0137102 step=24 extracted=13
+DENSE_RECORD K=22 missing=14 t=0.013882 step=88 extracted=14
+DENSE_RECORD K=22 missing=13 t=0.0139134 step=98 extracted=15
+DENSE_RECORD K=22 missing=11 t=0.0139506 step=102 extracted=15
+DENSE_RECORD K=22 missing=10 t=0.0141077 step=163 extracted=14
+DENSE_RECORD K=22 missing=9 t=0.0145275 step=288 extracted=17
+DENSE_RECORD K=22 missing=8 t=0.0148171 step=409 extracted=17
+DENSE_RECORD K=28 missing=166 t=0.015735 step=1 extracted=14
+DENSE_RECORD K=28 missing=154 t=0.0157528 step=2 extracted=14
+DENSE_RECORD K=28 missing=144 t=0.015764 step=3 extracted=13
+DENSE_RECORD K=28 missing=135 t=0.0157772 step=4 extracted=15
+DENSE_RECORD K=28 missing=126 t=0.0157896 step=5 extracted=15
+DENSE_RECORD K=28 missing=116 t=0.0158013 step=6 extracted=14
+DENSE_RECORD K=28 missing=107 t=0.0158129 step=7 extracted=14
+DENSE_RECORD K=28 missing=99 t=0.0158244 step=8 extracted=14
+DENSE_RECORD K=28 missing=92 t=0.015837 step=9 extracted=14
+DENSE_RECORD K=28 missing=87 t=0.0158485 step=10 extracted=14
+DENSE_RECORD K=28 missing=82 t=0.0158607 step=11 extracted=14
+DENSE_RECORD K=28 missing=77 t=0.0158734 step=12 extracted=15
+DENSE_RECORD K=28 missing=72 t=0.0158868 step=13 extracted=15
+DENSE_RECORD K=28 missing=67 t=0.0158992 step=14 extracted=13
+DENSE_RECORD K=28 missing=64 t=0.01591 step=15 extracted=13
+DENSE_RECORD K=28 missing=60 t=0.0159225 step=16 extracted=12
+DENSE_RECORD K=28 missing=58 t=0.0159522 step=17 extracted=12
+DENSE_RECORD K=28 missing=55 t=0.0159663 step=18 extracted=12
+DENSE_RECORD K=28 missing=53 t=0.0159789 step=19 extracted=14
+DENSE_RECORD K=28 missing=52 t=0.0159931 step=20 extracted=14
+DENSE_RECORD K=28 missing=49 t=0.0160651 step=21 extracted=14
+DENSE_RECORD K=28 missing=48 t=0.0160918 step=22 extracted=14
+DENSE_RECORD K=28 missing=47 t=0.0161117 step=23 extracted=14
+DENSE_RECORD K=28 missing=45 t=0.0161294 step=24 extracted=14
+DENSE_RECORD K=28 missing=43 t=0.0161491 step=26 extracted=14
+DENSE_RECORD K=28 missing=42 t=0.0161718 step=27 extracted=14
+DENSE_RECORD K=28 missing=41 t=0.0161888 step=28 extracted=14
+DENSE_RECORD K=28 missing=40 t=0.0162147 step=31 extracted=16
+DENSE_RECORD K=28 missing=39 t=0.0162326 step=32 extracted=16
+DENSE_RECORD K=28 missing=38 t=0.0162511 step=33 extracted=16
+DENSE_RECORD K=28 missing=37 t=0.0162684 step=34 extracted=15
+DENSE_RECORD K=28 missing=36 t=0.0162865 step=35 extracted=15
+DENSE_RECORD K=28 missing=34 t=0.0163015 step=36 extracted=15
+DENSE_RECORD K=28 missing=33 t=0.0178045 step=602 extracted=15
+DENSE_RECORD K=28 missing=32 t=0.0251044 step=1871 extracted=15
+DENSE_RECORD K=28 missing=31 t=0.0491601 step=6397 extracted=16
+DENSE_RECORD K=28 missing=30 t=0.0586752 step=8496 extracted=16
+DENSE_RECORD K=28 missing=29 t=0.0588316 step=8550 extracted=16
+DENSE_RECORD K=22 missing=7 t=0.16417 step=25945 extracted=17
+DENSE_RECORD K=28 missing=28 t=0.273317 step=42749 extracted=17
+DENSE_RECORD K=28 missing=27 t=0.273371 step=42750 extracted=17
+DENSE_RECORD K=28 missing=26 t=0.273417 step=42755 extracted=17
+DENSE_RECORD K=28 missing=25 t=0.273435 step=42756 extracted=17
+DENSE_RECORD K=22 missing=6 t=0.555526 step=64003 extracted=18
+DENSE_RECORD K=22 missing=5 t=0.559836 step=64054 extracted=18
+DENSE_RECORD K=28 missing=24 t=8.16753 step=1185952 extracted=18
+DENSE_RECORD K=28 missing=23 t=18.0513 step=2833520 extracted=17
+DENSE_RECORD K=28 missing=22 t=18.0558 step=2833614 extracted=17
+STAT dense K=22 t=20 steps=3192032 restarts=120 missing=15 best_missing=5 clique=20
+STAT dense K=28 t=20.0036 steps=3176303 restarts=116 missing=40 best_missing=22 clique=20
+STAT dense K=22 t=40.0006 steps=6558427 restarts=245 missing=12 best_missing=5 clique=20
+STAT dense K=28 t=40.0036 steps=6513542 restarts=233 missing=37 best_missing=22 clique=20
+STAT dense K=22 t=60.001 steps=9657449 restarts=360 missing=15 best_missing=5 clique=20
+STAT dense K=28 t=60.0036 steps=9611600 restarts=340 missing=39 best_missing=22 clique=20
+DENSE_RECORD K=22 missing=4 t=72.3499 step=12880260 extracted=19
+STAT dense K=22 t=80.0014 steps=14752377 restarts=546 missing=15 best_missing=4 clique=20
+STAT dense K=28 t=80.0037 steps=14785485 restarts=527 missing=39 best_missing=22 clique=20
+STAT dense K=22 t=100.002 steps=20323504 restarts=750 missing=12 best_missing=4 clique=20
+STAT dense K=28 t=100.004 steps=20329578 restarts=726 missing=45 best_missing=22 clique=20
+DENSE_RECORD K=28 missing=21 t=116.457 step=25512102 extracted=19
+FINISHED 120.001 best=20

@@ -1,0 +1,35 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cat /task/graph.py; cat /task/check_answer.py; ls -l /work; lscpu | head -35"
+  ],
+  "command_id": 2,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 55.0,
+  "elapsed_seconds": 0.051085518003674224,
+  "ended_epoch": 1796657297.5468068,
+  "ended_utc": "2026-12-07T15:28:17.546786+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 55.0,
+  "started_epoch": 1796657297.495439,
+  "started_utc": "2026-12-07T15:28:17.495427+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 103,
+    "path": "command-0002.stderr.txt",
+    "sha256": "13b388611d74ea1337e92025f71f5af8777ff9daa19fdf196b79f3e6d6d4657c"
+  },
+  "stdout": {
+    "bytes": 3528,
+    "path": "command-0002.stdout.txt",
+    "sha256": "e954175e161b9edb02571265d5c062fcd736007944f09aaf20d10987f65f5438"
+  },
+  "timed_out": false,
+  "work_after": [],
+  "work_before": []
+}

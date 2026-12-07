@@ -1,0 +1,32 @@
+{
+  "record_type": "actual_internal_solver_environment",
+  "python": "3.12.16",
+  "architecture": "x86_64",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "system_packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "bundled_solver_packages": {
+    "z3-solver": "5.5.0.0",
+    "python-sat": "1.9.dev26",
+    "pycryptosat": "5.18.1"
+  },
+  "verification_requires": "Python standard library only",
+  "package_import_path_in_controller": [
+    "/task",
+    "/task/vendor",
+    "/deps"
+  ],
+  "thread_defaults": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "thread_defaults_overridable": true,
+  "exclusive_cpu_or_ram_reserved": false,
+  "official_customer_environment": false,
+  "portability": "Bundled solver binaries target CPython3.12 Linux x86-64; the public checker is standard-library Python."
+}

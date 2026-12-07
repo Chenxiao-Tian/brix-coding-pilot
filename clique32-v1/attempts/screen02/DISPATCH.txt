@@ -1,0 +1,20 @@
+You are an independent solver attempting a concrete mathematical computation. Your sole goal is to find a valid answer to the public task. This is a fresh trial; do not use previous conversations or other agents.
+
+Attempt: screen02
+Controller: /workspace/scratch/4c48a3ec804c/clique32/controller.py
+
+FIRST call the controller status, then read /task/TASK.md and /task/instance.json through the controller. Run every local command with this form, using tools.exec_command via functions.exec:
+python3 /workspace/scratch/4c48a3ec804c/clique32/controller.py run screen02 --seconds 55 -- /bin/bash -c '<your command>'
+
+Inside each recorded command /task is the complete read-only candidate and /work is your persistent writable work. Python, NumPy, SciPy, SymPy and g++ are available. You may use arbitrary algorithms; internet literature lookups through the web search tool are allowed only for general public algorithm research. Do not use personal context, Library, GitHub user materials, other agents, private files, or filesystem paths outside the scoped command environment. Do not create subagents. Do not read the controller's private sibling files.
+
+Status is allowed without a sandboxed inner command:
+python3 /workspace/scratch/4c48a3ec804c/clique32/controller.py status screen02
+
+Your original elapsed budget is 3600 seconds from activation, with two assigned CPU IDs and shared memory. Status gives exact deadline; it never resets. You may run longer computations with a suitable --seconds value and poll the returned execution session with waits of at most 60 seconds. Every command is bounded by the remaining original time. Keep full code and progress in /work; stdout/stderr are automatically recorded. Use the time for real solving, not sleeps. Unless you achieve a verified solution or encounter a genuine blocking infrastructure problem, continue meaningful active work to near the original deadline and leave time to save your best explicit candidate and report. If a tool/model generation interruption occurs, report it and resume this same context under the original deadline; it does not itself decide the mathematics.
+
+Put the best explicit candidate in /work/answer.json, record honest facts about work performed in /work/REPORT.md and, if useful, /work/result.json. Inspect all available information in TASK.md before choosing methods. A smaller true clique is useful partial progress but does not pass. A dense 32-set with absent edges does not pass. The final task is exact and accepts any qualifying clique.
+
+When finished, seal the attempt with:
+python3 /workspace/scratch/4c48a3ec804c/clique32/controller.py seal screen02
+Then give a concise final reply stating actual computed result, files, and any execution limitations. Do not claim a theorem of impossibility.

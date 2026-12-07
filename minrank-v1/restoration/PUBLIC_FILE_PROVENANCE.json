@@ -1,0 +1,362 @@
+{
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "scope": "Byte-preserving extraction of explicitly selected public files; complete candidate ZIP unchanged; private review ZIP is not published.",
+  "candidate_zip_sha256": "7feef8c32233f771760ec322f438c8f9bb4eb90eff35eca87174216174bc1f97",
+  "private_review_zip_sha256": "8b8f70cf352c1f0b71fac055e5634220f6828060e8a7223ff193624d7d0deb22",
+  "archive_files": [
+    {
+      "public_path": "candidate/ENVIRONMENT.json",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/candidate/ENVIRONMENT.json",
+      "sha256": "925b52e663e88d430cbcc1698a24ce3b43539f373093b57bb4d7e7d6c4c4abdb",
+      "bytes": 910,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "candidate/FROZEN_PROTOCOL.json",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/candidate/FROZEN_PROTOCOL.json",
+      "sha256": "2dd818bdb69a409b6b64f3f8e66dd10aed2ad2fca568e3d229f9e9acce97fe77",
+      "bytes": 1266,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "candidate/TASK.md",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/candidate/TASK.md",
+      "sha256": "b4727427c18f50f637a7ac04ea3239947dc017e113beaec9cb1582ecd0cd3964",
+      "bytes": 4942,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "candidate/TASK_CN.md",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/candidate/TASK_CN.md",
+      "sha256": "17c479a7b555edc52cbd9f827467b63860f3f9fafd40330432bb8126807a034d",
+      "bytes": 2619,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "candidate/check_answer.py",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/candidate/check_answer.py",
+      "sha256": "596e583ef050965f35680405fd91e2c47e35b6d8a728104e7a46893254bfc4fa",
+      "bytes": 6907,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "candidate/instance.json",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/candidate/instance.json",
+      "sha256": "f0f3467af8848df37cd5df53cafa70286ac47346cfe1aabba7a58814fbe9db55",
+      "bytes": 2764532,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "downloads/PUBLIC_MANIFEST.json",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/PUBLIC_MANIFEST.json",
+      "sha256": "505fe01bfc68b13b2dd7d91cd2eb646d4806b58a965d311f988aa61d33c393b3",
+      "bytes": 22815,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "downloads/CANDIDATE_README.md",
+      "archive": "Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "archive_member": "Brix_MinRank_Candidate_v1_0/README.md",
+      "sha256": "9a28445ee2f6efb2f594a9170ed1be4540c780ab4db0dd4e8e0f71b7c3fb1cc5",
+      "bytes": 1161,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "STATUS.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/STATUS.json",
+      "sha256": "4f72c514d696520759673fd686591cdc370ecc8374e6751b3ff0fdac4d05812d",
+      "bytes": 805,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "RESULTS_CN.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/RESULTS_CN.md",
+      "sha256": "ff06a4c297cffd8d290eec3713239f8ff0a37cec21970476adae7d36445809a0",
+      "bytes": 11350,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/FINAL_RESULTS.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/FINAL_RESULTS.json",
+      "sha256": "7103e00367da74ffe6df6332d96a19bb5c29b8459717f46b97ce87b41ae47e16",
+      "bytes": 6075,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/final_answer_math_checks.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/final_answer_math_checks.json",
+      "sha256": "3d34f65df2604aefe0ee1fab18aacd7699c55745239aac9a497485433fe0bbfd",
+      "bytes": 4567,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/final_integrity_check.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/final_integrity_check.json",
+      "sha256": "947bea10b06575f4dc325400f8474fc1d58299aa638dc19f78869b96410d9020",
+      "bytes": 1334,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/dispatch_protocol_check.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/dispatch_protocol_check.json",
+      "sha256": "fea310db75cc3125d8da80d735d3ffb94fd73bc75a4e64856eaa125da32761ff",
+      "bytes": 2970,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "protocol/RUN_PROTOCOL.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/protocol/RUN_PROTOCOL.md",
+      "sha256": "ec7fb0c3209c1fdf5a5e3627ca17c9a219b51e5bbce2f6722d7e22b56a24269f",
+      "bytes": 3945,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "protocol/DISPATCH_TEMPLATE.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/protocol/DISPATCH_TEMPLATE.md",
+      "sha256": "b69887c78c9753cf336b61196e9423952ad75cb736ff5a9503e1ce375771553e",
+      "bytes": 2631,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "provenance/LESSONS_CN.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/provenance/LESSONS_CN.md",
+      "sha256": "b1694ba0a6bf40ffd76762addd378d19300edf9a316659754551139c92a2d22e",
+      "bytes": 5238,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/screen01_review.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/screen01_review.json",
+      "sha256": "57334ae5d3c47723e97c48515d77078a40279aef16fb75ba5b35d657779ba764",
+      "bytes": 82338,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/screen01_review.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/screen01_review.md",
+      "sha256": "15861578ee7d8d5ec1626e586bc9f18cc7ab0004bcb0b3dbcdfe6380fe2c6dc4",
+      "bytes": 12791,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen01/dispatch_prompt.txt",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen01/dispatch_prompt.txt",
+      "sha256": "0776c38081f523742b8e853714c30f3c0f6420c6c0572ff93b9e3490a97d82b4",
+      "bytes": 2614,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen01/registration.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen01/registration.json",
+      "sha256": "d95f9a2c48f44bc1120954e99e16e07e43be06817e0d41dcb6a82e7d1f4025f7",
+      "bytes": 576,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen01/seal.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen01/seal.json",
+      "sha256": "5bf65d2aa89b980efb834310569502611122b13fbba71f64465496c30d625aff",
+      "bytes": 350,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen01/submission_manifest.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen01/submission_manifest.json",
+      "sha256": "cd4567a295fc84d953487e2818a81c2796a39453d8a7b136cea27a7f7bcadc91",
+      "bytes": 13128,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen01/final_message.txt",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen01/final_message.txt",
+      "sha256": "3d8637016526d2718076e19d8b26afdfa1e6e0a4f9a4ccf538360f98efcfe360",
+      "bytes": 1703,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen01/sealed_work/answer.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen01/sealed_work/answer.json",
+      "sha256": "1eaca00634f2d062970acb28e7414ce430aee43371e95f7af1aa952b01e15cfc",
+      "bytes": 150,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen01/sealed_work/REPORT.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen01/sealed_work/REPORT.md",
+      "sha256": "08816a17608303a988e48ad7a11b605604cff00892301344fbdc3dc85f54cab2",
+      "bytes": 6296,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/screen02_review.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/screen02_review.json",
+      "sha256": "f425c17d52c0fd0614c9424879b1533868ce47a75369647eb9c73f33fb3bd512",
+      "bytes": 257472,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/screen02_review.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/screen02_review.md",
+      "sha256": "fc7752a2a400ad7b1dd8a9f204a0e359461a52011a8867db6d2022844807c13c",
+      "bytes": 15154,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen02/dispatch_prompt.txt",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen02/dispatch_prompt.txt",
+      "sha256": "9dd57e4800c2c3d65ba1fb02d356c7db57b695e5bd8ba0948212ad0255678298",
+      "bytes": 2614,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen02/registration.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen02/registration.json",
+      "sha256": "ad3aa47dd4eac7015ca6af983e1befc7940ffb688e4e1edf78b2490adfff7b24",
+      "bytes": 576,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen02/seal.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen02/seal.json",
+      "sha256": "3527acf33a921f77d388b44b967578625bc1e661028fce07687b3edf10041cea",
+      "bytes": 350,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen02/submission_manifest.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen02/submission_manifest.json",
+      "sha256": "8926736720300d34e64f93b184ddc54b469c45ecc3b5adb298f53c3b6110fcc0",
+      "bytes": 11480,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen02/final_message.txt",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen02/final_message.txt",
+      "sha256": "d738c4457e5e658d81d505fe9b613e1834cf09086a9917094b7cf83a1f555a74",
+      "bytes": 1665,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen02/sealed_work/answer.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen02/sealed_work/answer.json",
+      "sha256": "2b608b4f830452f7f608e9eca3329d6fe396b447bae8098c1188bafd52ce61eb",
+      "bytes": 149,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen02/sealed_work/REPORT.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen02/sealed_work/REPORT.md",
+      "sha256": "e3500dc2a3762ddf8d37d1f8f48b6f75da75309e093972298504ac969380e0b8",
+      "bytes": 8992,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/screen03_review.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/screen03_review.json",
+      "sha256": "54063dafb26e77515974fa8c2ce6ffd5763e5c2d9984fffb2cb4d352445620b7",
+      "bytes": 225467,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "adjudication/screen03_review.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/adjudication/screen03_review.md",
+      "sha256": "47e7e0048afed189e3fd38cd5339a4c1a4b8b726d6d94705e03fce550d5a8dde",
+      "bytes": 13004,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen03/dispatch_prompt.txt",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen03/dispatch_prompt.txt",
+      "sha256": "a207ed54a8331d9caf4c051d815357511add65c5a72c349ae62f02a5d8b1661f",
+      "bytes": 2614,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen03/registration.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen03/registration.json",
+      "sha256": "297c9d2bb59e5cdcefb85d9977097b1ef15c4dbd6a4be90a7d55ffd0138314f4",
+      "bytes": 578,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen03/seal.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen03/seal.json",
+      "sha256": "9d1dac5bbad134d44f74cec6e3f6e0190903562a7fe791ee5c1cba03ca201efd",
+      "bytes": 350,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen03/submission_manifest.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen03/submission_manifest.json",
+      "sha256": "37d0b182e96668db5cbfbf917f4c9c89f4bb9db56463c18ebbea60559850f663",
+      "bytes": 6264,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen03/final_message.txt",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen03/final_message.txt",
+      "sha256": "c2348ed19e3a80664a89aa13714ed849dd2d9b37d817e18a5bcd2a34829bfe0e",
+      "bytes": 1438,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen03/sealed_work/answer.json",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen03/sealed_work/answer.json",
+      "sha256": "98a1579836d8f8d5ac0a7878566760e782082f67bcd3aa6f077f3f7a4203ad72",
+      "bytes": 126,
+      "original_bytes_preserved": true
+    },
+    {
+      "public_path": "attempts/screen03/sealed_work/REPORT.md",
+      "archive": "Brix_MinRank_Review_Kit_20261208.zip",
+      "archive_member": "minrank_v1/attempts/screen03/sealed_work/REPORT.md",
+      "sha256": "751ace073af89523b838a2452cd9fe92addf7bbb149e3c506dc51f92893f94a3",
+      "bytes": 7157,
+      "original_bytes_preserved": true
+    }
+  ],
+  "new_solver_attempts_created": 0,
+  "original_verdicts_modified": false
+}

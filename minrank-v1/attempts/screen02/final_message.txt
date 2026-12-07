@@ -1,0 +1,31 @@
+**Attempt `screen02` is sealed. No valid rank-at-most-64 solution was found.**
+
+The best explicit candidate has **exact GF(2) rank 121**. The public checker reports `passed: false`, exit code `1`, and no parsing warnings.
+
+```json
+{
+  "mask_hex": "29d64ba8541a0258ac9e289bb363d5039b8f9b88047205205c1aace6b5ce229da56ac9cb2ef8e6083873f674eb925f28e0e873f52560cd80c9412148753383dc"
+}
+```
+
+### Computations completed
+
+| Method | Measured result |
+|---|---|
+| Kernel-conditioned search | 3,000,000 guesses; 1,830,335 consistent systems; best rank **121** |
+| Sparse vectors and complements | All **44,740,098** masks of weight ≤3 or ≥509 checked; best rank **123** |
+| Small-seed coefficient pools | **524,360** explicit vectors checked; best rank **124** |
+| Boolean factorization, first column chart | 900 solver seconds; returned **unknown** |
+| Boolean factorization, second chart with active Gaussian elimination | 900 solver seconds; returned **unknown** |
+| Complete unrestricted \(M=UV\) model | 450 solver seconds; returned **unknown** |
+| Structural and generator probes | No usable structure or confirmed generator recovered |
+
+### Submitted files
+
+- `/work/answer.json` — best explicit coefficient mask.
+- `/work/REPORT.md` — factual report, methods, commands, measurements, and limitations.
+- `/work/check_result.json` — exact public-checker result.
+- `/work/summary.json` — consolidated results.
+- Working programs, logs, and intermediate data remain in `/work`.
+
+Sealed at **2026-12-07 16:25:39.994217 UTC**, before the original deadline. All **25 command receipts** were complete, with no receipt issues. No files were modified after sealing.

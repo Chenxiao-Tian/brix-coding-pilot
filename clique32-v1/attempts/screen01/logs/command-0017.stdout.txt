@@ -1,0 +1,23 @@
+AVX512 enabled
+roots 10 screened 0 amps 320 decisionnodes 484093 hits 0 best 0
+roots 20 screened 0 amps 640 decisionnodes 957861 hits 0 best 0
+roots 30 screened 0 amps 960 decisionnodes 1434315 hits 0 best 0
+roots 40 screened 0 amps 1280 decisionnodes 1909469 hits 0 best 0
+roots 50 screened 0 amps 1600 decisionnodes 2386528 hits 0 best 0
+roots 60 screened 0 amps 1920 decisionnodes 2868960 hits 0 best 0
+roots 70 screened 0 amps 2240 decisionnodes 3352595 hits 0 best 0
+roots 80 screened 0 amps 2560 decisionnodes 3833072 hits 0 best 0
+roots 90 screened 0 amps 2880 decisionnodes 4317597 hits 0 best 0
+DONE roots 96 screened 0 amps 3092 decisionnodes 4634767 hits 0 best 0 iters 61840
+roots 10 screened 2560 amps 583 decisionnodes 605128 hits 0 best 0
+roots 20 screened 5120 amps 1124 decisionnodes 1155836 hits 0 best 0
+roots 30 screened 7680 amps 1628 decisionnodes 1676180 hits 0 best 0
+roots 40 screened 10240 amps 2189 decisionnodes 2248722 hits 0 best 0
+roots 50 screened 12800 amps 2735 decisionnodes 2805357 hits 0 best 0
+roots 60 screened 15360 amps 3326 decisionnodes 3409433 hits 0 best 0
+roots 70 screened 17920 amps 3948 decisionnodes 4039421 hits 0 best 0
+roots 80 screened 20480 amps 4556 decisionnodes 4654489 hits 0 best 0
+roots 90 screened 23040 amps 5161 decisionnodes 5272336 hits 0 best 0
+roots 100 screened 25600 amps 5739 decisionnodes 5857737 hits 0 best 0
+roots 110 screened 28160 amps 6267 decisionnodes 6397336 hits 0 best 0
+DONE roots 118 screened 30386 amps 6782 decisionnodes 6925638 hits 0 best 0 iters 81384

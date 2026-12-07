@@ -1,0 +1,4 @@
+SUBSET depth=3 cumulative_trials=1330 t=12.2053 best=21
+SUBSET depth=4 cumulative_trials=5985 t=24.179 best=21
+SUBSET depth=5 cumulative_trials=26334 t=30.5051 best=21
+FINISHER 30.5056 best=21

@@ -1,0 +1,35 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cat /task/TASK.md; cat /task/instance.json"
+  ],
+  "command_id": 1,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 55.0,
+  "elapsed_seconds": 0.05109410399745684,
+  "ended_epoch": 1796657258.9300258,
+  "ended_utc": "2026-12-07T15:27:38.930003+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 55.0,
+  "started_epoch": 1796657258.878563,
+  "started_utc": "2026-12-07T15:27:38.878550+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0001.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 4256,
+    "path": "command-0001.stdout.txt",
+    "sha256": "bfb1c643f68b299475cddd68df15850dab64accc942e52a11e9e269634b29a16"
+  },
+  "timed_out": false,
+  "work_after": [],
+  "work_before": []
+}

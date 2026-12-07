@@ -1,0 +1,47 @@
+{
+  "attempt_id": "smoke",
+  "child_pid": 7,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "echo timeout_probe; sleep 5"
+  ],
+  "command_id": 2,
+  "controller_pid": 6,
+  "controller_signal": null,
+  "effective_timeout_seconds": 0.4,
+  "elapsed_seconds": 0.40384352899855,
+  "ended_epoch": 1796657208.9735098,
+  "ended_utc": "2026-12-07T15:26:48.973487+00:00",
+  "exit_code": -15,
+  "original_deadline_epoch": 1796657283.367518,
+  "requested_timeout_seconds": 0.4,
+  "started_epoch": 1796657208.5690086,
+  "started_utc": "2026-12-07T15:26:48.568997+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0002.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 14,
+    "path": "command-0002.stdout.txt",
+    "sha256": "4c1fab53627ddbbf737913b9c1b0238155147e54ef19406f309d53850679c90e"
+  },
+  "timed_out": true,
+  "work_after": [
+    {
+      "bytes": 2,
+      "path": "probe.txt",
+      "sha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 2,
+      "path": "probe.txt",
+      "sha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+    }
+  ]
+}

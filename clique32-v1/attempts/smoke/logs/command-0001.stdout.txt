@@ -1,0 +1,5 @@
+2.3.5 1.17.0 1.14.0
+[6, 7]
+33554432
+False
+calibration passed

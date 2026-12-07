@@ -1,0 +1,21 @@
+{
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "mathematical_success": "Any explicit matrix M0+sum_i xi Mi over GF(2), xi in {0,1}, whose exact binary rank is at most64. M0 coefficient is fixed1. Equivalent representations are reviewable.",
+  "wall_budget_seconds": 3600,
+  "fork_turns": "none",
+  "model_configuration": "Inherited parent configuration; no explicit override; serving identity not independently attested.",
+  "strict_token_cap": null,
+  "original_deadline_never_reset": true,
+  "controlled_command_timeouts_bounded_by_original_deadline": true,
+  "voluntary_early_final_submission_allowed": true,
+  "full_task_and_checking_conditions_public": true,
+  "retained_witness_not_provided": true,
+  "other_solver_work_not_provided": true,
+  "expected_to_attempt_actual_computations": true,
+  "allowed_tools": "Provided Python stack, C/C++ compiler, offline SAT/SMT solvers, self-authored code; primary-source algorithm web research. No third-party solver agents.",
+  "all_explicit_candidates_eligible_for_review": true,
+  "unexecuted_general_search_program_is_not_an_explicit_solution": true,
+  "official_customer_runner_verified": false,
+  "model_tool_wide_isolation_attested": false,
+  "missing_receipt_or_platform_error_not_itself_math_failure": true
+}

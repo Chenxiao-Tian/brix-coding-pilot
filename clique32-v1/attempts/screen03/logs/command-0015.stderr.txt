@@ -1,0 +1,10 @@
+In file included from /work/amp.cpp:2:
+/work/search.cpp: In function ‘int first_main(int, char**)’:
+/work/search.cpp:87:1: warning: control reaches end of non-void function [-Wreturn-type]
+   87 | }
+      | ^
+In file included from /work/joint.cpp:2:
+/work/search.cpp: In function ‘int first_main(int, char**)’:
+/work/search.cpp:87:1: warning: control reaches end of non-void function [-Wreturn-type]
+   87 | }
+      | ^

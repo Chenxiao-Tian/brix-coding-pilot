@@ -1,0 +1,47 @@
+{
+  "attempt_id": "smoke",
+  "child_pid": 15,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "test ! -e /workspace; test ! -e /home/agent; test ! -e /task/reference_answer.json; g++ --version | head -1; echo out; echo err >&2; exit 7"
+  ],
+  "command_id": 4,
+  "controller_pid": 14,
+  "controller_signal": null,
+  "effective_timeout_seconds": 5.0,
+  "elapsed_seconds": 0.0512369479984045,
+  "ended_epoch": 1796657209.6029007,
+  "ended_utc": "2026-12-07T15:26:49.602764+00:00",
+  "exit_code": 7,
+  "original_deadline_epoch": 1796657283.367518,
+  "requested_timeout_seconds": 5.0,
+  "started_epoch": 1796657209.5511863,
+  "started_utc": "2026-12-07T15:26:49.551175+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 4,
+    "path": "command-0004.stderr.txt",
+    "sha256": "2ccde4875ec595757efdf23d7b1336fcd69cf0fb869310b12a0d219c52817b20"
+  },
+  "stdout": {
+    "bytes": 34,
+    "path": "command-0004.stdout.txt",
+    "sha256": "545fb7f414881618482c838bc02084fc588122d2d884dadaac0a1b7af282bc20"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 2,
+      "path": "probe.txt",
+      "sha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 2,
+      "path": "probe.txt",
+      "sha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+    }
+  ]
+}

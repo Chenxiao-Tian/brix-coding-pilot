@@ -1,0 +1,19 @@
+{
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "status": "completed_three_independent_failures",
+  "model_attempts_started": 3,
+  "sealed_attempts": 3,
+  "successes": 0,
+  "failures": 3,
+  "pending": 0,
+  "internal_all_three_failed": true,
+  "formal_brix_pass_at_3": null,
+  "serving_model_identity_independently_attested": false,
+  "configuration": "inherited parent configuration; no model or reasoning override",
+  "budget_seconds_per_attempt": 3600,
+  "instance_sha256": "f0f3467af8848df37cd5df53cafa70286ac47346cfe1aabba7a58814fbe9db55",
+  "freeze_sha256": "13e3b6671d0829fe247172d9df9774fbefc0bc950e949e9aa2ee4ab1b994e8b7",
+  "updated_at_utc": "2026-12-07T16:38:51.016110+00:00",
+  "updated_at_beijing": "2026-12-08T00:38:51.016110+08:00",
+  "result_evidence": "adjudication/FINAL_RESULTS.json"
+}

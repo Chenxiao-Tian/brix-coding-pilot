@@ -1,0 +1,11 @@
+STAT AMP id=1 depth=4 q=64 t=20.003 trials=4258 m=1171 best=20 build=8.47759 amp=10.5896
+STAT AMP id=0 depth=3 q=16 t=20.0078 trials=1704 m=2176 best=20 build=7.46434 amp=12.3927
+STAT AMP id=1 depth=4 q=64 t=40.0045 trials=8945 m=1151 best=20 build=16.7014 amp=21.4827
+STAT AMP id=0 depth=3 q=16 t=40.0143 trials=3577 m=2178 best=20 build=14.465 amp=25.2698
+STAT AMP id=1 depth=4 q=64 t=60.0051 trials=13534 m=1150 best=20 build=24.8781 amp=32.3953
+STAT AMP id=0 depth=3 q=16 t=60.0176 trials=5419 m=2151 best=20 build=21.7844 amp=37.8219
+STAT AMP id=1 depth=4 q=64 t=80.0078 trials=18137 m=1160 best=20 build=33.5743 amp=42.8934
+STAT AMP id=0 depth=3 q=16 t=80.0265 trials=7263 m=2199 best=20 build=29.0161 amp=50.4503
+STAT AMP id=1 depth=4 q=64 t=100.009 trials=22334 m=1161 best=20 build=41.926 amp=53.6041
+STAT AMP id=0 depth=3 q=16 t=100.035 trials=8938 m=2192 best=20 build=36.3112 amp=63.0427
+FINISHED 120.002 best=20

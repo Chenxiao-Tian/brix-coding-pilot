@@ -1,0 +1,71 @@
+JOINT_RECORD K=22 missing=103 t=0.0161905 step=1 extracted=15
+JOINT_RECORD K=22 missing=92 t=0.0162548 step=2 extracted=14
+JOINT_RECORD K=22 missing=82 t=0.0162659 step=3 extracted=13
+JOINT_RECORD K=21 missing=93 t=0.0163782 step=1 extracted=14
+JOINT_RECORD K=21 missing=82 t=0.016405 step=2 extracted=13
+JOINT_RECORD K=22 missing=73 t=0.0164168 step=4 extracted=15
+JOINT_RECORD K=22 missing=65 t=0.0164366 step=5 extracted=13
+JOINT_RECORD K=21 missing=73 t=0.0164409 step=3 extracted=16
+JOINT_RECORD K=22 missing=57 t=0.0164476 step=6 extracted=14
+JOINT_RECORD K=21 missing=65 t=0.016452 step=4 extracted=14
+JOINT_RECORD K=22 missing=49 t=0.0164577 step=7 extracted=14
+JOINT_RECORD K=21 missing=57 t=0.0164614 step=5 extracted=14
+JOINT_RECORD K=22 missing=43 t=0.0164665 step=8 extracted=14
+JOINT_RECORD K=21 missing=50 t=0.0164714 step=6 extracted=14
+JOINT_RECORD K=22 missing=38 t=0.0164776 step=9 extracted=15
+JOINT_RECORD K=21 missing=44 t=0.0164808 step=7 extracted=14
+JOINT_RECORD K=22 missing=34 t=0.0164894 step=10 extracted=14
+JOINT_RECORD K=21 missing=38 t=0.0165058 step=8 extracted=14
+JOINT_RECORD K=21 missing=33 t=0.0165145 step=9 extracted=13
+JOINT_RECORD K=21 missing=28 t=0.0165218 step=10 extracted=13
+JOINT_RECORD K=21 missing=25 t=0.0165315 step=11 extracted=13
+JOINT_RECORD K=22 missing=30 t=0.0165355 step=11 extracted=14
+JOINT_RECORD K=21 missing=22 t=0.0165413 step=12 extracted=13
+JOINT_RECORD K=21 missing=20 t=0.0165525 step=13 extracted=14
+JOINT_RECORD K=21 missing=17 t=0.0165612 step=14 extracted=13
+JOINT_RECORD K=22 missing=26 t=0.0165667 step=12 extracted=14
+JOINT_RECORD K=21 missing=16 t=0.0165734 step=15 extracted=13
+JOINT_RECORD K=22 missing=23 t=0.0165783 step=13 extracted=14
+JOINT_RECORD K=22 missing=20 t=0.0165869 step=14 extracted=14
+JOINT_RECORD K=22 missing=18 t=0.0166514 step=15 extracted=13
+JOINT_RECORD K=21 missing=15 t=0.0166716 step=16 extracted=13
+JOINT_RECORD K=21 missing=14 t=0.0166836 step=17 extracted=15
+JOINT_RECORD K=22 missing=17 t=0.0167518 step=16 extracted=13
+JOINT_RECORD K=21 missing=13 t=0.0167735 step=18 extracted=15
+JOINT_RECORD K=22 missing=16 t=0.0168096 step=17 extracted=13
+JOINT_RECORD K=21 missing=12 t=0.0168152 step=19 extracted=15
+JOINT_RECORD K=22 missing=15 t=0.0168251 step=18 extracted=14
+JOINT_RECORD K=21 missing=11 t=0.0168569 step=21 extracted=15
+JOINT_RECORD K=21 missing=10 t=0.0168694 step=23 extracted=15
+JOINT_RECORD K=21 missing=9 t=0.0169135 step=31 extracted=15
+JOINT_RECORD K=21 missing=8 t=0.0169275 step=34 extracted=15
+JOINT_RECORD K=22 missing=14 t=0.0170082 step=30 extracted=14
+JOINT_RECORD K=22 missing=13 t=0.0170495 step=41 extracted=15
+JOINT_RECORD K=22 missing=12 t=0.0170705 step=44 extracted=15
+JOINT_RECORD K=21 missing=7 t=0.0171051 step=36 extracted=17
+JOINT_RECORD K=22 missing=11 t=0.0171214 step=45 extracted=16
+JOINT_RECORD K=22 missing=10 t=0.0171342 step=47 extracted=16
+JOINT_RECORD K=21 missing=6 t=0.0171782 step=57 extracted=16
+JOINT_RECORD K=22 missing=9 t=0.0173971 step=51 extracted=17
+JOINT_RECORD K=22 missing=8 t=0.0174097 step=52 extracted=17
+JOINT_RECORD K=21 missing=5 t=0.0179695 step=355 extracted=17
+JOINT_RECORD K=22 missing=7 t=0.021183 step=1404 extracted=18
+JOINT_RECORD K=21 missing=4 t=0.0212066 step=1456 extracted=17
+JOINT_RECORD K=21 missing=3 t=0.0277032 step=3818 extracted=18
+JOINT_RECORD K=22 missing=6 t=0.0332628 step=5066 extracted=17
+JOINT_RECORD K=21 missing=2 t=0.11311 step=36624 extracted=19
+JOINT_RECORD K=22 missing=5 t=0.113216 step=28044 extracted=18
+JOINT_RECORD K=22 missing=4 t=0.355024 step=93761 extracted=18
+JOINT_RECORD K=22 missing=3 t=5.92125 step=2220233 extracted=19
+JOINT_RECORD K=21 missing=1 t=18.2873 step=6028474 extracted=20
+STAT joint K=21 t=20 steps=6624680 restarts=250 missing=6 best_missing=1 clique=20
+STAT joint K=22 t=20.0003 steps=6886841 restarts=260 missing=9 best_missing=3 clique=20
+STAT joint K=21 t=40.0003 steps=12891872 restarts=484 missing=6 best_missing=1 clique=20
+STAT joint K=22 t=40.001 steps=13598503 restarts=517 missing=6 best_missing=3 clique=20
+STAT joint K=21 t=60.0009 steps=20363124 restarts=774 missing=6 best_missing=1 clique=20
+STAT joint K=22 t=60.0011 steps=20751707 restarts=780 missing=7 best_missing=3 clique=20
+STAT joint K=21 t=80.001 steps=27286910 restarts=1039 missing=6 best_missing=1 clique=20
+STAT joint K=22 t=80.0011 steps=27212373 restarts=1018 missing=8 best_missing=3 clique=20
+STAT joint K=21 t=100.001 steps=33388850 restarts=1280 missing=6 best_missing=1 clique=20
+STAT joint K=22 t=100.001 steps=33135448 restarts=1235 missing=7 best_missing=3 clique=20
+FINISHED 120 best=20

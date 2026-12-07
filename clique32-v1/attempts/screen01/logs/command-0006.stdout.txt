@@ -1,0 +1,38 @@
+BEST 15 time 0.00162569 : 5322 9571 7240 397 12560 15337 5035 4854 2532 13221 7962 1742 14727 9909 5767 
+ENERGY 21 53 moves 1
+ENERGY 21 42 moves 2
+ENERGY 21 33 moves 3
+ENERGY 21 27 moves 4
+ENERGY 21 21 moves 5
+ENERGY 21 16 moves 6
+ENERGY 21 14 moves 7
+ENERGY 21 12 moves 9
+ENERGY 21 11 moves 10
+ENERGY 21 10 moves 11
+BEST 16 time 0.00215743 : 5322 15079 9118 643 12560 15337 5035 11198 2532 13221 7962 1742 14727 9909 5767 2065 
+ENERGY 21 9 moves 12
+ENERGY 21 8 moves 16
+ENERGY 21 7 moves 65
+ENERGY 21 6 moves 364
+BEST 17 time 0.0121938 : 12718 15079 2065 6067 15172 8686 5035 11198 2532 13221 2944 1742 14727 3730 643 8143 9909 
+ENERGY 21 5 moves 366
+ENERGY 21 4 moves 9492
+BEST 18 time 0.304108 : 15366 10663 15519 4791 239 15308 12637 7927 6609 4420 3771 2199 8458 14338 8512 13783 7280 3449 
+moves 100000 restarts 44 energy 5 global 4 best 18
+moves 200000 restarts 89 energy 8 global 4 best 18
+ENERGY 21 3 moves 242149
+ENERGY 21 2 moves 242754
+BEST 19 time 7.09714 : 13087 10145 15525 7303 14664 9846 15967 3627 14523 15140 5427 15015 15655 3315 8896 4532 2650 16268 1099 
+moves 300000 restarts 133 energy 7 global 2 best 19
+moves 400000 restarts 179 energy 5 global 2 best 19
+moves 500000 restarts 223 energy 8 global 2 best 19
+moves 600000 restarts 266 energy 6 global 2 best 19
+moves 700000 restarts 309 energy 6 global 2 best 19
+moves 800000 restarts 354 energy 7 global 2 best 19
+moves 900000 restarts 398 energy 7 global 2 best 19
+moves 1000000 restarts 441 energy 8 global 2 best 19
+moves 1100000 restarts 485 energy 7 global 2 best 19
+moves 1200000 restarts 528 energy 7 global 2 best 19
+moves 1300000 restarts 573 energy 7 global 2 best 19
+moves 1400000 restarts 619 energy 7 global 2 best 19
+DONE moves 1426566 restarts 631 K 21 globalenergy 2 best 19

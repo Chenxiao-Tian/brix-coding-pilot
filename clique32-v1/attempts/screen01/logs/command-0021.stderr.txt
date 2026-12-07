@@ -1,0 +1,4 @@
+/bin/bash: line 16: rg: command not found
+Traceback (most recent call last):
+  File "<stdin>", line 18, in <module>
+NameError: name 'checked_pairs' is not defined

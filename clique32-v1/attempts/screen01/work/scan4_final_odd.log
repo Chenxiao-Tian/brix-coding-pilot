@@ -1,0 +1,25 @@
+AVX512 enabled
+BEST 16 time 0.112241 : 8051 14737 3759 8370 15333 8633 8613 2892 12336 3302 15308 8600 4364 5129 12846 10086 
+BEST 18 time 0.876627 : 11097 6661 12667 283 2109 6764 306 4140 15610 4238 9859 10154 8254 13997 694 1811 15604 1402 
+roots 10 screened 2560 amps 553 decisionnodes 49628 hits 94 best 18
+roots 20 screened 5120 amps 1133 decisionnodes 104953 hits 165 best 18
+roots 30 screened 7680 amps 1758 decisionnodes 165287 hits 267 best 18
+roots 40 screened 10240 amps 2283 decisionnodes 215927 hits 348 best 18
+roots 50 screened 12800 amps 2817 decisionnodes 266489 hits 453 best 18
+roots 60 screened 15360 amps 3401 decisionnodes 321830 hits 563 best 18
+roots 70 screened 17920 amps 3976 decisionnodes 376587 hits 665 best 18
+roots 80 screened 20480 amps 4591 decisionnodes 436668 hits 765 best 18
+roots 90 screened 23040 amps 5158 decisionnodes 490638 hits 864 best 18
+roots 100 screened 25600 amps 5712 decisionnodes 540902 hits 997 best 18
+roots 110 screened 28160 amps 6297 decisionnodes 594288 hits 1094 best 18
+roots 120 screened 30720 amps 6855 decisionnodes 648261 hits 1184 best 18
+roots 130 screened 33280 amps 7421 decisionnodes 701929 hits 1287 best 18
+roots 140 screened 35840 amps 8007 decisionnodes 754693 hits 1380 best 18
+roots 150 screened 38400 amps 8629 decisionnodes 812202 hits 1482 best 18
+roots 160 screened 40960 amps 9234 decisionnodes 867160 hits 1599 best 18
+roots 170 screened 43520 amps 9815 decisionnodes 923199 hits 1693 best 18
+roots 180 screened 46080 amps 10345 decisionnodes 971913 hits 1794 best 18
+roots 190 screened 48640 amps 10842 decisionnodes 1016345 hits 1891 best 18
+roots 200 screened 51200 amps 11327 decisionnodes 1063527 hits 1971 best 18
+roots 210 screened 53760 amps 11887 decisionnodes 1118294 hits 2054 best 18
+DONE roots 214 screened 55028 amps 12181 decisionnodes 1146207 hits 2104 best 18 iters 97448

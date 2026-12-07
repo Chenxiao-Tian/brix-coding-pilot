@@ -1,0 +1,43 @@
+{
+  "success": false,
+  "reason": "too_few_vertices",
+  "size": 21,
+  "required_size": 32,
+  "checked_pairs": 210,
+  "missing_edge_count": 0,
+  "missing_edges": [],
+  "is_clique": true,
+  "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+  "vertices": [
+    15861,
+    1147,
+    9326,
+    7083,
+    7999,
+    14336,
+    118,
+    15160,
+    5240,
+    5858,
+    9602,
+    11410,
+    245,
+    12376,
+    6740,
+    12813,
+    2538,
+    1004,
+    1823,
+    10704,
+    4602
+  ],
+  "finalized_utc": "2026-12-07T16:26:54.704667+00:00",
+  "elapsed_seconds": 3584.060688,
+  "budget_seconds": 3600,
+  "assigned_logical_cpus": [
+    4,
+    5
+  ],
+  "last_search_seconds": 40,
+  "claim": "Incomplete search; verified smaller clique only"
+}

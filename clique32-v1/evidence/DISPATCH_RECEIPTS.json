@@ -1,0 +1,29 @@
+[
+  {
+    "attempt_id": "screen01",
+    "agent_task": "/root/clique32_screen01",
+    "fork_turns": "none",
+    "explicit_model_override": null,
+    "explicit_reasoning_override": null,
+    "dispatch_text_sha256": "836634c223094d9498b7eccda7ae34e045571424920a1247e39c65b9a356b8fe",
+    "parent_receipt_recorded_utc": "2026-12-07T15:28:15.268937+00:00"
+  },
+  {
+    "attempt_id": "screen02",
+    "agent_task": "/root/clique32_screen02",
+    "fork_turns": "none",
+    "explicit_model_override": null,
+    "explicit_reasoning_override": null,
+    "dispatch_text_sha256": "192b6cb026553b9511bd391077f8cf1139e5f2d8a58e2ed6802401ce588df5b6",
+    "parent_receipt_recorded_utc": "2026-12-07T15:28:15.269177+00:00"
+  },
+  {
+    "attempt_id": "screen03",
+    "agent_task": "/root/clique32_screen03",
+    "fork_turns": "none",
+    "explicit_model_override": null,
+    "explicit_reasoning_override": null,
+    "dispatch_text_sha256": "06c077beec3ab5b493c5e6f711754f38c03e5c5fc598ac96d78322d73fa3a982",
+    "parent_receipt_recorded_utc": "2026-12-07T15:28:15.269426+00:00"
+  }
+]

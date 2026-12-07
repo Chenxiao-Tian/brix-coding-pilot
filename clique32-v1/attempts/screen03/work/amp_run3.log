@@ -1,0 +1,24 @@
+STAT AMP id=0 depth=4 q=16 t=20.0021 trials=4182 m=1180 best=20 build=4.20039 amp=15.4118
+STAT AMP id=0 depth=4 q=16 t=40.0041 trials=8183 m=1143 best=20 build=8.26688 amp=31.1447
+STAT AMP id=0 depth=4 q=16 t=60.0071 trials=12291 m=1121 best=20 build=12.4752 amp=46.748
+STAT AMP id=0 depth=4 q=16 t=80.0111 trials=16332 m=1118 best=20 build=16.6665 amp=62.3716
+STAT AMP id=0 depth=4 q=16 t=100.013 trials=20709 m=1125 best=20 build=20.867 amp=77.9677
+STAT AMP id=0 depth=4 q=16 t=120.015 trials=25976 m=1121 best=20 build=25.3176 amp=93.3062
+STAT AMP id=0 depth=4 q=16 t=140.019 trials=31490 m=1125 best=20 build=29.6744 amp=108.742
+STAT AMP id=0 depth=4 q=16 t=160.019 trials=36794 m=1166 best=20 build=34.0181 amp=124.18
+STAT AMP id=0 depth=4 q=16 t=180.023 trials=42373 m=1141 best=20 build=38.4005 amp=139.587
+STAT AMP id=0 depth=4 q=16 t=200.025 trials=47860 m=1107 best=20 build=42.8616 amp=154.91
+STAT AMP id=0 depth=4 q=16 t=220.03 trials=52847 m=1137 best=20 build=47.1669 amp=170.4
+STAT AMP id=0 depth=4 q=16 t=240.032 trials=57108 m=1114 best=20 build=51.4529 amp=185.918
+STAT AMP id=0 depth=4 q=16 t=260.035 trials=61214 m=1135 best=20 build=55.739 amp=201.44
+STAT AMP id=0 depth=4 q=16 t=280.038 trials=65558 m=1142 best=20 build=60.0163 amp=216.97
+STAT AMP id=0 depth=4 q=16 t=300.041 trials=69948 m=1142 best=20 build=64.2423 amp=232.555
+STAT AMP id=0 depth=4 q=16 t=320.044 trials=74103 m=1105 best=20 build=68.4823 amp=248.122
+STAT AMP id=0 depth=4 q=16 t=340.045 trials=78423 m=1102 best=20 build=72.9652 amp=263.427
+STAT AMP id=0 depth=4 q=16 t=360.048 trials=82658 m=1113 best=20 build=77.2946 amp=278.91
+STAT AMP id=0 depth=4 q=16 t=380.049 trials=87359 m=1119 best=20 build=81.7618 amp=294.206
+STAT AMP id=0 depth=4 q=16 t=400.05 trials=91997 m=1127 best=20 build=86.1952 amp=309.561
+STAT AMP id=0 depth=4 q=16 t=420.051 trials=96840 m=1128 best=20 build=90.6366 amp=324.902
+STAT AMP id=0 depth=4 q=16 t=440.053 trials=101674 m=1111 best=20 build=95.0878 amp=340.244
+STAT AMP id=0 depth=4 q=16 t=460.053 trials=106482 m=1123 best=20 build=99.5181 amp=355.606
+FINISHED 480.005 best=20

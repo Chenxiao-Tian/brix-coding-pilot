@@ -1,0 +1,11 @@
+AVX512 enabled
+roots 10 screened 0 amps 320 decisionnodes 484093 hits 0 best 0
+roots 20 screened 0 amps 640 decisionnodes 957861 hits 0 best 0
+roots 30 screened 0 amps 960 decisionnodes 1434315 hits 0 best 0
+roots 40 screened 0 amps 1280 decisionnodes 1909469 hits 0 best 0
+roots 50 screened 0 amps 1600 decisionnodes 2386528 hits 0 best 0
+roots 60 screened 0 amps 1920 decisionnodes 2868960 hits 0 best 0
+roots 70 screened 0 amps 2240 decisionnodes 3352595 hits 0 best 0
+roots 80 screened 0 amps 2560 decisionnodes 3833072 hits 0 best 0
+roots 90 screened 0 amps 2880 decisionnodes 4317597 hits 0 best 0
+DONE roots 96 screened 0 amps 3092 decisionnodes 4634767 hits 0 best 0 iters 61840

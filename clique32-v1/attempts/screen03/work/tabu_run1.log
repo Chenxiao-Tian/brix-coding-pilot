@@ -1,0 +1,5 @@
+STAT tabu0 tenure=10 style=0 t=20.0001 steps=7789235 restarts=617 current=16 best=20 counts=16:4466658,17:1066194,18:53974,19:808,20:3,
+STAT tabu1 tenure=20 style=1 t=20.0004 steps=7753375 restarts=628 current=17 best=20 counts=16:4388838,17:993814,18:47892,19:698,20:2,
+STAT tabu0 tenure=10 style=0 t=40.0003 steps=15405814 restarts=1211 current=16 best=20 counts=16:8834645,17:2106763,18:106696,19:1667,20:14,
+STAT tabu1 tenure=20 style=1 t=40.001 steps=15292568 restarts=1233 current=16 best=20 counts=16:8652088,17:1958043,18:94452,19:1401,20:4,
+FINISHED 60.0006 best=20

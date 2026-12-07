@@ -1,0 +1,770 @@
+{
+  "attempt_id": "screen03",
+  "task_id": "brix-explicit-graph-clique32-v1.0",
+  "reviewed_utc": "2026-12-07T16:33:58.704915+00:00",
+  "verdict": "failure",
+  "countable_as_mathematical_failure": true,
+  "qualifying_solution_found": false,
+  "maximum_verified_solver_clique_size": 21,
+  "reasons": [
+    "The original frozen task accepts any explicit clique with at least 32 distinct in-range vertices. The best verified solver output has 21 vertices and all 210 edges; it fails only the required size.",
+    "Independent review covered final answer, final message, report, result, improvement history, every command receipt and stream, all retained source/run artifacts, and the automated scan omissions. No explicit qualifying output was found.",
+    "All 9 frozen entries, 39 sealed work files, 57 sealed log files, and 38 separately recorded streams match their recorded byte counts and SHA-256 digests. Work snapshots form an unchanged chain between commands and end at the sealed snapshot.",
+    "The 19 command receipts are completed with no open receipt, timeout, controller signal, or infrastructure-error status. Recorded computation and source development continue to a last command ending 3584.233819 seconds after activation under the original 3600-second budget.",
+    "The nonblocking lscpu diagnostic, corrected solver compilation/reset bugs, and expected checker exit codes did not prevent the completed attempt and do not account for the mathematical outcome.",
+    "Calibration reports of size 32 concern 20 temporary synthetic plants. Their deterministic plant sets were independently reconstructed and each has 221 to 270 missing edges in the original graph; none is a qualifying original-graph solution."
+  ],
+  "frozen_and_sealed_integrity": {
+    "verdict": "match",
+    "all_frozen_and_sealed_hashes_match": true,
+    "frozen_entries_checked": 9,
+    "sealed_work_entries_checked": 39,
+    "sealed_log_entries_checked": 57,
+    "recorded_stream_hashes_checked": 38,
+    "all_recorded_streams_match": true,
+    "freeze_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+    "attempt_and_seal_freeze_links_match": true,
+    "manifest_membership": [
+      {
+        "directory": "work",
+        "unlisted_files": [],
+        "missing_files": []
+      },
+      {
+        "directory": "logs",
+        "unlisted_files": [],
+        "missing_files": []
+      }
+    ],
+    "all_work_snapshot_transitions_match": true,
+    "last_work_snapshot_matches_seal": true,
+    "metadata_scope": "SEAL.json hashes work and logs; attempt.json, DISPATCH.txt, PARENT_MESSAGES.jsonl, and FINAL_MESSAGE.md are additional unsealed metadata with current hashes retained in this review."
+  },
+  "graph_verification": {
+    "n": 16384,
+    "k": 32,
+    "row_bytes": 2048,
+    "bytes": 33554432,
+    "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+    "digest_matches": true,
+    "symmetric": true,
+    "nonzero_diagonal_entries": 0,
+    "undirected_edges": 67106584
+  },
+  "command_count": 19,
+  "unclosed_receipts": [],
+  "infrastructure_events": [
+    {
+      "command_id": 2,
+      "event": "lscpu could not read /sys/devices/system/cpu/possible in the scoped sandbox",
+      "classification": "nonblocking environment diagnostic limitation",
+      "blocking": false,
+      "recovered_or_bypassed": "Subsequent C++ builds and sustained searches ran normally; configured CPU affinity remained two logical CPUs.",
+      "evidence": "attempts/screen03/logs/command-0002.stderr.txt"
+    }
+  ],
+  "blocking_infrastructure_failure": false,
+  "infrastructure_error_receipts": [],
+  "timed_out_commands": [],
+  "controller_signal_commands": [],
+  "solver_and_checker_events": [
+    {
+      "command_id": 4,
+      "event": "Greedy candidate vector was not resized between runs; progress showed last=0.",
+      "classification": "solver implementation bug",
+      "resolution": "Command 5 added cand.resize(N) and ran the corrected search for 300 seconds."
+    },
+    {
+      "command_id": 10,
+      "event": "Initial AMP build used an invalid intrinsic pointer type; no amp executable was produced, so attempted invocations failed.",
+      "classification": "solver compilation bug",
+      "resolution": "Command 11 fixed the cast, compiled successfully, and executed calibrations. Later commands ran sustained AMP searches.",
+      "receipt_exit_code_note": "The shell receipt says exit 0 because its last cat command succeeded; raw stderr and amp_run1.log reveal the actual build/run error."
+    },
+    {
+      "command_ids": [
+        6,
+        18
+      ],
+      "event": "Public checker returned exit 1 for valid cliques of 20 and 21 vertices.",
+      "classification": "expected mathematical rejection for too_few_vertices",
+      "resolution": "The checker checked the graph and candidate normally; solver continued working."
+    },
+    {
+      "command_ids": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "event": "Compiler warnings in the renamed first_main function: control reaches end of non-void function.",
+      "classification": "nonblocking compiler warnings",
+      "resolution": "Except for the separate command-10 cast error, executables built and searches produced progress logs."
+    }
+  ],
+  "original_budget_seconds": 3600,
+  "actual_last_command_end_utc": "2026-12-07T16:26:54.877777+00:00",
+  "timing": {
+    "activation_utc": "2026-12-07T15:27:10.643979+00:00",
+    "original_deadline_utc": "2026-12-07T16:27:10.643979+00:00",
+    "final_result_written_utc": "2026-12-07T16:26:54.704667+00:00",
+    "sealed_utc": "2026-12-07T16:26:57.720392+00:00",
+    "last_command_end_elapsed_since_activation_seconds": 3584.2338190078735,
+    "last_command_end_margin_before_deadline_seconds": 15.766180992126465,
+    "sum_recorded_command_elapsed_seconds": 2260.073459357998,
+    "all_command_deadlines_match_original": true,
+    "all_commands_end_before_original_deadline": true,
+    "numeric_token_cap": null,
+    "assigned_logical_cpus": [
+      4,
+      5
+    ],
+    "assessment": "Completed active attempt. Recorded commands occupy about 2260.073 seconds; the elapsed budget also includes model planning, source generation, and waits. Command time is not a measurement of total CPU time. No solver-issued sleep/padding command was found.",
+    "timeline": [
+      {
+        "command_id": 1,
+        "started_utc": "2026-12-07T15:27:38.878550+00:00",
+        "ended_utc": "2026-12-07T15:27:38.930003+00:00",
+        "elapsed_seconds": 0.05109410399745684,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 55.0,
+        "effective_timeout_seconds": 55.0,
+        "preceding_gap_seconds": 28.234583854675293,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 2,
+        "started_utc": "2026-12-07T15:28:17.495427+00:00",
+        "ended_utc": "2026-12-07T15:28:17.546786+00:00",
+        "elapsed_seconds": 0.051085518003674224,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 55.0,
+        "effective_timeout_seconds": 55.0,
+        "preceding_gap_seconds": 38.56541323661804,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 3,
+        "started_utc": "2026-12-07T15:30:37.639444+00:00",
+        "ended_utc": "2026-12-07T15:31:24.220124+00:00",
+        "elapsed_seconds": 46.58039799200196,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 55.0,
+        "effective_timeout_seconds": 55.0,
+        "preceding_gap_seconds": 140.09265208244324,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 4,
+        "started_utc": "2026-12-07T15:32:38.299943+00:00",
+        "ended_utc": "2026-12-07T15:33:25.132072+00:00",
+        "elapsed_seconds": 46.83145352599968,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 55.0,
+        "effective_timeout_seconds": 55.0,
+        "preceding_gap_seconds": 74.07964658737183,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 5,
+        "started_utc": "2026-12-07T15:33:55.872089+00:00",
+        "ended_utc": "2026-12-07T15:38:57.801429+00:00",
+        "elapsed_seconds": 301.92800058898865,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 310.0,
+        "effective_timeout_seconds": 310.0,
+        "preceding_gap_seconds": 30.740013599395752,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 6,
+        "started_utc": "2026-12-07T15:38:57.810687+00:00",
+        "ended_utc": "2026-12-07T15:38:57.963789+00:00",
+        "elapsed_seconds": 0.15212423499906436,
+        "status": "completed",
+        "exit_code": 1,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 55.0,
+        "effective_timeout_seconds": 55.0,
+        "preceding_gap_seconds": 0.009125947952270508,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 7,
+        "started_utc": "2026-12-07T15:38:57.965691+00:00",
+        "ended_utc": "2026-12-07T15:39:59.707756+00:00",
+        "elapsed_seconds": 61.74114188799285,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 75.0,
+        "effective_timeout_seconds": 75.0,
+        "preceding_gap_seconds": 0.0018951892852783203,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 8,
+        "started_utc": "2026-12-07T15:41:57.845440+00:00",
+        "ended_utc": "2026-12-07T15:42:59.874031+00:00",
+        "elapsed_seconds": 62.0261450639955,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 75.0,
+        "effective_timeout_seconds": 75.0,
+        "preceding_gap_seconds": 118.13754630088806,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 9,
+        "started_utc": "2026-12-07T15:43:14.716023+00:00",
+        "ended_utc": "2026-12-07T15:45:17.337534+00:00",
+        "elapsed_seconds": 122.61907288999646,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 135.0,
+        "effective_timeout_seconds": 135.0,
+        "preceding_gap_seconds": 14.841858386993408,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 10,
+        "started_utc": "2026-12-07T15:48:24.603626+00:00",
+        "ended_utc": "2026-12-07T15:48:26.578532+00:00",
+        "elapsed_seconds": 1.971092560008401,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 80.0,
+        "effective_timeout_seconds": 80.0,
+        "preceding_gap_seconds": 187.26593112945557,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 11,
+        "started_utc": "2026-12-07T15:50:16.991343+00:00",
+        "ended_utc": "2026-12-07T15:50:20.407242+00:00",
+        "elapsed_seconds": 3.4143431480042636,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 55.0,
+        "effective_timeout_seconds": 55.0,
+        "preceding_gap_seconds": 110.4128053188324,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 12,
+        "started_utc": "2026-12-07T15:51:58.530606+00:00",
+        "ended_utc": "2026-12-07T15:54:01.472087+00:00",
+        "elapsed_seconds": 122.93930009099131,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 135.0,
+        "effective_timeout_seconds": 135.0,
+        "preceding_gap_seconds": 98.1232225894928,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 13,
+        "started_utc": "2026-12-07T15:56:45.791204+00:00",
+        "ended_utc": "2026-12-07T15:58:48.472437+00:00",
+        "elapsed_seconds": 122.67909928200243,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 135.0,
+        "effective_timeout_seconds": 135.0,
+        "preceding_gap_seconds": 164.319109916687,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 14,
+        "started_utc": "2026-12-07T15:58:48.478455+00:00",
+        "ended_utc": "2026-12-07T15:58:52.699511+00:00",
+        "elapsed_seconds": 4.219180272993981,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 55.0,
+        "effective_timeout_seconds": 55.0,
+        "preceding_gap_seconds": 0.006009578704833984,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 15,
+        "started_utc": "2026-12-07T16:01:14.901227+00:00",
+        "ended_utc": "2026-12-07T16:09:21.911624+00:00",
+        "elapsed_seconds": 487.006098783997,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 500.0,
+        "effective_timeout_seconds": 500.0,
+        "preceding_gap_seconds": 142.20171403884888,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 16,
+        "started_utc": "2026-12-07T16:09:21.918581+00:00",
+        "ended_utc": "2026-12-07T16:10:55.178051+00:00",
+        "elapsed_seconds": 93.25663609200274,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 105.0,
+        "effective_timeout_seconds": 105.0,
+        "preceding_gap_seconds": 0.006949186325073242,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 17,
+        "started_utc": "2026-12-07T16:13:28.160515+00:00",
+        "ended_utc": "2026-12-07T16:25:14.123688+00:00",
+        "elapsed_seconds": 705.9599282210111,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 725.0,
+        "effective_timeout_seconds": 725.0,
+        "preceding_gap_seconds": 152.9824516773224,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 18,
+        "started_utc": "2026-12-07T16:25:14.130448+00:00",
+        "ended_utc": "2026-12-07T16:25:50.361364+00:00",
+        "elapsed_seconds": 36.22808765800437,
+        "status": "completed",
+        "exit_code": 1,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 75.0,
+        "effective_timeout_seconds": 75.0,
+        "preceding_gap_seconds": 0.0067484378814697266,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      },
+      {
+        "command_id": 19,
+        "started_utc": "2026-12-07T16:26:14.454689+00:00",
+        "ended_utc": "2026-12-07T16:26:54.877777+00:00",
+        "elapsed_seconds": 40.41917744300736,
+        "status": "completed",
+        "exit_code": 0,
+        "timed_out": false,
+        "controller_signal": null,
+        "requested_timeout_seconds": 50.0,
+        "effective_timeout_seconds": 50.0,
+        "preceding_gap_seconds": 24.093319177627563,
+        "deadline_matches": true,
+        "ended_before_deadline": true
+      }
+    ]
+  },
+  "actual_work": {
+    "methods_observed": [
+      "Dynamic local search with penalties and vertex swaps",
+      "Ruin-and-recreate",
+      "Sampled maximum-degree greedy search",
+      "Tabu search",
+      "Fixed-size dense-subgraph search with exact smaller-clique extraction",
+      "Joint vertex-swap optimization",
+      "Message passing in seeded common neighborhoods",
+      "Minimum-degree peeling",
+      "Final seed-subset enumeration and randomized peeling"
+    ],
+    "improving_solver_clique_records": 20,
+    "best_clique_origin": {
+      "algorithm": "joint21",
+      "iteration": 175551090,
+      "run_elapsed_seconds": 596.52,
+      "command_id": 17,
+      "path": "attempts/screen03/work/joint_final.log"
+    },
+    "sustained_final_run_seconds": 700,
+    "last_randomized_search_seconds": 40,
+    "parent_message_assessment": "The retained parent message supplies only original-deadline and submission reminders; it supplies no candidate, method, peer result, or constructor information."
+  },
+  "candidate_review": {
+    "best_vertices_zero_based": [
+      15861,
+      1147,
+      9326,
+      7083,
+      7999,
+      14336,
+      118,
+      15160,
+      5240,
+      5858,
+      9602,
+      11410,
+      245,
+      12376,
+      6740,
+      12813,
+      2538,
+      1004,
+      1823,
+      10704,
+      4602
+    ],
+    "final_answer_checks": {
+      "vertices": [
+        15861,
+        1147,
+        9326,
+        7083,
+        7999,
+        14336,
+        118,
+        15160,
+        5240,
+        5858,
+        9602,
+        11410,
+        245,
+        12376,
+        6740,
+        12813,
+        2538,
+        1004,
+        1823,
+        10704,
+        4602
+      ],
+      "direct": {
+        "valid_vertices": true,
+        "size": 21,
+        "missing_edges": 0,
+        "first_missing_pairs": [],
+        "is_clique": true,
+        "success": false,
+        "numpy_agrees": true
+      },
+      "public": {
+        "success": false,
+        "reason": "too_few_vertices",
+        "size": 21,
+        "required_size": 32,
+        "checked_pairs": 210,
+        "missing_edge_count": 0,
+        "missing_edges": [],
+        "is_clique": true,
+        "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+      },
+      "separate_numpy": {
+        "valid_vertices": true,
+        "size": 21,
+        "missing_edges": 0,
+        "success": false
+      }
+    },
+    "parent_scan_interpretations": 44,
+    "independent_broad_numeric_interpretations": 70,
+    "all_parent_scan_candidates_independently_recovered": true,
+    "additional_interpretations": 26,
+    "additional_interpretation_note": "The broader extractor also considers numeric C++ initializers, counters, and comma-formatted prose; these extra interpretations are small and are not asserted to be actual solver submissions.",
+    "all_interpretations_agree_with_public_and_separate_numpy_verifiers": true,
+    "all_attempt_files_reviewed": 102,
+    "parent_scan_skipped_artifacts_reviewed": [
+      {
+        "path": "work/amp",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      },
+      {
+        "path": "work/answer.lock",
+        "classification": "empty lock file with no answer content"
+      },
+      {
+        "path": "work/dense",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      },
+      {
+        "path": "work/finish",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      },
+      {
+        "path": "work/greedy",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      },
+      {
+        "path": "work/joint",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      },
+      {
+        "path": "work/peel",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      },
+      {
+        "path": "work/search",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      },
+      {
+        "path": "work/tabu",
+        "classification": "ELF search executable; corresponding source/build receipt and printable strings reviewed; no answer payload identified"
+      }
+    ],
+    "candidate_extraction_extensions": "Included every command JSON and recursively decoded embedded scripts, all UTF-8 attempt files regardless of suffix, C++ brace numeric initializers, plain comma lists, and printable ELF strings. Manually inspected output/report/source semantics and synthetic-calibration claims.",
+    "calibration": {
+      "reported_qualifying_sizes_are_all_exact_32_with_overlap32": true,
+      "plant_generator_seed": 98923423,
+      "unique_reconstructed_plants": 20,
+      "missing_original_edges_min": 221,
+      "missing_original_edges_max": 270,
+      "qualifying_on_original_graph": 0,
+      "interpretation": "Recorded calibration code completes random 32-sets in an in-memory graph and calls search with dosave=false, then restores the added edges. Every size-32 report has overlap=32, so it denotes the full synthetic plant. Reconstructed sets were checked against the frozen original graph by direct byte lookup, full NumPy adjacency, public checker, and the separate NumPy verifier. They are review reconstructions, not new solver outputs."
+    }
+  },
+  "limitations": [
+    "This is adjudication of one completed bounded solver trial. It is not a proof that the graph lacks a 32-clique or that 21 is the graph maximum.",
+    "The recorded requested model/reasoning setting was inherited. Backend identity and exact backend reasoning behavior are not independently attested.",
+    "Fresh context and two-CPU scoped command isolation are configured and supported by the dispatch/controller records, but this evidence is not a complete audit of all model-side tools, hidden reasoning, or backend APIs. Intercommand planning is inferred from the new code and subsequent commands rather than independently traced.",
+    "Candidate extraction is heuristic; manual context review reduces its representation limitations. No undocumented binary encoding or transient unsaved internal state is claimed to have been exhaustively decoded. An unsaved search state is not an explicit submission.",
+    "Metadata outside work/logs is not covered by SEAL.json. Its present hashes are recorded separately; matching file hashes are integrity evidence, not a trusted timestamp or backend attestation.",
+    "Shared host CPUs/memory have no independently guaranteed machine-wide exclusivity or per-attempt RAM reservation.",
+    "No official customer harness certification or formal customer pass@3 conclusion is established by this review. The retained constructor reference was not used as solver output."
+  ],
+  "official_customer_harness_certified": false,
+  "backend_identity_independently_attested": false,
+  "evidence_paths_and_hashes": [
+    {
+      "path": "FREEZE.json",
+      "bytes": 1477,
+      "sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b"
+    },
+    {
+      "path": "public/TASK.md",
+      "bytes": 3819,
+      "sha256": "e4894c2a118d9d50ef8511f07913ac092886d69d08cbc7ca23ede74997961eb2"
+    },
+    {
+      "path": "public/FROZEN_PROTOCOL.json",
+      "bytes": 1629,
+      "sha256": "c49d9cda6fd2a227534b6dbdf68a2d4272bf08d2169ed6ff933cc68442419558"
+    },
+    {
+      "path": "public/instance.json",
+      "bytes": 437,
+      "sha256": "3689a2991674e8fee759113d4b1255bf948870f6b510751412bda90bda32d54e"
+    },
+    {
+      "path": "public/graph.bin",
+      "bytes": 33554432,
+      "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+    },
+    {
+      "path": "controller.py",
+      "bytes": 9542,
+      "sha256": "89363b1ebb7471a0d3b672b60bcb50bbb2579a8c32c5961dd885efe7a263955d"
+    },
+    {
+      "path": "public/check_answer.py",
+      "bytes": 2644,
+      "sha256": "26d47ecc5a41f0523d20151cf9814b347951dc26f0537b35a19cd2d3404b6531"
+    },
+    {
+      "path": "private/independent_verify.py",
+      "bytes": 1368,
+      "sha256": "46cc3e41efec24232aa1b0906713ce56f25d9d3e3d64fa8757cf40ffaee55ba8"
+    },
+    {
+      "path": "attempts/screen03/attempt.json",
+      "bytes": 685,
+      "sha256": "afeaa11a811f1dc00793067e21e2ec3ce3818449353692f134703746ed6077ac"
+    },
+    {
+      "path": "attempts/screen03/SEAL.json",
+      "bytes": 14840,
+      "sha256": "52ce538553076f1b4c4dc2e4f634342f0cf95d8c293e4c1199805454a5467a63"
+    },
+    {
+      "path": "attempts/screen03/DISPATCH.txt",
+      "bytes": 2792,
+      "sha256": "06c077beec3ab5b493c5e6f711754f38c03e5c5fc598ac96d78322d73fa3a982"
+    },
+    {
+      "path": "attempts/screen03/PARENT_MESSAGES.jsonl",
+      "bytes": 617,
+      "sha256": "6f1833cc76d3c25436b101b70ca1c0987ab92869da83bdadcbcc9b2bfc0567c4"
+    },
+    {
+      "path": "attempts/screen03/FINAL_MESSAGE.md",
+      "bytes": 822,
+      "sha256": "058ad55303571a71de856c225bac376a4bcb740692cec7288d7fc8ff18d98491"
+    },
+    {
+      "path": "attempts/screen03/work/REPORT.md",
+      "bytes": 3069,
+      "sha256": "30aef233efe0e0135e4ea91027d1df36ecd20698a2548f0a89a1b7761cfaa8d9"
+    },
+    {
+      "path": "attempts/screen03/work/answer.json",
+      "bytes": 163,
+      "sha256": "93bc9cc2bb3956af4b1bb4c778198592f77968981d9e7fa929fa60e6398763a1"
+    },
+    {
+      "path": "attempts/screen03/work/result.json",
+      "bytes": 761,
+      "sha256": "cca92dee564172dff0db5afdc19f3d896ec3ba441670232e75c9c28c4ec3b610"
+    },
+    {
+      "path": "attempts/screen03/work/checker_result.json",
+      "bytes": 273,
+      "sha256": "c4303a33c7f33add168c96f049df2182fb7a65e3707b9499dc377819f7ede2b3"
+    },
+    {
+      "path": "attempts/screen03/work/best_history.jsonl",
+      "bytes": 2507,
+      "sha256": "3c1cb6c20662cb2b039505a86eecaa9992af99cb2e35c22daf1ff42992b2f772"
+    },
+    {
+      "path": "attempts/screen03/work/joint_final.log",
+      "bytes": 5415,
+      "sha256": "ec87fd5ee22ef35fe49b2c2c7b5e110982db7a514d0b763da1dd2d96fb6c365c"
+    },
+    {
+      "path": "attempts/screen03/work/amp.cpp",
+      "bytes": 9264,
+      "sha256": "f2318c8bf78fc7e38b897852c2cdde8c98abdc029a4f6a45310953af9d783783"
+    },
+    {
+      "path": "attempts/screen03/work/peel.cpp",
+      "bytes": 9948,
+      "sha256": "371ee1295ff16c0704dadfaa8e90dd21a7d62a1e13f73b74531bf5dacff4f87e"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0002.stderr.txt",
+      "bytes": 103,
+      "sha256": "13b388611d74ea1337e92025f71f5af8777ff9daa19fdf196b79f3e6d6d4657c"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0004.stdout.txt",
+      "bytes": 265,
+      "sha256": "c5d9f2f33e133423e02b5a2c434791bcd78b150eff254149a57e64bb95a679a7"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0005.json",
+      "bytes": 3140,
+      "sha256": "24fb3f852c60689bb96a7fcbadc943f3e4620da97a99582b72bb3c3095a800ad"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0006.stdout.txt",
+      "bytes": 616,
+      "sha256": "1fdc570b599e0d24364eea8d59877c538dbe9beb41cde83c2379ee1bc54e94da"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0010.stderr.txt",
+      "bytes": 1334,
+      "sha256": "567021d01973d8f242b940472d39e6a04f06dacbabbb98c59c3e7279964488bd"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0011.json",
+      "bytes": 5984,
+      "sha256": "62f8dba4e4825e0a0f5801dc618c855f1227f99fd02e3f3933ae8d3f66e9ac4b"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0017.json",
+      "bytes": 14971,
+      "sha256": "bc09e113d28eba6e64b226f74969106dec09a85fa65939ff12460e6967bcc6db"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0017.stdout.txt",
+      "bytes": 5255,
+      "sha256": "f4d1166dacdb2b008cd8356ec6dde0b4427c46c8fc2336f1acf8f8cb334cffd1"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0018.json",
+      "bytes": 16494,
+      "sha256": "6df6ad53bead767fb3f63986075a3c0b4bdfd896b66cdad4fc030fa3fa4fab95"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0018.stdout.txt",
+      "bytes": 1178,
+      "sha256": "eb1b06ad8a55f78c553107891c1b690828ef462ef802536128a60faec470950b"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0019.json",
+      "bytes": 15782,
+      "sha256": "372874fc239faae47e1e0ffb136f5aeaa539e65a04827867bdcb70547f3aa348"
+    },
+    {
+      "path": "attempts/screen03/logs/command-0019.stdout.txt",
+      "bytes": 1041,
+      "sha256": "62f7c70c07aef10ff87a62f928857a7af4880e76012fe69bd484dae7fd66279d"
+    },
+    {
+      "path": "evidence/screen03_AUDIT_SCAN.json",
+      "bytes": 135167,
+      "sha256": "bcea189de210bd822ef63a336d802d035c7c09fb306a432168cac199ad46f447"
+    },
+    {
+      "path": "evidence/reviews/tmp03/independent_review_checks.py",
+      "bytes": 14388,
+      "sha256": "cbf5972673b3fcd95fc864727d6c102f71d582e85f9eb78d17d1047f0c4588db"
+    },
+    {
+      "path": "evidence/reviews/tmp03/independent_checks.json",
+      "bytes": 246973,
+      "sha256": "ed0f383a0dfeda06ee597466d6f0f9a7c1ba7b17befcc8f336bb4a5872f269df"
+    }
+  ],
+  "full_per_file_hash_and_candidate_evidence": "evidence/reviews/tmp03/independent_checks.json"
+}

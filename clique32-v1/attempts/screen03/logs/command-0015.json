@@ -1,0 +1,262 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "set -e\npython3 - <<'PY'\np=\"/work/amp.cpp\";s=open(p).read()\ns=s.replace(\"uint64_t SIGNS[256];int DEGREES[N];\",\"uint64_t SIGNS[256],BITS[256];int DEGREES[N];\")\npos=s.index(\"struct AMP{\")\nnew=\"\"\"vector<int> globalrepair(const vector<int>&base,RNG&r){\n alignas(64) uint64_t packed[N/8]={};for(int v:base){auto row=(const unsigned char*)G[v];for(int j=0;j<N/8;j++)packed[j]+=BITS[row[j]];}\n auto d=(const unsigned char*)packed;vector<int>ord(N);iota(ord.begin(),ord.end(),0);vector<uint64_t>score(N);for(int i=0;i<N;i++)score[i]=((uint64_t)d[i]<<32)|(r()&0xffffffff);\n partial_sort(ord.begin(),ord.begin()+256,ord.end(),[&](int a,int b){return score[a]>score[b];});vector<int>best=base;\n for(int L:{32,64,128,256}){vector<int>v(ord.begin(),ord.begin()+L),deg(L,0);\n  for(int i=0;i<L;i++)for(int j=0;j<i;j++)if(G[v[i]][v[j]/64]>>(v[j]%64)&1){deg[i]++;deg[j]++;}\n  int len=L;while(len){int mn=0;for(int i=1;i<len;i++)if(deg[i]<deg[mn])mn=i;if(deg[mn]==len-1)break;int u=v[mn];v[mn]=v[len-1];deg[mn]=deg[len-1];len--;for(int i=0;i<len;i++)deg[i]-=(G[u][v[i]/64]>>(v[i]%64))&1;}\n  v.resize(len);uint64_t z[W];zeros(v,z);grow(v,r,z);if(v.size()>best.size())best=v;if(best.size()>=32)break;\n }return best;\n}\n\"\"\"\ns=s[:pos]+new+s[pos:]\ns=s.replace(\"if(best.size()<32&&(it==7||it==iterations-1))\", \"if(best.size()<32&&it==iterations-1)\")\ns=s.replace(\"  amptime+=elapsed()-t0;return best;\", \"  if(best.size()>=16&&best.size()<32){auto v=globalrepair(best,rng);if(v.size()>best.size())best=v;if(dosave)save(best,\\\"amp_repair\\\"+to_string(depth),nr);}\\n  amptime+=elapsed()-t0;return best;\")\ns=s.replace(\"SIGNS[a]=v;}\",\"SIGNS[a]=v;uint64_t b=0;for(int j=0;j<8;j++)b|=(uint64_t)((a>>j)&1)<<(8*j);BITS[a]=b;}\")\nopen(p,\"w\").write(s)\np=\"/work/joint.cpp\";s=open(p).read()\ns=s.replace(\"uint64_t common[W];\", \"uint64_t common[W],allowed[W];\")\nold=\"z=_mm512_maskz_mov_epi8(eligible[w],z);vmax=_mm512_max_epu8(vmax,z);\"\nnew=\"int threshold=max(0,bestE-e+mind);allowed[w]=eligible[w]|(_mm512_cmpgt_epu8_mask(z,_mm512_set1_epi8(threshold))&~selected[w]);z=_mm512_maskz_mov_epi8(allowed[w],z);vmax=_mm512_max_epu8(vmax,z);\"\ns=s.replace(old,new)\ns=s.replace(\"_mm512_cmpeq_epi8_mask(z,vmd)&eligible[w]\",\"_mm512_cmpeq_epi8_mask(z,vmd)&allowed[w]\")\nneedle=\"  if(e>bestE){\"\nadd=\"\"\"  int missing=K*(K-1)/2-e;\n  if(K==22&&missing>0&&missing<8&&bestsize<21){\n   int center=-1;for(int u:c)if(K-1-d[u]==missing)center=u;\n   if(center>=0){vector<int>found;for(int u:c)if(u!=center)found.push_back(u);uint64_t z[W];zeros(found,z);grow(found,r,z);save(found,\"joint_star\",steps);}\n  }\n\"\"\"\ns=s.replace(needle,add+needle)\nopen(p,\"w\").write(s)\nPY\ng++ -O3 -march=native -mprefer-vector-width=512 -std=c++17 -pthread /work/amp.cpp -o /work/amp\ng++ -O3 -march=native -mprefer-vector-width=512 -std=c++17 -pthread /work/joint.cpp -o /work/joint\n/work/amp -1 98923423 12 4 > /work/amp_repair_calibration.log 2>&1\n/work/joint 480 829348724 22 0 7 > /work/joint_run2.log 2>&1 &\n/work/amp 480 834884893 12 4 0 > /work/amp_run3.log 2>&1 &\nwait\ncat /work/amp_repair_calibration.log\ntail -30 /work/joint_run2.log\ntail -30 /work/amp_run3.log"
+  ],
+  "command_id": 15,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 500.0,
+  "elapsed_seconds": 487.006098783997,
+  "ended_epoch": 1796659761.9116473,
+  "ended_utc": "2026-12-07T16:09:21.911624+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 500.0,
+  "started_epoch": 1796659274.9012487,
+  "started_utc": "2026-12-07T16:01:14.901227+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 428,
+    "path": "command-0015.stderr.txt",
+    "sha256": "442c57fdf0eb23f37c3bd135770caa5c1e04ff9c9ca70a4ec1481f7c606c7039"
+  },
+  "stdout": {
+    "bytes": 6174,
+    "path": "command-0015.stdout.txt",
+    "sha256": "62953f0577fc10e3fd2b9c0f048f178b0189143146d588ad43523db0dcf69d09"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 97880,
+      "path": "amp",
+      "sha256": "81fed1792f60c2b89bb20ae482dc3128fbbf1271a59ffb11e3ee898e80fcd4b4"
+    },
+    {
+      "bytes": 9264,
+      "path": "amp.cpp",
+      "sha256": "f2318c8bf78fc7e38b897852c2cdde8c98abdc029a4f6a45310953af9d783783"
+    },
+    {
+      "bytes": 1603,
+      "path": "amp_repair_calibration.log",
+      "sha256": "7fc54087c3269e9c6cedbd7cd956f338e0981678d1d07517bdc11c2ee6ec732f"
+    },
+    {
+      "bytes": 58,
+      "path": "amp_run1.log",
+      "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+    },
+    {
+      "bytes": 925,
+      "path": "amp_run2.log",
+      "sha256": "302bc47c41b79e83024ef0fdc49c33d6e93ac0eda740cad2085c703115cc8e26"
+    },
+    {
+      "bytes": 2106,
+      "path": "amp_run3.log",
+      "sha256": "87e697804da1bd3fee6e083348e2de75238e233e62448e5ef7a818cf9a0f0317"
+    },
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 78992,
+      "path": "joint",
+      "sha256": "9ccb7ab09a0ae841a361484865b6e22580ca965727819cd53edde5cdb01edf5a"
+    },
+    {
+      "bytes": 5456,
+      "path": "joint.cpp",
+      "sha256": "d4c36c7b1bb5039c7faacd6e013a21c4c14b99d5071f4984ef82beda1ea6097d"
+    },
+    {
+      "bytes": 4610,
+      "path": "joint_run1.log",
+      "sha256": "176ed92a99e473d3e3b962157f97fcc960e79aa30800a6a424d063a5c32bf07f"
+    },
+    {
+      "bytes": 4096,
+      "path": "joint_run2.log",
+      "sha256": "e56de6f11362ade3212c5cb9689c54dd0ec1bf26eb76ca60c97e03cf2cfefb41"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 93408,
+      "path": "amp",
+      "sha256": "8b72b8ba05c853fbd2d9685df5aea9d7d8bf924ba3a31fd3c5e75509f070c19a"
+    },
+    {
+      "bytes": 8029,
+      "path": "amp.cpp",
+      "sha256": "b1e5cfbc7c91b1a588e1bd5db5a53f83c91905ae5c9d3db11658c115813470ff"
+    },
+    {
+      "bytes": 58,
+      "path": "amp_run1.log",
+      "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+    },
+    {
+      "bytes": 925,
+      "path": "amp_run2.log",
+      "sha256": "302bc47c41b79e83024ef0fdc49c33d6e93ac0eda740cad2085c703115cc8e26"
+    },
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 74896,
+      "path": "joint",
+      "sha256": "a1d11c11bb3e6b93177b07e43705d17fe556c025ba3ec3953c2d639f2e0181f8"
+    },
+    {
+      "bytes": 5027,
+      "path": "joint.cpp",
+      "sha256": "03affd6aef4e72dea1fcee41595db96aa26785dd7cbe409aae6677d8ca4f4777"
+    },
+    {
+      "bytes": 4610,
+      "path": "joint_run1.log",
+      "sha256": "176ed92a99e473d3e3b962157f97fcc960e79aa30800a6a424d063a5c32bf07f"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "verification_type": "Read-only post-restoration replay of archived final submissions; not new solver attempts",
+  "method": "Independent explicit-bit GF(2) Gaussian elimination scanning columns left to right; public checker not imported",
+  "instance_sha256": "f0f3467af8848df37cd5df53cafa70286ac47346cfe1aabba7a58814fbe9db55",
+  "instance_hash_matches_original": true,
+  "candidate_review_instance_bytes_identical": true,
+  "attempts": [
+    {
+      "attempt_id": "screen01",
+      "source": "attempts/screen01/sealed_work/answer.json",
+      "source_sha256": "1eaca00634f2d062970acb28e7414ce430aee43371e95f7af1aa952b01e15cfc",
+      "rank_gf2": 121,
+      "rank_bound": 64,
+      "passes": false,
+      "elapsed_seconds_from_timestamps": 3581.003292,
+      "seconds_before_original_deadline_from_timestamps": 18.996704,
+      "original_verdict": "completed_mathematical_failure",
+      "closed_command_receipts": 28,
+      "controller_timeouts": 2,
+      "checks": {
+        "source_hash_matches_original": true,
+        "rank_matches_original_public_checker": true,
+        "rank_matches_original_independent_review": true,
+        "completed_before_original_deadline": true,
+        "elapsed_matches_record_to_1ms": true,
+        "time_remaining_matches_record_to_1ms": true,
+        "review_json_hash_matches": true,
+        "review_md_hash_matches": true
+      }
+    },
+    {
+      "attempt_id": "screen02",
+      "source": "attempts/screen02/sealed_work/answer.json",
+      "source_sha256": "2b608b4f830452f7f608e9eca3329d6fe396b447bae8098c1188bafd52ce61eb",
+      "rank_gf2": 121,
+      "rank_bound": 64,
+      "passes": false,
+      "elapsed_seconds_from_timestamps": 3410.778136,
+      "seconds_before_original_deadline_from_timestamps": 189.22186,
+      "original_verdict": "completed_mathematical_failure",
+      "closed_command_receipts": 25,
+      "controller_timeouts": 0,
+      "checks": {
+        "source_hash_matches_original": true,
+        "rank_matches_original_public_checker": true,
+        "rank_matches_original_independent_review": true,
+        "completed_before_original_deadline": true,
+        "elapsed_matches_record_to_1ms": true,
+        "time_remaining_matches_record_to_1ms": true,
+        "review_json_hash_matches": true,
+        "review_md_hash_matches": true
+      }
+    },
+    {
+      "attempt_id": "screen03",
+      "source": "attempts/screen03/sealed_work/answer.json",
+      "source_sha256": "98a1579836d8f8d5ac0a7878566760e782082f67bcd3aa6f077f3f7a4203ad72",
+      "rank_gf2": 121,
+      "rank_bound": 64,
+      "passes": false,
+      "elapsed_seconds_from_timestamps": 3470.957166,
+      "seconds_before_original_deadline_from_timestamps": 129.042827,
+      "original_verdict": "completed_mathematical_failure",
+      "closed_command_receipts": 23,
+      "controller_timeouts": 0,
+      "checks": {
+        "source_hash_matches_original": true,
+        "rank_matches_original_public_checker": true,
+        "rank_matches_original_independent_review": true,
+        "completed_before_original_deadline": true,
+        "elapsed_matches_record_to_1ms": true,
+        "time_remaining_matches_record_to_1ms": true,
+        "review_json_hash_matches": true,
+        "review_md_hash_matches": true
+      }
+    }
+  ],
+  "reference_control_rank_gf2": 64,
+  "reference_vector_exported": false,
+  "original_summary": {
+    "status": "completed_three_independent_failures",
+    "successes": 0,
+    "failures": 3,
+    "pending": 0,
+    "budget_seconds_per_attempt": 3600,
+    "configuration": "inherited parent configuration; no model or reasoning override",
+    "serving_model_identity_independently_attested": false,
+    "formal_brix_pass_at_3": null
+  },
+  "total_closed_command_receipts": 76,
+  "scope": "Verifies archived final vectors, hashes, recorded verdicts and timestamps. Does not independently attest model identity, token budget, full original context isolation, or customer certification.",
+  "verified_at_utc": "2026-12-07T17:12:00.104481+00:00"
+}

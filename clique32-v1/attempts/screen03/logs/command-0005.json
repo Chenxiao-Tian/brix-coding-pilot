@@ -1,0 +1,102 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "sed -i 's/iota(cand.begin(),cand.end(),0);clique.clear()/cand.resize(N);iota(cand.begin(),cand.end(),0);clique.clear()/' /work/greedy.cpp\ng++ -O3 -march=native -std=c++17 -pthread /work/greedy.cpp -o /work/greedy\n/work/greedy 300 98239823 16 64 > /work/greedy_run1.log 2>&1\ncat /work/greedy_run1.log"
+  ],
+  "command_id": 5,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 310.0,
+  "elapsed_seconds": 301.92800058898865,
+  "ended_epoch": 1796657937.8015733,
+  "ended_utc": "2026-12-07T15:38:57.801429+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 310.0,
+  "started_epoch": 1796657635.8721035,
+  "started_utc": "2026-12-07T15:33:55.872089+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 216,
+    "path": "command-0005.stderr.txt",
+    "sha256": "37c2f9b04bc652f413a6ac60f41b4d7fd56e687f75cb62ddf558f99280a9ff1c"
+  },
+  "stdout": {
+    "bytes": 1494,
+    "path": "command-0005.stdout.txt",
+    "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "ba72c2be9bcd39f85ce6fca1b7f270f7124af3c281dd8ad25d152df0e530d6d6"
+    },
+    {
+      "bytes": 2095,
+      "path": "greedy.cpp",
+      "sha256": "86fdd6ea76017749e7691f4060a5b2ab413754f1bb7bc07c704ef2bfb40ace84"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 70880,
+      "path": "greedy",
+      "sha256": "ac164e910038586029d294415e4298c5d518c57f63f8ab46e91653aa3810c092"
+    },
+    {
+      "bytes": 2080,
+      "path": "greedy.cpp",
+      "sha256": "3a1b4617f432d1a4e68c62b10ca9359cdc1a420748874481d833ec031b016c9c"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    }
+  ]
+}

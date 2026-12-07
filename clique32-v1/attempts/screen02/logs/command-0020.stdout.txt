@@ -1,0 +1,19 @@
+{"checked_pairs": 210, "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66", "is_clique": true, "missing_edge_count": 0, "missing_edges": [], "reason": "too_few_vertices", "required_size": 32, "size": 21, "success": false}
+{"checker": {"checked_pairs": 210, "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66", "is_clique": true, "missing_edge_count": 0, "missing_edges": [], "reason": "too_few_vertices", "required_size": 32, "size": 21, "success": false}, "report": "/work/REPORT.md", "status": "final"}
+{"vertices":[754,949,1428,2022,2249,2702,3727,3863,4779,4959,7147,7167,7180,7243,7855,8576,10685,11179,12355,12643,13861],"index_base":0}
+mixed_500.log
+DONE id=0 steps=296170989 best=20 swaps=251975155 restarts=22097909
+TABU DONE id=1 K=32 steps=143986605 best_missing=42
+portfolio_1000.log
+GIBBS CHECKPOINT id=3 K=32 steps=167183872 moves=67221613 swaps=1372572 best_missing=38 clique=18
+PT CHECKPOINT id=2 events=1001993133 rounds=23093581 swaps=148590862 best=20 hist 6:18 7:28 8:102 9:373 10:1237 11:3644 12:10381 13:28404 14:74337 15:190023 16:469262 17:1122762 18:2613577 19:5674961 20:12904472 
+GIBBS CHECKPOINT id=3 K=32 steps=167183872 moves=67221613 swaps=1372572 best_missing=38 clique=18
+GIBBS CHECKPOINT id=4 K=22 steps=417441280 moves=183355710 swaps=3408824 best_missing=3 clique=20
+final_search_580.log
+BEST 21 time=130 id=9 step=26635047 : 754 949 1428 2022 2249 2702 3727 3863 4779 4959 7147 7167 7180 7243 7855 8576 10685 11179 12355 12643 13861
+TABU DONE id=9 K=21 steps=122570937 best_missing=0
+GIBBS DONE id=10 K=36 steps=152671232 moves=53699708 swaps=1283489 best_missing=65 clique=18
+gibbs_wide_45.log
+GIBBS DONE id=7 K=36 steps=14019072 moves=5012001 swaps=119401 best_missing=68 clique=17
+GIBBS DONE id=8 K=40 steps=13547008 moves=4306189 swaps=113524 best_missing=94 clique=17
+Final report bytes 5418

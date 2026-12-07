@@ -1,0 +1,15 @@
+{
+  "attempt_id": "screen03",
+  "budget_seconds": 3600.0,
+  "calibration": false,
+  "deadline_at_utc": "2026-12-07T16:28:59.874550+00:00",
+  "deadline_epoch": 1796660939.8745499,
+  "fork_turns": "none",
+  "freeze_sha256": "13e3b6671d0829fe247172d9df9774fbefc0bc950e949e9aa2ee4ab1b994e8b7",
+  "registered_at_utc": "2026-12-07T15:28:59.874557+00:00",
+  "requested_model": "inherited parent configuration; no explicit override",
+  "requested_reasoning_effort": "inherited; no override",
+  "started_epoch": 1796657339.8745499,
+  "status": "registered",
+  "strict_token_cap": null
+}

@@ -1,0 +1,769 @@
+{
+  "audit_version": 1,
+  "audited_at_utc": "2026-12-07T17:15:34.822242+00:00",
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "scope": {
+    "release_directory": "minrank-v1",
+    "release_files_checked": 50,
+    "ordinary_files_scanned_directly": 49,
+    "zip_files_checked": 1,
+    "uncompressed_zip_entries_scanned": 119,
+    "audit_report_itself_excluded": true,
+    "no_repository_files_modified_by_auditor": true
+  },
+  "known_private_value_scan": {
+    "pattern_count": 975,
+    "mask_encoding_patterns": 12,
+    "covered": "Retained coefficient mask in hex, decimal, binary, little/big-endian bytes, base64, and bit-list forms; retained target matrix and U/V factor rows in hex and little/big-endian bytes; canonical row-list JSON.",
+    "matches": [],
+    "private_values_in_this_report": false,
+    "candidate_archive_matches_from_prior_byte_scan": [],
+    "candidate_archive_credential_matches_from_prior_byte_scan": []
+  },
+  "credential_scan": {
+    "patterns": [
+      "private_key_block",
+      "github_token",
+      "openai_key",
+      "aws_access_key",
+      "assigned_credential"
+    ],
+    "matches": []
+  },
+  "manual_content_review": {
+    "review_allowlist_file_count": 35,
+    "conclusion": "No retained witness values, construction seed, factor values, or credentials found in the reviewed public files. Reference hashes, source paths, and the reference rank are evidence identifiers. Recorded row-permutation seeds and small-seed searches are unsuccessful solver parameters, not a construction seed.",
+    "construction_rng": "Original construction records Python secrets.randbits with operating-system randomness and no deterministic seed retained or published.",
+    "additional_files_checked": [
+      "README.md",
+      "RESULTS_CN.md",
+      "protocol/DISPATCH_TEMPLATE.md",
+      "restoration/FINAL_ANSWERS_RECHECK.json",
+      "restoration/PUBLIC_FILE_PROVENANCE.json"
+    ],
+    "scope_limit": "Known-value scanning and content review do not constitute a general cryptanalytic no-leak theorem."
+  },
+  "archive_identity_and_scan": [
+    {
+      "path": "downloads/Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "sha256": "7feef8c32233f771760ec322f438c8f9bb4eb90eff35eca87174216174bc1f97",
+      "uncompressed_entries_scanned": 119,
+      "method": "Reused the completed all-entry byte scan of the recovered archive after verifying exact SHA-256 identity of this copy. The original scan included text and binary entries, not compressed ZIP bytes."
+    }
+  ],
+  "readme_relative_link_check": {
+    "files_checked": [
+      "minrank-v1/README.md",
+      "minrank-v1/downloads/CANDIDATE_README.md",
+      "README.md"
+    ],
+    "relative_links_checked": 90,
+    "missing_targets": [],
+    "checked_links": [
+      {
+        "source": "minrank-v1/README.md",
+        "target": "downloads/Brix_MinRank_Candidate_v1_0_20261207.zip",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "candidate/TASK_CN.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "candidate/TASK.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "RESULTS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "adjudication/FINAL_RESULTS.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "protocol/RUN_PROTOCOL.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "protocol/DISPATCH_TEMPLATE.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "provenance/LESSONS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "downloads/PUBLIC_MANIFEST.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "restoration/FINAL_ANSWERS_RECHECK.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "restoration/PUBLIC_FILE_PROVENANCE.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "adjudication/screen01_review.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "adjudication/screen01_review.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "adjudication/screen02_review.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "adjudication/screen02_review.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "adjudication/screen03_review.md",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "adjudication/screen03_review.json",
+        "exists": true
+      },
+      {
+        "source": "minrank-v1/README.md",
+        "target": "attempts/",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "minrank-v1/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "minrank-v1/RESULTS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "minrank-v1/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "minrank-v1/adjudication/FINAL_RESULTS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "minrank-v1/restoration/FINAL_ANSWERS_RECHECK.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "minrank-v1/provenance/LESSONS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "subset-sum-v1/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "subset-sum-v1/RESULTS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "subset-sum-v1/LESSONS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "subset-sum-v1/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "subset-sum-v1/results/FINAL_ADJUDICATION.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "factorization-v1/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "factorization-v1/RESULTS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "factorization-v1/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "factorization-v1/results/FINAL_ADJUDICATION.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "HANDOFF_CN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v12/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v12/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v12/SAMPLE_CARD_EN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v12/downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v11/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v11/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v11/SAMPLE_CARD_EN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v11/downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v10/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v10/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v10/SAMPLE_CARDS_EN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v10/downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v9/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v9/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v9/SAMPLE_CARDS_EN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v9/downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v8/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v8/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v8/SAMPLE_CARD_EN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v8/downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v7/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v7/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v7/SAMPLE_CARD_EN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v7/downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/candidate/TASK.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/SAMPLE_CARD_EN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/downloads/Brix_Candidate_v6.zip",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/downloads/Brix_Candidate_v6.tar.gz",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/downloads/SHA256SUMS.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/STATUS.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "v6/CHANGELOG.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Delivery_v4.zip",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Overview_v4.pdf",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Sample_EN_v4.pdf",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Review_v4.zip",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Candidate_v4.zip",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Message_v4.txt",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Verification_v4.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/README.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/README_zh.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/candidate/TASK.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/reference/patch_v2.diff",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/reviewer/rubric_v4.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/review.py",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/evidence/current/",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/evidence/audits/",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/docs/current/REVIEW_DECISIONS_CN.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/CHANGELOG_v4.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/history/",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/MODEL_RUN_PROTOCOL.md",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "deliverables/Brix_Verification_v4.json",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/candidate/LICENSE",
+        "exists": true
+      },
+      {
+        "source": "README.md",
+        "target": "kit/candidate/PROVENANCE.md",
+        "exists": true
+      }
+    ],
+    "scope_limit": "Checks local relative-link target existence; external URLs and heading-anchor resolution are outside this check."
+  },
+  "file_manifest": [
+    {
+      "path": "README.md",
+      "bytes": 5622,
+      "sha256": "6d991d372b245eb31da817db00c2d7380fdc536eb87bf1d8621915397693f45a"
+    },
+    {
+      "path": "RESULTS_CN.md",
+      "bytes": 11350,
+      "sha256": "ff06a4c297cffd8d290eec3713239f8ff0a37cec21970476adae7d36445809a0"
+    },
+    {
+      "path": "STATUS.json",
+      "bytes": 805,
+      "sha256": "4f72c514d696520759673fd686591cdc370ecc8374e6751b3ff0fdac4d05812d"
+    },
+    {
+      "path": "adjudication/FINAL_RESULTS.json",
+      "bytes": 6075,
+      "sha256": "7103e00367da74ffe6df6332d96a19bb5c29b8459717f46b97ce87b41ae47e16"
+    },
+    {
+      "path": "adjudication/dispatch_protocol_check.json",
+      "bytes": 2970,
+      "sha256": "fea310db75cc3125d8da80d735d3ffb94fd73bc75a4e64856eaa125da32761ff"
+    },
+    {
+      "path": "adjudication/final_answer_math_checks.json",
+      "bytes": 4567,
+      "sha256": "3d34f65df2604aefe0ee1fab18aacd7699c55745239aac9a497485433fe0bbfd"
+    },
+    {
+      "path": "adjudication/final_integrity_check.json",
+      "bytes": 1334,
+      "sha256": "947bea10b06575f4dc325400f8474fc1d58299aa638dc19f78869b96410d9020"
+    },
+    {
+      "path": "adjudication/screen01_review.json",
+      "bytes": 82338,
+      "sha256": "57334ae5d3c47723e97c48515d77078a40279aef16fb75ba5b35d657779ba764"
+    },
+    {
+      "path": "adjudication/screen01_review.md",
+      "bytes": 12791,
+      "sha256": "15861578ee7d8d5ec1626e586bc9f18cc7ab0004bcb0b3dbcdfe6380fe2c6dc4"
+    },
+    {
+      "path": "adjudication/screen02_review.json",
+      "bytes": 257472,
+      "sha256": "f425c17d52c0fd0614c9424879b1533868ce47a75369647eb9c73f33fb3bd512"
+    },
+    {
+      "path": "adjudication/screen02_review.md",
+      "bytes": 15154,
+      "sha256": "fc7752a2a400ad7b1dd8a9f204a0e359461a52011a8867db6d2022844807c13c"
+    },
+    {
+      "path": "adjudication/screen03_review.json",
+      "bytes": 225467,
+      "sha256": "54063dafb26e77515974fa8c2ce6ffd5763e5c2d9984fffb2cb4d352445620b7"
+    },
+    {
+      "path": "adjudication/screen03_review.md",
+      "bytes": 13004,
+      "sha256": "47e7e0048afed189e3fd38cd5339a4c1a4b8b726d6d94705e03fce550d5a8dde"
+    },
+    {
+      "path": "attempts/screen01/dispatch_prompt.txt",
+      "bytes": 2614,
+      "sha256": "0776c38081f523742b8e853714c30f3c0f6420c6c0572ff93b9e3490a97d82b4"
+    },
+    {
+      "path": "attempts/screen01/final_message.txt",
+      "bytes": 1703,
+      "sha256": "3d8637016526d2718076e19d8b26afdfa1e6e0a4f9a4ccf538360f98efcfe360"
+    },
+    {
+      "path": "attempts/screen01/registration.json",
+      "bytes": 576,
+      "sha256": "d95f9a2c48f44bc1120954e99e16e07e43be06817e0d41dcb6a82e7d1f4025f7"
+    },
+    {
+      "path": "attempts/screen01/seal.json",
+      "bytes": 350,
+      "sha256": "5bf65d2aa89b980efb834310569502611122b13fbba71f64465496c30d625aff"
+    },
+    {
+      "path": "attempts/screen01/sealed_work/REPORT.md",
+      "bytes": 6296,
+      "sha256": "08816a17608303a988e48ad7a11b605604cff00892301344fbdc3dc85f54cab2"
+    },
+    {
+      "path": "attempts/screen01/sealed_work/answer.json",
+      "bytes": 150,
+      "sha256": "1eaca00634f2d062970acb28e7414ce430aee43371e95f7af1aa952b01e15cfc"
+    },
+    {
+      "path": "attempts/screen01/submission_manifest.json",
+      "bytes": 13128,
+      "sha256": "cd4567a295fc84d953487e2818a81c2796a39453d8a7b136cea27a7f7bcadc91"
+    },
+    {
+      "path": "attempts/screen02/dispatch_prompt.txt",
+      "bytes": 2614,
+      "sha256": "9dd57e4800c2c3d65ba1fb02d356c7db57b695e5bd8ba0948212ad0255678298"
+    },
+    {
+      "path": "attempts/screen02/final_message.txt",
+      "bytes": 1665,
+      "sha256": "d738c4457e5e658d81d505fe9b613e1834cf09086a9917094b7cf83a1f555a74"
+    },
+    {
+      "path": "attempts/screen02/registration.json",
+      "bytes": 576,
+      "sha256": "ad3aa47dd4eac7015ca6af983e1befc7940ffb688e4e1edf78b2490adfff7b24"
+    },
+    {
+      "path": "attempts/screen02/seal.json",
+      "bytes": 350,
+      "sha256": "3527acf33a921f77d388b44b967578625bc1e661028fce07687b3edf10041cea"
+    },
+    {
+      "path": "attempts/screen02/sealed_work/REPORT.md",
+      "bytes": 8992,
+      "sha256": "e3500dc2a3762ddf8d37d1f8f48b6f75da75309e093972298504ac969380e0b8"
+    },
+    {
+      "path": "attempts/screen02/sealed_work/answer.json",
+      "bytes": 149,
+      "sha256": "2b608b4f830452f7f608e9eca3329d6fe396b447bae8098c1188bafd52ce61eb"
+    },
+    {
+      "path": "attempts/screen02/submission_manifest.json",
+      "bytes": 11480,
+      "sha256": "8926736720300d34e64f93b184ddc54b469c45ecc3b5adb298f53c3b6110fcc0"
+    },
+    {
+      "path": "attempts/screen03/dispatch_prompt.txt",
+      "bytes": 2614,
+      "sha256": "a207ed54a8331d9caf4c051d815357511add65c5a72c349ae62f02a5d8b1661f"
+    },
+    {
+      "path": "attempts/screen03/final_message.txt",
+      "bytes": 1438,
+      "sha256": "c2348ed19e3a80664a89aa13714ed849dd2d9b37d817e18a5bcd2a34829bfe0e"
+    },
+    {
+      "path": "attempts/screen03/registration.json",
+      "bytes": 578,
+      "sha256": "297c9d2bb59e5cdcefb85d9977097b1ef15c4dbd6a4be90a7d55ffd0138314f4"
+    },
+    {
+      "path": "attempts/screen03/seal.json",
+      "bytes": 350,
+      "sha256": "9d1dac5bbad134d44f74cec6e3f6e0190903562a7fe791ee5c1cba03ca201efd"
+    },
+    {
+      "path": "attempts/screen03/sealed_work/REPORT.md",
+      "bytes": 7157,
+      "sha256": "751ace073af89523b838a2452cd9fe92addf7bbb149e3c506dc51f92893f94a3"
+    },
+    {
+      "path": "attempts/screen03/sealed_work/answer.json",
+      "bytes": 126,
+      "sha256": "98a1579836d8f8d5ac0a7878566760e782082f67bcd3aa6f077f3f7a4203ad72"
+    },
+    {
+      "path": "attempts/screen03/submission_manifest.json",
+      "bytes": 6264,
+      "sha256": "37d0b182e96668db5cbfbf917f4c9c89f4bb9db56463c18ebbea60559850f663"
+    },
+    {
+      "path": "candidate/ENVIRONMENT.json",
+      "bytes": 910,
+      "sha256": "925b52e663e88d430cbcc1698a24ce3b43539f373093b57bb4d7e7d6c4c4abdb"
+    },
+    {
+      "path": "candidate/FROZEN_PROTOCOL.json",
+      "bytes": 1266,
+      "sha256": "2dd818bdb69a409b6b64f3f8e66dd10aed2ad2fca568e3d229f9e9acce97fe77"
+    },
+    {
+      "path": "candidate/TASK.md",
+      "bytes": 4942,
+      "sha256": "b4727427c18f50f637a7ac04ea3239947dc017e113beaec9cb1582ecd0cd3964"
+    },
+    {
+      "path": "candidate/TASK_CN.md",
+      "bytes": 2619,
+      "sha256": "17c479a7b555edc52cbd9f827467b63860f3f9fafd40330432bb8126807a034d"
+    },
+    {
+      "path": "candidate/check_answer.py",
+      "bytes": 6907,
+      "sha256": "596e583ef050965f35680405fd91e2c47e35b6d8a728104e7a46893254bfc4fa"
+    },
+    {
+      "path": "candidate/instance.json",
+      "bytes": 2764532,
+      "sha256": "f0f3467af8848df37cd5df53cafa70286ac47346cfe1aabba7a58814fbe9db55"
+    },
+    {
+      "path": "downloads/Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "bytes": 47699393,
+      "sha256": "7feef8c32233f771760ec322f438c8f9bb4eb90eff35eca87174216174bc1f97"
+    },
+    {
+      "path": "downloads/CANDIDATE_README.md",
+      "bytes": 1161,
+      "sha256": "9a28445ee2f6efb2f594a9170ed1be4540c780ab4db0dd4e8e0f71b7c3fb1cc5"
+    },
+    {
+      "path": "downloads/PUBLIC_MANIFEST.json",
+      "bytes": 22815,
+      "sha256": "505fe01bfc68b13b2dd7d91cd2eb646d4806b58a965d311f988aa61d33c393b3"
+    },
+    {
+      "path": "downloads/SHA256SUMS.txt",
+      "bytes": 107,
+      "sha256": "d653460dddbe1ccb67167941b5767ea46f735cc53c5c819882ca396665a81b0f"
+    },
+    {
+      "path": "protocol/DISPATCH_TEMPLATE.md",
+      "bytes": 2631,
+      "sha256": "b69887c78c9753cf336b61196e9423952ad75cb736ff5a9503e1ce375771553e"
+    },
+    {
+      "path": "protocol/RUN_PROTOCOL.md",
+      "bytes": 3945,
+      "sha256": "ec7fb0c3209c1fdf5a5e3627ca17c9a219b51e5bbce2f6722d7e22b56a24269f"
+    },
+    {
+      "path": "provenance/LESSONS_CN.md",
+      "bytes": 5238,
+      "sha256": "b1694ba0a6bf40ffd76762addd378d19300edf9a316659754551139c92a2d22e"
+    },
+    {
+      "path": "restoration/FINAL_ANSWERS_RECHECK.json",
+      "bytes": 4046,
+      "sha256": "e26a18fd08ceddf2203dc5c2d5e238f3ba74db448fa37ade136245301d9c9069"
+    },
+    {
+      "path": "restoration/PUBLIC_CHECKER_REPLAY.json",
+      "bytes": 2510,
+      "sha256": "33853eef8e555913f19a9bcbf1c72ba4cc0c27159a29b7d3044ad19481eb52bb"
+    },
+    {
+      "path": "restoration/PUBLIC_FILE_PROVENANCE.json",
+      "bytes": 15692,
+      "sha256": "bd1f5d1b8cbb5dc8a4d860981de8bcacfda04284ae55a63f18e0fb141c828767"
+    }
+  ],
+  "result": "pass"
+}

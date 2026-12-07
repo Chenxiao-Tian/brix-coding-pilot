@@ -1,0 +1,44 @@
+{
+  "schema": "brix-minrank-artifact-parts-1.0",
+  "reason": "Package the unchanged original Candidate ZIP in 8 MiB transport parts; concatenate and verify to recover the exact original bytes.",
+  "chunk_bytes": 8388608,
+  "artifacts": [
+    {
+      "path": "downloads/Brix_MinRank_Candidate_v1_0_20261207.zip",
+      "bytes": 47699393,
+      "sha256": "7feef8c32233f771760ec322f438c8f9bb4eb90eff35eca87174216174bc1f97",
+      "parts": [
+        {
+          "path": "large_files/Brix_MinRank_Candidate_v1_0_20261207.zip.part001",
+          "bytes": 8388608,
+          "sha256": "67ba8b5469594e951ddf4ce0a2f876a9123793b3b7c055970356f276da936886"
+        },
+        {
+          "path": "large_files/Brix_MinRank_Candidate_v1_0_20261207.zip.part002",
+          "bytes": 8388608,
+          "sha256": "0b37a2bec03576affe22789039c17c5327c9a2e089e784ca5e03dc499a0e17ab"
+        },
+        {
+          "path": "large_files/Brix_MinRank_Candidate_v1_0_20261207.zip.part003",
+          "bytes": 8388608,
+          "sha256": "0db4cd8a549dc60787973ce24f09b3f6a320e1b8c30503a6bdc4a289ca934cda"
+        },
+        {
+          "path": "large_files/Brix_MinRank_Candidate_v1_0_20261207.zip.part004",
+          "bytes": 8388608,
+          "sha256": "00f56b089b5c0cfa4f2fb79b4f20c34dea499de73bc64412ad98a0c82f1b5bdc"
+        },
+        {
+          "path": "large_files/Brix_MinRank_Candidate_v1_0_20261207.zip.part005",
+          "bytes": 8388608,
+          "sha256": "e733c5ab94e6ed0dc9d33a9dd7ad57d24f3c9b621122166daab9cda737efdb79"
+        },
+        {
+          "path": "large_files/Brix_MinRank_Candidate_v1_0_20261207.zip.part006",
+          "bytes": 5756353,
+          "sha256": "ef1abc1c8586d27c18f75c4c059ca9c8c1c01a8e2df62b9ca107ee692446b093"
+        }
+      ]
+    }
+  ]
+}

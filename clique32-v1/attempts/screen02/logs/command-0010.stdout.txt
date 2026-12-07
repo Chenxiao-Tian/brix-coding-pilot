@@ -1,0 +1,50 @@
+t=10 sec=0
+seed=1 successes=0 max_overlap=2 avg_overlap=1.1
+seed=2 successes=0 max_overlap=8 avg_overlap=2.28
+seed=3 successes=1 max_overlap=24 avg_overlap=3.63
+seed=4 successes=22 max_overlap=32 avg_overlap=8.4
+t=20 sec=1
+seed=1 successes=0 max_overlap=2 avg_overlap=1.085
+seed=2 successes=0 max_overlap=8 avg_overlap=2.2475
+seed=3 successes=2 max_overlap=28 avg_overlap=3.605
+seed=4 successes=41 max_overlap=32 avg_overlap=8.145
+t=30 sec=2
+seed=1 successes=0 max_overlap=2 avg_overlap=1.07167
+seed=2 successes=0 max_overlap=9 avg_overlap=2.21833
+seed=3 successes=2 max_overlap=28 avg_overlap=3.55
+seed=4 successes=64 max_overlap=32 avg_overlap=8.065
+t=40 sec=3
+seed=1 successes=0 max_overlap=2 avg_overlap=1.075
+seed=2 successes=0 max_overlap=9 avg_overlap=2.19
+seed=3 successes=7 max_overlap=32 avg_overlap=3.665
+seed=4 successes=82 max_overlap=32 avg_overlap=7.90625
+t=50 sec=4
+seed=1 successes=0 max_overlap=2 avg_overlap=1.068
+seed=2 successes=0 max_overlap=9 avg_overlap=2.188
+seed=3 successes=8 max_overlap=32 avg_overlap=3.641
+seed=4 successes=93 max_overlap=32 avg_overlap=7.614
+t=60 sec=5
+seed=1 successes=0 max_overlap=3 avg_overlap=1.0725
+seed=2 successes=0 max_overlap=9 avg_overlap=2.19167
+seed=3 successes=9 max_overlap=32 avg_overlap=3.63333
+seed=4 successes=106 max_overlap=32 avg_overlap=7.50417
+t=70 sec=6
+seed=1 successes=0 max_overlap=3 avg_overlap=1.07429
+seed=2 successes=0 max_overlap=9 avg_overlap=2.18429
+seed=3 successes=10 max_overlap=32 avg_overlap=3.61714
+seed=4 successes=125 max_overlap=32 avg_overlap=7.56143
+t=80 sec=8
+seed=1 successes=0 max_overlap=3 avg_overlap=1.07688
+seed=2 successes=0 max_overlap=9 avg_overlap=2.17875
+seed=3 successes=11 max_overlap=32 avg_overlap=3.62875
+seed=4 successes=143 max_overlap=32 avg_overlap=7.56375
+t=90 sec=9
+seed=1 successes=0 max_overlap=3 avg_overlap=1.08222
+seed=2 successes=0 max_overlap=9 avg_overlap=2.17556
+seed=3 successes=12 max_overlap=32 avg_overlap=3.62056
+seed=4 successes=156 max_overlap=32 avg_overlap=7.51111
+t=100 sec=10
+seed=1 successes=0 max_overlap=3 avg_overlap=1.0855
+seed=2 successes=0 max_overlap=9 avg_overlap=2.176
+seed=3 successes=14 max_overlap=32 avg_overlap=3.618
+seed=4 successes=182 max_overlap=32 avg_overlap=7.6765

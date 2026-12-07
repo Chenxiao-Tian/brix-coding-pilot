@@ -1,0 +1,76 @@
+{
+  "attempt_id": "smoke",
+  "command_count": 4,
+  "freeze_sha256": "7da9c0839116cfbfe77cab7cb5f806a5704bced05b717149b369ee3c1407df56",
+  "log_files": [
+    {
+      "bytes": 1458,
+      "path": "command-0001.json",
+      "sha256": "90bed97f13ed6f5e42312ddfa4bbca1d4bb548011a5bc337be1907f47a9bf3d1"
+    },
+    {
+      "bytes": 13,
+      "path": "command-0001.stderr.txt",
+      "sha256": "de488df8beb47a6cea1da2a47114f1fe6a40ffc1b312edb32931a58d64614a75"
+    },
+    {
+      "bytes": 61,
+      "path": "command-0001.stdout.txt",
+      "sha256": "6af2437bc91ed0da4cba964baf1ff2fd1c3ccc999e8914620daa2b40b8383f03"
+    },
+    {
+      "bytes": 1241,
+      "path": "command-0002.json",
+      "sha256": "852cb7e5a055ff87ac5d5b17091a3b0f5d070f0e6f41eb84dc8ef2eefc159542"
+    },
+    {
+      "bytes": 0,
+      "path": "command-0002.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 14,
+      "path": "command-0002.stdout.txt",
+      "sha256": "4c1fab53627ddbbf737913b9c1b0238155147e54ef19406f309d53850679c90e"
+    },
+    {
+      "bytes": 1245,
+      "path": "command-0003.json",
+      "sha256": "09983f5d73ff69be2e51cea8212df85083a1016b255d1d23d2ee760b219e7a75"
+    },
+    {
+      "bytes": 0,
+      "path": "command-0003.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 13,
+      "path": "command-0003.stdout.txt",
+      "sha256": "7a7c6e3d1d74e9178a6e026bae54ea8f34108aec62321c3d3927fef7a38e5cb9"
+    },
+    {
+      "bytes": 1356,
+      "path": "command-0004.json",
+      "sha256": "03de170f897c4a5adca4fbcedf701ec583ce0435789f5a7adb36619b31544957"
+    },
+    {
+      "bytes": 4,
+      "path": "command-0004.stderr.txt",
+      "sha256": "2ccde4875ec595757efdf23d7b1336fcd69cf0fb869310b12a0d219c52817b20"
+    },
+    {
+      "bytes": 34,
+      "path": "command-0004.stdout.txt",
+      "sha256": "545fb7f414881618482c838bc02084fc588122d2d884dadaac0a1b7af282bc20"
+    }
+  ],
+  "sealed_utc": "2026-12-07T15:26:49.669895+00:00",
+  "unclosed_receipts": [],
+  "work_files": [
+    {
+      "bytes": 2,
+      "path": "probe.txt",
+      "sha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+    }
+  ]
+}

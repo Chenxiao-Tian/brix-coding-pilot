@@ -1,0 +1,182 @@
+{
+  "attempt_id": "screen02",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "python3 - <<\"PY\"\ns=open(\"/work/tabu.cpp\").read();start=s.index(\"struct Tabu\");end=s.index(\"int main(int argc\")\nt=s[start:end]\nmain=\"\"\"\nint main(int argc,char**argv){beginTime=chrono::steady_clock::now();ifstream f(\"/task/graph.bin\",ios::binary);f.read((char*)A,sizeof(A));if(!f)return 2;int secs=argc>1?atoi(argv[1]):500;\n {ifstream old(\"/work/answer.json\");string s((istreambuf_iterator<char>(old)),{});if(s.size()){auto p=s.find(\"[\");auto e=s.find(\"]\");if(p!=string::npos&&e!=string::npos)globalBest=count(s.begin()+p,s.begin()+e,char(44))+1;}}\n thread a([=](){Solver s(0,871734625983ULL,3);s.run(secs);});thread b([=](){Tabu s(1,32,195843785642ULL,0);s.tenure=10;s.run(secs);});a.join();b.join();return 0;}\n\"\"\"\nopen(\"/work/mixed.cpp\",\"w\").write(\"#define main oldMain\\n#include \\\"search.cpp\\\"\\n#undef main\\n\"+t+main)\nPY\ng++ -O3 -march=native -pthread /work/mixed.cpp -o /work/mixed\n/work/mixed 500 > /work/mixed_500.log 2>&1\ncat /work/mixed_500.log"
+  ],
+  "command_id": 11,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 510.0,
+  "elapsed_seconds": 503.17788750099135,
+  "ended_epoch": 1796658621.9294338,
+  "ended_utc": "2026-12-07T15:50:21.929412+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.6017854,
+  "requested_timeout_seconds": 510.0,
+  "started_epoch": 1796658118.7494833,
+  "started_utc": "2026-12-07T15:41:58.749470+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 554,
+    "path": "command-0011.stderr.txt",
+    "sha256": "61074c5b025373d30131a01ba98e65d840ff63d417d725be06d22027b0de4b18"
+  },
+  "stdout": {
+    "bytes": 5088,
+    "path": "command-0011.stdout.txt",
+    "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 51760,
+      "path": "benchmark",
+      "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0"
+    },
+    {
+      "bytes": 3045,
+      "path": "benchmark.cpp",
+      "sha256": "abb9c42d5554947adf668ba54a097e14373d66177ca3360bd5f6284ff3e8597d"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 175,
+      "path": "dense_0.json",
+      "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594"
+    },
+    {
+      "bytes": 206,
+      "path": "dense_1.json",
+      "sha256": "746a0573651616d448520fc8ab679f0636bc521e0bc679c642990638bc899502"
+    },
+    {
+      "bytes": 56552,
+      "path": "greedy",
+      "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33"
+    },
+    {
+      "bytes": 2547,
+      "path": "greedy.cpp",
+      "sha256": "fe3059097f38b1fc609165bda9f7d58c7e13f690a6e30fd01b6be181c673dea0"
+    },
+    {
+      "bytes": 65616,
+      "path": "mixed",
+      "sha256": "0cc1f8313d2f2c779ef70f839918ac774108b15c9ef4ba21187e122263e901ed"
+    },
+    {
+      "bytes": 4287,
+      "path": "mixed.cpp",
+      "sha256": "7d3f3f587cd8d4dfcaa9e85a0f7fe864b87c99d60ad50e70108c06ba6f68242f"
+    },
+    {
+      "bytes": 5088,
+      "path": "mixed_500.log",
+      "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "bytes": 4488,
+      "path": "search.cpp",
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "bytes": 4299,
+      "path": "search_v1.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    },
+    {
+      "bytes": 64880,
+      "path": "tabu",
+      "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04"
+    },
+    {
+      "bytes": 4394,
+      "path": "tabu.cpp",
+      "sha256": "e93385ce3aa4532517633480ce393706abe116158a24db3d0157b39b38addb3e"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 51760,
+      "path": "benchmark",
+      "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0"
+    },
+    {
+      "bytes": 3045,
+      "path": "benchmark.cpp",
+      "sha256": "abb9c42d5554947adf668ba54a097e14373d66177ca3360bd5f6284ff3e8597d"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 175,
+      "path": "dense_0.json",
+      "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594"
+    },
+    {
+      "bytes": 161,
+      "path": "dense_1.json",
+      "sha256": "da00e4ef25f5229e195c89fd79bd38fee7b8ec22bea846f391eab42499a517b3"
+    },
+    {
+      "bytes": 56552,
+      "path": "greedy",
+      "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33"
+    },
+    {
+      "bytes": 2547,
+      "path": "greedy.cpp",
+      "sha256": "fe3059097f38b1fc609165bda9f7d58c7e13f690a6e30fd01b6be181c673dea0"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "bytes": 4488,
+      "path": "search.cpp",
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "bytes": 4299,
+      "path": "search_v1.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    },
+    {
+      "bytes": 64880,
+      "path": "tabu",
+      "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04"
+    },
+    {
+      "bytes": 4394,
+      "path": "tabu.cpp",
+      "sha256": "e93385ce3aa4532517633480ce393706abe116158a24db3d0157b39b38addb3e"
+    }
+  ]
+}

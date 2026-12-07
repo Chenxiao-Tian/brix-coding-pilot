@@ -1,0 +1,82 @@
+{
+  "attempt_id": "screen02",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cp /work/search.cpp /work/search_v1.cpp\npython3 - <<\"PY\"\np=\"/work/search.cpp\"\ns=open(p).read().replace(\"long long nextStatus=100000\", \"long long nextStatus=10000000\")\ns=s.replace(\"nextStatus+=100000;\", \"nextStatus+=10000000;\")\ns=s.replace(\"vector<int>lastSet;\", \"vector<int>lastSet; long long hist[64]={0};\")\ns=s.replace(\"steps++;int v=choose(0,true);\", \"steps++;hist[C.size()]++;int v=choose(0,true);\")\ns=s.replace(\"else if(method==1){int rem=2+r(4);\", \"else if(method==1 || method==3){int rem=method==3?1:2+r(4);\")\ns=s.replace(\"while(rem--&&C.size())del(r(C.size()));\", \"while(rem--&&C.size()){int ix=r(C.size());taboo[C[ix]]=steps+5+r(15);del(ix);}\")\ns=s.replace(\"<<restarts<<endl;\\n }\", \"<<restarts<<endl;for(int j=0;j<64;j++)if(hist[j])cout<<j<<char(58)<<hist[j]<<char(32);cout<<endl;\\n }\")\nopen(p,\"w\").write(s)\nPY\ng++ -O3 -march=native -pthread /work/search.cpp -o /work/search\n/work/search 40 2 428583 3"
+  ],
+  "command_id": 6,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 55.0,
+  "elapsed_seconds": 42.250792482998804,
+  "ended_epoch": 1796657518.9473507,
+  "ended_utc": "2026-12-07T15:31:58.947290+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.6017854,
+  "requested_timeout_seconds": 55.0,
+  "started_epoch": 1796657476.695595,
+  "started_utc": "2026-12-07T15:31:16.695580+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0006.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 773,
+    "path": "command-0006.stdout.txt",
+    "sha256": "0261622a5988aa25088fc42174f2c1acfeb81c9f0be1259e21629c0b56b2f976"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "bytes": 4488,
+      "path": "search.cpp",
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "bytes": 4299,
+      "path": "search_v1.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "6682bff47607cc5e1984109f58b51b216301ac4169ba3e594e05d9e32ea4f7ce"
+    },
+    {
+      "bytes": 4299,
+      "path": "search.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    }
+  ]
+}

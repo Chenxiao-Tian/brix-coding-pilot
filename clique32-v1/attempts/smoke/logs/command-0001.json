@@ -1,0 +1,41 @@
+{
+  "attempt_id": "smoke",
+  "child_pid": 6,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "python3 -c \"import numpy, scipy, sympy, os, pathlib; print(numpy.__version__, scipy.__version__, sympy.__version__); print(sorted(os.sched_getaffinity(0))); print(pathlib.Path(\\\"/task/graph.bin\\\").stat().st_size); print(pathlib.Path(\\\"/workspace\\\").exists()); pathlib.Path(\\\"probe.txt\\\").write_text(\\\"ok\\\"); print(\\\"calibration passed\\\")\"; echo stderr_probe >&2"
+  ],
+  "command_id": 1,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 10.0,
+  "elapsed_seconds": 0.45222374399600085,
+  "ended_epoch": 1796657163.873858,
+  "ended_utc": "2026-12-07T15:26:03.873840+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796657283.367518,
+  "requested_timeout_seconds": 10.0,
+  "started_epoch": 1796657163.4213948,
+  "started_utc": "2026-12-07T15:26:03.421382+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 13,
+    "path": "command-0001.stderr.txt",
+    "sha256": "de488df8beb47a6cea1da2a47114f1fe6a40ffc1b312edb32931a58d64614a75"
+  },
+  "stdout": {
+    "bytes": 61,
+    "path": "command-0001.stdout.txt",
+    "sha256": "6af2437bc91ed0da4cba964baf1ff2fd1c3ccc999e8914620daa2b40b8383f03"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 2,
+      "path": "probe.txt",
+      "sha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+    }
+  ],
+  "work_before": []
+}

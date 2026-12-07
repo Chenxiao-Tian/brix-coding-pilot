@@ -1,0 +1,21 @@
+CALIBRATE trial=0 m=542 clique=32 overlap=32 build=0 amp=0.00027869
+CALIBRATE trial=1 m=568 clique=32 overlap=32 build=0 amp=0.000312341
+CALIBRATE trial=2 m=555 clique=32 overlap=32 build=0 amp=0.000287102
+CALIBRATE trial=3 m=535 clique=32 overlap=32 build=0 amp=0.000264338
+CALIBRATE trial=4 m=549 clique=32 overlap=32 build=0 amp=0.000377609
+CALIBRATE trial=5 m=528 clique=32 overlap=32 build=0 amp=0.000329516
+CALIBRATE trial=6 m=538 clique=32 overlap=32 build=0 amp=0.0003845
+CALIBRATE trial=7 m=515 clique=32 overlap=32 build=0 amp=0.000262556
+CALIBRATE trial=8 m=538 clique=32 overlap=32 build=0 amp=0.000340623
+CALIBRATE trial=9 m=516 clique=32 overlap=32 build=0 amp=0.000254464
+CALIBRATE trial=10 m=561 clique=18 overlap=15 build=0 amp=0.000358801
+CALIBRATE trial=11 m=497 clique=32 overlap=32 build=0 amp=0.0002451
+CALIBRATE trial=12 m=539 clique=32 overlap=32 build=0 amp=0.00028526
+CALIBRATE trial=13 m=546 clique=32 overlap=32 build=0 amp=0.00035132
+CALIBRATE trial=14 m=554 clique=32 overlap=32 build=0 amp=0.000344549
+CALIBRATE trial=15 m=539 clique=32 overlap=32 build=0 amp=0.000323658
+CALIBRATE trial=16 m=526 clique=32 overlap=32 build=0 amp=0.000294955
+CALIBRATE trial=17 m=556 clique=32 overlap=32 build=0 amp=0.000309347
+CALIBRATE trial=18 m=527 clique=32 overlap=32 build=0 amp=0.000281514
+CALIBRATE trial=19 m=564 clique=32 overlap=32 build=0 amp=0.000328295
+CALIBRATION SUCCESS 19/20

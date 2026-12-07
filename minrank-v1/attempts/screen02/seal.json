@@ -1,0 +1,10 @@
+{
+  "all_command_receipts_complete": true,
+  "attempt_id": "screen02",
+  "command_receipts": 25,
+  "reason": "solver_final_submission",
+  "receipt_issues": [],
+  "sealed_at_utc": "2026-12-07T16:25:39.994217+00:00",
+  "stable_work_observation": true,
+  "submitted_manifest_sha256": "8926736720300d34e64f93b184ddc54b469c45ecc3b5adb298f53c3b6110fcc0"
+}

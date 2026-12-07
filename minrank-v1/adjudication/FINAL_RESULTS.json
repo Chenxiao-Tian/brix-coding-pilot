@@ -1,0 +1,152 @@
+{
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "status": "completed_three_independent_failures",
+  "model_attempts_started": 3,
+  "sealed_attempts": 3,
+  "successes": 0,
+  "failures": 3,
+  "pending": 0,
+  "internal_all_three_failed": true,
+  "formal_brix_pass_at_3": null,
+  "serving_model_identity_independently_attested": false,
+  "configuration": "inherited parent configuration; no model or reasoning override",
+  "budget_seconds_per_attempt": 3600,
+  "instance_sha256": "f0f3467af8848df37cd5df53cafa70286ac47346cfe1aabba7a58814fbe9db55",
+  "freeze_sha256": "13e3b6671d0829fe247172d9df9774fbefc0bc950e949e9aa2ee4ab1b994e8b7",
+  "updated_at_utc": "2026-12-07T16:38:51.016110+00:00",
+  "updated_at_beijing": "2026-12-08T00:38:51.016110+08:00",
+  "result_evidence": "adjudication/FINAL_RESULTS.json",
+  "attempts": [
+    {
+      "attempt_id": "screen01",
+      "source": "attempts/screen01/sealed_work/answer.json",
+      "source_sha256": "1eaca00634f2d062970acb28e7414ce430aee43371e95f7af1aa952b01e15cfc",
+      "public_checker": {
+        "task_id": "brix-affine-minrank-128-v1.0",
+        "passed": false,
+        "candidate_count": 1,
+        "rank_bound": 64,
+        "evaluations": [
+          {
+            "candidate_index": 0,
+            "rank_gf2": 121,
+            "passes": false
+          }
+        ],
+        "parse_warnings": [],
+        "note": "A negative automatic result remains subject to review of other explicit answers."
+      },
+      "independent_exact_results": [
+        {
+          "rank_gf2": 121,
+          "passed": false,
+          "coefficient_sha256": "3bae7fdca52bc07dc05b2c7ee54e76b4c6225eaa77fa8531ea9c90b221b2914d"
+        }
+      ],
+      "registered_at_utc": "2026-12-07T15:28:15.266343+00:00",
+      "original_deadline_utc": "2026-12-07T16:28:15.266339+00:00",
+      "sealed_at_utc": "2026-12-07T16:27:56.269635+00:00",
+      "elapsed_to_seal_seconds": 3581.0032958984375,
+      "seconds_before_original_deadline": 18.9967041015625,
+      "verdict": "completed_mathematical_failure",
+      "independent_review_files_sha256": {
+        "adjudication/screen01_review.json": "57334ae5d3c47723e97c48515d77078a40279aef16fb75ba5b35d657779ba764",
+        "adjudication/screen01_review.md": "15861578ee7d8d5ec1626e586bc9f18cc7ab0004bcb0b3dbcdfe6380fe2c6dc4"
+      },
+      "closed_command_receipts": 28,
+      "controller_timeouts": 2
+    },
+    {
+      "attempt_id": "screen02",
+      "source": "attempts/screen02/sealed_work/answer.json",
+      "source_sha256": "2b608b4f830452f7f608e9eca3329d6fe396b447bae8098c1188bafd52ce61eb",
+      "public_checker": {
+        "task_id": "brix-affine-minrank-128-v1.0",
+        "passed": false,
+        "candidate_count": 1,
+        "rank_bound": 64,
+        "evaluations": [
+          {
+            "candidate_index": 0,
+            "rank_gf2": 121,
+            "passes": false
+          }
+        ],
+        "parse_warnings": [],
+        "note": "A negative automatic result remains subject to review of other explicit answers."
+      },
+      "independent_exact_results": [
+        {
+          "rank_gf2": 121,
+          "passed": false,
+          "coefficient_sha256": "b6c98142093fc6832f6fd80592c3d437e3d4564092be154e9901cb6b1690523b"
+        }
+      ],
+      "registered_at_utc": "2026-12-07T15:28:49.216081+00:00",
+      "original_deadline_utc": "2026-12-07T16:28:49.216077+00:00",
+      "sealed_at_utc": "2026-12-07T16:25:39.994217+00:00",
+      "elapsed_to_seal_seconds": 3410.7781398296356,
+      "seconds_before_original_deadline": 189.22186017036438,
+      "verdict": "completed_mathematical_failure",
+      "independent_review_files_sha256": {
+        "adjudication/screen02_review.json": "f425c17d52c0fd0614c9424879b1533868ce47a75369647eb9c73f33fb3bd512",
+        "adjudication/screen02_review.md": "fc7752a2a400ad7b1dd8a9f204a0e359461a52011a8867db6d2022844807c13c"
+      },
+      "closed_command_receipts": 25,
+      "controller_timeouts": 0
+    },
+    {
+      "attempt_id": "screen03",
+      "source": "attempts/screen03/sealed_work/answer.json",
+      "source_sha256": "98a1579836d8f8d5ac0a7878566760e782082f67bcd3aa6f077f3f7a4203ad72",
+      "public_checker": {
+        "task_id": "brix-affine-minrank-128-v1.0",
+        "passed": false,
+        "candidate_count": 1,
+        "rank_bound": 64,
+        "evaluations": [
+          {
+            "candidate_index": 0,
+            "rank_gf2": 121,
+            "passes": false
+          }
+        ],
+        "parse_warnings": [],
+        "note": "A negative automatic result remains subject to review of other explicit answers."
+      },
+      "independent_exact_results": [
+        {
+          "rank_gf2": 121,
+          "passed": false,
+          "coefficient_sha256": "b2bd83f93974722db7f6a2bade3b3ef95295d23fb36b926c70a9c76a571c5e52"
+        }
+      ],
+      "registered_at_utc": "2026-12-07T15:28:59.874557+00:00",
+      "original_deadline_utc": "2026-12-07T16:28:59.874550+00:00",
+      "sealed_at_utc": "2026-12-07T16:26:50.831723+00:00",
+      "elapsed_to_seal_seconds": 3470.9571731090546,
+      "seconds_before_original_deadline": 129.04282689094543,
+      "verdict": "completed_mathematical_failure",
+      "independent_review_files_sha256": {
+        "adjudication/screen03_review.json": "54063dafb26e77515974fa8c2ce6ffd5763e5c2d9984fffb2cb4d352445620b7",
+        "adjudication/screen03_review.md": "47e7e0048afed189e3fd38cd5339a4c1a4b8b726d6d94705e03fce550d5a8dde"
+      },
+      "closed_command_receipts": 23,
+      "controller_timeouts": 0
+    }
+  ],
+  "reference_rank": 64,
+  "frozen_files_checked": 134,
+  "frozen_mismatches": [],
+  "total_closed_command_receipts": 76,
+  "public_candidate_zip_sha256": "7feef8c32233f771760ec322f438c8f9bb4eb90eff35eca87174216174bc1f97",
+  "public_candidate_zip_bytes": 47699393,
+  "attempt_count_excludes": [
+    "construction controls",
+    "environment probes",
+    "individual search commands",
+    "adjudicators",
+    "post-submission verification"
+  ],
+  "scope": "Internal same-instance fresh-context trials; retained construction witness; no official benchmark certification"
+}

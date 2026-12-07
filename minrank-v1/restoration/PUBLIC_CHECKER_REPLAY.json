@@ -1,0 +1,87 @@
+{
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "verified_at_utc": "2026-12-07T17:14:47.594370+00:00",
+  "scope": "Replay of the unchanged public checker on three archived final answers after restoring the public directory. This is verification, not new model solving.",
+  "new_solver_attempts_created": 0,
+  "checker_sha256": "596e583ef050965f35680405fd91e2c47e35b6d8a728104e7a46893254bfc4fa",
+  "results": [
+    {
+      "attempt_id": "screen01",
+      "command": [
+        "python3",
+        "candidate/check_answer.py",
+        "attempts/screen01/sealed_work/answer.json",
+        "--instance",
+        "candidate/instance.json"
+      ],
+      "exit_code": 1,
+      "result": {
+        "task_id": "brix-affine-minrank-128-v1.0",
+        "passed": false,
+        "candidate_count": 1,
+        "rank_bound": 64,
+        "evaluations": [
+          {
+            "candidate_index": 0,
+            "rank_gf2": 121,
+            "passes": false
+          }
+        ],
+        "parse_warnings": [],
+        "note": "A negative automatic result remains subject to review of other explicit answers."
+      }
+    },
+    {
+      "attempt_id": "screen02",
+      "command": [
+        "python3",
+        "candidate/check_answer.py",
+        "attempts/screen02/sealed_work/answer.json",
+        "--instance",
+        "candidate/instance.json"
+      ],
+      "exit_code": 1,
+      "result": {
+        "task_id": "brix-affine-minrank-128-v1.0",
+        "passed": false,
+        "candidate_count": 1,
+        "rank_bound": 64,
+        "evaluations": [
+          {
+            "candidate_index": 0,
+            "rank_gf2": 121,
+            "passes": false
+          }
+        ],
+        "parse_warnings": [],
+        "note": "A negative automatic result remains subject to review of other explicit answers."
+      }
+    },
+    {
+      "attempt_id": "screen03",
+      "command": [
+        "python3",
+        "candidate/check_answer.py",
+        "attempts/screen03/sealed_work/answer.json",
+        "--instance",
+        "candidate/instance.json"
+      ],
+      "exit_code": 1,
+      "result": {
+        "task_id": "brix-affine-minrank-128-v1.0",
+        "passed": false,
+        "candidate_count": 1,
+        "rank_bound": 64,
+        "evaluations": [
+          {
+            "candidate_index": 0,
+            "rank_gf2": 121,
+            "passes": false
+          }
+        ],
+        "parse_warnings": [],
+        "note": "A negative automatic result remains subject to review of other explicit answers."
+      }
+    }
+  ]
+}

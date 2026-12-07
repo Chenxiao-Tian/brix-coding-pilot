@@ -1,0 +1,72 @@
+CALIBRATE trial=0 m=2062 clique=16 overlap=3 build=0 amp=0.00338097
+CALIBRATE trial=1 m=2124 clique=15 overlap=3 build=0 amp=0.00383316
+CALIBRATE trial=2 m=2150 clique=15 overlap=2 build=0 amp=0.00379818
+CALIBRATE trial=3 m=2062 clique=15 overlap=0 build=0 amp=0.00373803
+CALIBRATE trial=4 m=2035 clique=16 overlap=3 build=0 amp=0.00370918
+CALIBRATE trial=5 m=2060 clique=18 overlap=3 build=0 amp=0.00362435
+CALIBRATE trial=6 m=2089 clique=17 overlap=4 build=0 amp=0.00372045
+CALIBRATE trial=7 m=2045 clique=15 overlap=3 build=0 amp=0.00354565
+CALIBRATE trial=8 m=2076 clique=17 overlap=3 build=0 amp=0.00418782
+CALIBRATE trial=9 m=2055 clique=15 overlap=3 build=0 amp=0.00365731
+CALIBRATE trial=10 m=2100 clique=16 overlap=3 build=0 amp=0.00410728
+CALIBRATE trial=11 m=2011 clique=16 overlap=2 build=0 amp=0.00394053
+CALIBRATE trial=12 m=2079 clique=16 overlap=3 build=0 amp=0.00437981
+CALIBRATE trial=13 m=2175 clique=16 overlap=4 build=0 amp=0.00429356
+CALIBRATE trial=14 m=2119 clique=16 overlap=2 build=0 amp=0.00457461
+CALIBRATE trial=15 m=2107 clique=16 overlap=3 build=0 amp=0.00404536
+CALIBRATE trial=16 m=2068 clique=15 overlap=3 build=0 amp=0.0033637
+CALIBRATE trial=17 m=2183 clique=16 overlap=3 build=0 amp=0.00426459
+CALIBRATE trial=18 m=2038 clique=16 overlap=3 build=0 amp=0.00334562
+CALIBRATE trial=19 m=2070 clique=18 overlap=2 build=0 amp=0.00362194
+CALIBRATION SUCCESS 0/20
+CALIBRATE trial=0 m=1038 clique=32 overlap=32 build=0 amp=0.000872129
+CALIBRATE trial=1 m=1094 clique=32 overlap=32 build=0 amp=0.0011713
+CALIBRATE trial=2 m=1107 clique=15 overlap=2 build=0 amp=0.00162618
+CALIBRATE trial=3 m=1023 clique=32 overlap=32 build=0 amp=0.000897277
+CALIBRATE trial=4 m=1029 clique=32 overlap=32 build=0 amp=0.00092615
+CALIBRATE trial=5 m=1040 clique=15 overlap=6 build=0 amp=0.00146155
+CALIBRATE trial=6 m=1059 clique=19 overlap=16 build=0 amp=0.00136351
+CALIBRATE trial=7 m=1054 clique=16 overlap=4 build=0 amp=0.00133393
+CALIBRATE trial=8 m=1047 clique=17 overlap=4 build=0 amp=0.0013248
+CALIBRATE trial=9 m=1009 clique=16 overlap=4 build=0 amp=0.00150832
+CALIBRATE trial=10 m=1060 clique=15 overlap=5 build=0 amp=0.00136145
+CALIBRATE trial=11 m=986 clique=32 overlap=32 build=0 amp=0.000784758
+CALIBRATE trial=12 m=1050 clique=32 overlap=32 build=0 amp=0.000870537
+CALIBRATE trial=13 m=1094 clique=16 overlap=7 build=0 amp=0.00141355
+CALIBRATE trial=14 m=1059 clique=16 overlap=4 build=0 amp=0.0015039
+CALIBRATE trial=15 m=1057 clique=32 overlap=32 build=0 amp=0.00108497
+CALIBRATE trial=16 m=1027 clique=32 overlap=32 build=0 amp=0.00111534
+CALIBRATE trial=17 m=1057 clique=32 overlap=32 build=0 amp=0.00108987
+CALIBRATE trial=18 m=1024 clique=32 overlap=32 build=0 amp=0.00151979
+CALIBRATE trial=19 m=1077 clique=16 overlap=5 build=0 amp=0.00219622
+CALIBRATION SUCCESS 10/20
+CALIBRATE trial=0 m=542 clique=32 overlap=32 build=0 amp=0.000486911
+CALIBRATE trial=1 m=568 clique=32 overlap=32 build=0 amp=0.000526481
+CALIBRATE trial=2 m=555 clique=32 overlap=32 build=0 amp=0.000478388
+CALIBRATE trial=3 m=535 clique=32 overlap=32 build=0 amp=0.000452088
+CALIBRATE trial=4 m=549 clique=32 overlap=32 build=0 amp=0.000464368
+CALIBRATE trial=5 m=528 clique=32 overlap=32 build=0 amp=0.000456796
+CALIBRATE trial=6 m=538 clique=32 overlap=32 build=0 amp=0.000487852
+CALIBRATE trial=7 m=515 clique=32 overlap=32 build=0 amp=0.000482635
+CALIBRATE trial=8 m=538 clique=32 overlap=32 build=0 amp=0.000449815
+CALIBRATE trial=9 m=516 clique=32 overlap=32 build=0 amp=0.000430697
+CALIBRATE trial=10 m=561 clique=32 overlap=32 build=0 amp=0.000791247
+CALIBRATE trial=11 m=497 clique=32 overlap=32 build=0 amp=0.000405379
+CALIBRATE trial=12 m=539 clique=32 overlap=32 build=0 amp=0.000444397
+CALIBRATE trial=13 m=546 clique=32 overlap=32 build=0 amp=0.00047323
+CALIBRATE trial=14 m=554 clique=32 overlap=32 build=0 amp=0.000491047
+CALIBRATE trial=15 m=539 clique=32 overlap=32 build=0 amp=0.000459831
+CALIBRATE trial=16 m=526 clique=32 overlap=32 build=0 amp=0.000413741
+CALIBRATE trial=17 m=556 clique=32 overlap=32 build=0 amp=0.000488874
+CALIBRATE trial=18 m=527 clique=32 overlap=32 build=0 amp=0.000410596
+CALIBRATE trial=19 m=564 clique=32 overlap=32 build=0 amp=0.000482684
+CALIBRATION SUCCESS 20/20
+STAT PEEL id=1 depth=5 q=64 t=20.0075 trials=12176 m=645 best=20 build=0 amp=13.8544
+STAT PEEL id=0 depth=4 q=16 t=20.0078 trials=8385 m=1148 best=20 build=0 amp=19.1593
+STAT PEEL id=0 depth=4 q=16 t=40.0091 trials=16809 m=1182 best=20 build=0 amp=38.2611
+STAT PEEL id=1 depth=5 q=64 t=40.0094 trials=25597 m=653 best=20 build=0 amp=27.6673
+STAT PEEL id=1 depth=5 q=64 t=60.0097 trials=37442 m=645 best=20 build=0 amp=41.572
+STAT PEEL id=0 depth=4 q=16 t=60.0101 trials=25042 m=1156 best=20 build=0 amp=57.3526
+STAT PEEL id=1 depth=5 q=64 t=80.0105 trials=50148 m=646 best=20 build=0 amp=55.5509
+STAT PEEL id=0 depth=4 q=16 t=80.0108 trials=33618 m=1168 best=20 build=0 amp=76.5016
+FINISHED 90.0076 best=20

@@ -1,0 +1,12 @@
+{
+  "task_id": "brix-explicit-graph-clique32-v1.0",
+  "n": 16384,
+  "k": 32,
+  "row_bytes": 2048,
+  "graph_file": "graph.bin",
+  "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+  "encoding": "row-major adjacency; little bit order within each byte; no header",
+  "directed": false,
+  "self_loops": false,
+  "construction_distribution": "G(n,1/2), then complete an independent uniformly random k-set"
+}

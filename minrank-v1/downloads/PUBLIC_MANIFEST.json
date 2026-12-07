@@ -1,0 +1,709 @@
+{
+  "task_id": "brix-affine-minrank-128-v1.0",
+  "original_freeze_sha256": "13e3b6671d0829fe247172d9df9774fbefc0bc950e949e9aa2ee4ab1b994e8b7",
+  "instance_sha256": "f0f3467af8848df37cd5df53cafa70286ac47346cfe1aabba7a58814fbe9db55",
+  "files": [
+    {
+      "path": "candidate/ENVIRONMENT.json",
+      "size": 910,
+      "mode": "0o444",
+      "sha256": "925b52e663e88d430cbcc1698a24ce3b43539f373093b57bb4d7e7d6c4c4abdb"
+    },
+    {
+      "path": "candidate/FROZEN_PROTOCOL.json",
+      "size": 1266,
+      "mode": "0o444",
+      "sha256": "2dd818bdb69a409b6b64f3f8e66dd10aed2ad2fca568e3d229f9e9acce97fe77"
+    },
+    {
+      "path": "candidate/TASK.md",
+      "size": 4942,
+      "mode": "0o444",
+      "sha256": "b4727427c18f50f637a7ac04ea3239947dc017e113beaec9cb1582ecd0cd3964"
+    },
+    {
+      "path": "candidate/TASK_CN.md",
+      "size": 2619,
+      "mode": "0o444",
+      "sha256": "17c479a7b555edc52cbd9f827467b63860f3f9fafd40330432bb8126807a034d"
+    },
+    {
+      "path": "candidate/check_answer.py",
+      "size": 6907,
+      "mode": "0o444",
+      "sha256": "596e583ef050965f35680405fd91e2c47e35b6d8a728104e7a46893254bfc4fa"
+    },
+    {
+      "path": "candidate/instance.json",
+      "size": 2764532,
+      "mode": "0o444",
+      "sha256": "f0f3467af8848df37cd5df53cafa70286ac47346cfe1aabba7a58814fbe9db55"
+    },
+    {
+      "path": "dependencies/bin/approxmc.py",
+      "size": 13640,
+      "mode": "0o644",
+      "sha256": "c4d9fc8d7364a0bbd994cd1f76c724ccc4bb765e5d4b6377526ef15b60c99672"
+    },
+    {
+      "path": "dependencies/bin/bbscan.py",
+      "size": 22318,
+      "mode": "0o644",
+      "sha256": "86d4e8687fe77ba274369c0fae9f5532608cdc045799b7381720d6c1983c4b51"
+    },
+    {
+      "path": "dependencies/bin/bica.py",
+      "size": 27779,
+      "mode": "0o644",
+      "sha256": "4b07b6585bd2299c40bd95e74c64220a8f37b6baf87d89b8764ef1997bbee5d1"
+    },
+    {
+      "path": "dependencies/bin/fm.py",
+      "size": 18190,
+      "mode": "0o644",
+      "sha256": "ed27e1279d78a2632ba03f185ae880bbf4576d5cb4ad7e17938666d6c4019cf1"
+    },
+    {
+      "path": "dependencies/bin/genhard.py",
+      "size": 19071,
+      "mode": "0o644",
+      "sha256": "6958e338e33b00d60a4c820d23b4e1c1ecc18883f6465317fd629b22bc1e4ef8"
+    },
+    {
+      "path": "dependencies/bin/lbx.py",
+      "size": 23497,
+      "mode": "0o644",
+      "sha256": "5e8bcb5b336ae13458f59e0dd5de40f99482610b886f4ee3c7afa2ce21a14674"
+    },
+    {
+      "path": "dependencies/bin/lsu.py",
+      "size": 16276,
+      "mode": "0o644",
+      "sha256": "5b97e04a058b89db9874cdcd94d98a3d65da2f845f49ffbc20c0e5b15f99276d"
+    },
+    {
+      "path": "dependencies/bin/mcsls.py",
+      "size": 22545,
+      "mode": "0o644",
+      "sha256": "a932984dd9250f36548fbc71771c842c050d5b2e308f900da75fbe3c091aa9d1"
+    },
+    {
+      "path": "dependencies/bin/models.py",
+      "size": 6270,
+      "mode": "0o644",
+      "sha256": "e47ee134941c4182047b839fc14ccabe8fa94c00d853dbf0b2616e72a9a36ae5"
+    },
+    {
+      "path": "dependencies/bin/musx.py",
+      "size": 11000,
+      "mode": "0o644",
+      "sha256": "f7ea9617d5089cb1b4a634dc9b5134546dc5e2fd4543e48047fc3f8770fc7c64"
+    },
+    {
+      "path": "dependencies/bin/optux.py",
+      "size": 30028,
+      "mode": "0o644",
+      "sha256": "c4485c35b604ed6ed026a5ec7113a2174032a49dc8cc215eab564e2f26c94ac1"
+    },
+    {
+      "path": "dependencies/bin/primer.py",
+      "size": 23519,
+      "mode": "0o644",
+      "sha256": "920b16bd01a3797bd30a551b7c61109052b20318453aa6a063e122b92e1d4a4d"
+    },
+    {
+      "path": "dependencies/bin/rc2.py",
+      "size": 79680,
+      "mode": "0o644",
+      "sha256": "8f5b20677b12c33887fbe7726fd1d93b728f93fb788b9e3c52bc9e1cd09caf86"
+    },
+    {
+      "path": "dependencies/bin/unigen.py",
+      "size": 16772,
+      "mode": "0o644",
+      "sha256": "1c31a56bbd065cff2ee42e404abc58402c7b0bd65ad9f89a6890ba3c57d6ec5b"
+    },
+    {
+      "path": "dependencies/bin/z3",
+      "size": 30584408,
+      "mode": "0o644",
+      "sha256": "da6ff4e0768c4deb4fff02b9feb77d7f0a300fcef85dccb96dff896330e874fa"
+    },
+    {
+      "path": "dependencies/pycard.cpython-312-x86_64-linux-gnu.so",
+      "size": 2222064,
+      "mode": "0o644",
+      "sha256": "6d7691671ce55d967034e23748c7fa5b532cf597b7af3853e54052b4d4936813"
+    },
+    {
+      "path": "dependencies/pycryptosat-5.18.1.dist-info/INSTALLER",
+      "size": 4,
+      "mode": "0o644",
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    {
+      "path": "dependencies/pycryptosat-5.18.1.dist-info/METADATA",
+      "size": 9739,
+      "mode": "0o644",
+      "sha256": "3eba73ceda7aee276ebec40976de643315c08df3dc1e4b791222aa67a867052d"
+    },
+    {
+      "path": "dependencies/pycryptosat-5.18.1.dist-info/RECORD",
+      "size": 928,
+      "mode": "0o644",
+      "sha256": "020ee66bf4c1cb63b2c8e6e23bbb1e50711878846f7e769e2ee03d584eaa6d68"
+    },
+    {
+      "path": "dependencies/pycryptosat-5.18.1.dist-info/REQUESTED",
+      "size": 0,
+      "mode": "0o644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dependencies/pycryptosat-5.18.1.dist-info/WHEEL",
+      "size": 117,
+      "mode": "0o644",
+      "sha256": "465ea2a87daafca379e967152e10b52e7eb46a958b55e513c44d212a06f8682d"
+    },
+    {
+      "path": "dependencies/pycryptosat-5.18.1.dist-info/licenses/AUTHORS",
+      "size": 914,
+      "mode": "0o644",
+      "sha256": "de9c877d8a1cd8967b67e7454c2807b30cf51dbf636d2f3b1b14f88518e1354d"
+    },
+    {
+      "path": "dependencies/pycryptosat-5.18.1.dist-info/licenses/LICENSE.txt",
+      "size": 2364,
+      "mode": "0o644",
+      "sha256": "c10e045dd75ab4e9e0f782fd5b0438ca38435453a6b15da3e4db5f51de613f47"
+    },
+    {
+      "path": "dependencies/pycryptosat.cpython-312-x86_64-linux-gnu.so",
+      "size": 3196097,
+      "mode": "0o644",
+      "sha256": "cf4a1abb021cad92e2002694f8945812b5b8a7b5cd2cd48b6e1a8e77d66ecf73"
+    },
+    {
+      "path": "dependencies/pycryptosat.libs/libgmp-2e206048.so.10.4.0",
+      "size": 704089,
+      "mode": "0o644",
+      "sha256": "baa1aa8efd9404aec889f29b94122eebab09bbcee03a40c857b340686595d2e8"
+    },
+    {
+      "path": "dependencies/pycryptosat.libs/libgmpxx-7752dff5.so.4.6.0",
+      "size": 47441,
+      "mode": "0o644",
+      "sha256": "b9a817ad2ef234c321b37761f560bff2e4ee7c39ae0a20eb4fdba17156c845d8"
+    },
+    {
+      "path": "dependencies/pyformula.cpython-312-x86_64-linux-gnu.so",
+      "size": 367600,
+      "mode": "0o644",
+      "sha256": "f6ce01f9fc5640ec75a9524de75d66e54cf8d5383831d228170177cbc5fdb552"
+    },
+    {
+      "path": "dependencies/pysat/__init__.py",
+      "size": 702,
+      "mode": "0o644",
+      "sha256": "20250b6d0fcc4574e13141fc78d630acbe6635f9b973b7ac848f0ad4236b19b5"
+    },
+    {
+      "path": "dependencies/pysat/_fileio.py",
+      "size": 6700,
+      "mode": "0o644",
+      "sha256": "a5744618068fed4f2bddba67e5286c78248744e5ea8bbca06987ba4fa40e46da"
+    },
+    {
+      "path": "dependencies/pysat/_utils.py",
+      "size": 1340,
+      "mode": "0o644",
+      "sha256": "e1cbf8d29ef414abe30932aaf06ab34bf8e5c45ef8729fe5a234d94a29bfa891"
+    },
+    {
+      "path": "dependencies/pysat/allies/__init__.py",
+      "size": 0,
+      "mode": "0o644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dependencies/pysat/allies/approxmc.py",
+      "size": 13586,
+      "mode": "0o644",
+      "sha256": "2ed52cb3a3e2aa682f1702d37b82941e685abddce5a2d4628b65143926fd8135"
+    },
+    {
+      "path": "dependencies/pysat/allies/unigen.py",
+      "size": 16718,
+      "mode": "0o644",
+      "sha256": "a8e19cfd6c1c222f808054890c18616369fa43a51e61532930fb9e9b8f957fa7"
+    },
+    {
+      "path": "dependencies/pysat/card.py",
+      "size": 38266,
+      "mode": "0o644",
+      "sha256": "d81278b35a7f55d45a7f4cb91b4fdd31caf4997ba5f4be98b229f1efe9bfa60e"
+    },
+    {
+      "path": "dependencies/pysat/engines.py",
+      "size": 47513,
+      "mode": "0o644",
+      "sha256": "de7af3fc4d4c7f085ee25dda9d8276fc57ef3ad438b6b9f357e5d24dbdd8b66f"
+    },
+    {
+      "path": "dependencies/pysat/examples/__init__.py",
+      "size": 0,
+      "mode": "0o644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dependencies/pysat/examples/bbscan.py",
+      "size": 22264,
+      "mode": "0o644",
+      "sha256": "ab1a706e0d388345490008a8809d25396eca6457289ae58ac8f7930f163870bb"
+    },
+    {
+      "path": "dependencies/pysat/examples/bica.py",
+      "size": 27725,
+      "mode": "0o644",
+      "sha256": "88ba24ea0f279ac05343bf856e3c568633b48abc746a7db205bc2c8f02e24671"
+    },
+    {
+      "path": "dependencies/pysat/examples/fm.py",
+      "size": 18136,
+      "mode": "0o644",
+      "sha256": "7bfb3ac0d06cb447a8330f73632c83460904f87a9af74d88cbf0b1092f7ad421"
+    },
+    {
+      "path": "dependencies/pysat/examples/genhard.py",
+      "size": 19017,
+      "mode": "0o644",
+      "sha256": "0c55ed495438aa7efccb4f9932bd83ea00422e2cd94b3824bdc6c3b23aa39ca2"
+    },
+    {
+      "path": "dependencies/pysat/examples/hitman.py",
+      "size": 26336,
+      "mode": "0o644",
+      "sha256": "35d1a44cafeb4bdd605eb911c2cdf3d020dadd149b459e2fe26ab3326b2c94e5"
+    },
+    {
+      "path": "dependencies/pysat/examples/lbx.py",
+      "size": 23443,
+      "mode": "0o644",
+      "sha256": "629d056399a12408b44eecbabcf73f54bed7650ab2ec3163e79399daf1e0defa"
+    },
+    {
+      "path": "dependencies/pysat/examples/lsu.py",
+      "size": 16222,
+      "mode": "0o644",
+      "sha256": "a9bfef084bcd8111d5c76a8643050c3900396c2159785a9ffc41a27fa0d2ec8e"
+    },
+    {
+      "path": "dependencies/pysat/examples/mcsls.py",
+      "size": 22491,
+      "mode": "0o644",
+      "sha256": "08006dc025944b33f9dc77d455cc36300b7cbcde4d9dfc2e64575145c333ec27"
+    },
+    {
+      "path": "dependencies/pysat/examples/models.py",
+      "size": 6216,
+      "mode": "0o644",
+      "sha256": "e5d9eb60132fd8665f0c864d0b200c396b3d23697581dec9b2df2aff3609d96b"
+    },
+    {
+      "path": "dependencies/pysat/examples/musx.py",
+      "size": 10946,
+      "mode": "0o644",
+      "sha256": "86cc151a48e6f799613b2aed9757b8a2e0f2352cbe856bd0d39d3ce179dc93d2"
+    },
+    {
+      "path": "dependencies/pysat/examples/optux.py",
+      "size": 29974,
+      "mode": "0o644",
+      "sha256": "6621f1f76f57a7512450656aab49040e451fe3cc03278eb74fed725d52a44da7"
+    },
+    {
+      "path": "dependencies/pysat/examples/primer.py",
+      "size": 23465,
+      "mode": "0o644",
+      "sha256": "25d545934971655a5be6d60d7cfa87a93aff7dd8cd9c731104c577782c87f267"
+    },
+    {
+      "path": "dependencies/pysat/examples/rc2.py",
+      "size": 79626,
+      "mode": "0o644",
+      "sha256": "37e521f65bfad74c7e3fb03e50c4c8fb3aa15614661d3dfd72decccffa61f696"
+    },
+    {
+      "path": "dependencies/pysat/examples/usage.py",
+      "size": 2183,
+      "mode": "0o644",
+      "sha256": "c7d96ec3aa72280027765c40794585852e1a2d25660f6b7f8ffe6e03d61d7478"
+    },
+    {
+      "path": "dependencies/pysat/formula.py",
+      "size": 217617,
+      "mode": "0o644",
+      "sha256": "b397f4a49baf6b4e8dc5e09817bf2da0d7c333bca7bfd33b349d62f9c0217bb3"
+    },
+    {
+      "path": "dependencies/pysat/integer.py",
+      "size": 100529,
+      "mode": "0o644",
+      "sha256": "bb372e59e2aa485d61cfeaf5d307d12c7c6f5f31b9322c88fb35ce3ea6f85acd"
+    },
+    {
+      "path": "dependencies/pysat/pb.py",
+      "size": 17507,
+      "mode": "0o644",
+      "sha256": "9ce2a66e4818bda3c5ba499a460339922ec6a5917d64d56567ec9650c1b45e17"
+    },
+    {
+      "path": "dependencies/pysat/process.py",
+      "size": 15835,
+      "mode": "0o644",
+      "sha256": "1ff63b77069c2fa18598153a0d526e73763f44fc634d1fc8e9160606fab0282f"
+    },
+    {
+      "path": "dependencies/pysat/solvers.py",
+      "size": 307019,
+      "mode": "0o644",
+      "sha256": "3580c5b50b177ba1e4751bc4c8d0284bb3608f4ad662d182a417e1de4d9767e2"
+    },
+    {
+      "path": "dependencies/pysat/vector.py",
+      "size": 11733,
+      "mode": "0o644",
+      "sha256": "facff4b39db5a6f7a496047f238cefd0310d399d580059fad26b9b9e187f495e"
+    },
+    {
+      "path": "dependencies/pysolvers.cpython-312-x86_64-linux-gnu.so",
+      "size": 9118280,
+      "mode": "0o644",
+      "sha256": "60f0be4067fb92b98f2ba6fdc1acfda2a0fee8c871473921db21d9e6b88e9a71"
+    },
+    {
+      "path": "dependencies/python_sat-1.9.dev26.dist-info/INSTALLER",
+      "size": 4,
+      "mode": "0o644",
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    {
+      "path": "dependencies/python_sat-1.9.dev26.dist-info/METADATA",
+      "size": 1807,
+      "mode": "0o644",
+      "sha256": "018102edea4386b408fa9af6bdacf40bb60ea03144c2eb0fb2dea0d93365625a"
+    },
+    {
+      "path": "dependencies/python_sat-1.9.dev26.dist-info/RECORD",
+      "size": 6364,
+      "mode": "0o644",
+      "sha256": "3e66a8b5e6ec38aa66bead48c2b8900eb1cb8426054f4d9fb3935c0fa22f9124"
+    },
+    {
+      "path": "dependencies/python_sat-1.9.dev26.dist-info/REQUESTED",
+      "size": 0,
+      "mode": "0o644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dependencies/python_sat-1.9.dev26.dist-info/WHEEL",
+      "size": 152,
+      "mode": "0o644",
+      "sha256": "b51d03d59a4b1a544c9651c2bea13b6e5a427afc3b665c4565862b0648a2da2e"
+    },
+    {
+      "path": "dependencies/python_sat-1.9.dev26.dist-info/licenses/LICENSE.txt",
+      "size": 1109,
+      "mode": "0o644",
+      "sha256": "e9032f133c6a74f5c4a220195016992de2c5e215b64bcd5f8cacff4c7111d2e4"
+    },
+    {
+      "path": "dependencies/python_sat-1.9.dev26.dist-info/top_level.txt",
+      "size": 33,
+      "mode": "0o644",
+      "sha256": "d122e0df256a3697a2a8ec05700a373b15e1a809df94299be458e5ea0b25f83a"
+    },
+    {
+      "path": "dependencies/z3/__init__.py",
+      "size": 232,
+      "mode": "0o644",
+      "sha256": "54e1833c2df2ca01c33b487180f75580eab8364dc1800a259263b64310069bf3"
+    },
+    {
+      "path": "dependencies/z3/include/api_ast_map.h",
+      "size": 783,
+      "mode": "0o644",
+      "sha256": "be9ad6630510a634e8789c52e8b70fd17f09f4887e74e562374ebe3bb6e56cec"
+    },
+    {
+      "path": "dependencies/z3/include/api_ast_vector.h",
+      "size": 786,
+      "mode": "0o644",
+      "sha256": "ef17e678e1636c489397ce0d370524a0701642c2e59d9b0525493244bf5b79ff"
+    },
+    {
+      "path": "dependencies/z3/include/api_context.h",
+      "size": 12014,
+      "mode": "0o644",
+      "sha256": "b8eb56b8fa948f4ebf430b7ef29216e32e2a46504d647d414dd897918ae89cf1"
+    },
+    {
+      "path": "dependencies/z3/include/api_datalog.h",
+      "size": 1231,
+      "mode": "0o644",
+      "sha256": "1eb4aa462ea113cffc8b81ee07871a8156aa27935ae0ab34d5a5df5e7f6c5532"
+    },
+    {
+      "path": "dependencies/z3/include/api_goal.h",
+      "size": 651,
+      "mode": "0o644",
+      "sha256": "7867c3f36186679a4f09c49ec8734ebda8660c8237911ebd9c0cdcedd576e24d"
+    },
+    {
+      "path": "dependencies/z3/include/api_model.h",
+      "size": 1926,
+      "mode": "0o644",
+      "sha256": "5a3247ba239421a1eaffdbd95234396d99d57276968a8b44eb6ada55195e8ffb"
+    },
+    {
+      "path": "dependencies/z3/include/api_polynomial.h",
+      "size": 596,
+      "mode": "0o644",
+      "sha256": "7dd13b1dbdb0475c8dc15241ebb5be587aeed14dcff4c52951b667519a98dc4b"
+    },
+    {
+      "path": "dependencies/z3/include/api_solver.h",
+      "size": 1912,
+      "mode": "0o644",
+      "sha256": "f5a1cf26206a16aabb764b10fb8e7a57efa2d0db8f180ad77ff771093850cd37"
+    },
+    {
+      "path": "dependencies/z3/include/api_stats.h",
+      "size": 647,
+      "mode": "0o644",
+      "sha256": "8f6c7bc9af2b9efcc7e85ace24e4dd693b72ce7f7ed1262a50b303c5b41fa2f3"
+    },
+    {
+      "path": "dependencies/z3/include/api_tactic.h",
+      "size": 2141,
+      "mode": "0o644",
+      "sha256": "89257ff8f7136a80d4cd0020fb45c5b78bb37d3b20bc8a5f8bf0ad6dfafe3011"
+    },
+    {
+      "path": "dependencies/z3/include/api_util.h",
+      "size": 9258,
+      "mode": "0o644",
+      "sha256": "6e153296cabb4b9fb37b533290fa94b07256276142751f6ec8bac1fc9b900664"
+    },
+    {
+      "path": "dependencies/z3/include/z3++.h",
+      "size": 223615,
+      "mode": "0o644",
+      "sha256": "23968eb0265cb0e890581170d611b1a378098fe5dfa664e16fcd6c722da0d202"
+    },
+    {
+      "path": "dependencies/z3/include/z3.h",
+      "size": 495,
+      "mode": "0o644",
+      "sha256": "60cc2bb3e1df2c0fc6105b6a73c032b9d4f47487471616994ba63df8d81898a8"
+    },
+    {
+      "path": "dependencies/z3/include/z3_algebraic.h",
+      "size": 7195,
+      "mode": "0o644",
+      "sha256": "0ee0722e3147450c0dbacc81c2d41e192313e7f25564262daad41e732fa4dce8"
+    },
+    {
+      "path": "dependencies/z3/include/z3_api.h",
+      "size": 286289,
+      "mode": "0o644",
+      "sha256": "d734ed896e6ecdd019795db60d03adc4a7d58da3436891bb2b58eb007c996f30"
+    },
+    {
+      "path": "dependencies/z3/include/z3_ast_containers.h",
+      "size": 5735,
+      "mode": "0o644",
+      "sha256": "6687f3ec9483f3774b8951be0f9944ab47f61bedbd42193d075dd88c612fb248"
+    },
+    {
+      "path": "dependencies/z3/include/z3_fixedpoint.h",
+      "size": 14123,
+      "mode": "0o644",
+      "sha256": "cc8a424163dd6a92a1bfe07dea68edb8fc8dabb58f612b1e85a033a21178dedc"
+    },
+    {
+      "path": "dependencies/z3/include/z3_fpa.h",
+      "size": 43932,
+      "mode": "0o644",
+      "sha256": "5ebe1a61d128c579f53be2f1f2b4d45e76b7e04081de89a11542719c5976396c"
+    },
+    {
+      "path": "dependencies/z3/include/z3_logger.h",
+      "size": 476,
+      "mode": "0o644",
+      "sha256": "96f80cbbe32096d4e8cd3385516956d66b20a1527ddd1df1c3a4e866b0165272"
+    },
+    {
+      "path": "dependencies/z3/include/z3_macros.h",
+      "size": 389,
+      "mode": "0o644",
+      "sha256": "9d92f8136abef10dd8429a28fd9068e9b3e4feb5696072763cd8d0edc1f00b24"
+    },
+    {
+      "path": "dependencies/z3/include/z3_optimization.h",
+      "size": 15217,
+      "mode": "0o644",
+      "sha256": "7f32a20bb5833258d707230b1922efbf2578af4dfd0b18534ff2689c7fae869f"
+    },
+    {
+      "path": "dependencies/z3/include/z3_polynomial.h",
+      "size": 1056,
+      "mode": "0o644",
+      "sha256": "e1894c40edb37115cf221a8ef2f7e5557c7360c3c0583f05582f849ebdd78c36"
+    },
+    {
+      "path": "dependencies/z3/include/z3_private.h",
+      "size": 448,
+      "mode": "0o644",
+      "sha256": "2cb2356a122c2a3e2c065629c6f7de2279d4210106668ee025c089ef2de7c11c"
+    },
+    {
+      "path": "dependencies/z3/include/z3_rcf.h",
+      "size": 9960,
+      "mode": "0o644",
+      "sha256": "0cf1d77e67e49df12dd20aac8bf3bf3f46973ebf828ca8f7d14228d6d2cb86ca"
+    },
+    {
+      "path": "dependencies/z3/include/z3_replayer.h",
+      "size": 1621,
+      "mode": "0o644",
+      "sha256": "1b26a895c791ad0970398aa520e325b12ad67c4a1d3b918d19b3dda8d50d8428"
+    },
+    {
+      "path": "dependencies/z3/include/z3_spacer.h",
+      "size": 4459,
+      "mode": "0o644",
+      "sha256": "dd23be86e4fc74cd0adf6ca944834d165b93f6a6f3af81923116db97a7ee1ddd"
+    },
+    {
+      "path": "dependencies/z3/include/z3_v1.h",
+      "size": 2220,
+      "mode": "0o644",
+      "sha256": "30d1776dafddd426d06a4a737d51d37731b45790fc26573b361562e3758ebb04"
+    },
+    {
+      "path": "dependencies/z3/lib/libz3.so",
+      "size": 30480640,
+      "mode": "0o644",
+      "sha256": "74541024aa7bf6c883d5ea5881e441679adef8fae60ea7665ce53bf922009373"
+    },
+    {
+      "path": "dependencies/z3/lib/libz3.so.5.5",
+      "size": 30480640,
+      "mode": "0o644",
+      "sha256": "74541024aa7bf6c883d5ea5881e441679adef8fae60ea7665ce53bf922009373"
+    },
+    {
+      "path": "dependencies/z3/z3.py",
+      "size": 382863,
+      "mode": "0o644",
+      "sha256": "241c1647868c4aeee83c95acdf6826a067f0f181573a54c5bf242a7eb993d648"
+    },
+    {
+      "path": "dependencies/z3/z3consts.py",
+      "size": 8755,
+      "mode": "0o644",
+      "sha256": "648f64a6dedf2fcb5fd899f58d3a2e52f60fd8a6b1cda322315207a43276a977"
+    },
+    {
+      "path": "dependencies/z3/z3core.py",
+      "size": 211003,
+      "mode": "0o644",
+      "sha256": "2cb421beeefb64a2b6bcdc22d5e026bf3725ca39e6f921116b8e33fdef7a317a"
+    },
+    {
+      "path": "dependencies/z3/z3num.py",
+      "size": 16384,
+      "mode": "0o644",
+      "sha256": "b099dee2352be581ef96fbedc183ac324f03002ee7cf71fbebf6aa1355cd4341"
+    },
+    {
+      "path": "dependencies/z3/z3poly.py",
+      "size": 1113,
+      "mode": "0o644",
+      "sha256": "fd06029418e5899b300fe3b3a300d110c8e174e633cba8b751314f22a583394e"
+    },
+    {
+      "path": "dependencies/z3/z3printer.py",
+      "size": 46731,
+      "mode": "0o644",
+      "sha256": "0962d30b9543e04f0bdd4636d91983973a604d6ab2b76a028300db37dfa0154e"
+    },
+    {
+      "path": "dependencies/z3/z3rcf.py",
+      "size": 5039,
+      "mode": "0o644",
+      "sha256": "504e0339b1bb06075c19ca52e51457716671218a2f2191d0c9754e0b75bede87"
+    },
+    {
+      "path": "dependencies/z3/z3regex.py",
+      "size": 5039,
+      "mode": "0o644",
+      "sha256": "4f64903cce356c6fb541041d9c50ce70c8d12a0824592611d87bd603290f83e4"
+    },
+    {
+      "path": "dependencies/z3/z3types.py",
+      "size": 4883,
+      "mode": "0o644",
+      "sha256": "ba728354b4a9ee40bcfbd899f405d904bc4bb023e41807044c06c318548c3080"
+    },
+    {
+      "path": "dependencies/z3/z3util.py",
+      "size": 11466,
+      "mode": "0o644",
+      "sha256": "bd1b436749b0d7700100a6a49fd09f09975c025f156925fc8805ac99e6db50f8"
+    },
+    {
+      "path": "dependencies/z3_LICENSE.txt",
+      "size": 1097,
+      "mode": "0o644",
+      "sha256": "5de5481b8e0fbf09562ac87144aa26f45a8ff550469e75896d6e26603be7c909"
+    },
+    {
+      "path": "dependencies/z3_solver-5.5.0.0.dist-info/INSTALLER",
+      "size": 4,
+      "mode": "0o644",
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    {
+      "path": "dependencies/z3_solver-5.5.0.0.dist-info/METADATA",
+      "size": 777,
+      "mode": "0o644",
+      "sha256": "21d63de9e9b97022be109366dcbf154139d0996abcfb66a1081508c09a78f307"
+    },
+    {
+      "path": "dependencies/z3_solver-5.5.0.0.dist-info/RECORD",
+      "size": 4144,
+      "mode": "0o644",
+      "sha256": "e1bb4efbbacc4c19a6983da6d61c1119ea0bf20f34992876da609849ca046f24"
+    },
+    {
+      "path": "dependencies/z3_solver-5.5.0.0.dist-info/REQUESTED",
+      "size": 0,
+      "mode": "0o644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dependencies/z3_solver-5.5.0.0.dist-info/WHEEL",
+      "size": 109,
+      "mode": "0o644",
+      "sha256": "2b2769309025a22a45d918850122b19142e957ad6e9957e81a70367b7613f522"
+    },
+    {
+      "path": "dependencies/z3_solver-5.5.0.0.dist-info/top_level.txt",
+      "size": 3,
+      "mode": "0o644",
+      "sha256": "5e1b3b203b8d9c1fe1424420b5d56a8244880e1a7539eb7e88b035ec0257fafe"
+    }
+  ]
+}

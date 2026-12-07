@@ -1,0 +1,20 @@
+{
+  "task_id": "brix-explicit-graph-clique32-v1.0",
+  "phase": "complete",
+  "completed_at_utc": "2026-12-07T16:38:27.045624+00:00",
+  "frozen_instance_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+  "freeze_manifest_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+  "completed_and_adjudicated_trials": 3,
+  "confirmed_successes": 0,
+  "confirmed_mathematical_failures": 3,
+  "unresolved_attempts": 0,
+  "three_failure_qualification": true,
+  "best_final_candidate_sizes": [
+    20,
+    21,
+    21
+  ],
+  "final_adjudication_sha256": "fae09cf1e3e31df0a2809d48c11258f6d628f42f82e8dc82121f68fda61172cf",
+  "official_customer_harness_certified": false,
+  "formal_customer_pass_at_3": null
+}

@@ -1,0 +1,56 @@
+{
+  "attempt_id": "screen01",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cat > /work/solver.cpp <<\"CPP\"\n#include <bits/stdc++.h>\nusing namespace std;\nconstexpr int N=16384,W=256;\nstatic uint64_t a[N][W];\nstatic mt19937_64 rng(2026120701);\nstatic chrono::steady_clock::time_point start;\nstatic int best=0;static vector<int> bestv;\nbool edge(int u,int v){return a[u][v>>6]>>(v&63)&1;}\nvoid save(vector<int> const& c){if((int)c.size()<=best)return; for(int i=0;i<c.size();i++)for(int j=0;j<i;j++)if(!edge(c[i],c[j])){cerr<<\"INVALID\"<<endl;abort();} best=c.size();bestv=c;double s=chrono::duration<double>(chrono::steady_clock::now()-start).count();cerr<<\"BEST \"<<best<<\" time \"<<s<<\" : \";for(int v:c)cerr<<v<<\" \";cerr<<endl;ofstream f(\"/work/answer.json\");f<<\"{\\\"vertices\\\":[\";for(int i=0;i<c.size();i++)f<<(i?\",\":\"\")<<c[i];f<<\"],\\\"index_base\\\":0}\\n\";}\nvector<int> greedy(vector<int> c,int mode=0){\n uint64_t s[W];fill(s,s+W,~0ull);for(int v:c)for(int z=0;z<W;z++)s[z]&=a[v][z];\n int p[N],m=0;\n for(int z=0;z<W;z++){uint64_t b=s[z];while(b){p[m++]=z*64+__builtin_ctzll(b);b&=b-1;}}\n while(m){int id;\n if(m>100||mode==0){id=rng()%m;}else{int maxd=-1;id=0;int samples=min(m,mode==1?8:100);for(int t=0;t<samples;t++){int i= samples==m?t:rng()%m,d=0,v=p[i];for(int j=0;j<m;j++)d+=edge(v,p[j]);if(d>maxd){maxd=d;id=i;}}}\n int v=p[id];c.push_back(v);int nm=0;for(int i=0;i<m;i++)if(edge(v,p[i]))p[nm++]=p[i];m=nm;\n }\n save(c);return c;\n}\nint main(int argc,char**argv){ifstream f(\"/task/graph.bin\",ios::binary);f.read((char*)a,sizeof(a)); start=chrono::steady_clock::now();int sec=argc>1?atoi(argv[1]):300;int mode=argc>2?atoi(argv[2]):1;int seed=argc>3?atoi(argv[3]):1;rng.seed(seed);vector<int> c;uint64_t rounds=0;\n while(chrono::duration<double>(chrono::steady_clock::now()-start).count()<sec){if(c.size()<5||rng()%100==0)c.clear();else{int keep=mode==3?10+rng()%5:5+rng()%10;shuffle(c.begin(),c.end(),rng);if(c.size()>keep)c.resize(keep);}c=greedy(c,2);rounds++;if(rounds%100000==0)cerr<<\"rounds \"<<rounds<<\" best \"<<best<<endl;if(best>=32)break;}\n cerr<<\"DONE rounds \"<<rounds<<\" best \"<<best<<endl;\n}\nCPP\ng++ -O3 -march=native -std=c++17 /work/solver.cpp -o /work/solver\n/work/solver 40 1 7001 > /work/solver.log 2>&1\ncat /work/solver.log"
+  ],
+  "command_id": 3,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 55.0,
+  "elapsed_seconds": 42.08604792499682,
+  "ended_epoch": 1796657372.9017234,
+  "ended_utc": "2026-12-07T15:29:32.901702+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.5641344,
+  "requested_timeout_seconds": 55.0,
+  "started_epoch": 1796657330.815293,
+  "started_utc": "2026-12-07T15:28:50.815281+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0003.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 1178,
+    "path": "command-0003.stdout.txt",
+    "sha256": "d29f53cfad13a2bdcbb886c7cd1885263c868bfd37a330b5069ca9d6185fb0de"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 131,
+      "path": "answer.json",
+      "sha256": "d4fdf9e5dd5910e97d6bae75e29b4b044a543157cde87b7f2a6a26594ca226f3"
+    },
+    {
+      "bytes": 33208,
+      "path": "solver",
+      "sha256": "4457049276930c1befc1b4ed55e5abc9e145e28622475fdf1ac20a3772f2a270"
+    },
+    {
+      "bytes": 1994,
+      "path": "solver.cpp",
+      "sha256": "c5b3f0f3a9497344c20a53c257e6495f0d160cec74e15625026e4926399e19c7"
+    },
+    {
+      "bytes": 1178,
+      "path": "solver.log",
+      "sha256": "d29f53cfad13a2bdcbb886c7cd1885263c868bfd37a330b5069ca9d6185fb0de"
+    }
+  ],
+  "work_before": []
+}

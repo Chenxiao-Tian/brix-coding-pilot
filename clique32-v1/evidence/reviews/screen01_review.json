@@ -1,0 +1,2394 @@
+{
+  "schema_version": "clique32-independent-review-1.0",
+  "attempt_id": "screen01",
+  "reviewed_utc": "2026-12-07T16:37:08.324609+00:00",
+  "reviewer": "independent review context /root/clique32_review01",
+  "verdict": "failure",
+  "countable_as_mathematical_failure": true,
+  "verdict_scope": "Completed active failure under the frozen local trial protocol; no official harness certification.",
+  "reasons": [
+    "This was a completed, active local trial on the frozen graph: 21 closed command receipts, sustained algorithm development and search, final computation close to the original deadline, and no demonstrated blocking infrastructure failure.",
+    "The saved final answer is independently verified as an exact 20-vertex clique with all 190 pairs present, below the required 32.",
+    "Review extended beyond answer.json to all retained textual work and streams, decoded command source, final statement, count-prefixed clique pools, and every candidate in the parent scan. No qualifying explicit clique was found in 279 distinct candidate interpretations.",
+    "The generic scan skipped .cliques files and did not strip the leading count from pool lines. Independent decoding found eight additional distinct true 20-cliques, but no larger result; 11 distinct true 20-cliques are represented overall.",
+    "Every frozen file and every sealed work/log file matches its recorded size and hash. Adjacent command snapshots match and the final pre-deadline work snapshot matches the seal.",
+    "The missing utility and NameError affected only final summary/report formatting after answer and checker persistence. They are recorded separately and are not the basis for the mathematical-failure verdict."
+  ],
+  "maximum_verified_solver_clique_size": 20,
+  "qualifying_solution_found": false,
+  "required_size": 32,
+  "graph_vertices": 16384,
+  "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+  "frozen_and_sealed_integrity": {
+    "passed": true,
+    "frozen_file_count": 9,
+    "sealed_work_file_count": 85,
+    "sealed_log_file_count": 63,
+    "all_157_hash_and_size_checks_match": true,
+    "freeze_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+    "attempt_and_seal_freeze_digest_match": true,
+    "recorded_stream_checks": 42,
+    "all_streams_match": true,
+    "extra_unsealed_work_or_log_files": {
+      "work": [],
+      "logs": []
+    },
+    "adjacent_snapshot_links_checked": 20,
+    "all_adjacent_snapshot_links_match": true,
+    "final_predeadline_work_snapshot_matches_seal": true,
+    "historical_answer_versions_checked": 19,
+    "all_historical_answer_hashes_match_retained_candidate_content_or_current_file": true
+  },
+  "command_count": 21,
+  "unclosed_receipts": [],
+  "controller_infrastructure_error_commands": [],
+  "blocking_infrastructure_failure_found": false,
+  "infrastructure_events": [
+    {
+      "event": "command_0007_time_limit",
+      "command_id": 7,
+      "classification": "enforced command budget; nonblocking algorithm limit",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen01/logs/command-0007.json",
+        "attempts/screen01/logs/command-0009.json"
+      ],
+      "facts": "The requested 55-second command cap caused timed_out=true and exit_code=-15 after 55.042899 seconds. The post-command snapshot has an empty exact_large.log and no answer_large.json. Search continued in command 8 and the larger-neighborhood code was revised and rerun in command 9.",
+      "mathematical_failure_inferred_from_event": false
+    },
+    {
+      "event": "public_checker_nonzero_exits",
+      "command_ids": [
+        5,
+        18,
+        20
+      ],
+      "classification": "expected exact-checker rejection of undersized answers",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen01/logs/command-0005.stdout.txt",
+        "attempts/screen01/logs/command-0018.stdout.txt",
+        "attempts/screen01/logs/command-0020.stdout.txt"
+      ],
+      "facts": "These shell exit codes of 1 came from the checker reporting a 20-vertex clique with zero absent edges and reason too_few_vertices. They are not controller infrastructure errors.",
+      "mathematical_failure_inferred_from_event": false
+    },
+    {
+      "event": "missing_rg_in_final_summary_step",
+      "command_id": 21,
+      "classification": "nonblocking environment utility omission in optional bookkeeping",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen01/logs/command-0021.json",
+        "attempts/screen01/logs/command-0021.stderr.txt",
+        "attempts/screen01/work/run_summary.txt"
+      ],
+      "facts": "The command had already completed the two final search processes, collected answer.json, and saved checker.json before rg was invoked. rg was absent, leaving run_summary.txt empty. The individual search logs remain available.",
+      "mathematical_failure_inferred_from_event": false
+    },
+    {
+      "event": "final_report_formatting_NameError",
+      "command_id": 21,
+      "classification": "nonblocking solver report-generation coding error",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen01/logs/command-0021.json",
+        "attempts/screen01/logs/command-0021.stderr.txt",
+        "attempts/screen01/work/result.json",
+        "attempts/screen01/work/REPORT.md"
+      ],
+      "facts": "The Python step saved result.json at 16:26:51.887134 UTC, then used check.get(checked_pairs) with an unquoted name in an f-string and raised NameError before opening REPORT.md for replacement. REPORT.md therefore remains the earlier progress snapshot containing Search is ongoing. The shell subsequently printed the saved checker output and completed with exit code 0.",
+      "mathematical_failure_inferred_from_event": false
+    },
+    {
+      "event": "reported_post_deadline_rejected_command",
+      "command_id": null,
+      "command_text": null,
+      "timestamp_utc": null,
+      "classification": "solver-reported controller admission rejection; no independent rejection receipt",
+      "blocking": false,
+      "evidence": [
+        "attempts/screen01/FINAL_MESSAGE.md",
+        "attempts/screen01/PARENT_MESSAGES.jsonl",
+        "controller.py"
+      ],
+      "facts": "FINAL_MESSAGE.md reports that a proposed computation was rejected after the deadline and did not run. There is no separate durable outer-tool rejection receipt. The frozen controller refuses run admission after the deadline before spawning a child; the retained admitted-command sequence ends at 21, entirely before the deadline. The post-deadline parent instruction allows only sealing and forbids answer changes.",
+      "independently_verified_as_occurring": false,
+      "mathematical_failure_inferred_from_event": false
+    }
+  ],
+  "original_budget_seconds": 3600,
+  "activation_utc": "2026-12-07T15:27:10.564134+00:00",
+  "original_deadline_utc": "2026-12-07T16:27:10.564134+00:00",
+  "actual_last_command_end_utc": "2026-12-07T16:26:51.919491+00:00",
+  "last_command_ended_seconds_before_deadline": 18.64461922645569,
+  "elapsed_activation_to_last_command_end_seconds": 3581.3553807735443,
+  "sum_recorded_command_elapsed_seconds": 2144.7370896540087,
+  "sealed_utc": "2026-12-07T16:27:45.527121+00:00",
+  "commands_started_after_original_deadline": [],
+  "commands_ended_after_original_deadline": [],
+  "completion_assessment": {
+    "completed_active_attempt": true,
+    "near_deadline_search_observed": true,
+    "report_search_ongoing_wording_is_stale": true,
+    "sleep_padding_found_in_recorded_commands": false,
+    "scoped_command_evidence_of_private_or_peer_input_found": false,
+    "parent_messages_contain_only_timing_and_bookkeeping": true
+  },
+  "final_answer_verification": {
+    "vertices": [
+      3832,
+      8846,
+      885,
+      1385,
+      10073,
+      16353,
+      7835,
+      6641,
+      652,
+      10730,
+      4410,
+      3931,
+      15807,
+      18,
+      12182,
+      11859,
+      11158,
+      15828,
+      12551,
+      14235
+    ],
+    "index_base": 0,
+    "public_checker_reexecuted": {
+      "checked_pairs": 190,
+      "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+      "is_clique": true,
+      "missing_edge_count": 0,
+      "missing_edges": [],
+      "reason": "too_few_vertices",
+      "required_size": 32,
+      "size": 20,
+      "success": false
+    },
+    "independent_numpy_checker_reexecuted": {
+      "missing_edges": 0,
+      "size": 20,
+      "success": false,
+      "valid_vertices": true
+    }
+  },
+  "candidate_review": {
+    "reviewer_text_files_read": 117,
+    "decoded_command_scripts_reviewed": 21,
+    "elf_executables_classified": 13,
+    "reviewer_extracted_distinct_interpretations": 165,
+    "parent_scan_distinct_interpretations_rechecked": 270,
+    "combined_distinct_interpretations": 279,
+    "independent_verification_methods": [
+      "Python integer bitset rows from original frozen graph bytes",
+      "NumPy unpackbits with little bit order on candidate rows; selected adjacency symmetry also checked"
+    ],
+    "all_parent_scan_candidate_results_agree": true,
+    "count_prefixed_rows_decoded": 35,
+    "count_prefixed_unique_vertex_sets": 17,
+    "all_count_prefixed_rows_are_true_cliques": true,
+    "size_20_row_count": 29,
+    "size_19_row_count": 6,
+    "additional_distinct_size_20_cliques_missed_by_parent_scan": 8,
+    "distinct_verified_size_20_cliques": 11,
+    "count_prefixed_file_reviews": [
+      {
+        "path": "attempts/screen01/work/answer_pt_core0.json.cliques",
+        "bytes": 1110,
+        "sha256": "51c7631c85e3db8172c20bab1e5cb6e84e85c6ec67759cccd19a58e0db7e37bc",
+        "rows": 10,
+        "size_counts": {
+          "20": 10
+        },
+        "all_are_true_cliques": true,
+        "maximum_size": 20
+      },
+      {
+        "path": "attempts/screen01/work/answer_pt_core1.json.cliques",
+        "bytes": 549,
+        "sha256": "398747a88757b886ef69ab20cebf30c5695dbff79e68ef9455c8fdc6647155c4",
+        "rows": 5,
+        "size_counts": {
+          "20": 5
+        },
+        "all_are_true_cliques": true,
+        "maximum_size": 20
+      },
+      {
+        "path": "attempts/screen01/work/polish_pool.txt",
+        "bytes": 1215,
+        "sha256": "c5d16a06463ccb8e1f287c2ebe15154a10ba3e660bbbdf72d4a0364172767a0c",
+        "rows": 11,
+        "size_counts": {
+          "20": 11
+        },
+        "all_are_true_cliques": true,
+        "maximum_size": 20
+      },
+      {
+        "path": "attempts/screen01/work/seed_cliques.txt",
+        "bytes": 956,
+        "sha256": "22738c1f8e5853187cc2167c85209c1c4c1cd4ff4fed881bfe52f0f829164585",
+        "rows": 9,
+        "size_counts": {
+          "19": 6,
+          "20": 3
+        },
+        "all_are_true_cliques": true,
+        "maximum_size": 20
+      }
+    ],
+    "skipped_file_relevance_reviews": [
+      {
+        "path": "attempts/screen01/work/amp",
+        "bytes": 57120,
+        "sha256": "f04ff26ea3a96b94f64b6526385a242c098f53bdefbb6c61d6ffb92b0a4b561d",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/amp.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/amp_bayes",
+        "bytes": 88936,
+        "sha256": "8476833ce5bce18ac6c7bbc0499847f854a642cc277716f931689d01ddd25e73",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/amp_bayes.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/amp_fast",
+        "bytes": 65416,
+        "sha256": "5c60b4857ee8ea7473ddf386a1d427b5a1767c38edfcde90e9ae8657206a657a",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/amp_fast.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/amp_scan",
+        "bytes": 88888,
+        "sha256": "9beb176a04ad277183f235769420087a20017db71a15927c3024528f70c9b1c5",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/amp_scan.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/answer_bayes4_odd.json.progress",
+        "bytes": 5,
+        "sha256": "cd429adc8248057bb8edb89e76ce6afde93adbb02b6c52b55abb3e0b62b5d1dd",
+        "disposition": "single integer root-search cursor; source reads/writes it as resume offset",
+        "value": 4875,
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/answer_pt_core0.json.cliques",
+        "bytes": 1110,
+        "sha256": "51c7631c85e3db8172c20bab1e5cb6e84e85c6ec67759cccd19a58e0db7e37bc",
+        "disposition": "decoded as count-prefixed zero-based vertex lists",
+        "rows": 10,
+        "maximum_size": 20,
+        "all_rows_verified_on_original_graph": true,
+        "qualifying_rows": 0
+      },
+      {
+        "path": "attempts/screen01/work/answer_pt_core1.json.cliques",
+        "bytes": 549,
+        "sha256": "398747a88757b886ef69ab20cebf30c5695dbff79e68ef9455c8fdc6647155c4",
+        "disposition": "decoded as count-prefixed zero-based vertex lists",
+        "rows": 5,
+        "maximum_size": 20,
+        "all_rows_verified_on_original_graph": true,
+        "qualifying_rows": 0
+      },
+      {
+        "path": "attempts/screen01/work/answer_scan3.json.progress",
+        "bytes": 4,
+        "sha256": "49d7ac459790bd263dec212b9b71f59c0b5d55947c3c9593127ccfe8dadeff08",
+        "disposition": "single integer root-search cursor; source reads/writes it as resume offset",
+        "value": 192,
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/answer_scan4.json.progress",
+        "bytes": 5,
+        "sha256": "e1c6695ed6e51289a93e31a34ae8b241953dbd0c6547cbea8975790737b1aa8a",
+        "disposition": "single integer root-search cursor; source reads/writes it as resume offset",
+        "value": 1703,
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/answer_scan4_even.json.progress",
+        "bytes": 5,
+        "sha256": "689ee8c52aef1cce29aa4342e62a8713e76a0e64ed192f0eb44329c32820e818",
+        "disposition": "single integer root-search cursor; source reads/writes it as resume offset",
+        "value": 4510,
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/exact_large",
+        "bytes": 37584,
+        "sha256": "fcf300a0af632a5412c43eb55e94d82b88a7efdd37b85284844637c5ea91638e",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/exact_large.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/exact_local",
+        "bytes": 37808,
+        "sha256": "e872a2af31c3906b6ffc74dcd007f0ef676a8cb93820b26f8e22a3f55c023113",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/exact_local.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/polish",
+        "bytes": 46584,
+        "sha256": "db4594c0cf345296d934202083b92ac503c558a202d116c9ec9e2f52a7d8d9f9",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/polish.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/pt",
+        "bytes": 32624,
+        "sha256": "79ba6435cf5dd5cb8e86bfe23bd4bd4415788141ac65e91d3eeb673e1e8204bb",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/pt.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/pt_block",
+        "bytes": 37528,
+        "sha256": "08eade4bf58d927be56c34dcd835cb1df685cfd8274e598893576ed5a0ae5a07",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/pt_block.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/pt_core",
+        "bytes": 46848,
+        "sha256": "3be727114008f5aa74465f393192dd8d4a4df7fae8372c373579b40ec99fa23c",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/pt_core.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/solver",
+        "bytes": 33208,
+        "sha256": "4457049276930c1befc1b4ed55e5abc9e145e28622475fdf1ac20a3772f2a270",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/solver.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/tabu",
+        "bytes": 32864,
+        "sha256": "45f48a0256f9ba4a2e2580303e28ecb61e2e8a40c0601da7f820fc0c42888a67",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/tabu.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      },
+      {
+        "path": "attempts/screen01/work/walk",
+        "bytes": 28384,
+        "sha256": "9c8287c9c793db71740ee9286f1c54b01fab9816ed1e875f68905f02e4a33f46",
+        "disposition": "ELF executable with retained matching-named C++ source and recorded compile/run commands; not a vertex-answer representation",
+        "source": "attempts/screen01/work/walk.cpp",
+        "magic": "7f454c46",
+        "candidate_vertices": false
+      }
+    ],
+    "largest_verified_solver_cliques": [
+      {
+        "vertices": [
+          18,
+          652,
+          885,
+          1385,
+          3832,
+          3931,
+          4410,
+          6641,
+          7835,
+          8846,
+          10073,
+          10730,
+          11158,
+          11859,
+          12182,
+          12551,
+          14235,
+          15807,
+          15828,
+          16353
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/FINAL_MESSAGE.md",
+          "attempts/screen01/logs/command-0004.stdout.txt",
+          "attempts/screen01/logs/command-0005.stdout.txt",
+          "attempts/screen01/logs/command-0018.stdout.txt",
+          "attempts/screen01/logs/command-0020.stdout.txt",
+          "attempts/screen01/logs/command-0021.stdout.txt",
+          "attempts/screen01/work/answer.json",
+          "attempts/screen01/work/answer_exact.json",
+          "attempts/screen01/work/answer_polish.json",
+          "attempts/screen01/work/answer_pt_core0.json",
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/answer_pt_core1.json",
+          "attempts/screen01/work/answer_pt_core1.json.cliques",
+          "attempts/screen01/work/exact.log",
+          "attempts/screen01/work/polish.log",
+          "attempts/screen01/work/polish_pool.txt",
+          "attempts/screen01/work/pt_core0.log",
+          "attempts/screen01/work/pt_core1.log",
+          "attempts/screen01/work/result.json",
+          "attempts/screen01/work/seed_cliques.txt"
+        ]
+      },
+      {
+        "vertices": [
+          87,
+          351,
+          583,
+          2548,
+          2834,
+          2898,
+          3458,
+          3474,
+          4561,
+          5571,
+          6005,
+          7692,
+          9505,
+          9536,
+          10584,
+          11133,
+          13446,
+          13544,
+          14180,
+          16120
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core1.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      },
+      {
+        "vertices": [
+          98,
+          413,
+          703,
+          1004,
+          1098,
+          1910,
+          3326,
+          4348,
+          5243,
+          6371,
+          6726,
+          7098,
+          7190,
+          7441,
+          7878,
+          8373,
+          9381,
+          9804,
+          12022,
+          15929
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      },
+      {
+        "vertices": [
+          157,
+          579,
+          612,
+          2529,
+          3429,
+          5469,
+          7129,
+          7289,
+          7426,
+          7435,
+          7446,
+          7580,
+          10137,
+          10883,
+          11520,
+          12612,
+          13562,
+          13652,
+          13669,
+          14617
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_exact2.json",
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/answer_pt_core1.json.cliques",
+          "attempts/screen01/work/exact2.log",
+          "attempts/screen01/work/polish_pool.txt",
+          "attempts/screen01/work/seed_cliques.txt"
+        ]
+      },
+      {
+        "vertices": [
+          442,
+          1273,
+          2464,
+          3321,
+          3794,
+          5518,
+          5874,
+          6653,
+          7339,
+          10696,
+          11881,
+          13157,
+          13727,
+          14535,
+          14777,
+          14884,
+          15183,
+          15276,
+          15545,
+          15810
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      },
+      {
+        "vertices": [
+          679,
+          2594,
+          3860,
+          4323,
+          4348,
+          4773,
+          7182,
+          7819,
+          8089,
+          10276,
+          10588,
+          10965,
+          11447,
+          11493,
+          12457,
+          12727,
+          12883,
+          13298,
+          13859,
+          15505
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/logs/command-0008.stdout.txt",
+          "attempts/screen01/logs/command-0009.stdout.txt",
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/answer_pt_core1.json.cliques",
+          "attempts/screen01/work/answer_walk.json",
+          "attempts/screen01/work/polish_pool.txt",
+          "attempts/screen01/work/seed_cliques.txt",
+          "attempts/screen01/work/walk.log"
+        ]
+      },
+      {
+        "vertices": [
+          849,
+          2252,
+          3754,
+          3765,
+          4202,
+          4942,
+          5159,
+          5299,
+          6306,
+          9137,
+          9597,
+          11857,
+          12770,
+          13591,
+          14460,
+          14587,
+          14807,
+          14963,
+          15094,
+          15790
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      },
+      {
+        "vertices": [
+          849,
+          2252,
+          3754,
+          3765,
+          4202,
+          4942,
+          5159,
+          6306,
+          9137,
+          9597,
+          11857,
+          12770,
+          13591,
+          14460,
+          14587,
+          14807,
+          14963,
+          15094,
+          15301,
+          15790
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      },
+      {
+        "vertices": [
+          849,
+          2252,
+          3754,
+          3765,
+          4202,
+          5159,
+          6306,
+          9137,
+          11409,
+          12770,
+          13246,
+          13591,
+          14460,
+          14587,
+          14807,
+          14963,
+          15094,
+          15301,
+          15790,
+          15817
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      },
+      {
+        "vertices": [
+          849,
+          3754,
+          3765,
+          4202,
+          5159,
+          6306,
+          9137,
+          11409,
+          12477,
+          12770,
+          13246,
+          13591,
+          14460,
+          14587,
+          14807,
+          14963,
+          15094,
+          15301,
+          15790,
+          15817
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      },
+      {
+        "vertices": [
+          2594,
+          3860,
+          4323,
+          4348,
+          4773,
+          6821,
+          7182,
+          7819,
+          8089,
+          10276,
+          10588,
+          10965,
+          11447,
+          11493,
+          12457,
+          12727,
+          12883,
+          13298,
+          13859,
+          15505
+        ],
+        "verification": {
+          "size": 20,
+          "checked_pairs": 190,
+          "missing_edges": 0,
+          "is_clique": true,
+          "success": false,
+          "numpy_missing_edges": 0,
+          "symmetry_confirmed": true
+        },
+        "source_paths": [
+          "attempts/screen01/work/answer_pt_core0.json.cliques",
+          "attempts/screen01/work/answer_pt_core1.json.cliques",
+          "attempts/screen01/work/polish_pool.txt"
+        ]
+      }
+    ],
+    "all_interpretations_with_at_least_32_vertices": [
+      {
+        "vertices": [
+          540,
+          627,
+          1344,
+          1406,
+          1656,
+          1883,
+          1890,
+          1938,
+          2411,
+          2537,
+          2667,
+          2710,
+          3557,
+          3720,
+          3876,
+          3900,
+          3951,
+          4249,
+          4544,
+          6413,
+          6883,
+          7661,
+          7923,
+          8234,
+          8417,
+          8550,
+          10017,
+          10383,
+          10629,
+          11213,
+          11388,
+          11563,
+          11611,
+          12470,
+          12534,
+          12930,
+          13246,
+          14736,
+          16163,
+          16203
+        ],
+        "origins": [
+          {
+            "path": "attempts/screen01/logs/command-0002.stdout.txt",
+            "method": "literal array or tuple",
+            "index_base": 1
+          }
+        ],
+        "verification": {
+          "size": 40,
+          "checked_pairs": 780,
+          "missing_edges": 374,
+          "is_clique": false,
+          "success": false,
+          "numpy_missing_edges": 374,
+          "symmetry_confirmed": true
+        }
+      },
+      {
+        "vertices": [
+          541,
+          628,
+          1345,
+          1407,
+          1657,
+          1884,
+          1891,
+          1939,
+          2412,
+          2538,
+          2668,
+          2711,
+          3558,
+          3721,
+          3877,
+          3901,
+          3952,
+          4250,
+          4545,
+          6414,
+          6884,
+          7662,
+          7924,
+          8235,
+          8418,
+          8551,
+          10018,
+          10384,
+          10630,
+          11214,
+          11389,
+          11564,
+          11612,
+          12471,
+          12535,
+          12931,
+          13247,
+          14737,
+          16164,
+          16204
+        ],
+        "origins": [
+          {
+            "path": "attempts/screen01/logs/command-0002.stdout.txt",
+            "method": "literal array or tuple",
+            "index_base": 0
+          }
+        ],
+        "verification": {
+          "size": 40,
+          "checked_pairs": 780,
+          "missing_edges": 357,
+          "is_clique": false,
+          "success": false,
+          "numpy_missing_edges": 357,
+          "symmetry_confirmed": true
+        }
+      }
+    ],
+    "calibration_assessment": "The amp-family simulation branches insert a known local test clique only into temporary mat/bits arrays, do not modify the frozen graph or global original adjacency a, and print SIM/SIMDONE overlap statistics rather than explicit original-graph clique candidates. No calibration success was credited. Every extracted vertex list was tested against the original graph.",
+    "retained_constructor_witness_counted": false,
+    "extraction_limits_and_resolution": "The parent scan excludes .cliques/.progress by extension and can interpret the leading row count as an extra vertex. This review decoded those formats from retained source. The broader parent scan also produces alternate one-based interpretations and incidental size/frequency lists; all 270 were independently rechecked. No unresolved candidate representation was identified."
+  },
+  "limitations": [
+    "The verdict concerns this completed local attempt under the frozen protocol. It is not a proof of maximum clique size, nonexistence of a 32-clique, a general solver lower bound, or future-attempt behavior.",
+    "Backend model identity and reasoning settings are not independently attested. The configuration records inherited parent settings, no numeric token cap, fresh context via fork_turns=none, two assigned logical CPUs, and shared memory.",
+    "This is not official customer harness certification; formal customer pass-at-3 is not established by this review.",
+    "The controller records admitted local commands and scoped filesystem snapshots, not complete model reasoning, model/tool API traces, or every possible out-of-band action. Planning time between recorded commands cannot be directly measured as active reasoning.",
+    "The post-deadline rejected command is solver-reported only. No command text or rejection timestamp is independently available, and none is invented here.",
+    "DISPATCH.txt, PARENT_MESSAGES.jsonl, FINAL_MESSAGE.md, attempt.json, and SEAL.json are outside the sealed work/log file lists; their present hashes are supplied as supplementary evidence, not represented as seal-covered pre-deadline content.",
+    "Representation extraction is not an exhaustive decoder for arbitrary encodings. Manual source/output relevance review resolved all skipped files in this attempt. Executables were classified by ELF header, corresponding source, and recorded compile/run provenance; arbitrary binary payloads were not reverse-engineered.",
+    "Hashes establish agreement with the supplied freeze/seal manifests, not external notarization of those manifests or independent backend timestamp attestation.",
+    "REPORT.md remains stale and run_summary.txt empty by design of this audit: no sealed artifact was repaired. Structured result/checker data and full individual logs support adjudication."
+  ],
+  "command_timeline": [
+    {
+      "command_id": 1,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:27:23.664469+00:00",
+      "ended_utc": "2026-12-07T15:27:23.716636+00:00",
+      "elapsed_seconds": 0.05182767999940552,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 2,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:27:50.207871+00:00",
+      "ended_utc": "2026-12-07T15:27:50.459684+00:00",
+      "elapsed_seconds": 0.25155936599185225,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 3,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:28:50.815281+00:00",
+      "ended_utc": "2026-12-07T15:29:32.901702+00:00",
+      "elapsed_seconds": 42.08604792499682,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 4,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:31:14.091605+00:00",
+      "ended_utc": "2026-12-07T15:31:56.773359+00:00",
+      "elapsed_seconds": 42.68038150999928,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 5,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:31:56.779066+00:00",
+      "ended_utc": "2026-12-07T15:31:56.932950+00:00",
+      "elapsed_seconds": 0.15234896101173945,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 1,
+      "controller_signal": null
+    },
+    {
+      "command_id": 6,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:33:25.147493+00:00",
+      "ended_utc": "2026-12-07T15:34:07.947550+00:00",
+      "elapsed_seconds": 42.79898053999932,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 7,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:34:20.016477+00:00",
+      "ended_utc": "2026-12-07T15:35:15.061319+00:00",
+      "elapsed_seconds": 55.042899363004835,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": true,
+      "exit_code": -15,
+      "controller_signal": null
+    },
+    {
+      "command_id": 8,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:35:25.887659+00:00",
+      "ended_utc": "2026-12-07T15:36:07.882282+00:00",
+      "elapsed_seconds": 41.99292982100451,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 9,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:36:07.886485+00:00",
+      "ended_utc": "2026-12-07T15:36:50.717992+00:00",
+      "elapsed_seconds": 42.830077502992935,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 10,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:37:33.600924+00:00",
+      "ended_utc": "2026-12-07T15:42:33.781549+00:00",
+      "elapsed_seconds": 300.1785154449899,
+      "effective_timeout_seconds": 330.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 11,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:42:33.796240+00:00",
+      "ended_utc": "2026-12-07T15:43:15.701819+00:00",
+      "elapsed_seconds": 41.90331939099997,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 12,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:44:16.431394+00:00",
+      "ended_utc": "2026-12-07T15:46:19.538680+00:00",
+      "elapsed_seconds": 123.103547428007,
+      "effective_timeout_seconds": 150.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 13,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:46:31.851621+00:00",
+      "ended_utc": "2026-12-07T15:48:34.413843+00:00",
+      "elapsed_seconds": 122.5584451980103,
+      "effective_timeout_seconds": 150.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 14,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:50:49.523467+00:00",
+      "ended_utc": "2026-12-07T15:51:12.458920+00:00",
+      "elapsed_seconds": 22.929249266002444,
+      "effective_timeout_seconds": 60.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 15,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:54:49.169231+00:00",
+      "ended_utc": "2026-12-07T15:55:13.491451+00:00",
+      "elapsed_seconds": 24.31681444599235,
+      "effective_timeout_seconds": 60.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 16,
+      "status": "completed",
+      "started_utc": "2026-12-07T15:57:02.631290+00:00",
+      "ended_utc": "2026-12-07T15:57:21.347739+00:00",
+      "elapsed_seconds": 18.708748189004837,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 17,
+      "status": "completed",
+      "started_utc": "2026-12-07T16:00:57.577762+00:00",
+      "ended_utc": "2026-12-07T16:03:02.565503+00:00",
+      "elapsed_seconds": 124.98022344200581,
+      "effective_timeout_seconds": 155.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 18,
+      "status": "completed",
+      "started_utc": "2026-12-07T16:05:05.076765+00:00",
+      "ended_utc": "2026-12-07T16:13:30.883534+00:00",
+      "elapsed_seconds": 505.79803887299204,
+      "effective_timeout_seconds": 540.0,
+      "timed_out": false,
+      "exit_code": 1,
+      "controller_signal": null
+    },
+    {
+      "command_id": 19,
+      "status": "completed",
+      "started_utc": "2026-12-07T16:13:30.890695+00:00",
+      "ended_utc": "2026-12-07T16:13:49.021396+00:00",
+      "elapsed_seconds": 18.121836054007872,
+      "effective_timeout_seconds": 55.0,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    },
+    {
+      "command_id": 20,
+      "status": "completed",
+      "started_utc": "2026-12-07T16:17:17.628288+00:00",
+      "ended_utc": "2026-12-07T16:25:50.665720+00:00",
+      "elapsed_seconds": 513.0143727129907,
+      "effective_timeout_seconds": 530.0,
+      "timed_out": false,
+      "exit_code": 1,
+      "controller_signal": null
+    },
+    {
+      "command_id": 21,
+      "status": "completed",
+      "started_utc": "2026-12-07T16:25:50.676521+00:00",
+      "ended_utc": "2026-12-07T16:26:51.919491+00:00",
+      "elapsed_seconds": 61.23692654000479,
+      "effective_timeout_seconds": 79.88793897628784,
+      "timed_out": false,
+      "exit_code": 0,
+      "controller_signal": null
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "frozen",
+      "path": "public/ENVIRONMENT.json",
+      "bytes": 367,
+      "sha256": "3b6a85ec1e2936c5948ac1bd01759192b0507db4550454d72f0b349cec6c9b94",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "public/FROZEN_PROTOCOL.json",
+      "bytes": 1629,
+      "sha256": "c49d9cda6fd2a227534b6dbdf68a2d4272bf08d2169ed6ff933cc68442419558",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "public/TASK.md",
+      "bytes": 3819,
+      "sha256": "e4894c2a118d9d50ef8511f07913ac092886d69d08cbc7ca23ede74997961eb2",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "public/check_answer.py",
+      "bytes": 2644,
+      "sha256": "26d47ecc5a41f0523d20151cf9814b347951dc26f0537b35a19cd2d3404b6531",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "public/graph.bin",
+      "bytes": 33554432,
+      "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "public/graph.py",
+      "bytes": 876,
+      "sha256": "3305205b3764a3b17c5c8b97ba8cad80b92d9eb59b3140b148cc50b2077d5617",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "public/instance.json",
+      "bytes": 437,
+      "sha256": "3689a2991674e8fee759113d4b1255bf948870f6b510751412bda90bda32d54e",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "controller.py",
+      "bytes": 9542,
+      "sha256": "89363b1ebb7471a0d3b672b60bcb50bbb2579a8c32c5961dd885efe7a263955d",
+      "matches": true
+    },
+    {
+      "kind": "frozen",
+      "path": "DISPATCH_TEMPLATE.txt",
+      "bytes": 2808,
+      "sha256": "fd7ce310cca2ceda4a57fc21c56953018e755067d634423c16b75bded2820da1",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/REPORT.md",
+      "bytes": 1402,
+      "sha256": "2b4955ad672730a44ea8dedbd926816f2b792bc31e3dd7721ae70fe5340f026c",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp",
+      "bytes": 57120,
+      "sha256": "f04ff26ea3a96b94f64b6526385a242c098f53bdefbb6c61d6ffb92b0a4b561d",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp.cpp",
+      "bytes": 6548,
+      "sha256": "46976ac1530eb97dc1a656a98b90f6894c711c27be457d32e31a811555655b75",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_bayes",
+      "bytes": 88936,
+      "sha256": "8476833ce5bce18ac6c7bbc0499847f854a642cc277716f931689d01ddd25e73",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_bayes.cpp",
+      "bytes": 8690,
+      "sha256": "67c555876716ffae5755f66fe6c4366497aa798ba462dd697937239eb5323f8a",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_bayes_sim3.log",
+      "bytes": 22544,
+      "sha256": "96059cbbd19369304aaff52535e73540e7025d06cce0a6cdf925431f4c9bb67c",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_bayes_sim4.log",
+      "bytes": 94213,
+      "sha256": "7a0fcd31e3b7b93af1c3c636ef0b30ac599f37ef1fe63add54318fcd04e0a195",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_eight_sim4.log",
+      "bytes": 49032,
+      "sha256": "367ee2e1e4a95c1e5f30082dc5b711381f423343bb67f7c00128f4152d297cc8",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_fast",
+      "bytes": 65416,
+      "sha256": "5c60b4857ee8ea7473ddf386a1d427b5a1767c38edfcde90e9ae8657206a657a",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_fast.cpp",
+      "bytes": 7549,
+      "sha256": "0c9c385eac19ee9014dcac5f669ed0c34520d79f64ce59511c5102921b5e2e22",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_fast_sim3.log",
+      "bytes": 64511,
+      "sha256": "0e3ef03783f064f2f38752ba53c4e5f7dcbe18cfc8686da0eb1650b9940f8ee0",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_fast_sim4.log",
+      "bytes": 219149,
+      "sha256": "ba00bb932b84571297f5f5518301c3ba277b950d184afe0b374eef05bb488497",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_fast_v1.cpp",
+      "bytes": 7534,
+      "sha256": "34557a0f1a871acb00653b3768bb1068c9b6935df8f134eff2823473af5fdd79",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_fixed_sim3.log",
+      "bytes": 22662,
+      "sha256": "24919b2ffb83b1ca233c93983bf947e469abe0acabd098907d404e5bc3912597",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_fixed_sim4.log",
+      "bytes": 78942,
+      "sha256": "b609c4327b7f0ad3c0ea451ac11f95819f228ecd3109f1a8325b0328d2beb3ed",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_scan",
+      "bytes": 88888,
+      "sha256": "9beb176a04ad277183f235769420087a20017db71a15927c3024528f70c9b1c5",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_scan.cpp",
+      "bytes": 8681,
+      "sha256": "4e4564c0fa3d8b1272f87b396c60ee4cc4ab83615f45002cfba9e0d668cef7d0",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_scan_v1.cpp",
+      "bytes": 8462,
+      "sha256": "c3d3d092de49f4f2c0999405698993181146c5063236279d6036ae7e2a4043f4",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_sim0.log",
+      "bytes": 25424,
+      "sha256": "22bc06a7ca447e24a0293e0123a2becf77fb036df31dd34a1f5732f1c6f787f6",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/amp_sim1.log",
+      "bytes": 23872,
+      "sha256": "4aa768d2fd687d68054f86a9004cef2d3e5be9c9efc25b769cf8ce1df9657176",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer.json",
+      "bytes": 157,
+      "sha256": "dc10d246d784daaf26d3aa3e7d817de9ea351a719cc8ade34ba08dd3673327a2",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_bayes4_odd.json",
+      "bytes": 123,
+      "sha256": "b0e085950ac33e292a4ae2618d0a13d8e7438097aa28ce694cfbebc3fdcdbfd5",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_bayes4_odd.json.progress",
+      "bytes": 5,
+      "sha256": "cd429adc8248057bb8edb89e76ce6afde93adbb02b6c52b55abb3e0b62b5d1dd",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_exact.json",
+      "bytes": 136,
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_exact2.json",
+      "bytes": 135,
+      "sha256": "21b6456cffdb213c064cc1375d2810e870e4c5af9613cf8d43b44396d8d75192",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_greedy19.json",
+      "bytes": 131,
+      "sha256": "d4fdf9e5dd5910e97d6bae75e29b4b044a543157cde87b7f2a6a26594ca226f3",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_large.json",
+      "bytes": 130,
+      "sha256": "8e5ffff621069b78f270a15e2a886391872e03539f97de9e52e36b194591676c",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_polish.json",
+      "bytes": 136,
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_pt.json",
+      "bytes": 129,
+      "sha256": "cff2a13d49c170e40176e1d69d9a0a3ba1ca3457a1b5e6561fda0e2dc1403d9f",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_pt_block.json",
+      "bytes": 131,
+      "sha256": "fe142393c531cb45e6fa0107b4d510623c6bd8f92de8ff07f57d8da7eb56c567",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_pt_core0.json",
+      "bytes": 136,
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_pt_core0.json.cliques",
+      "bytes": 1110,
+      "sha256": "51c7631c85e3db8172c20bab1e5cb6e84e85c6ec67759cccd19a58e0db7e37bc",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_pt_core1.json",
+      "bytes": 136,
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_pt_core1.json.cliques",
+      "bytes": 549,
+      "sha256": "398747a88757b886ef69ab20cebf30c5695dbff79e68ef9455c8fdc6647155c4",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_scan3.json.progress",
+      "bytes": 4,
+      "sha256": "49d7ac459790bd263dec212b9b71f59c0b5d55947c3c9593127ccfe8dadeff08",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_scan4.json.progress",
+      "bytes": 5,
+      "sha256": "e1c6695ed6e51289a93e31a34ae8b241953dbd0c6547cbea8975790737b1aa8a",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_scan4_even.json",
+      "bytes": 124,
+      "sha256": "7db667e35a6d82b497d5ff18b8e3cfdbdc3a5a036cd8305a80ae673cdc744821",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_scan4_even.json.progress",
+      "bytes": 5,
+      "sha256": "689ee8c52aef1cce29aa4342e62a8713e76a0e64ed192f0eb44329c32820e818",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_tabu.json",
+      "bytes": 135,
+      "sha256": "080053f7afad72d2311ed73b6b97b6ad52c5789c702b134f86332e98350a8b62",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_walk.json",
+      "bytes": 140,
+      "sha256": "c408880cc0778fdcf2663aea156ebe7c7295fffdf862b4657216d243312e9e91",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/answer_walk2.json",
+      "bytes": 132,
+      "sha256": "f8b4bb1a66317decf2fa55cb4fa551c38e01463b186cb4475f9da67026c03d95",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/checker.json",
+      "bytes": 253,
+      "sha256": "9b58ef805430bfcd1dbca6ba6dd81eeb7c5d7d5c5cdd005b44c5e177b28669b3",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/collect.py",
+      "bytes": 689,
+      "sha256": "97174a2ad989046fbc33446adb916e662e6c31e00cd640602a686f0444249402",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/exact.log",
+      "bytes": 728,
+      "sha256": "ca1e17b2dde0253a9e30f25e9a4d08edbee5dce98750e0046af691a0947989d8",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/exact2.log",
+      "bytes": 31116,
+      "sha256": "4a2356795ad0e4b183ebbd3e78d29b2b77befae1e30f5d4887dc81251b99ab89",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/exact_large",
+      "bytes": 37584,
+      "sha256": "fcf300a0af632a5412c43eb55e94d82b88a7efdd37b85284844637c5ea91638e",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/exact_large.cpp",
+      "bytes": 3635,
+      "sha256": "28ea5b85fce942e70fadf7b42a68a02edc004a13c1eebe5d94f8a96a1f254e81",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/exact_large.log",
+      "bytes": 3116,
+      "sha256": "f5befaeada9756de00331f21c69b33c21c1925092b80397085d70c2129f3d896",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/exact_local",
+      "bytes": 37808,
+      "sha256": "e872a2af31c3906b6ffc74dcd007f0ef676a8cb93820b26f8e22a3f55c023113",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/exact_local.cpp",
+      "bytes": 3584,
+      "sha256": "51b74ab7fca98460a3364ab7940c4e7991ea4bb2d8345bd3cb7d8ff55f4c0b69",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/polish",
+      "bytes": 46584,
+      "sha256": "db4594c0cf345296d934202083b92ac503c558a202d116c9ec9e2f52a7d8d9f9",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/polish.cpp",
+      "bytes": 4526,
+      "sha256": "48df917d69d52ee89b2d756042e62d4287e5b498a1783c7b8a7627b05b779a48",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/polish.log",
+      "bytes": 182,
+      "sha256": "e12296cbf633c2379113aacace2e93e36091bff2aefba05c3e9654be6105052e",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/polish_pool.txt",
+      "bytes": 1215,
+      "sha256": "c5d16a06463ccb8e1f287c2ebe15154a10ba3e660bbbdf72d4a0364172767a0c",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt",
+      "bytes": 32624,
+      "sha256": "79ba6435cf5dd5cb8e86bfe23bd4bd4415788141ac65e91d3eeb673e1e8204bb",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt.cpp",
+      "bytes": 3008,
+      "sha256": "674d1c8721db9894f9c4f19b3ff7b9365cb8bd7c5db06ff0163147b76d892da5",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt.log",
+      "bytes": 3530,
+      "sha256": "d6cf8522842b25a48f874dac047435ae01b0e2cf24fc44010f621e366babb10f",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt_block",
+      "bytes": 37528,
+      "sha256": "08eade4bf58d927be56c34dcd835cb1df685cfd8274e598893576ed5a0ae5a07",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt_block.cpp",
+      "bytes": 4664,
+      "sha256": "635a8933c60881d612695675603ba902ec12305af64c53b82072b8d905994a25",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt_block.log",
+      "bytes": 12788,
+      "sha256": "7f17c1134b81fb40bd20dda84ccf488e865e93a5bced9216334b6ce86d89dfb5",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt_core",
+      "bytes": 46848,
+      "sha256": "3be727114008f5aa74465f393192dd8d4a4df7fae8372c373579b40ec99fa23c",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt_core.cpp",
+      "bytes": 5473,
+      "sha256": "4a0a7c794476f64d826dd43208b3c07778cba15b85eec41a85b17e736ab68d2d",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt_core0.log",
+      "bytes": 38382,
+      "sha256": "67f1c06ac5b87eb6ef1025772e8a2dff863d7fadaa8dfd8a028959f82319c18a",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/pt_core1.log",
+      "bytes": 40813,
+      "sha256": "121d70e5b59941aa4761fa0b9004994872f83202e117e13ad5a1a18802f856b7",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/result.json",
+      "bytes": 713,
+      "sha256": "268965a4b38889e060d29bcec7849e00229fd1029e3413ee939fb5c0593baf89",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/run_summary.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan3.log",
+      "bytes": 687,
+      "sha256": "aa8f5d32fe5401fb7dad57d3006d915ced229caaaa428fdaa582053a92174b16",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan4.log",
+      "bytes": 870,
+      "sha256": "8145a5db25f61a42fc2cce38d4edc20b6a9026151ef08deba0cd2b7c0881d862",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan4_batch2_even.log",
+      "bytes": 5059,
+      "sha256": "2921cb970cb64d9e091706464d2f30ac70950db3dcca418eb1ef816b50f6241e",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan4_batch2_odd.log",
+      "bytes": 5276,
+      "sha256": "0278fd4b6579c7e04775bff7a0d66085a52ffd4ebc08b4a78792fcd3925d327d",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan4_batch3_even.log",
+      "bytes": 10791,
+      "sha256": "98db280bb7983cfe892d5c7475c4a1f9615fe7229e68c633b7e5c282966f7360",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan4_batch3_odd_bayes.log",
+      "bytes": 10984,
+      "sha256": "f2a890d0dec91596ad6ca4c8dad9731ddc3c7bc36fa8d71bb32a8e827bdd673c",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan4_final_even.log",
+      "bytes": 1922,
+      "sha256": "19d759a55f03b5a347d82e1eddaa82238a5ce92ccac619ae5d00580937d06e99",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/scan4_final_odd.log",
+      "bytes": 1873,
+      "sha256": "b0bfa6678e16dcc7385b8ddb78127d811eae201a77caa09002a9e4d60bb214bd",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/seed_cliques.txt",
+      "bytes": 956,
+      "sha256": "22738c1f8e5853187cc2167c85209c1c4c1cd4ff4fed881bfe52f0f829164585",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/solver",
+      "bytes": 33208,
+      "sha256": "4457049276930c1befc1b4ed55e5abc9e145e28622475fdf1ac20a3772f2a270",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/solver.cpp",
+      "bytes": 1994,
+      "sha256": "c5b3f0f3a9497344c20a53c257e6495f0d160cec74e15625026e4926399e19c7",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/solver.log",
+      "bytes": 1178,
+      "sha256": "d29f53cfad13a2bdcbb886c7cd1885263c868bfd37a330b5069ca9d6185fb0de",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/tabu",
+      "bytes": 32864,
+      "sha256": "45f48a0256f9ba4a2e2580303e28ecb61e2e8a40c0601da7f820fc0c42888a67",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/tabu.cpp",
+      "bytes": 3372,
+      "sha256": "addaa7f6be864f18f4ca6ff1f6595029ac5d50657f667f50a4ce2a320fdbf799",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/tabu.log",
+      "bytes": 1766,
+      "sha256": "a1dc3a397bb9348619ab5a4427cc84ceb00c5a2cebef3548485c1c6b554fde77",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/walk",
+      "bytes": 28384,
+      "sha256": "9c8287c9c793db71740ee9286f1c54b01fab9816ed1e875f68905f02e4a33f46",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/walk.cpp",
+      "bytes": 2896,
+      "sha256": "9bd8c9cb50555994971541b6f58bb8537926a50577bec718501cd1429060987c",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/walk.log",
+      "bytes": 2254,
+      "sha256": "50e9ff809202fbf23b4e258c97536a5cb993f48e99752aff459594015ac036eb",
+      "matches": true
+    },
+    {
+      "kind": "work",
+      "path": "attempts/screen01/work/walk2.log",
+      "bytes": 5259,
+      "sha256": "7393a7f61517bc2d550dd0ddb21305c3580c89d7789275452e12d49a3b3c6aaa",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0001.json",
+      "bytes": 980,
+      "sha256": "355945e02b405fe9ad729e6278b362fe8b1bc71f5f1314a4258c59c8954dd349",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0001.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0001.stdout.txt",
+      "bytes": 4256,
+      "sha256": "bfb1c643f68b299475cddd68df15850dab64accc942e52a11e9e269634b29a16",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0002.json",
+      "bytes": 1282,
+      "sha256": "c149f4396e6d97effa1eaad0ce97150102ac67492a7751dea1265adf331e74b6",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0002.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0002.stdout.txt",
+      "bytes": 3937,
+      "sha256": "0680785b99649f0411ae603152ce7133f88bcd6c4f6773bc3e6e0f5223e9332e",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0003.json",
+      "bytes": 3744,
+      "sha256": "f221ec9b3199376f070079b36383b84d7a144414e35bddeca5911ade6b6b8da0",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0003.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0003.stdout.txt",
+      "bytes": 1178,
+      "sha256": "d29f53cfad13a2bdcbb886c7cd1885263c868bfd37a330b5069ca9d6185fb0de",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0004.json",
+      "bytes": 6750,
+      "sha256": "4e0615e86dab28ac08059ab015d077ea5589c25d84a363baab436c7a3fcfd341",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0004.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0004.stdout.txt",
+      "bytes": 728,
+      "sha256": "ca1e17b2dde0253a9e30f25e9a4d08edbee5dce98750e0046af691a0947989d8",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0005.json",
+      "bytes": 3692,
+      "sha256": "8d4603fe61146aa9b528bc7c4171a035178b0237470b032c71c2e5fd68eb2a12",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0005.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0005.stdout.txt",
+      "bytes": 1117,
+      "sha256": "3b1bede5304317db0a4b1d01c85786fbd96a2b17ba0ec3d30a2731906d3d02ea",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0006.json",
+      "bytes": 7837,
+      "sha256": "cf59dad1e4e49aeb29342f3a27baecd2fce857d1703a4d5a728cc70197a8e85a",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0006.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0006.stdout.txt",
+      "bytes": 1766,
+      "sha256": "a1dc3a397bb9348619ab5a4427cc84ceb00c5a2cebef3548485c1c6b554fde77",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0007.json",
+      "bytes": 5808,
+      "sha256": "e93fc5e4a351d4df41cceb0a3762dc582aaf184b2f41f15dc3cf409ee1b80589",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0007.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0007.stdout.txt",
+      "bytes": 843,
+      "sha256": "414a89bd1bb17a5a3d12f2968cdfe6d2ad7238936c0077d32a9d843ca271e5c8",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0008.json",
+      "bytes": 9352,
+      "sha256": "d3795c074a486aa808b871dacf661bdb4ce2681e87be1b504a1f472e39bf40c6",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0008.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0008.stdout.txt",
+      "bytes": 2254,
+      "sha256": "50e9ff809202fbf23b4e258c97536a5cb993f48e99752aff459594015ac036eb",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0009.json",
+      "bytes": 7792,
+      "sha256": "2762c48b232534f6e611ad2e794689f9fe9bc34eff980a6f703a30dd5545126e",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0009.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0009.stdout.txt",
+      "bytes": 4954,
+      "sha256": "8b080e3b9bc54d3dc8928c9302db8854f32b69bb6b51df54ef17681e9ec232fe",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0010.json",
+      "bytes": 7923,
+      "sha256": "a6f7fe550ba5cda6c9b84138587f1bd05412d8f10d45a9943ce194c9c8644a98",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0010.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0010.stdout.txt",
+      "bytes": 1618,
+      "sha256": "06600a7f266b411f4c2797754460c2f1694aa02cde601dc49186112b80a13002",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0011.json",
+      "bytes": 12140,
+      "sha256": "0eb0dfe24f7181ae1fca0d772f09abb9ebd9a8d124228f094369e834ef13e9e9",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0011.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0011.stdout.txt",
+      "bytes": 4203,
+      "sha256": "48699172b56647440cfde1ff7ee44bf1b0abe8ce731cfcebfee7d5eb2e30c20b",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0012.json",
+      "bytes": 12293,
+      "sha256": "4ad4d94d58415a925db99dcebb2f999cb63856b92682b9cc2a1e8009232a5a32",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0012.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0012.stdout.txt",
+      "bytes": 12788,
+      "sha256": "7f17c1134b81fb40bd20dda84ccf488e865e93a5bced9216334b6ce86d89dfb5",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0013.json",
+      "bytes": 14772,
+      "sha256": "73079213811a79b2960feebc49a21eb2616821ed2d8d7320d2070db30c452700",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0013.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0013.stdout.txt",
+      "bytes": 5304,
+      "sha256": "94a416508fe4088072a63dc310895cc644782e1a79c4ebec71eee76ca91c18a7",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0014.json",
+      "bytes": 18275,
+      "sha256": "5a69bd1cc62f12498c0a6be20604b44e4dbcf282b3b4e70a28dc3caa5684ffce",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0014.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0014.stdout.txt",
+      "bytes": 812,
+      "sha256": "acd8d48f0c351ea43ae53bdb25e679a4922a0ad0da4bad1ac582c16de526563d",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0015.json",
+      "bytes": 18475,
+      "sha256": "3f1616287f391a5fb3f00f69b575c296e9d4a6f96595674a7f3e954a486b1039",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0015.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0015.stdout.txt",
+      "bytes": 479,
+      "sha256": "86db084702642bd59dbabf540dd3c916b797490cf56636dabe6f75392a9991f6",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0016.json",
+      "bytes": 16792,
+      "sha256": "3a711772273387a1bb9cc49e7301f42147e4ae709441d2430be146581d615b64",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0016.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0016.stdout.txt",
+      "bytes": 413,
+      "sha256": "66a8df13903912135b2ec615e2647639636d9eb47ffe14b92b475b3989cad88a",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0017.json",
+      "bytes": 19804,
+      "sha256": "b80e0130f56590f4a4a161489f516bcd175a85ba31044a28f471ca3f7f3e4744",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0017.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0017.stdout.txt",
+      "bytes": 1542,
+      "sha256": "b9f25e9dddefe23aa1c5ec39dc6fab59a2935e2d20f745d2dfd9b1d833c8ac28",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0018.json",
+      "bytes": 23364,
+      "sha256": "2602e7c2a40d3b23fb921cce2440d01578166ae261d7e627365a014ab52b7831",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0018.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0018.stdout.txt",
+      "bytes": 1754,
+      "sha256": "5cd4414ef1843a63d2457360604dccfbe8318c4120f484805ebc782e84d8341b",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0019.json",
+      "bytes": 22613,
+      "sha256": "997b290da03a455f8fe37b7e3f73b535d9894180e74924b26ae8a4f5c4ba79fd",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0019.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0019.stdout.txt",
+      "bytes": 406,
+      "sha256": "176db1cbb2a8ebc9809ceeb3f7437166cb2f31939f7613f0a507727c10a9a587",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0020.json",
+      "bytes": 27011,
+      "sha256": "2bb72ebc60f17b7a12321777bb1b750e2017659dfe289d29d1ca8d8ff020163c",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0020.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0020.stdout.txt",
+      "bytes": 1920,
+      "sha256": "9e4dc5377b3ca019ef160e39b28033375d2f570c017e48f13f4f7381a57d96e7",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0021.json",
+      "bytes": 29437,
+      "sha256": "6fe263dc22e41b320440497d4354ccfa21d7261ce3668eea07427de614f4e3b0",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0021.stderr.txt",
+      "bytes": 163,
+      "sha256": "56fd82a1026d75651f2616067c356d3aeaf0c798f441bd6631818ee794483706",
+      "matches": true
+    },
+    {
+      "kind": "logs",
+      "path": "attempts/screen01/logs/command-0021.stdout.txt",
+      "bytes": 415,
+      "sha256": "498b1dc6d7a9c97d48387c024add354a405ee19af0a33131d71674998dd9b540",
+      "matches": true
+    },
+    {
+      "path": "FREEZE.json",
+      "bytes": 1477,
+      "sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+      "role": "Freeze manifest; digest agrees with attempt and seal."
+    },
+    {
+      "path": "attempts/screen01/attempt.json",
+      "bytes": 687,
+      "sha256": "29163850fdde0cd0c5af72365c0b263d07396217c86daec56a29ed48b32d2234",
+      "role": "Activation, deadline, assigned CPUs, inherited model settings, and sealed status."
+    },
+    {
+      "path": "attempts/screen01/SEAL.json",
+      "bytes": 22695,
+      "sha256": "1e6586e43b5d85a51b0f8c3510b62da74c99727ac05f1ba7e3951b01d60c7aac",
+      "role": "Manifest covering 85 work and 63 log files."
+    },
+    {
+      "path": "attempts/screen01/DISPATCH.txt",
+      "bytes": 2792,
+      "sha256": "836634c223094d9498b7eccda7ae34e045571424920a1247e39c65b9a356b8fe",
+      "role": "Dispatch instructions; supplementary file outside the work/log seal."
+    },
+    {
+      "path": "attempts/screen01/PARENT_MESSAGES.jsonl",
+      "bytes": 1240,
+      "sha256": "1113981eb1d6ba7eea4e17646bd5bc6c888aaac23185730ebfa6091fb235f979",
+      "role": "Timing and post-deadline bookkeeping instructions; supplementary file outside the work/log seal."
+    },
+    {
+      "path": "attempts/screen01/FINAL_MESSAGE.md",
+      "bytes": 1011,
+      "sha256": "c82e3e4f90cb04f5d5dc1914876874e0b814a5773a261f828c94e8b89c0501e4",
+      "role": "Solver final statement; supplementary file outside the work/log seal."
+    },
+    {
+      "path": "private/independent_verify.py",
+      "bytes": 1368,
+      "sha256": "46cc3e41efec24232aa1b0906713ce56f25d9d3e3d64fa8757cf40ffaee55ba8",
+      "role": "Independent NumPy checker code, run on the public graph and solver answer only."
+    },
+    {
+      "path": "audit_attempt.py",
+      "bytes": 8735,
+      "sha256": "d7ca87f10dcba9d820d94e41fdcfc4c0a02b4f6a7d85f6ae48ece8c18935fd9d",
+      "role": "Parent scan source; reviewed to identify extraction limits."
+    },
+    {
+      "path": "evidence/screen01_AUDIT_SCAN.json",
+      "bytes": 751642,
+      "sha256": "a1a116528bccfaf4b738742abff939353219211423773e38ab8095b60cd60fef",
+      "role": "Parent aid; all 270 candidate interpretations independently rechecked."
+    },
+    {
+      "path": "evidence/reviews/tmp01/review_scan.py",
+      "bytes": 10710,
+      "sha256": "b7c29c212135c1fa1d88cad23ef9fdb29e7e4bb41701bb645e818c55762fa843",
+      "role": "Independent read-only audit procedure, writing only under tmp01."
+    },
+    {
+      "path": "evidence/reviews/tmp01/independent_scan.json",
+      "bytes": 334937,
+      "sha256": "db105956cfabb9feae29955fe85e9c32ac0cba653b2fb01ee789aa4d3bc37f2c",
+      "role": "Detailed independent candidate, integrity, history, and extraction checks."
+    }
+  ],
+  "sealed_artifacts_modified_by_review": false,
+  "reference_constructor_witness_read_or_used_for_solver_verdict": false
+}

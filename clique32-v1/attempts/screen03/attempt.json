@@ -1,0 +1,21 @@
+{
+  "attempt_id": "screen03",
+  "backend_identity_verified": false,
+  "budget_seconds": 3600,
+  "cpus": [
+    4,
+    5
+  ],
+  "deadline_epoch": 1796660830.643979,
+  "deadline_utc": "2026-12-07T16:27:10.643979+00:00",
+  "fork_turns": "none",
+  "freeze_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+  "numeric_token_cap": null,
+  "requested_model": "inherited parent deployment",
+  "requested_reasoning_effort": "inherited parent setting",
+  "sealed_utc": "2026-12-07T16:26:57.720392+00:00",
+  "started_epoch": 1796657230.643979,
+  "started_utc": "2026-12-07T15:27:10.643979+00:00",
+  "status": "sealed",
+  "task_id": "brix-explicit-graph-clique32-v1.0"
+}

@@ -1,0 +1,40 @@
+{
+  "best_size": 20,
+  "vertices": [
+    3832,
+    8846,
+    885,
+    1385,
+    10073,
+    16353,
+    7835,
+    6641,
+    652,
+    10730,
+    4410,
+    3931,
+    15807,
+    18,
+    12182,
+    11859,
+    11158,
+    15828,
+    12551,
+    14235
+  ],
+  "index_base": 0,
+  "qualifying": false,
+  "public_checker": {
+    "checked_pairs": 190,
+    "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+    "is_clique": true,
+    "missing_edge_count": 0,
+    "missing_edges": [],
+    "reason": "too_few_vertices",
+    "required_size": 32,
+    "size": 20,
+    "success": false
+  },
+  "amp_neighborhoods_in_completed_run_summaries": 273484,
+  "report_utc": "2026-12-07T16:26:51.887134+00:00"
+}

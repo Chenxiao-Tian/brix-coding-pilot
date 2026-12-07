@@ -1,0 +1,75 @@
+CALIBRATE trial=0 m=1038 clique=32 overlap=32 build=0.00147763 amp=0.00101259
+CALIBRATE trial=1 m=1094 clique=32 overlap=32 build=0.00147282 amp=0.000897585
+CALIBRATE trial=2 m=1107 clique=17 overlap=2 build=0.00145057 amp=0.00566033
+CALIBRATE trial=3 m=1023 clique=32 overlap=32 build=0.00122969 amp=0.000727719
+CALIBRATE trial=4 m=1029 clique=32 overlap=32 build=0.00109883 amp=0.000738515
+CALIBRATE trial=5 m=1040 clique=16 overlap=5 build=0.000965507 amp=0.00407728
+CALIBRATE trial=6 m=1059 clique=17 overlap=5 build=0.00111482 amp=0.00417619
+CALIBRATE trial=7 m=1054 clique=17 overlap=4 build=0.00102791 amp=0.00405527
+CALIBRATE trial=8 m=1047 clique=15 overlap=4 build=0.00101212 amp=0.00319191
+CALIBRATE trial=9 m=1009 clique=16 overlap=4 build=0.000977476 amp=0.00372402
+CALIBRATE trial=10 m=1060 clique=16 overlap=5 build=0.000983855 amp=0.00399472
+CALIBRATE trial=11 m=986 clique=32 overlap=32 build=0.000973689 amp=0.000650111
+CALIBRATE trial=12 m=1050 clique=32 overlap=32 build=0.000997536 amp=0.000737494
+CALIBRATE trial=13 m=1094 clique=32 overlap=32 build=0.000996073 amp=0.000813417
+CALIBRATE trial=14 m=1059 clique=32 overlap=32 build=0.000968021 amp=0.00337163
+CALIBRATE trial=15 m=1057 clique=32 overlap=32 build=0.00102643 amp=0.000744113
+CALIBRATE trial=16 m=1027 clique=17 overlap=4 build=0.000988412 amp=0.00381595
+CALIBRATE trial=17 m=1057 clique=32 overlap=32 build=0.00106451 amp=0.000751835
+CALIBRATE trial=18 m=1024 clique=32 overlap=32 build=0.00103342 amp=0.000711665
+CALIBRATE trial=19 m=1077 clique=32 overlap=32 build=0.0010476 amp=0.00122433
+CALIBRATION SUCCESS 12/20
+JOINT_RECORD K=22 missing=7 t=0.142624 step=711 extracted=18
+JOINT_RECORD K=22 missing=6 t=0.150154 step=1461 extracted=17
+JOINT_RECORD K=22 missing=5 t=0.151541 step=1725 extracted=18
+JOINT_RECORD K=22 missing=4 t=0.151561 step=1726 extracted=18
+STAT joint K=22 t=20 steps=4661753 restarts=175 missing=8 best_missing=4 clique=20
+STAT joint K=22 t=40.0002 steps=9289298 restarts=348 missing=6 best_missing=4 clique=20
+JOINT_RECORD K=22 missing=3 t=45.6798 step=10545741 extracted=19
+STAT joint K=22 t=60.0005 steps=13908039 restarts=520 missing=7 best_missing=3 clique=20
+STAT joint K=22 t=80.0005 steps=18782894 restarts=705 missing=7 best_missing=3 clique=20
+STAT joint K=22 t=100.001 steps=23690520 restarts=889 missing=9 best_missing=3 clique=20
+STAT joint K=22 t=120.001 steps=29716769 restarts=1113 missing=7 best_missing=3 clique=20
+STAT joint K=22 t=140.002 steps=35987649 restarts=1352 missing=9 best_missing=3 clique=20
+STAT joint K=22 t=160.002 steps=42033200 restarts=1584 missing=7 best_missing=3 clique=20
+STAT joint K=22 t=180.002 steps=47894969 restarts=1805 missing=7 best_missing=3 clique=20
+STAT joint K=22 t=200.002 steps=53611985 restarts=2020 missing=10 best_missing=3 clique=20
+JOINT_RECORD K=22 missing=2 t=216.741 step=58477585 extracted=20
+STAT joint K=22 t=220.002 steps=59153537 restarts=2232 missing=7 best_missing=2 clique=20
+STAT joint K=22 t=240.002 steps=63859317 restarts=2411 missing=9 best_missing=2 clique=20
+STAT joint K=22 t=260.002 steps=68807684 restarts=2597 missing=5 best_missing=2 clique=20
+STAT joint K=22 t=280.003 steps=73825805 restarts=2787 missing=6 best_missing=2 clique=20
+STAT joint K=22 t=300.003 steps=78926003 restarts=2980 missing=8 best_missing=2 clique=20
+STAT joint K=22 t=320.003 steps=83677133 restarts=3156 missing=9 best_missing=2 clique=20
+STAT joint K=22 t=340.003 steps=88507286 restarts=3334 missing=6 best_missing=2 clique=20
+STAT joint K=22 t=360.003 steps=93602094 restarts=3525 missing=7 best_missing=2 clique=20
+STAT joint K=22 t=380.003 steps=98948316 restarts=3725 missing=6 best_missing=2 clique=20
+STAT joint K=22 t=400.004 steps=104350062 restarts=3933 missing=7 best_missing=2 clique=20
+STAT joint K=22 t=420.004 steps=109378900 restarts=4123 missing=8 best_missing=2 clique=20
+STAT joint K=22 t=440.004 steps=114931534 restarts=4329 missing=9 best_missing=2 clique=20
+STAT joint K=22 t=460.004 steps=120270687 restarts=4532 missing=6 best_missing=2 clique=20
+FINISHED 480.005 best=20
+STAT AMP id=0 depth=4 q=16 t=20.0021 trials=4182 m=1180 best=20 build=4.20039 amp=15.4118
+STAT AMP id=0 depth=4 q=16 t=40.0041 trials=8183 m=1143 best=20 build=8.26688 amp=31.1447
+STAT AMP id=0 depth=4 q=16 t=60.0071 trials=12291 m=1121 best=20 build=12.4752 amp=46.748
+STAT AMP id=0 depth=4 q=16 t=80.0111 trials=16332 m=1118 best=20 build=16.6665 amp=62.3716
+STAT AMP id=0 depth=4 q=16 t=100.013 trials=20709 m=1125 best=20 build=20.867 amp=77.9677
+STAT AMP id=0 depth=4 q=16 t=120.015 trials=25976 m=1121 best=20 build=25.3176 amp=93.3062
+STAT AMP id=0 depth=4 q=16 t=140.019 trials=31490 m=1125 best=20 build=29.6744 amp=108.742
+STAT AMP id=0 depth=4 q=16 t=160.019 trials=36794 m=1166 best=20 build=34.0181 amp=124.18
+STAT AMP id=0 depth=4 q=16 t=180.023 trials=42373 m=1141 best=20 build=38.4005 amp=139.587
+STAT AMP id=0 depth=4 q=16 t=200.025 trials=47860 m=1107 best=20 build=42.8616 amp=154.91
+STAT AMP id=0 depth=4 q=16 t=220.03 trials=52847 m=1137 best=20 build=47.1669 amp=170.4
+STAT AMP id=0 depth=4 q=16 t=240.032 trials=57108 m=1114 best=20 build=51.4529 amp=185.918
+STAT AMP id=0 depth=4 q=16 t=260.035 trials=61214 m=1135 best=20 build=55.739 amp=201.44
+STAT AMP id=0 depth=4 q=16 t=280.038 trials=65558 m=1142 best=20 build=60.0163 amp=216.97
+STAT AMP id=0 depth=4 q=16 t=300.041 trials=69948 m=1142 best=20 build=64.2423 amp=232.555
+STAT AMP id=0 depth=4 q=16 t=320.044 trials=74103 m=1105 best=20 build=68.4823 amp=248.122
+STAT AMP id=0 depth=4 q=16 t=340.045 trials=78423 m=1102 best=20 build=72.9652 amp=263.427
+STAT AMP id=0 depth=4 q=16 t=360.048 trials=82658 m=1113 best=20 build=77.2946 amp=278.91
+STAT AMP id=0 depth=4 q=16 t=380.049 trials=87359 m=1119 best=20 build=81.7618 amp=294.206
+STAT AMP id=0 depth=4 q=16 t=400.05 trials=91997 m=1127 best=20 build=86.1952 amp=309.561
+STAT AMP id=0 depth=4 q=16 t=420.051 trials=96840 m=1128 best=20 build=90.6366 amp=324.902
+STAT AMP id=0 depth=4 q=16 t=440.053 trials=101674 m=1111 best=20 build=95.0878 amp=340.244
+STAT AMP id=0 depth=4 q=16 t=460.053 trials=106482 m=1123 best=20 build=99.5181 amp=355.606
+FINISHED 480.005 best=20

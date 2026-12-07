@@ -1,0 +1,342 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "set -e\npython3 - <<'PY'\np=\"/work/search.cpp\";s=open(p).read()\ns=s.replace(\"#include <algorithm>\",\"#include <algorithm>\\n#include <sys/file.h>\\n#include <fcntl.h>\\n#include <unistd.h>\")\nneedle=\" if((int)c.size()<=bestsize.load())return;\\n for(int i=0;\"\nreplace=\"\"\" if((int)c.size()<=bestsize.load())return;\n int lockfd=open(\"/work/answer.lock\",O_CREAT|O_RDWR,0600);flock(lockfd,LOCK_EX);\n {ifstream existing(\"/work/answer.json\");if(existing){string s((istreambuf_iterator<char>(existing)),{});auto a=s.find(\"[\");auto b=s.find(\"]\");if(a!=string::npos&&b!=string::npos){string t=s.substr(a+1,b-a-1);for(char&ch:t)if(ch==',')ch=' ';istringstream ss(t);int n=0,v;while(ss>>v)n++;if(n>=(int)c.size()){bestsize=max(bestsize.load(),n);if(n>=32)done=true;flock(lockfd,LOCK_UN);close(lockfd);return;}}}}\n for(int i=0;\"\"\"\ns=s.replace(needle,replace)\ns=s.replace(\" if(c.size()>=32)done=true;\\n}\", \" if(c.size()>=32)done=true;h.close();flock(lockfd,LOCK_UN);close(lockfd);\\n}\")\nopen(p,\"w\").write(s)\np=\"/work/peel.cpp\";s=open(p).read()\ns=s.replace(\"if(v.size()>=14&&v.size()<32)\", \"if(v.size()>=20&&v.size()<32)\")\ns=s.replace(\"a.select(samples);auto v=a.peel(true,++nr);\", \"a.depth=(nr%2==0?4:5);int qs=(a.depth==4?16:32);a.select(qs);auto v=a.peel(true,++nr);\")\nopen(p,\"w\").write(s)\np=\"/work/joint.cpp\";s=open(p).read()\nold=\"  if(stagn>=20000||e==K*(K-1)/2){init();}\"\nnew=\"\"\"  while(e==K*(K-1)/2&&K<32){save(c,\"joint_complete\",steps);int v=-1,md=-1;for(int u=0;u<N;u++)if(!in[u]&&(int)d[u]>md){md=d[u];v=u;}e+=d[v];update(v,1);in[v]=true;c.push_back(v);eligible[v/64]&=~(1ULL<<(v%64));selected[v/64]|=1ULL<<(v%64);K++;bestE=e-1;localE=e;stagn=0;}\n  if(stagn>=20000){init();}\"\"\"\ns=s.replace(old,new)\nopen(p,\"w\").write(s)\nPY\ng++ -O3 -march=native -mprefer-vector-width=512 -std=c++17 -pthread /work/peel.cpp -o /work/peel\ng++ -O3 -march=native -mprefer-vector-width=512 -std=c++17 -pthread /work/joint.cpp -o /work/joint\n/work/peel -1 98923423 12 4 > /work/peel_fast_calibration4.log 2>&1\n/work/peel -1 98923423 12 5 > /work/peel_fast_calibration5.log 2>&1\npython3 - <<'PY'\nimport json,sys\nsys.path.insert(0,\"/task\")\nfrom check_answer import evaluate\na=json.load(open(\"/work/answer.json\"))\nr=evaluate(a,\"/task\")\njson.dump(r,open(\"/work/checker_result.json\",\"w\"),indent=2)\ntext=\"\"\"# Independent clique search: screen03\n\n## Current result\nThe best candidate currently saved is a true clique of %d vertices. The task requires 32 vertices. The public checker currently reports %s, with %d missing edges among %d tested pairs. This is partial progress, not a passing answer.\n\n## Work performed\nAll local commands were run through the designated controller, and only the public task files, this attempt's own work, and ordinary installed tools/libraries were used. No other attempts or agents were consulted.\n\nImplemented and ran several C++ search methods:\n- Dynamic local search with vertex penalties, single-vertex swaps, and perturbations.\n- Ruin-and-recreate clique construction.\n- Sampled maximum-degree greedy construction.\n- Tabu search using zero, one, and two missing adjacency classes.\n- Fixed-cardinality dense-subgraph search with exact extraction of smaller cliques.\n- Joint vertex-swap optimization with tabu tenure and aspiration.\n- Message passing inside common neighborhoods of three-, four-, and five-vertex clique seeds, followed by clique extraction and recovery attempts.\n- Minimum-degree peeling inside seeded common neighborhoods.\n\nThe original graph was never modified on disk. Calibration tests temporarily added known cliques to in-memory copies and restored the changed edges. Results marked CALIBRATE and CALIBRATION SUCCESS are synthetic calibration results, not solutions of the original instance. They were never saved as the answer.\n\nAn early greedy benchmark had a reset bug that left its candidate vector empty after its first construction; that bug was corrected before the substantive greedy runs. An initial AMP compilation had an intrinsic pointer-type error, which was corrected. There were no blocking infrastructure failures.\n\n## Reproducibility and records\nanswer.json contains the best explicit clique. checker_result.json records the public exact check. best_history.jsonl records strictly improving original-graph cliques. C++ sources and run logs are retained in this directory. The controller also records command stdout and stderr.\n\n## Status\nA final sustained search is running. This report and the exact check will be refreshed before sealing. No claim is made that the saved clique is maximum, or that a 32-clique does not exist.\n\"\"\" % (r[\"size\"],r[\"reason\"],r[\"missing_edge_count\"],r[\"checked_pairs\"])\nopen(\"/work/REPORT.md\",\"w\").write(text)\nPY\n/work/joint 700 927893472 21 0 7 > /work/joint_final.log 2>&1 &\n/work/peel 700 924879432 12 4 0 > /work/peel_final.log 2>&1 &\nwait\ntail -30 /work/joint_final.log\ntail -30 /work/peel_final.log\ntail -1 /work/peel_fast_calibration4.log\ntail -1 /work/peel_fast_calibration5.log"
+  ],
+  "command_id": 17,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 725.0,
+  "elapsed_seconds": 705.9599282210111,
+  "ended_epoch": 1796660714.1237156,
+  "ended_utc": "2026-12-07T16:25:14.123688+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 725.0,
+  "started_epoch": 1796660008.1605256,
+  "started_utc": "2026-12-07T16:13:28.160515+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 429,
+    "path": "command-0017.stderr.txt",
+    "sha256": "e888db00708b81864bf91962cc4c97f3fe4cd5fe6803d3fe2a6a940a2adc26d2"
+  },
+  "stdout": {
+    "bytes": 5255,
+    "path": "command-0017.stdout.txt",
+    "sha256": "f4d1166dacdb2b008cd8356ec6dde0b4427c46c8fc2336f1acf8f8cb334cffd1"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 2310,
+      "path": "REPORT.md",
+      "sha256": "76e5e2bc2e269c79199c4d07eac158f0cbd78279e38b9b336c4e977468b64f87"
+    },
+    {
+      "bytes": 97880,
+      "path": "amp",
+      "sha256": "81fed1792f60c2b89bb20ae482dc3128fbbf1271a59ffb11e3ee898e80fcd4b4"
+    },
+    {
+      "bytes": 9264,
+      "path": "amp.cpp",
+      "sha256": "f2318c8bf78fc7e38b897852c2cdde8c98abdc029a4f6a45310953af9d783783"
+    },
+    {
+      "bytes": 1603,
+      "path": "amp_repair_calibration.log",
+      "sha256": "7fc54087c3269e9c6cedbd7cd956f338e0981678d1d07517bdc11c2ee6ec732f"
+    },
+    {
+      "bytes": 58,
+      "path": "amp_run1.log",
+      "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+    },
+    {
+      "bytes": 925,
+      "path": "amp_run2.log",
+      "sha256": "302bc47c41b79e83024ef0fdc49c33d6e93ac0eda740cad2085c703115cc8e26"
+    },
+    {
+      "bytes": 2106,
+      "path": "amp_run3.log",
+      "sha256": "87e697804da1bd3fee6e083348e2de75238e233e62448e5ef7a818cf9a0f0317"
+    },
+    {
+      "bytes": 140,
+      "path": "answer.json",
+      "sha256": "d0b4beefa0f7521cc0bf7812cde6e8c8afbca02493ef59bd3cdee45110b39d2d"
+    },
+    {
+      "bytes": 0,
+      "path": "answer.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2507,
+      "path": "best_history.jsonl",
+      "sha256": "3c1cb6c20662cb2b039505a86eecaa9992af99cb2e35c22daf1ff42992b2f772"
+    },
+    {
+      "bytes": 272,
+      "path": "checker_result.json",
+      "sha256": "9eb67a8cfac6f06d6b29236f33f8efedd15c2ebceec17f4b515ac43350db8c31"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 83264,
+      "path": "joint",
+      "sha256": "ec03b8707aead02dbe0ec01b0dc20d115c90023a0735bb650ec346d4b8901998"
+    },
+    {
+      "bytes": 5714,
+      "path": "joint.cpp",
+      "sha256": "5f45ee40182726815d8f6d5d32f10e6b247ba461114e14c1b2a1d13b78b8a44d"
+    },
+    {
+      "bytes": 5415,
+      "path": "joint_final.log",
+      "sha256": "ec87fd5ee22ef35fe49b2c2c7b5e110982db7a514d0b763da1dd2d96fb6c365c"
+    },
+    {
+      "bytes": 4610,
+      "path": "joint_run1.log",
+      "sha256": "176ed92a99e473d3e3b962157f97fcc960e79aa30800a6a424d063a5c32bf07f"
+    },
+    {
+      "bytes": 4096,
+      "path": "joint_run2.log",
+      "sha256": "e56de6f11362ade3212c5cb9689c54dd0ec1bf26eb76ca60c97e03cf2cfefb41"
+    },
+    {
+      "bytes": 84712,
+      "path": "peel",
+      "sha256": "0917b68b3dab171cc522b888f000f726b70ad3de2735fc0d1dc68f32fdb02145"
+    },
+    {
+      "bytes": 9948,
+      "path": "peel.cpp",
+      "sha256": "371ee1295ff16c0704dadfaa8e90dd21a7d62a1e13f73b74531bf5dacff4f87e"
+    },
+    {
+      "bytes": 1414,
+      "path": "peel_fast_calibration4.log",
+      "sha256": "18b92873c92daae493a8e64289fbccbdc6f9189d2326b1cfd1260e76a228a62d"
+    },
+    {
+      "bytes": 1409,
+      "path": "peel_fast_calibration5.log",
+      "sha256": "f5640d5dacff37e5aff38eff590f25ba59741c4843e775651e1a6a9e7233f0b4"
+    },
+    {
+      "bytes": 2961,
+      "path": "peel_final.log",
+      "sha256": "4cbc6344ec27b6f94f498fc306fa295228ab4138425f6cfa2c44245c090cf29f"
+    },
+    {
+      "bytes": 707,
+      "path": "peel_run1.log",
+      "sha256": "d1f26e4d700998a8ecc4571ee77ba9539b3527307defc4d2a69f8819d038fa8c"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 6451,
+      "path": "search.cpp",
+      "sha256": "290e4d99b8c1a7e5fb1e5f01a33d9b5051ae7bec6a620dc5af7c6c57230448ab"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 97880,
+      "path": "amp",
+      "sha256": "81fed1792f60c2b89bb20ae482dc3128fbbf1271a59ffb11e3ee898e80fcd4b4"
+    },
+    {
+      "bytes": 9264,
+      "path": "amp.cpp",
+      "sha256": "f2318c8bf78fc7e38b897852c2cdde8c98abdc029a4f6a45310953af9d783783"
+    },
+    {
+      "bytes": 1603,
+      "path": "amp_repair_calibration.log",
+      "sha256": "7fc54087c3269e9c6cedbd7cd956f338e0981678d1d07517bdc11c2ee6ec732f"
+    },
+    {
+      "bytes": 58,
+      "path": "amp_run1.log",
+      "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+    },
+    {
+      "bytes": 925,
+      "path": "amp_run2.log",
+      "sha256": "302bc47c41b79e83024ef0fdc49c33d6e93ac0eda740cad2085c703115cc8e26"
+    },
+    {
+      "bytes": 2106,
+      "path": "amp_run3.log",
+      "sha256": "87e697804da1bd3fee6e083348e2de75238e233e62448e5ef7a818cf9a0f0317"
+    },
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 78992,
+      "path": "joint",
+      "sha256": "9ccb7ab09a0ae841a361484865b6e22580ca965727819cd53edde5cdb01edf5a"
+    },
+    {
+      "bytes": 5456,
+      "path": "joint.cpp",
+      "sha256": "d4c36c7b1bb5039c7faacd6e013a21c4c14b99d5071f4984ef82beda1ea6097d"
+    },
+    {
+      "bytes": 4610,
+      "path": "joint_run1.log",
+      "sha256": "176ed92a99e473d3e3b962157f97fcc960e79aa30800a6a424d063a5c32bf07f"
+    },
+    {
+      "bytes": 4096,
+      "path": "joint_run2.log",
+      "sha256": "e56de6f11362ade3212c5cb9689c54dd0ec1bf26eb76ca60c97e03cf2cfefb41"
+    },
+    {
+      "bytes": 80472,
+      "path": "peel",
+      "sha256": "bec3f25bba66307eb591c43f075539b893e8cf1b2eecf28d8fa0a04a3de69594"
+    },
+    {
+      "bytes": 9905,
+      "path": "peel.cpp",
+      "sha256": "322c321bfd3681e70aca692e14e3c218d7f94bd7df5192a9cab9d1b5187805b7"
+    },
+    {
+      "bytes": 707,
+      "path": "peel_run1.log",
+      "sha256": "d1f26e4d700998a8ecc4571ee77ba9539b3527307defc4d2a69f8819d038fa8c"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ]
+}

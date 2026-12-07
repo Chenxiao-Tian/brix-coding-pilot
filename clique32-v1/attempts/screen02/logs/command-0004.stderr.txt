@@ -1,0 +1,8 @@
+/work/search.cpp: In function ‘int main(int, char**)’:
+/work/search.cpp:40:211: error: expected primary-expression before ‘,’ token
+   40 |  {ifstream old("/work/answer.json");string s((istreambuf_iterator<char>(old)),{});if(s.size()){auto p=s.find("[");auto e=s.find("]");if(p!=string::npos&&e!=string::npos)globalBest=count(s.begin()+p,s.begin()+e,,)+1;}}
+      |                                                                                                                                                                                                                   ^
+/work/search.cpp:40:212: error: expected primary-expression before ‘)’ token
+   40 |  {ifstream old("/work/answer.json");string s((istreambuf_iterator<char>(old)),{});if(s.size()){auto p=s.find("[");auto e=s.find("]");if(p!=string::npos&&e!=string::npos)globalBest=count(s.begin()+p,s.begin()+e,,)+1;}}
+      |                                                                                                                                                                                                                    ^
+/bin/bash: line 45: /work/search: No such file or directory

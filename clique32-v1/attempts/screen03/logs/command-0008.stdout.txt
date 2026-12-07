@@ -1,0 +1,6 @@
+CPU vpopcnt 1073741824
+STAT greedy128 t=20.0087 runs=41838 last=16 best=20
+STAT greedy32 t=20.0151 runs=90325 last=16 best=20
+STAT greedy128 t=40.0112 runs=87525 last=17 best=20
+STAT greedy32 t=40.0152 runs=188892 last=17 best=20
+FINISHED 60.0004 best=20

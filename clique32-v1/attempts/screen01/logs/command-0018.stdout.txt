@@ -1,0 +1,21 @@
+SIM 977 n 1009 lambda 0.88148 peak64 28 peak29 27
+SIM 978 n 1047 lambda 0.865336 peak64 8 peak29 8
+SIMDONE total 978 >=17 678 >=22 593 iterations 7824
+roots 670 screened 171520 amps 39110 decisionnodes 429600 hits 0 best 0
+roots 680 screened 174080 amps 39685 decisionnodes 435955 hits 0 best 0
+roots 690 screened 176640 amps 40264 decisionnodes 442479 hits 0 best 0
+roots 700 screened 179200 amps 40807 decisionnodes 448406 hits 0 best 0
+roots 710 screened 181760 amps 41465 decisionnodes 455533 hits 0 best 0
+roots 720 screened 184320 amps 42053 decisionnodes 461890 hits 0 best 0
+roots 730 screened 186880 amps 42691 decisionnodes 469023 hits 0 best 0
+DONE roots 733 screened 187797 amps 42899 decisionnodes 471245 hits 0 best 0 iters 343192
+roots 640 screened 163840 amps 36951 decisionnodes 400536 hits 0 best 0
+roots 650 screened 166400 amps 37586 decisionnodes 407408 hits 0 best 0
+roots 660 screened 168960 amps 38198 decisionnodes 414208 hits 0 best 0
+roots 670 screened 171520 amps 38742 decisionnodes 420222 hits 0 best 0
+roots 680 screened 174080 amps 39324 decisionnodes 426807 hits 0 best 0
+roots 690 screened 176640 amps 39900 decisionnodes 433172 hits 0 best 0
+roots 700 screened 179200 amps 40445 decisionnodes 439290 hits 0 best 0
+DONE roots 705 screened 180587 amps 40784 decisionnodes 443077 hits 0 best 0 iters 326272
+BEST VERIFIED 20 /work/answer.json [3832, 8846, 885, 1385, 10073, 16353, 7835, 6641, 652, 10730, 4410, 3931, 15807, 18, 12182, 11859, 11158, 15828, 12551, 14235]
+{"checked_pairs": 190, "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66", "is_clique": true, "missing_edge_count": 0, "missing_edges": [], "reason": "too_few_vertices", "required_size": 32, "size": 20, "success": false}

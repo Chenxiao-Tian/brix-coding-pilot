@@ -1,0 +1,182 @@
+{
+  "attempt_id": "screen01",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "tail -15 /work/tabu.log; cp /work/exact_local.cpp /work/exact_large.cpp; python3 - <<\"PY\"\np=\"/work/exact_large.cpp\"\ns=open(p).read().replace(\"while(p.size()>180)\",\"while(p.size()>1200)\").replace(\"int keep=mode==1?7+rng()%7:mode==2?10+rng()%6:4+rng()%10;\",\"int keep=mode;\").replace(\"c=extend(c,mode==3?100000:10000);\",\"c=extend(c,100000000);\").replace(\"if(rounds%100000==0)\",\"if(rounds%1==0)\")\nopen(p,\"w\").write(s)\nPY\ng++ -O3 -march=native -std=c++17 /work/exact_large.cpp -o /work/exact_large\n/work/exact_large 40 4 7003 /work/answer_large.json > /work/exact_large.log 2>&1\ncat /work/exact_large.log"
+  ],
+  "command_id": 7,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 55.0,
+  "elapsed_seconds": 55.042899363004835,
+  "ended_epoch": 1796657715.0613387,
+  "ended_utc": "2026-12-07T15:35:15.061319+00:00",
+  "exit_code": -15,
+  "original_deadline_epoch": 1796660830.5641344,
+  "requested_timeout_seconds": 55.0,
+  "started_epoch": 1796657660.016491,
+  "started_utc": "2026-12-07T15:34:20.016477+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0007.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 843,
+    "path": "command-0007.stdout.txt",
+    "sha256": "414a89bd1bb17a5a3d12f2968cdfe6d2ad7238936c0077d32a9d843ca271e5c8"
+  },
+  "timed_out": true,
+  "work_after": [
+    {
+      "bytes": 136,
+      "path": "answer.json",
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54"
+    },
+    {
+      "bytes": 136,
+      "path": "answer_exact.json",
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54"
+    },
+    {
+      "bytes": 131,
+      "path": "answer_greedy19.json",
+      "sha256": "d4fdf9e5dd5910e97d6bae75e29b4b044a543157cde87b7f2a6a26594ca226f3"
+    },
+    {
+      "bytes": 135,
+      "path": "answer_tabu.json",
+      "sha256": "080053f7afad72d2311ed73b6b97b6ad52c5789c702b134f86332e98350a8b62"
+    },
+    {
+      "bytes": 728,
+      "path": "exact.log",
+      "sha256": "ca1e17b2dde0253a9e30f25e9a4d08edbee5dce98750e0046af691a0947989d8"
+    },
+    {
+      "bytes": 37584,
+      "path": "exact_large",
+      "sha256": "fcf270647920233747da615b45b773f2e8eb2b735e91377078c3471ddba8609c"
+    },
+    {
+      "bytes": 3526,
+      "path": "exact_large.cpp",
+      "sha256": "0054d9572cd31eb3d76ab7daa56861b1fabb4d9c1d687587aaf52d07a916beb6"
+    },
+    {
+      "bytes": 0,
+      "path": "exact_large.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 37808,
+      "path": "exact_local",
+      "sha256": "e872a2af31c3906b6ffc74dcd007f0ef676a8cb93820b26f8e22a3f55c023113"
+    },
+    {
+      "bytes": 3584,
+      "path": "exact_local.cpp",
+      "sha256": "51b74ab7fca98460a3364ab7940c4e7991ea4bb2d8345bd3cb7d8ff55f4c0b69"
+    },
+    {
+      "bytes": 33208,
+      "path": "solver",
+      "sha256": "4457049276930c1befc1b4ed55e5abc9e145e28622475fdf1ac20a3772f2a270"
+    },
+    {
+      "bytes": 1994,
+      "path": "solver.cpp",
+      "sha256": "c5b3f0f3a9497344c20a53c257e6495f0d160cec74e15625026e4926399e19c7"
+    },
+    {
+      "bytes": 1178,
+      "path": "solver.log",
+      "sha256": "d29f53cfad13a2bdcbb886c7cd1885263c868bfd37a330b5069ca9d6185fb0de"
+    },
+    {
+      "bytes": 32864,
+      "path": "tabu",
+      "sha256": "45f48a0256f9ba4a2e2580303e28ecb61e2e8a40c0601da7f820fc0c42888a67"
+    },
+    {
+      "bytes": 3372,
+      "path": "tabu.cpp",
+      "sha256": "addaa7f6be864f18f4ca6ff1f6595029ac5d50657f667f50a4ce2a320fdbf799"
+    },
+    {
+      "bytes": 1766,
+      "path": "tabu.log",
+      "sha256": "a1dc3a397bb9348619ab5a4427cc84ceb00c5a2cebef3548485c1c6b554fde77"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 136,
+      "path": "answer.json",
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54"
+    },
+    {
+      "bytes": 136,
+      "path": "answer_exact.json",
+      "sha256": "4d0992032da415724403d89c68fe9ce8c226242bd8174b8965d267c184c7ae54"
+    },
+    {
+      "bytes": 131,
+      "path": "answer_greedy19.json",
+      "sha256": "d4fdf9e5dd5910e97d6bae75e29b4b044a543157cde87b7f2a6a26594ca226f3"
+    },
+    {
+      "bytes": 135,
+      "path": "answer_tabu.json",
+      "sha256": "080053f7afad72d2311ed73b6b97b6ad52c5789c702b134f86332e98350a8b62"
+    },
+    {
+      "bytes": 728,
+      "path": "exact.log",
+      "sha256": "ca1e17b2dde0253a9e30f25e9a4d08edbee5dce98750e0046af691a0947989d8"
+    },
+    {
+      "bytes": 37808,
+      "path": "exact_local",
+      "sha256": "e872a2af31c3906b6ffc74dcd007f0ef676a8cb93820b26f8e22a3f55c023113"
+    },
+    {
+      "bytes": 3584,
+      "path": "exact_local.cpp",
+      "sha256": "51b74ab7fca98460a3364ab7940c4e7991ea4bb2d8345bd3cb7d8ff55f4c0b69"
+    },
+    {
+      "bytes": 33208,
+      "path": "solver",
+      "sha256": "4457049276930c1befc1b4ed55e5abc9e145e28622475fdf1ac20a3772f2a270"
+    },
+    {
+      "bytes": 1994,
+      "path": "solver.cpp",
+      "sha256": "c5b3f0f3a9497344c20a53c257e6495f0d160cec74e15625026e4926399e19c7"
+    },
+    {
+      "bytes": 1178,
+      "path": "solver.log",
+      "sha256": "d29f53cfad13a2bdcbb886c7cd1885263c868bfd37a330b5069ca9d6185fb0de"
+    },
+    {
+      "bytes": 32864,
+      "path": "tabu",
+      "sha256": "45f48a0256f9ba4a2e2580303e28ecb61e2e8a40c0601da7f820fc0c42888a67"
+    },
+    {
+      "bytes": 3372,
+      "path": "tabu.cpp",
+      "sha256": "addaa7f6be864f18f4ca6ff1f6595029ac5d50657f667f50a4ce2a320fdbf799"
+    },
+    {
+      "bytes": 1766,
+      "path": "tabu.log",
+      "sha256": "a1dc3a397bb9348619ab5a4427cc84ceb00c5a2cebef3548485c1c6b554fde77"
+    }
+  ]
+}

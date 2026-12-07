@@ -1,0 +1,47 @@
+SUBSET depth=3 cumulative_trials=1330 t=12.2053 best=21
+SUBSET depth=4 cumulative_trials=5985 t=24.179 best=21
+SUBSET depth=5 cumulative_trials=26334 t=30.5051 best=21
+FINISHER 30.5056 best=21
+{
+  "success": false,
+  "reason": "too_few_vertices",
+  "size": 21,
+  "required_size": 32,
+  "checked_pairs": 210,
+  "missing_edge_count": 0,
+  "missing_edges": [],
+  "is_clique": true,
+  "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+  "vertices": [
+    15861,
+    1147,
+    9326,
+    7083,
+    7999,
+    14336,
+    118,
+    15160,
+    5240,
+    5858,
+    9602,
+    11410,
+    245,
+    12376,
+    6740,
+    12813,
+    2538,
+    1004,
+    1823,
+    10704,
+    4602
+  ],
+  "finalized_utc": "2026-12-07T16:25:50.176182+00:00",
+  "elapsed_seconds": 3519.532203,
+  "budget_seconds": 3600,
+  "assigned_logical_cpus": [
+    4,
+    5
+  ],
+  "claim": "Incomplete search; verified smaller clique only"
+}
+{"checked_pairs": 210, "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66", "is_clique": true, "missing_edge_count": 0, "missing_edges": [], "reason": "too_few_vertices", "required_size": 32, "size": 21, "success": false}

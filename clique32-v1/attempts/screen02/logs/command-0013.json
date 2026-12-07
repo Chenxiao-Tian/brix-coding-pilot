@@ -1,0 +1,252 @@
+{
+  "attempt_id": "screen02",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cat > /work/gibbs.cpp <<\"CPP\"\n#define main oldMain\n#include \"search.cpp\"\n#undef main\nstruct SmallClique {\n vector<int>V;vector<U>adj;U result=0;int best=0;\n SmallClique(vector<int>v):V(v),adj(v.size()){for(int i=0;i<(int)V.size();i++)for(int j=0;j<(int)V.size();j++)if(A[V[i]][V[j]>>6]>>(V[j]&63)&1)adj[i]|=1ULL<<j;}\n void dfs(U P,U C,int sz){if(!P){if(sz>best){best=sz;result=C;}return;}int ord[64],cols[64],m=0,col=0;U remain=P;while(remain){col++;U avail=remain;while(avail){int v=__builtin_ctzll(avail);U bit=1ULL<<v;ord[m]=v;cols[m++]=col;remain^=bit;avail&=~bit;avail&=~adj[v];}}\n  for(int i=m-1;i>=0;i--){if(sz+cols[i]<=best)return;int v=ord[i];U bit=1ULL<<v;dfs(P&adj[v],C|bit,sz+1);P&=~bit;}\n }\n vector<int>solve(){dfs(V.size()==64?~0ULL:((1ULL<<V.size())-1),0,0);vector<int>r;for(int i=0;i<(int)V.size();i++)if(result>>i&1)r.push_back(V[i]);return r;}\n};\nstruct DenseState {\n vector<int>C;alignas(64)U b[6][W],in[W];int missing=0;\n DenseState(){memset(b,0,sizeof(b));memset(in,0,sizeof(in));}\n int conflicts(int v){int z=0;for(int p=0;p<6;p++)z|=((b[p][v>>6]>>(v&63))&1)<<p;return z;}\n void add(int v){missing+=conflicts(v);C.push_back(v);in[v>>6]|=1ULL<<(v&63);for(int j=0;j<W;j++){U x=~A[v][j];for(int p=0;p<6;p++){U nx=b[p][j]&x;b[p][j]^=x;x=nx;}}}\n int del(int ix){int v=C[ix];missing-=conflicts(v)-1;C[ix]=C.back();C.pop_back();in[v>>6]^=1ULL<<(v&63);for(int j=0;j<W;j++){U x=~A[v][j];for(int p=0;p<6;p++){U nx=~b[p][j]&x;b[p][j]^=x;x=nx;}}return v;}\n int sample(RNG&r,double*weights,int K){alignas(64)U high[4][W];for(int h=0;h<4;h++){U x3=(h&1)?0:~0ULL,x4=(h&2)?0:~0ULL;for(int j=0;j<W;j++)high[h][j]=~in[j]&(b[3][j]^x3)&(b[4][j]^x4)&~b[5][j];}\n  int counts[32],minlev=-1;double total=0.,mass[32];for(int l=0;l<K;l++){U x0=(l&1)?0:~0ULL,x1=(l&2)?0:~0ULL,x2=(l&4)?0:~0ULL;int cnt=0;for(int j=0;j<W;j++)cnt+=__builtin_popcountll(high[l>>3][j]&(b[0][j]^x0)&(b[1][j]^x1)&(b[2][j]^x2));counts[l]=cnt;if(cnt&&minlev<0)minlev=l;mass[l]=minlev<0?0.:cnt*weights[l-minlev];total+=mass[l];}\n  double pos=r.real()*total;int lev=0;for(;lev<K-1;lev++){if(pos<mass[lev])break;pos-=mass[lev];}if(counts[lev]==0){for(lev=K-1;counts[lev]==0;lev--);}\n  int rank=r(counts[lev]);U x0=(lev&1)?0:~0ULL,x1=(lev&2)?0:~0ULL,x2=(lev&4)?0:~0ULL;for(int j=0;j<W;j++){U x=high[lev>>3][j]&(b[0][j]^x0)&(b[1][j]^x1)&(b[2][j]^x2);int cnt=__builtin_popcountll(x);if(rank>=cnt){rank-=cnt;continue;}while(rank--)x&=x-1;return j*64+__builtin_ctzll(x);}abort();\n }\n};\nstruct Gibbs {\n static const int R=16;unique_ptr<DenseState>s[R];RNG rng;int id,K,bestMissing=10000;double beta[R],wt[R][32];long long steps=0,moves=0,rounds=0,exchanges=0;int maxClique=0;\n Gibbs(int id_,int k,U seed):rng(seed),id(id_),K(k){for(int a=0;a<R;a++){s[a]=make_unique<DenseState>();beta[a]=1.+.16*a;for(int l=0;l<32;l++)wt[a][l]=exp(-beta[a]*l);while((int)s[a]->C.size()<K){int v=rng(N);if(!(s[a]->in[v>>6]>>(v&63)&1))s[a]->add(v);}}}\n void record(DenseState&v){if(v.missing<bestMissing){bestMissing=v.missing;vector<int>c=SmallClique(v.C).solve();if((int)c.size()>maxClique){maxClique=c.size();save(c,id,steps);}ofstream f(\"/work/gibbs_dense_\"+to_string(id)+\".json\");f<<\"{\\\"size\\\":\"<<K<<\",\\\"missing_edges\\\":\"<<bestMissing<<\",\\\"vertices\\\":[\";for(int i=0;i<K;i++)f<<(i?\",\":\"\")<<v.C[i];f<<\"]}\\n\";if(bestMissing<80||steps%10000==0){lock_guard<mutex>l(bestMutex);cout<<\"GIBBS BEST id=\"<<id<<\" K=\"<<K<<\" missing=\"<<bestMissing<<\" clique=\"<<maxClique<<\" t=\"<<elapsed()<<\" steps=\"<<steps<<endl;}}}\n void run(int secs){long long next=1000000;while(elapsed()<secs&&globalBest<32){rounds++;for(int a=0;a<R;a++){for(int t=0;t<32;t++){DenseState&v=*s[a];int old=v.del(rng(K));int z=v.sample(rng,wt[a],K);v.add(z);steps++;moves+=z!=old;record(v);}}\n  for(int a=rounds%2;a<R-1;a+=2){double x=(beta[a]-beta[a+1])*(s[a]->missing-s[a+1]->missing);if(x>=0||rng.real()<exp(x)){swap(s[a],s[a+1]);exchanges++;}}\n  if(steps>=next){lock_guard<mutex>l(bestMutex);cout<<\"GIBBS t=\"<<elapsed()<<\" id=\"<<id<<\" K=\"<<K<<\" steps=\"<<steps<<\" moves=\"<<moves<<\" swaps=\"<<exchanges<<\" best_missing=\"<<bestMissing<<\" energies=\";for(int a=0;a<R;a++)cout<<s[a]->missing<<char(44);cout<<endl;next+=1000000;}\n }\n lock_guard<mutex>l(bestMutex);cout<<\"GIBBS DONE id=\"<<id<<\" K=\"<<K<<\" steps=\"<<steps<<\" moves=\"<<moves<<\" swaps=\"<<exchanges<<\" best_missing=\"<<bestMissing<<\" clique=\"<<maxClique<<endl;\n }\n};\nint main(int argc,char**argv){beginTime=chrono::steady_clock::now();ifstream f(\"/task/graph.bin\",ios::binary);f.read((char*)A,sizeof(A));if(!f)return 2;int secs=argc>1?atoi(argv[1]):600;U seed=argc>2?strtoull(argv[2],0,10):836475012;\n {ifstream old(\"/work/answer.json\");string s((istreambuf_iterator<char>(old)),{});if(s.size()){auto p=s.find(\"[\");auto e=s.find(\"]\");if(p!=string::npos&&e!=string::npos)globalBest=count(s.begin()+p,s.begin()+e,char(44))+1;}}\n thread a([=](){Gibbs s(0,32,seed);s.run(secs);}),b([=](){Gibbs s(1,24,seed+0x9e3779b97f4a7c15ULL);s.run(secs);});a.join();b.join();return 0;}\nCPP\ng++ -O3 -march=native -pthread /work/gibbs.cpp -o /work/gibbs\n/work/gibbs 45 12087345 > /work/gibbs_45.log 2>&1\ncat /work/gibbs_45.log"
+  ],
+  "command_id": 13,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 60.0,
+  "elapsed_seconds": 47.91685479400621,
+  "ended_epoch": 1796658717.0757406,
+  "ended_utc": "2026-12-07T15:51:57.075583+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.6017854,
+  "requested_timeout_seconds": 60.0,
+  "started_epoch": 1796658669.1485922,
+  "started_utc": "2026-12-07T15:51:09.148574+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 554,
+    "path": "command-0013.stderr.txt",
+    "sha256": "791d86bc5e618d7f922e3fa2835cb0e50fcc8d2d7216c73aa9dbd68df76d1eaf"
+  },
+  "stdout": {
+    "bytes": 8503,
+    "path": "command-0013.stdout.txt",
+    "sha256": "17a7b81598a9b0052a3b44bdf97706221adf484a07bcf2bca7e94b97a93e7c45"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 51760,
+      "path": "benchmark",
+      "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0"
+    },
+    {
+      "bytes": 3045,
+      "path": "benchmark.cpp",
+      "sha256": "abb9c42d5554947adf668ba54a097e14373d66177ca3360bd5f6284ff3e8597d"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 175,
+      "path": "dense_0.json",
+      "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594"
+    },
+    {
+      "bytes": 206,
+      "path": "dense_1.json",
+      "sha256": "746a0573651616d448520fc8ab679f0636bc521e0bc679c642990638bc899502"
+    },
+    {
+      "bytes": 65912,
+      "path": "gibbs",
+      "sha256": "eb96f30e4647a896ffb5d5450a128ea828812473640bc0a04f3b34ae965fe63b"
+    },
+    {
+      "bytes": 4895,
+      "path": "gibbs.cpp",
+      "sha256": "a79d8d6220843cfba642fee7f9a6b9b078d80e239d0c02c3b003db922d869c95"
+    },
+    {
+      "bytes": 8503,
+      "path": "gibbs_45.log",
+      "sha256": "17a7b81598a9b0052a3b44bdf97706221adf484a07bcf2bca7e94b97a93e7c45"
+    },
+    {
+      "bytes": 214,
+      "path": "gibbs_dense_0.json",
+      "sha256": "3d0a1e73a34dd61c26b82332cdf188f70eac46952afb67f832876f52b090e883"
+    },
+    {
+      "bytes": 171,
+      "path": "gibbs_dense_1.json",
+      "sha256": "245c14160fd92279f3921e946cc6621add9de0ae98a061e984d4b51269e07bda"
+    },
+    {
+      "bytes": 56552,
+      "path": "greedy",
+      "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33"
+    },
+    {
+      "bytes": 2547,
+      "path": "greedy.cpp",
+      "sha256": "fe3059097f38b1fc609165bda9f7d58c7e13f690a6e30fd01b6be181c673dea0"
+    },
+    {
+      "bytes": 65616,
+      "path": "mixed",
+      "sha256": "0cc1f8313d2f2c779ef70f839918ac774108b15c9ef4ba21187e122263e901ed"
+    },
+    {
+      "bytes": 4287,
+      "path": "mixed.cpp",
+      "sha256": "7d3f3f587cd8d4dfcaa9e85a0f7fe864b87c99d60ad50e70108c06ba6f68242f"
+    },
+    {
+      "bytes": 5088,
+      "path": "mixed_500.log",
+      "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+    },
+    {
+      "bytes": 57248,
+      "path": "pt",
+      "sha256": "e94c0eeaa086c4f03d7fa6d90fa61080d1bdded9013374b726d87f4dd2200432"
+    },
+    {
+      "bytes": 3088,
+      "path": "pt.cpp",
+      "sha256": "f88a1aa8513cd44ee06e5d41a38c9eeb9f0a39a4d46150066342cc92f299c5d3"
+    },
+    {
+      "bytes": 1799,
+      "path": "pt_45.log",
+      "sha256": "36a2fb2615090ee6ef8ef4e62fc55a2eed740eed5c1837cbdd599777df9e6e39"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "bytes": 4488,
+      "path": "search.cpp",
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "bytes": 4299,
+      "path": "search_v1.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    },
+    {
+      "bytes": 64880,
+      "path": "tabu",
+      "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04"
+    },
+    {
+      "bytes": 4394,
+      "path": "tabu.cpp",
+      "sha256": "e93385ce3aa4532517633480ce393706abe116158a24db3d0157b39b38addb3e"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 51760,
+      "path": "benchmark",
+      "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0"
+    },
+    {
+      "bytes": 3045,
+      "path": "benchmark.cpp",
+      "sha256": "abb9c42d5554947adf668ba54a097e14373d66177ca3360bd5f6284ff3e8597d"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 175,
+      "path": "dense_0.json",
+      "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594"
+    },
+    {
+      "bytes": 206,
+      "path": "dense_1.json",
+      "sha256": "746a0573651616d448520fc8ab679f0636bc521e0bc679c642990638bc899502"
+    },
+    {
+      "bytes": 56552,
+      "path": "greedy",
+      "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33"
+    },
+    {
+      "bytes": 2547,
+      "path": "greedy.cpp",
+      "sha256": "fe3059097f38b1fc609165bda9f7d58c7e13f690a6e30fd01b6be181c673dea0"
+    },
+    {
+      "bytes": 65616,
+      "path": "mixed",
+      "sha256": "0cc1f8313d2f2c779ef70f839918ac774108b15c9ef4ba21187e122263e901ed"
+    },
+    {
+      "bytes": 4287,
+      "path": "mixed.cpp",
+      "sha256": "7d3f3f587cd8d4dfcaa9e85a0f7fe864b87c99d60ad50e70108c06ba6f68242f"
+    },
+    {
+      "bytes": 5088,
+      "path": "mixed_500.log",
+      "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+    },
+    {
+      "bytes": 57248,
+      "path": "pt",
+      "sha256": "e94c0eeaa086c4f03d7fa6d90fa61080d1bdded9013374b726d87f4dd2200432"
+    },
+    {
+      "bytes": 3088,
+      "path": "pt.cpp",
+      "sha256": "f88a1aa8513cd44ee06e5d41a38c9eeb9f0a39a4d46150066342cc92f299c5d3"
+    },
+    {
+      "bytes": 1799,
+      "path": "pt_45.log",
+      "sha256": "36a2fb2615090ee6ef8ef4e62fc55a2eed740eed5c1837cbdd599777df9e6e39"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "bytes": 4488,
+      "path": "search.cpp",
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "bytes": 4299,
+      "path": "search_v1.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    },
+    {
+      "bytes": 64880,
+      "path": "tabu",
+      "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04"
+    },
+    {
+      "bytes": 4394,
+      "path": "tabu.cpp",
+      "sha256": "e93385ce3aa4532517633480ce393706abe116158a24db3d0157b39b38addb3e"
+    }
+  ]
+}

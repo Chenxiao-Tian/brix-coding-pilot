@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "reason": "too_few_vertices",
+  "size": 21,
+  "required_size": 32,
+  "checked_pairs": 210,
+  "missing_edge_count": 0,
+  "missing_edges": [],
+  "is_clique": true,
+  "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+}

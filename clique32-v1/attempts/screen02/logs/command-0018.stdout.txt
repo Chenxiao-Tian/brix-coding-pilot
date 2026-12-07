@@ -1,0 +1,16 @@
+GIBBS BEST id=7 K=36 missing=79 clique=16 t=0 steps=15242
+GIBBS BEST id=7 K=36 missing=78 clique=16 t=0 steps=17387
+GIBBS BEST id=7 K=36 missing=77 clique=16 t=0 steps=17863
+GIBBS BEST id=7 K=36 missing=76 clique=17 t=0 steps=18361
+GIBBS BEST id=7 K=36 missing=75 clique=17 t=0 steps=20863
+GIBBS BEST id=7 K=36 missing=74 clique=17 t=0 steps=27557
+GIBBS BEST id=7 K=36 missing=73 clique=17 t=0 steps=73529
+GIBBS BEST id=7 K=36 missing=72 clique=17 t=0 steps=125376
+GIBBS BEST id=7 K=36 missing=71 clique=17 t=0 steps=135602
+GIBBS BEST id=7 K=36 missing=70 clique=17 t=0 steps=184646
+GIBBS BEST id=7 K=36 missing=69 clique=17 t=0 steps=213476
+GIBBS BEST id=7 K=36 missing=68 clique=17 t=10 steps=3272174
+GIBBS t=31 id=7 K=36 steps=10000384 moves=3576368 swaps=85095 best_missing=68 energies=163,160,132,112,108,93,81,74,72,74,71,76,71,69,71,69,
+GIBBS t=33 id=8 K=40 steps=10000384 moves=3189744 swaps=84393 best_missing=94 energies=201,193,175,138,114,112,110,105,121,106,99,102,102,100,105,94,
+GIBBS DONE id=7 K=36 steps=14019072 moves=5012001 swaps=119401 best_missing=68 clique=17
+GIBBS DONE id=8 K=40 steps=13547008 moves=4306189 swaps=113524 best_missing=94 clique=17

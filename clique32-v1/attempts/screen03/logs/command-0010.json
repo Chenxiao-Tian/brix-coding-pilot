@@ -1,0 +1,187 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cat > /work/amp.cpp <<'CPP'\n#define main first_main\n#include \"search.cpp\"\n#undef main\n#include <immintrin.h>\n#include <cstring>\nuint64_t SIGNS[256];int DEGREES[N];\ninline int degin(int v,const uint64_t*c){uint64_t s=0;for(int w=0;w<W;w++)s+=__builtin_popcountll(G[v][w]&c[w]);return s;}\nstruct AMP{\n RNG rng;vector<int>cand,seed;uint64_t mask[W];vector<int8_t>matrix;vector<float>x,f,prev,next;vector<int>indices;vector<uint64_t>shifts;int m,stride;double buildtime=0,amptime=0;\n AMP(uint64_t s):rng(s){}\n void select(int samples){\n  cand.resize(N);iota(cand.begin(),cand.end(),0);seed.clear();for(int w=0;w<W;w++)mask[w]=~0ULL;\n  for(int level=0;level<3;level++){\n   int v=-1,bs=-1,tie=0;for(int j=0;j<samples;j++){int u=cand[rng.range(cand.size())];int d=level?degin(u,mask):DEGREES[u];if(d>bs){bs=d;v=u;tie=1;}else if(d==bs&&rng.range(++tie)==0)v=u;}\n   seed.push_back(v);cand.clear();for(int w=0;w<W;w++){mask[w]&=G[v][w];uint64_t z=mask[w];while(z){cand.push_back(w*64+__builtin_ctzll(z));z&=z-1;}}\n  }\n }\n void forced(vector<int>s){seed=s;for(int w=0;w<W;w++){mask[w]=~0ULL;for(int v:seed)mask[w]&=G[v][w];}cand.clear();for(int w=0;w<W;w++){uint64_t z=mask[w];while(z){cand.push_back(w*64+__builtin_ctzll(z));z&=z-1;}}}\n void build(){\n  double t0=elapsed();m=cand.size();stride=(m+63)&~63;indices.resize(stride);shifts.resize(stride);\n  for(int j=0;j<stride;j++){int v=j<m?cand[j]:0;indices[j]=v/64;shifts[j]=v%64;}\n  matrix.resize((size_t)m*stride);\n  for(int i=0;i<m;i++){\n   int8_t*row=matrix.data()+(size_t)i*stride;const uint64_t*g=G[cand[i]];\n   for(int j=0;j<stride;j+=8){__m256i ix=_mm256_loadu_si256((void*)(indices.data()+j));__m512i sh=_mm512_loadu_si512((void*)(shifts.data()+j));__m512i a=_mm512_i32gather_epi64(ix,g,8);a=_mm512_srlv_epi64(a,sh);int b=_mm512_test_epi64_mask(a,_mm512_set1_epi64(1));memcpy(row+j,SIGNS+b,8);}\n   row[i]=0;memset(row+m,0,stride-m);\n  }\n  x.assign(stride,0);f.assign(stride,0);prev.assign(stride,0);next.assign(stride,0);buildtime+=elapsed()-t0;\n }\n void multiply(float b){\n  float scale=1.0f/sqrtf(m);\n  for(int i=0;i<m;i++){\n   const int8_t*row=matrix.data()+(size_t)i*stride;__m512 a0=_mm512_setzero_ps(),a1=a0,a2=a0,a3=a0;\n   for(int j=0;j<stride;j+=64){\n    __m512i r=_mm512_loadu_si512((void*)(row+j));\n    __m512 v0=_mm512_cvtepi32_ps(_mm512_cvtepi8_epi32(_mm512_extracti32x4_epi32(r,0)));\n    __m512 v1=_mm512_cvtepi32_ps(_mm512_cvtepi8_epi32(_mm512_extracti32x4_epi32(r,1)));\n    __m512 v2=_mm512_cvtepi32_ps(_mm512_cvtepi8_epi32(_mm512_extracti32x4_epi32(r,2)));\n    __m512 v3=_mm512_cvtepi32_ps(_mm512_cvtepi8_epi32(_mm512_extracti32x4_epi32(r,3)));\n    a0=_mm512_fmadd_ps(v0,_mm512_loadu_ps(f.data()+j),a0);\n    a1=_mm512_fmadd_ps(v1,_mm512_loadu_ps(f.data()+j+16),a1);\n    a2=_mm512_fmadd_ps(v2,_mm512_loadu_ps(f.data()+j+32),a2);\n    a3=_mm512_fmadd_ps(v3,_mm512_loadu_ps(f.data()+j+48),a3);\n   }\n   next[i]=scale*_mm512_reduce_add_ps(_mm512_add_ps(_mm512_add_ps(a0,a1),_mm512_add_ps(a2,a3)))-b*prev[i];\n  }\n }\n vector<int> extract(int limit){\n  vector<int>ord(m);iota(ord.begin(),ord.end(),0);int L=min(limit,m);partial_sort(ord.begin(),ord.begin()+L,ord.end(),[&](int a,int b){return x[a]>x[b];});\n  vector<int>v(L),d(L,0);for(int i=0;i<L;i++)v[i]=cand[ord[i]];\n  for(int i=0;i<L;i++)for(int j=0;j<i;j++)if(G[v[i]][v[j]/64]>>(v[j]%64)&1){d[i]++;d[j]++;}\n  int len=L;\n  while(len){int mn=0;for(int i=1;i<len;i++)if(d[i]<d[mn])mn=i;if(d[mn]==len-1)break;int u=v[mn];v[mn]=v[len-1];d[mn]=d[len-1];len--;for(int i=0;i<len;i++)d[i]-=(G[u][v[i]/64]>>(v[i]%64))&1;}\n  v.resize(len);v.insert(v.end(),seed.begin(),seed.end());uint64_t z[W];zeros(v,z);grow(v,rng,z);return v;\n }\n vector<int> run(int iterations,bool dosave,uint64_t nr){\n  double t0=elapsed();float mu=0;float lambda=29.0f/sqrtf(m);vector<int>best;\n  for(int it=0;it<iterations;it++){\n   double ss=0,sf=0;for(int i=0;i<m;i++){float a=mu*x[i]-mu*mu;a=min(15.f,max(-20.f,a));f[i]=expf(a);ss+=f[i]*f[i];sf+=f[i];}\n   float norm=sqrt(ss/m);for(int i=0;i<m;i++)f[i]/=norm;float b=mu*(sf/m)/norm;\n   multiply(b);x.swap(next);\n   if((it>=7&&it%4==3)||it==iterations-1){\n    for(int L:{32,64,96}){auto v=extract(L);if(v.size()>best.size())best=v;if(dosave)save(v,\"amp3\",nr);}\n    if(best.size()>=32)break;\n   }\n   prev=f;mu=min(2.0f,lambda*expf(mu*mu/2));\n  }\n  amptime+=elapsed()-t0;return best;\n }\n};\nvoid threadsearch(int id,double seconds,uint64_t seed,int samples,int its){\n AMP a(seed);uint64_t nr=0;double report=0;\n while(elapsed()<seconds&&!done){\n  a.select(samples);a.build();auto v=a.run(its,true,++nr);\n  if(elapsed()-report>20){lock_guard<mutex>p(printmu);cout<<\"STAT AMP id=\"<<id<<\" q=\"<<samples<<\" t=\"<<elapsed()<<\" trials=\"<<nr<<\" m=\"<<a.m<<\" best=\"<<bestsize<<\" build=\"<<a.buildtime<<\" amp=\"<<a.amptime<<endl;report=elapsed();}\n }\n}\nint main(int argc,char**argv){\n ifstream g(\"/task/graph.bin\",ios::binary);g.read((char*)G,sizeof(G));if(!g)return 1;\n for(int a=0;a<256;a++){uint64_t v=0;for(int j=0;j<8;j++)v|=(uint64_t)((a>>j)&1?1:255)<<(8*j);SIGNS[a]=v;}\n for(int i=0;i<N;i++)for(int w=0;w<W;w++)DEGREES[i]+=__builtin_popcountll(G[i][w]);\n double secs=argc>1?stod(argv[1]):60;uint64_t sd=argc>2?stoull(argv[2]):93484;int it=argc>3?stoi(argv[3]):28;\n if(secs<0){\n  RNG r(sd);int success=0;\n  for(int trial=0;trial<20;trial++){\n   vector<int>plant;while(plant.size()<32){int v=r.range(N);if(find(plant.begin(),plant.end(),v)==plant.end())plant.push_back(v);}vector<pair<int,int>>changed;\n   for(int i=0;i<32;i++)for(int j=0;j<i;j++){int u=plant[i],v=plant[j];if(!(G[u][v/64]>>(v%64)&1)){changed.emplace_back(u,v);G[u][v/64]|=1ULL<<(v%64);G[v][u/64]|=1ULL<<(u%64);}}\n   AMP a(sd+trial);a.forced({plant[0],plant[1],plant[2]});a.build();auto ans=a.run(it,false,trial);int ov=0;for(int v:ans)ov+=find(plant.begin(),plant.end(),v)!=plant.end();success+=ov==32;\n   cout<<\"CALIBRATE trial=\"<<trial<<\" m=\"<<a.m<<\" clique=\"<<ans.size()<<\" overlap=\"<<ov<<\" build=\"<<a.buildtime<<\" amp=\"<<a.amptime<<endl;\n   for(auto [u,v]:changed){G[u][v/64]&=~(1ULL<<(v%64));G[v][u/64]&=~(1ULL<<(u%64));}\n  }\n  cout<<\"CALIBRATION SUCCESS \"<<success<<\"/20\"<<endl;return 0;\n }\n ifstream old(\"/work/answer.json\");if(old){string s((istreambuf_iterator<char>(old)),{});auto p=s.find(\"[\");auto q=s.find(\"]\");if(p!=string::npos&&q!=string::npos){vector<int>v;string a=s.substr(p+1,q-p-1);for(char&c:a)if(c==',')c=' ';istringstream ss(a);int x;while(ss>>x)v.push_back(x);bestsize=v.size();}}\n thread a(threadsearch,0,secs,sd,16,it);thread b(threadsearch,1,secs,sd+777,64,it);a.join();b.join();cout<<\"FINISHED \"<<elapsed()<<\" best=\"<<bestsize<<endl;\n}\nCPP\ng++ -O3 -march=native -mprefer-vector-width=512 -std=c++17 -pthread /work/amp.cpp -o /work/amp\n/work/amp -1 98923423 32\n/work/amp 60 9858934 32 > /work/amp_run1.log 2>&1\ncat /work/amp_run1.log"
+  ],
+  "command_id": 10,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 80.0,
+  "elapsed_seconds": 1.971092560008401,
+  "ended_epoch": 1796658506.5785527,
+  "ended_utc": "2026-12-07T15:48:26.578532+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 80.0,
+  "started_epoch": 1796658504.6036437,
+  "started_utc": "2026-12-07T15:48:24.603626+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 1334,
+    "path": "command-0010.stderr.txt",
+    "sha256": "567021d01973d8f242b940472d39e6a04f06dacbabbb98c59c3e7279964488bd"
+  },
+  "stdout": {
+    "bytes": 58,
+    "path": "command-0010.stdout.txt",
+    "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 6521,
+      "path": "amp.cpp",
+      "sha256": "0d0bfd0cba29f83ddbdf501d78db976985a22c8aaf7171bd31ce430c89635c01"
+    },
+    {
+      "bytes": 58,
+      "path": "amp_run1.log",
+      "sha256": "7eeca77a5ae030607370fae08eea9e0c386e4a24e728ca274aba1b0af1f6f534"
+    },
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 74896,
+      "path": "dense",
+      "sha256": "5068d9ed8e20c63a0a1558a20886ae0c5b5af84e5e5e5cd84e042fa8e4cc78a3"
+    },
+    {
+      "bytes": 4237,
+      "path": "dense.cpp",
+      "sha256": "9c14f102dd7b959191f462c201feef37d587d17ecad71a12fa902c8beca17d6a"
+    },
+    {
+      "bytes": 5647,
+      "path": "dense_run1.log",
+      "sha256": "e7f80b4b6a3a0c81ce9b9a7edd94f56c38675528b661ab7da65b526148d9e7f4"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "e5cf7be960fced6163b8be946466329e45ec735e6fee1c443668fb95fdd26630"
+    },
+    {
+      "bytes": 2117,
+      "path": "greedy.cpp",
+      "sha256": "cd3c0af42a6ab85ece5d34f8480619cd430b7b14e1dfd0c9cef270e847632195"
+    },
+    {
+      "bytes": 255,
+      "path": "greedy_fast1.log",
+      "sha256": "1adc2a10a589379eb342fdecf324c2ae0191e6117f3045a583007f312a95ef7b"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ]
+}

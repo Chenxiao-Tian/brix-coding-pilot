@@ -1,0 +1,71 @@
+JOINT_RECORD K=21 missing=107 t=0.0141467 step=1 extracted=14
+JOINT_RECORD K=21 missing=95 t=0.0142092 step=2 extracted=14
+JOINT_RECORD K=21 missing=86 t=0.0142223 step=3 extracted=15
+JOINT_RECORD K=21 missing=77 t=0.0142333 step=4 extracted=15
+JOINT_RECORD K=21 missing=68 t=0.0142428 step=5 extracted=14
+JOINT_RECORD K=21 missing=59 t=0.0142538 step=6 extracted=14
+JOINT_RECORD K=21 missing=52 t=0.0142633 step=7 extracted=14
+JOINT_RECORD K=21 missing=46 t=0.0142727 step=8 extracted=13
+JOINT_RECORD K=21 missing=40 t=0.0142818 step=9 extracted=13
+JOINT_RECORD K=21 missing=35 t=0.0142921 step=10 extracted=12
+JOINT_RECORD K=21 missing=32 t=0.0143034 step=11 extracted=12
+JOINT_RECORD K=21 missing=29 t=0.0143135 step=12 extracted=14
+JOINT_RECORD K=21 missing=25 t=0.0143239 step=13 extracted=13
+JOINT_RECORD K=21 missing=23 t=0.0143347 step=14 extracted=14
+JOINT_RECORD K=21 missing=20 t=0.0143437 step=15 extracted=13
+JOINT_RECORD K=21 missing=19 t=0.0143533 step=16 extracted=14
+JOINT_RECORD K=21 missing=18 t=0.0143622 step=17 extracted=14
+JOINT_RECORD K=21 missing=17 t=0.0143713 step=18 extracted=14
+JOINT_RECORD K=21 missing=16 t=0.0143808 step=19 extracted=14
+JOINT_RECORD K=21 missing=15 t=0.0143912 step=20 extracted=15
+JOINT_RECORD K=21 missing=13 t=0.0144022 step=21 extracted=14
+JOINT_RECORD K=21 missing=12 t=0.0144149 step=23 extracted=15
+JOINT_RECORD K=21 missing=11 t=0.0144242 step=24 extracted=16
+JOINT_RECORD K=21 missing=10 t=0.0144331 step=25 extracted=15
+JOINT_RECORD K=21 missing=9 t=0.0144408 step=26 extracted=15
+JOINT_RECORD K=21 missing=8 t=0.0144558 step=29 extracted=15
+JOINT_RECORD K=21 missing=7 t=0.0144651 step=30 extracted=15
+JOINT_RECORD K=21 missing=6 t=0.0144798 step=32 extracted=15
+JOINT_RECORD K=21 missing=5 t=0.0144963 step=35 extracted=17
+JOINT_RECORD K=21 missing=4 t=0.0182424 step=1327 extracted=17
+JOINT_RECORD K=21 missing=3 t=0.0472811 step=11751 extracted=18
+JOINT_RECORD K=21 missing=2 t=0.206458 step=68428 extracted=19
+JOINT_RECORD K=21 missing=1 t=19.2129 step=5450664 extracted=20
+STAT joint K=21 t=20 steps=5743971 restarts=208 missing=4 best_missing=1 clique=20
+STAT joint K=21 t=40.0001 steps=11203956 restarts=416 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=60.0001 steps=17109170 restarts=642 missing=8 best_missing=1 clique=20
+STAT joint K=21 t=80.0003 steps=23436080 restarts=882 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=100 steps=29762004 restarts=1120 missing=7 best_missing=1 clique=20
+STAT joint K=21 t=120.001 steps=36119827 restarts=1363 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=140.001 steps=42401223 restarts=1600 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=160.001 steps=49271901 restarts=1856 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=180.002 steps=55637424 restarts=2090 missing=4 best_missing=1 clique=20
+STAT joint K=21 t=200.002 steps=62720583 restarts=2354 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=220.002 steps=69686991 restarts=2611 missing=8 best_missing=1 clique=20
+STAT joint K=21 t=240.002 steps=75197145 restarts=2821 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=260.002 steps=80912020 restarts=3035 missing=7 best_missing=1 clique=20
+STAT joint K=21 t=280.002 steps=86595579 restarts=3255 missing=8 best_missing=1 clique=20
+STAT joint K=21 t=300.002 steps=92839948 restarts=3492 missing=3 best_missing=1 clique=20
+STAT joint K=21 t=320.003 steps=99842874 restarts=3751 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=340.003 steps=106265376 restarts=3990 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=360.004 steps=111922355 restarts=4196 missing=7 best_missing=1 clique=20
+STAT joint K=21 t=380.004 steps=117414555 restarts=4397 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=400.004 steps=122826604 restarts=4602 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=420.005 steps=128152122 restarts=4805 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=440.005 steps=133291814 restarts=4997 missing=4 best_missing=1 clique=20
+STAT joint K=21 t=460.005 steps=137937920 restarts=5170 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=480.006 steps=143591540 restarts=5377 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=500.006 steps=149124273 restarts=5584 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=520.006 steps=154406136 restarts=5777 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=540.007 steps=160018602 restarts=5988 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=560.007 steps=165762758 restarts=6210 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=580.007 steps=171028968 restarts=6408 missing=4 best_missing=1 clique=20
+BEST 21 joint21 t=596.52 steps=175551090 vertices=15861,1147,9326,7083,7999,14336,118,15160,5240,5858,9602,11410,245,12376,6740,12813,2538,1004,1823,10704,4602,
+JOINT_RECORD K=21 missing=0 t=596.52 step=175551090 extracted=21
+JOINT_RECORD K=22 missing=2 t=596.52 step=175551091 extracted=21
+STAT joint K=22 t=600.008 steps=176553213 restarts=6615 missing=7 best_missing=2 clique=21
+STAT joint K=22 t=620.008 steps=181860991 restarts=6816 missing=7 best_missing=2 clique=21
+STAT joint K=22 t=640.008 steps=187686508 restarts=7036 missing=9 best_missing=2 clique=21
+STAT joint K=22 t=660.009 steps=192725384 restarts=7226 missing=7 best_missing=2 clique=21
+STAT joint K=22 t=680.009 steps=198350560 restarts=7432 missing=8 best_missing=2 clique=21
+FINISHED 700 best=21

@@ -1,0 +1,21 @@
+Polish seed cliques 11
+BEST 20 time 8.3656e-05 : 3832 8846 885 1385 10073 16353 7835 6641 652 10730 4410 3931 15807 18 12182 11859 11158 15828 12551 14235 
+POLISH DONE checks 2903450 nodes 2721988 best 20
+roots 1310 screened 335360 amps 75017 decisionnodes 7078034 hits 12637 best 18
+roots 1320 screened 337920 amps 75572 decisionnodes 7130744 hits 12735 best 18
+roots 1330 screened 340480 amps 76179 decisionnodes 7187144 hits 12830 best 18
+roots 1340 screened 343040 amps 76743 decisionnodes 7241350 hits 12931 best 18
+roots 1350 screened 345600 amps 77274 decisionnodes 7293009 hits 13021 best 18
+roots 1360 screened 348160 amps 77885 decisionnodes 7347853 hits 13142 best 18
+roots 1370 screened 350720 amps 78454 decisionnodes 7399914 hits 13251 best 18
+DONE roots 1372 screened 351417 amps 78640 decisionnodes 7416893 hits 13285 best 18 iters 629120
+roots 1280 screened 327680 amps 73375 decisionnodes 8346118 hits 19817 best 18
+roots 1290 screened 330240 amps 73876 decisionnodes 8400475 hits 19968 best 18
+roots 1300 screened 332800 amps 74475 decisionnodes 8467132 hits 20157 best 18
+roots 1310 screened 335360 amps 75065 decisionnodes 8533206 hits 20328 best 18
+roots 1320 screened 337920 amps 75726 decisionnodes 8611389 hits 20480 best 18
+roots 1330 screened 340480 amps 76334 decisionnodes 8682036 hits 20642 best 18
+roots 1340 screened 343040 amps 76889 decisionnodes 8742353 hits 20780 best 18
+DONE roots 1343 screened 343824 amps 77070 decisionnodes 8762768 hits 20824 best 18 iters 616560
+BEST VERIFIED 20 /work/answer.json [3832, 8846, 885, 1385, 10073, 16353, 7835, 6641, 652, 10730, 4410, 3931, 15807, 18, 12182, 11859, 11158, 15828, 12551, 14235]
+{"checked_pairs": 190, "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66", "is_clique": true, "missing_edge_count": 0, "missing_edges": [], "reason": "too_few_vertices", "required_size": 32, "size": 20, "success": false}

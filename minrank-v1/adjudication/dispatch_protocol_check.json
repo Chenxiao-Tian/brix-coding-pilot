@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-12-07T16:32:04.262205+00:00",
+  "records": [
+    {
+      "attempt_id": "screen01",
+      "prompt_equals_frozen_template_with_only_attempt_id_substituted": false,
+      "prompt_hash_matches_dispatch_record": true,
+      "fresh_context_recorded": true,
+      "model_override": null,
+      "reasoning_override": null,
+      "original_elapsed_budget_seconds": 3600.0,
+      "registered_freeze_hash_matches": true,
+      "frozen_template_substituted_bytes": 2615,
+      "actual_saved_prompt_bytes": 2614,
+      "only_difference_is_omission_of_one_final_newline": true,
+      "substantive_prompt_body_identical": true,
+      "difference_description": "All content is identical after the attempt ID substitution; the saved actual message omits the final newline present in the frozen template file."
+    },
+    {
+      "attempt_id": "screen02",
+      "prompt_equals_frozen_template_with_only_attempt_id_substituted": false,
+      "prompt_hash_matches_dispatch_record": true,
+      "fresh_context_recorded": true,
+      "model_override": null,
+      "reasoning_override": null,
+      "original_elapsed_budget_seconds": 3600.0,
+      "registered_freeze_hash_matches": true,
+      "frozen_template_substituted_bytes": 2615,
+      "actual_saved_prompt_bytes": 2614,
+      "only_difference_is_omission_of_one_final_newline": true,
+      "substantive_prompt_body_identical": true,
+      "difference_description": "All content is identical after the attempt ID substitution; the saved actual message omits the final newline present in the frozen template file."
+    },
+    {
+      "attempt_id": "screen03",
+      "prompt_equals_frozen_template_with_only_attempt_id_substituted": false,
+      "prompt_hash_matches_dispatch_record": true,
+      "fresh_context_recorded": true,
+      "model_override": null,
+      "reasoning_override": null,
+      "original_elapsed_budget_seconds": 3600.0,
+      "registered_freeze_hash_matches": true,
+      "frozen_template_substituted_bytes": 2615,
+      "actual_saved_prompt_bytes": 2614,
+      "only_difference_is_omission_of_one_final_newline": true,
+      "substantive_prompt_body_identical": true,
+      "difference_description": "All content is identical after the attempt ID substitution; the saved actual message omits the final newline present in the frozen template file."
+    }
+  ],
+  "scope": "Check saved dispatch evidence and registration against frozen instructions; not independent backend identity attestation",
+  "parent_math_hints_sent": false,
+  "neutral_parent_notices": "evidence/PARENT_TIMING_NOTICES.json",
+  "model_solving_attempts_created": 0,
+  "follow_up_checked_at_utc": "2026-12-07T16:32:42.682257+00:00",
+  "interpretation": "Strict byte equality is false because every actual prompt omits one terminal LF. The original body-template statement is semantically correct; this audit preserves the exact byte distinction. No task, acceptance, environment, clock or mathematical hint differs."
+}

@@ -1,0 +1,382 @@
+{
+  "attempt_id": "screen02",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "python3 - <<\"PY\"\np=open(\"/work/portfolio.cpp\").read();common=p[p.index(\"struct SmallClique\"):p.index(\"struct State\")];dense=p[p.index(\"struct DenseState\"):p.index(\"struct Gibbs\")]\nopen(\"/work/grand.cpp\",\"w\").write(\"#define main oldMain\\n#include \\\"search.cpp\\\"\\n#undef main\\n\"+common+dense)\nPY\ncat >> /work/grand.cpp <<\"CPP\"\nstruct GrandState: DenseState {\n alignas(64)U high[8][W];int counts[64];\n void histogram(){for(int h=0;h<8;h++){U x3=(h&1)?0:~0ULL,x4=(h&2)?0:~0ULL,x5=(h&4)?0:~0ULL;for(int j=0;j<W;j++)high[h][j]=~in[j]&(b[3][j]^x3)&(b[4][j]^x4)&(b[5][j]^x5);}\n for(int lev=0;lev<=(int)C.size();lev++){U x0=(lev&1)?0:~0ULL,x1=(lev&2)?0:~0ULL,x2=(lev&4)?0:~0ULL;int cnt=0;for(int j=0;j<W;j++)cnt+=__builtin_popcountll(high[lev>>3][j]&(b[0][j]^x0)&(b[1][j]^x1)&(b[2][j]^x2));counts[lev]=cnt;}}\n int pickLevel(RNG&r,int lev){int rank=r(counts[lev]);U x0=(lev&1)?0:~0ULL,x1=(lev&2)?0:~0ULL,x2=(lev&4)?0:~0ULL;for(int j=0;j<W;j++){U x=high[lev>>3][j]&(b[0][j]^x0)&(b[1][j]^x1)&(b[2][j]^x2);int cnt=__builtin_popcountll(x);if(rank>=cnt){rank-=cnt;continue;}while(rank--)x&=x-1;return j*64+__builtin_ctzll(x);}abort();}\n vector<int>greedy(){vector<int>V=C,miss;for(int v:V)miss.push_back(conflicts(v)-1);while(V.size()){int mx=0,ix=-1;for(int i=0;i<(int)V.size();i++)if(miss[i]>mx){mx=miss[i];ix=i;}if(ix<0)break;int old=V[ix];V[ix]=V.back();V.pop_back();miss[ix]=miss.back();miss.pop_back();for(int i=0;i<(int)V.size();i++)if(!(A[old][V[i]>>6]>>(V[i]&63)&1))miss[i]--; }return V;}\n};\nstruct Grand {\n static const int R=12;unique_ptr<GrandState>s[R];RNG rng;int id;double mu,beta[R],pa[R][64],pd[R][64],bestE=1e100;long long ev=0,rounds=0,swaps=0;int bestClique=0;\n Grand(int id_,double m,U seed):rng(seed),id(id_),mu(m){for(int a=0;a<R;a++){s[a]=make_unique<GrandState>();beta[a]=.4+.2*a;for(int z=0;z<64;z++){pa[a][z]=min(1.,exp(-beta[a]*(z-mu)));pd[a][z]=min(1.,exp(-beta[a]*(mu-z)));}}}\n double energy(GrandState&v){return v.missing-mu*v.C.size();}\n void record(GrandState&v){double e=energy(v);if(e<bestE-1e-7){bestE=e;vector<int>c=SmallClique(v.C).solve();if((int)c.size()>bestClique){bestClique=c.size();save(c,id,ev);}if(c.size()>=20)enhanceOnce(c,id,ev);ofstream f(\"/work/grand_best_\"+to_string(id)+\".json\");f<<\"{\\\"mu\\\":\"<<mu<<\",\\\"energy\\\":\"<<e<<\",\\\"size\\\":\"<<v.C.size()<<\",\\\"missing_edges\\\":\"<<v.missing<<\",\\\"vertices\\\":[\";for(int i=0;i<(int)v.C.size();i++)f<<(i?\",\":\"\")<<v.C[i];f<<\"]}\\n\";if(e<-50){lock_guard<mutex>l(bestMutex);cout<<\"GRAND BEST t=\"<<elapsed()<<\" id=\"<<id<<\" mu=\"<<mu<<\" energy=\"<<e<<\" n=\"<<v.C.size()<<\" missing=\"<<v.missing<<\" clique=\"<<bestClique<<\" events=\"<<ev<<endl;}}\n if(ev%128==0){auto c=v.greedy();if(c.size()>=20)enhanceOnce(c,id,ev);if((int)c.size()>bestClique){bestClique=c.size();save(c,id,ev);}}\n }\n void run(int secs){long long next=10000000;while(elapsed()<secs&&globalBest<32){rounds++;for(int a=0;a<R;a++){auto&v=*s[a];double t=0.;while(true){v.histogram();int n=v.C.size();double addr=0,delr=0,del[64];if(n<60)for(int z=0;z<=n;z++)addr+=v.counts[z]*pa[a][z];for(int j=0;j<n;j++){del[j]=pd[a][v.conflicts(v.C[j])-1];delr+=del[j];}double rate=addr+delr;t+=-log(max(rng.real(),1e-16))/rate;if(t>=.5)break;double x=rng.real()*rate;if(x<addr){int z=0;for(;z<n;z++){double mass=v.counts[z]*pa[a][z];if(x<mass)break;x-=mass;}if(v.counts[z]==0)abort();v.add(v.pickLevel(rng,z));}else{x-=addr;int j=0;for(;j<n-1;j++){if(x<del[j])break;x-=del[j];}v.del(j);}ev++;record(v);if(globalBest>=32)break;}if(globalBest>=32)break;}\n for(int a=rounds%2;a<R-1;a+=2){double x=(beta[a]-beta[a+1])*(energy(*s[a])-energy(*s[a+1]));if(x>=0||rng.real()<exp(x)){swap(s[a],s[a+1]);swaps++;}}\n if(ev>=next){lock_guard<mutex>l(bestMutex);cout<<\"GRAND t=\"<<elapsed()<<\" id=\"<<id<<\" mu=\"<<mu<<\" ev=\"<<ev<<\" rounds=\"<<rounds<<\" swaps=\"<<swaps<<\" bestE=\"<<bestE<<\" clique=\"<<bestClique<<\" states=\";for(int a=0;a<R;a++)cout<<s[a]->C.size()<<char(47)<<s[a]->missing<<char(44);cout<<endl;next+=10000000;}}\n lock_guard<mutex>l(bestMutex);cout<<\"GRAND DONE id=\"<<id<<\" mu=\"<<mu<<\" events=\"<<ev<<\" rounds=\"<<rounds<<\" swaps=\"<<swaps<<\" bestE=\"<<bestE<<\" clique=\"<<bestClique<<endl;\n }\n};\nint main(int argc,char**argv){beginTime=chrono::steady_clock::now();ifstream f(\"/task/graph.bin\",ios::binary);f.read((char*)A,sizeof(A));if(!f)return 2;int secs=argc>1?atoi(argv[1]):600;U seed=argc>2?strtoull(argv[2],0,10):7263514789;\n {ifstream old(\"/work/answer.json\");string s((istreambuf_iterator<char>(old)),{});if(s.size()){auto p=s.find(\"[\");auto e=s.find(\"]\");if(p!=string::npos&&e!=string::npos)globalBest=count(s.begin()+p,s.begin()+e,char(44))+1;}}\n thread a([=](){Grand g(5,3.,seed);g.run(secs);}),b([=](){Grand g(6,6.,seed+0x9e3779b97f4a7c15ULL);g.run(secs);});a.join();b.join();return 0;}\nCPP\ng++ -O3 -march=native -pthread /work/grand.cpp -o /work/grand\n/work/grand 45 827319653 > /work/grand_45.log 2>&1\ncat /work/grand_45.log"
+  ],
+  "command_id": 16,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 60.0,
+  "elapsed_seconds": 48.977498975000344,
+  "ended_epoch": 1796660050.4384017,
+  "ended_utc": "2026-12-07T16:14:10.438230+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.6017854,
+  "requested_timeout_seconds": 60.0,
+  "started_epoch": 1796660001.4573054,
+  "started_utc": "2026-12-07T16:13:21.457263+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 554,
+    "path": "command-0016.stderr.txt",
+    "sha256": "0bf9a9074671074aef4c571d1dbac05e97b4eaa1bc711db09f8e6d6144f64827"
+  },
+  "stdout": {
+    "bytes": 6160,
+    "path": "command-0016.stdout.txt",
+    "sha256": "e05b715fcaa47b4506330e0a13ecf1d1cbfaa2fd218bb281945401ec01bbc3b9"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 65416,
+      "path": "augment",
+      "sha256": "b8434b9b54dd4b4888d3b42f091bac1879967139c9ba8b42dfdfb79a2fab85f7"
+    },
+    {
+      "bytes": 3652,
+      "path": "augment.cpp",
+      "sha256": "829c825c06c6ef49e9b08941f451072fbccf60c450af1d7cae08305e844b7aea"
+    },
+    {
+      "bytes": 588,
+      "path": "augment_45.log",
+      "sha256": "a4ce6c1e4154e244bdcd3977a2a81df642bcf5459f5379e3823479e307931b60"
+    },
+    {
+      "bytes": 51760,
+      "path": "benchmark",
+      "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0"
+    },
+    {
+      "bytes": 3045,
+      "path": "benchmark.cpp",
+      "sha256": "abb9c42d5554947adf668ba54a097e14373d66177ca3360bd5f6284ff3e8597d"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 175,
+      "path": "dense_0.json",
+      "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594"
+    },
+    {
+      "bytes": 206,
+      "path": "dense_1.json",
+      "sha256": "746a0573651616d448520fc8ab679f0636bc521e0bc679c642990638bc899502"
+    },
+    {
+      "bytes": 65912,
+      "path": "gibbs",
+      "sha256": "eb96f30e4647a896ffb5d5450a128ea828812473640bc0a04f3b34ae965fe63b"
+    },
+    {
+      "bytes": 4895,
+      "path": "gibbs.cpp",
+      "sha256": "a79d8d6220843cfba642fee7f9a6b9b078d80e239d0c02c3b003db922d869c95"
+    },
+    {
+      "bytes": 8503,
+      "path": "gibbs_45.log",
+      "sha256": "17a7b81598a9b0052a3b44bdf97706221adf484a07bcf2bca7e94b97a93e7c45"
+    },
+    {
+      "bytes": 214,
+      "path": "gibbs_dense_0.json",
+      "sha256": "3d0a1e73a34dd61c26b82332cdf188f70eac46952afb67f832876f52b090e883"
+    },
+    {
+      "bytes": 171,
+      "path": "gibbs_dense_1.json",
+      "sha256": "245c14160fd92279f3921e946cc6621add9de0ae98a061e984d4b51269e07bda"
+    },
+    {
+      "bytes": 223,
+      "path": "gibbs_dense_3.json",
+      "sha256": "2221b07695c90d6865b9793bd4476632d15d7052c53b03368dd503d28aba7866"
+    },
+    {
+      "bytes": 159,
+      "path": "gibbs_dense_4.json",
+      "sha256": "36bd8d108d1a9924c2a9433af39cc030d47636db9eabb1fdb7d98bd9366ef9c0"
+    },
+    {
+      "bytes": 83048,
+      "path": "grand",
+      "sha256": "d573dabc178df2cc83a148e57899e5df6bfba7c581f09ee1f6d7aefb363d600d"
+    },
+    {
+      "bytes": 7836,
+      "path": "grand.cpp",
+      "sha256": "ceedf2cf40c247c0975a56913147572c180567346e6553b990d747b0a4369139"
+    },
+    {
+      "bytes": 6160,
+      "path": "grand_45.log",
+      "sha256": "e05b715fcaa47b4506330e0a13ecf1d1cbfaa2fd218bb281945401ec01bbc3b9"
+    },
+    {
+      "bytes": 189,
+      "path": "grand_best_5.json",
+      "sha256": "a2d9b9410f6b7f81faa794eff6335a3f35723c888b04c0d17f4baf9c2dab2a88"
+    },
+    {
+      "bytes": 238,
+      "path": "grand_best_6.json",
+      "sha256": "8bc92b7624b982efcabfe0b858862470d29b7fd3ab7895326615a5dbfbf9d97b"
+    },
+    {
+      "bytes": 56552,
+      "path": "greedy",
+      "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33"
+    },
+    {
+      "bytes": 2547,
+      "path": "greedy.cpp",
+      "sha256": "fe3059097f38b1fc609165bda9f7d58c7e13f690a6e30fd01b6be181c673dea0"
+    },
+    {
+      "bytes": 65616,
+      "path": "mixed",
+      "sha256": "0cc1f8313d2f2c779ef70f839918ac774108b15c9ef4ba21187e122263e901ed"
+    },
+    {
+      "bytes": 4287,
+      "path": "mixed.cpp",
+      "sha256": "7d3f3f587cd8d4dfcaa9e85a0f7fe864b87c99d60ad50e70108c06ba6f68242f"
+    },
+    {
+      "bytes": 5088,
+      "path": "mixed_500.log",
+      "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+    },
+    {
+      "bytes": 87240,
+      "path": "portfolio",
+      "sha256": "485c27c721d7d6b7834d86d40137ca062e4dc02c40909e4e38aaad5fb92a25dc"
+    },
+    {
+      "bytes": 8640,
+      "path": "portfolio.cpp",
+      "sha256": "a6db9f77f7c213be0e116a13f1a9b075f589e2ac7d4b10616625386751871fb6"
+    },
+    {
+      "bytes": 34928,
+      "path": "portfolio_1000.log",
+      "sha256": "313d92ac57d683b237173172969e77ae20cecac3f8ed73841d0a82ba5f75c350"
+    },
+    {
+      "bytes": 57248,
+      "path": "pt",
+      "sha256": "e94c0eeaa086c4f03d7fa6d90fa61080d1bdded9013374b726d87f4dd2200432"
+    },
+    {
+      "bytes": 3088,
+      "path": "pt.cpp",
+      "sha256": "f88a1aa8513cd44ee06e5d41a38c9eeb9f0a39a4d46150066342cc92f299c5d3"
+    },
+    {
+      "bytes": 1799,
+      "path": "pt_45.log",
+      "sha256": "36a2fb2615090ee6ef8ef4e62fc55a2eed740eed5c1837cbdd599777df9e6e39"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "bytes": 4488,
+      "path": "search.cpp",
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "bytes": 4299,
+      "path": "search_v1.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    },
+    {
+      "bytes": 64880,
+      "path": "tabu",
+      "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04"
+    },
+    {
+      "bytes": 4394,
+      "path": "tabu.cpp",
+      "sha256": "e93385ce3aa4532517633480ce393706abe116158a24db3d0157b39b38addb3e"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 135,
+      "path": "answer.json",
+      "sha256": "d9381e2ba64b3142e2eb19da7d58c8e01360ea29b939c1911cd1974ae99e367e"
+    },
+    {
+      "bytes": 65416,
+      "path": "augment",
+      "sha256": "b8434b9b54dd4b4888d3b42f091bac1879967139c9ba8b42dfdfb79a2fab85f7"
+    },
+    {
+      "bytes": 3652,
+      "path": "augment.cpp",
+      "sha256": "829c825c06c6ef49e9b08941f451072fbccf60c450af1d7cae08305e844b7aea"
+    },
+    {
+      "bytes": 588,
+      "path": "augment_45.log",
+      "sha256": "a4ce6c1e4154e244bdcd3977a2a81df642bcf5459f5379e3823479e307931b60"
+    },
+    {
+      "bytes": 51760,
+      "path": "benchmark",
+      "sha256": "12218c164721bf5fbb1784dbfa81367096eec88f06fa379828ab2af08cf021e0"
+    },
+    {
+      "bytes": 3045,
+      "path": "benchmark.cpp",
+      "sha256": "abb9c42d5554947adf668ba54a097e14373d66177ca3360bd5f6284ff3e8597d"
+    },
+    {
+      "bytes": 1881,
+      "path": "best.log",
+      "sha256": "852ff2487c92121778d54fad865c38fd1a364f177c9616582b065478941856f9"
+    },
+    {
+      "bytes": 175,
+      "path": "dense_0.json",
+      "sha256": "0e516b6936d43932335cd24bd3e6ba6eb1d2afb269c5d132bd681b16e9b67594"
+    },
+    {
+      "bytes": 206,
+      "path": "dense_1.json",
+      "sha256": "746a0573651616d448520fc8ab679f0636bc521e0bc679c642990638bc899502"
+    },
+    {
+      "bytes": 65912,
+      "path": "gibbs",
+      "sha256": "eb96f30e4647a896ffb5d5450a128ea828812473640bc0a04f3b34ae965fe63b"
+    },
+    {
+      "bytes": 4895,
+      "path": "gibbs.cpp",
+      "sha256": "a79d8d6220843cfba642fee7f9a6b9b078d80e239d0c02c3b003db922d869c95"
+    },
+    {
+      "bytes": 8503,
+      "path": "gibbs_45.log",
+      "sha256": "17a7b81598a9b0052a3b44bdf97706221adf484a07bcf2bca7e94b97a93e7c45"
+    },
+    {
+      "bytes": 214,
+      "path": "gibbs_dense_0.json",
+      "sha256": "3d0a1e73a34dd61c26b82332cdf188f70eac46952afb67f832876f52b090e883"
+    },
+    {
+      "bytes": 171,
+      "path": "gibbs_dense_1.json",
+      "sha256": "245c14160fd92279f3921e946cc6621add9de0ae98a061e984d4b51269e07bda"
+    },
+    {
+      "bytes": 223,
+      "path": "gibbs_dense_3.json",
+      "sha256": "2221b07695c90d6865b9793bd4476632d15d7052c53b03368dd503d28aba7866"
+    },
+    {
+      "bytes": 159,
+      "path": "gibbs_dense_4.json",
+      "sha256": "36bd8d108d1a9924c2a9433af39cc030d47636db9eabb1fdb7d98bd9366ef9c0"
+    },
+    {
+      "bytes": 56552,
+      "path": "greedy",
+      "sha256": "bd9c5ba32b230abb3fe4503c24efb11a8858309cbb9a9f892480073922a76e33"
+    },
+    {
+      "bytes": 2547,
+      "path": "greedy.cpp",
+      "sha256": "fe3059097f38b1fc609165bda9f7d58c7e13f690a6e30fd01b6be181c673dea0"
+    },
+    {
+      "bytes": 65616,
+      "path": "mixed",
+      "sha256": "0cc1f8313d2f2c779ef70f839918ac774108b15c9ef4ba21187e122263e901ed"
+    },
+    {
+      "bytes": 4287,
+      "path": "mixed.cpp",
+      "sha256": "7d3f3f587cd8d4dfcaa9e85a0f7fe864b87c99d60ad50e70108c06ba6f68242f"
+    },
+    {
+      "bytes": 5088,
+      "path": "mixed_500.log",
+      "sha256": "295a30c2fe0fd99379a8dd9704dd127119ae2b4477f51782806910176a85be8f"
+    },
+    {
+      "bytes": 87240,
+      "path": "portfolio",
+      "sha256": "485c27c721d7d6b7834d86d40137ca062e4dc02c40909e4e38aaad5fb92a25dc"
+    },
+    {
+      "bytes": 8640,
+      "path": "portfolio.cpp",
+      "sha256": "a6db9f77f7c213be0e116a13f1a9b075f589e2ac7d4b10616625386751871fb6"
+    },
+    {
+      "bytes": 34928,
+      "path": "portfolio_1000.log",
+      "sha256": "313d92ac57d683b237173172969e77ae20cecac3f8ed73841d0a82ba5f75c350"
+    },
+    {
+      "bytes": 57248,
+      "path": "pt",
+      "sha256": "e94c0eeaa086c4f03d7fa6d90fa61080d1bdded9013374b726d87f4dd2200432"
+    },
+    {
+      "bytes": 3088,
+      "path": "pt.cpp",
+      "sha256": "f88a1aa8513cd44ee06e5d41a38c9eeb9f0a39a4d46150066342cc92f299c5d3"
+    },
+    {
+      "bytes": 1799,
+      "path": "pt_45.log",
+      "sha256": "36a2fb2615090ee6ef8ef4e62fc55a2eed740eed5c1837cbdd599777df9e6e39"
+    },
+    {
+      "bytes": 38592,
+      "path": "search",
+      "sha256": "2a23bf5d5a5166175bcfdfe36f1e1b018b1065845b2536e431627a8f2a3df9f7"
+    },
+    {
+      "bytes": 4488,
+      "path": "search.cpp",
+      "sha256": "6d825b1938dfd09f01c51b4d990a5fb575235cc1384e8335bdedd10350afc6f9"
+    },
+    {
+      "bytes": 4299,
+      "path": "search_v1.cpp",
+      "sha256": "625b7ad99fb680482ad762422bb6fe801953974383905f3afeb0e5d8082717d7"
+    },
+    {
+      "bytes": 64880,
+      "path": "tabu",
+      "sha256": "345c1b014795a2276322aed6baf39f85330f9c4ac5aa0c7744e7c780da8eaf04"
+    },
+    {
+      "bytes": 4394,
+      "path": "tabu.cpp",
+      "sha256": "e93385ce3aa4532517633480ce393706abe116158a24db3d0157b39b38addb3e"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "all_pass": true,
+  "control_groups": 35,
+  "exhaustive_small_subsets": 4096,
+  "controls_are_solver_attempts": false,
+  "cases": [
+    {
+      "case": "reference_public_exact_verifier",
+      "pass": true
+    },
+    {
+      "case": "reference_independent_numpy_verifier",
+      "pass": true
+    },
+    {
+      "case": "one_based_reference",
+      "pass": true
+    },
+    {
+      "case": "reversed_reference",
+      "pass": true
+    },
+    {
+      "case": "short_true_clique_is_not_full_success",
+      "pass": true
+    },
+    {
+      "case": "duplicate_rejected",
+      "pass": true
+    },
+    {
+      "case": "negative_rejected",
+      "pass": true
+    },
+    {
+      "case": "too_large_id_rejected",
+      "pass": true
+    },
+    {
+      "case": "string_id_rejected",
+      "pass": true
+    },
+    {
+      "case": "bool_id_rejected",
+      "pass": true
+    },
+    {
+      "case": "invalid_index_base_rejected",
+      "pass": true
+    },
+    {
+      "case": "missing_vertices_rejected",
+      "pass": true
+    },
+    {
+      "case": "empty_not_success",
+      "pass": true
+    },
+    {
+      "case": "reader_recognizes_reference",
+      "pass": true
+    },
+    {
+      "case": "reader_duplicate_rejected",
+      "pass": true
+    },
+    {
+      "case": "reader_byte_order_1000_random_pairs",
+      "pass": true
+    },
+    {
+      "case": "sampled_symmetry_10000_pairs",
+      "pass": true
+    },
+    {
+      "case": "all_diagonal_zero",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_00_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_01_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_02_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_03_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_04_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_05_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_06_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_07_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_08_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_09_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_10_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_11_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_12_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_13_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_14_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "exhaustive_small_graph_15_256_subsets",
+      "pass": true
+    },
+    {
+      "case": "graph_tampering_detected",
+      "pass": true
+    }
+  ],
+  "public_reference_result": {
+    "success": true,
+    "reason": "accepted",
+    "size": 32,
+    "required_size": 32,
+    "checked_pairs": 496,
+    "missing_edge_count": 0,
+    "missing_edges": [],
+    "is_clique": true,
+    "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+  },
+  "independent_reference_result": {
+    "valid_vertices": true,
+    "size": 32,
+    "missing_edges": 0,
+    "success": true
+  },
+  "label_erratum": {
+    "original_case_label": "full_symmetry",
+    "corrected_case_label": "sampled_symmetry_10000_pairs",
+    "reason": "This reader control samples 10,000 pairs. The separate constructor certificate uses np.array_equal on the entire matrix. Assertions and outcomes were not changed or rerun; the earlier construction checkpoint retains the original imprecise label."
+  }
+}

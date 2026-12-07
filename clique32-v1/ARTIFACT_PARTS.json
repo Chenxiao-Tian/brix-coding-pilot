@@ -1,0 +1,65 @@
+{
+  "schema": "brix-clique32-artifact-parts-1.0",
+  "reason": "The connected GitHub write API has a 16 MiB request-body limit; parts reconstruct the unchanged original files.",
+  "artifacts": [
+    {
+      "path": "public/graph.bin",
+      "bytes": 33554432,
+      "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+      "parts": [
+        {
+          "path": "large_files/graph.bin.part001",
+          "bytes": 8388608,
+          "sha256": "beb832aadcb6a2a74da318c411cb0a8606c2951a840c841e6ba48089975057ec"
+        },
+        {
+          "path": "large_files/graph.bin.part002",
+          "bytes": 8388608,
+          "sha256": "09cf8796457605d985a66ce0d7f952ddd5351f9758fcacf449f879702dbdb2ef"
+        },
+        {
+          "path": "large_files/graph.bin.part003",
+          "bytes": 8388608,
+          "sha256": "52d5fa50bde168b93634fd89d7d8805b9f4e021f9ad864fa5310133176b90fc9"
+        },
+        {
+          "path": "large_files/graph.bin.part004",
+          "bytes": 8388608,
+          "sha256": "b4502a89d20a7303518bb29bb0d239b320692aa2ff88f095057dcea2462c6680"
+        }
+      ]
+    },
+    {
+      "path": "downloads/Brix_Clique32_Candidate_v1_0_20261207.zip",
+      "bytes": 33580039,
+      "sha256": "fd96689926e71d333076612bbf0ca6c4bb1b5842dad3d8c13851580c776a91da",
+      "parts": [
+        {
+          "path": "large_files/Brix_Clique32_Candidate_v1_0_20261207.zip.part001",
+          "bytes": 8388608,
+          "sha256": "41ee6219caa52acd87d85ecfe209c830a71226cdfad74f7a905c07fe714728d5"
+        },
+        {
+          "path": "large_files/Brix_Clique32_Candidate_v1_0_20261207.zip.part002",
+          "bytes": 8388608,
+          "sha256": "7da4a716de446d8430e17b2ab6330d329e4d35467399059cdbeb2b47672cbdb3"
+        },
+        {
+          "path": "large_files/Brix_Clique32_Candidate_v1_0_20261207.zip.part003",
+          "bytes": 8388608,
+          "sha256": "2a127bc10f9cadb015eab4208852ef3b936d6d6e552ff9e3f47b4bc13d75b79c"
+        },
+        {
+          "path": "large_files/Brix_Clique32_Candidate_v1_0_20261207.zip.part004",
+          "bytes": 8388608,
+          "sha256": "a81cef218f16c8997a360b16e52abc4676897aaa12353394abb3ee01389fa57d"
+        },
+        {
+          "path": "large_files/Brix_Clique32_Candidate_v1_0_20261207.zip.part005",
+          "bytes": 25607,
+          "sha256": "169e37de61d2fae0b9b7cd7f6c17f976f17970c2c678b86c08e87d9a8069f80d"
+        }
+      ]
+    }
+  ]
+}

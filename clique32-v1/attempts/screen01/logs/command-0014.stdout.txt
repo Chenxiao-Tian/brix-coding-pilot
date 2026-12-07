@@ -1,0 +1,16 @@
+SIM 500 n 2082 lambda 0.635562 peak128 15 peak29 6
+SIM 501 n 2026 lambda 0.644285 peak128 9 peak29 3
+SIM 502 n 2014 lambda 0.646202 peak128 11 peak29 2
+SIM 503 n 2013 lambda 0.646362 peak128 10 peak29 3
+SIM 504 n 1994 lambda 0.649435 peak128 29 peak29 28
+SIM 505 n 2044 lambda 0.641442 peak128 6 peak29 2
+SIM 506 n 2022 lambda 0.644922 peak128 6 peak29 3
+SIMDONE total 506 >=17 68 >=22 45 iterations 10120
+SIM 471 n 1988 lambda 0.650414 peak128 4 peak29 2
+SIM 472 n 2007 lambda 0.647328 peak128 2 peak29 1
+SIM 473 n 2080 lambda 0.635867 peak128 10 peak29 3
+SIM 474 n 2121 lambda 0.629691 peak128 24 peak29 16
+SIM 475 n 2010 lambda 0.646845 peak128 10 peak29 4
+SIM 476 n 2089 lambda 0.634496 peak128 28 peak29 21
+SIM 477 n 2006 lambda 0.647489 peak128 5 peak29 2
+SIMDONE total 477 >=17 22 >=22 14 iterations 9540

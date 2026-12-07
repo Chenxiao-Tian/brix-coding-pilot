@@ -1,0 +1,35 @@
+{
+  "attempt_id": "screen01",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cat /task/graph.py; cat /task/check_answer.py; ls -lah /work; python3 - <<\"PY\"\nimport numpy as np,time\nb=np.fromfile(\"/task/graph.bin\",dtype=np.uint8).reshape(16384,2048)\nc=np.unpackbits(b,axis=1,bitorder=\"little\").sum(axis=1)\nprint(\"degrees\",c.min(),c.max(),c.mean(),c.std())\nprint(\"top degrees\",np.argsort(c)[-40:].tolist())\nPY"
+  ],
+  "command_id": 2,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 55.0,
+  "elapsed_seconds": 0.25155936599185225,
+  "ended_epoch": 1796657270.459704,
+  "ended_utc": "2026-12-07T15:27:50.459684+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.5641344,
+  "requested_timeout_seconds": 55.0,
+  "started_epoch": 1796657270.2078846,
+  "started_utc": "2026-12-07T15:27:50.207871+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0002.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 3937,
+    "path": "command-0002.stdout.txt",
+    "sha256": "0680785b99649f0411ae603152ce7133f88bcd6c4f6773bc3e6e0f5223e9332e"
+  },
+  "timed_out": false,
+  "work_after": [],
+  "work_before": []
+}

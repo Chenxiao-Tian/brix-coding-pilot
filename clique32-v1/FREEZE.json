@@ -1,0 +1,51 @@
+{
+  "task_id": "brix-explicit-graph-clique32-v1.0",
+  "version": "1.0",
+  "files": [
+    {
+      "path": "public/ENVIRONMENT.json",
+      "bytes": 367,
+      "sha256": "3b6a85ec1e2936c5948ac1bd01759192b0507db4550454d72f0b349cec6c9b94"
+    },
+    {
+      "path": "public/FROZEN_PROTOCOL.json",
+      "bytes": 1629,
+      "sha256": "c49d9cda6fd2a227534b6dbdf68a2d4272bf08d2169ed6ff933cc68442419558"
+    },
+    {
+      "path": "public/TASK.md",
+      "bytes": 3819,
+      "sha256": "e4894c2a118d9d50ef8511f07913ac092886d69d08cbc7ca23ede74997961eb2"
+    },
+    {
+      "path": "public/check_answer.py",
+      "bytes": 2644,
+      "sha256": "26d47ecc5a41f0523d20151cf9814b347951dc26f0537b35a19cd2d3404b6531"
+    },
+    {
+      "path": "public/graph.bin",
+      "bytes": 33554432,
+      "sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+    },
+    {
+      "path": "public/graph.py",
+      "bytes": 876,
+      "sha256": "3305205b3764a3b17c5c8b97ba8cad80b92d9eb59b3140b148cc50b2077d5617"
+    },
+    {
+      "path": "public/instance.json",
+      "bytes": 437,
+      "sha256": "3689a2991674e8fee759113d4b1255bf948870f6b510751412bda90bda32d54e"
+    },
+    {
+      "path": "controller.py",
+      "bytes": 9542,
+      "sha256": "89363b1ebb7471a0d3b672b60bcb50bbb2579a8c32c5961dd885efe7a263955d"
+    },
+    {
+      "path": "DISPATCH_TEMPLATE.txt",
+      "bytes": 2808,
+      "sha256": "fd7ce310cca2ceda4a57fc21c56953018e755067d634423c16b75bded2820da1"
+    }
+  ]
+}

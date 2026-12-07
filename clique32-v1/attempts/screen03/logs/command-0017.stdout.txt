@@ -1,0 +1,62 @@
+STAT joint K=21 t=180.002 steps=55637424 restarts=2090 missing=4 best_missing=1 clique=20
+STAT joint K=21 t=200.002 steps=62720583 restarts=2354 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=220.002 steps=69686991 restarts=2611 missing=8 best_missing=1 clique=20
+STAT joint K=21 t=240.002 steps=75197145 restarts=2821 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=260.002 steps=80912020 restarts=3035 missing=7 best_missing=1 clique=20
+STAT joint K=21 t=280.002 steps=86595579 restarts=3255 missing=8 best_missing=1 clique=20
+STAT joint K=21 t=300.002 steps=92839948 restarts=3492 missing=3 best_missing=1 clique=20
+STAT joint K=21 t=320.003 steps=99842874 restarts=3751 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=340.003 steps=106265376 restarts=3990 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=360.004 steps=111922355 restarts=4196 missing=7 best_missing=1 clique=20
+STAT joint K=21 t=380.004 steps=117414555 restarts=4397 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=400.004 steps=122826604 restarts=4602 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=420.005 steps=128152122 restarts=4805 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=440.005 steps=133291814 restarts=4997 missing=4 best_missing=1 clique=20
+STAT joint K=21 t=460.005 steps=137937920 restarts=5170 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=480.006 steps=143591540 restarts=5377 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=500.006 steps=149124273 restarts=5584 missing=6 best_missing=1 clique=20
+STAT joint K=21 t=520.006 steps=154406136 restarts=5777 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=540.007 steps=160018602 restarts=5988 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=560.007 steps=165762758 restarts=6210 missing=5 best_missing=1 clique=20
+STAT joint K=21 t=580.007 steps=171028968 restarts=6408 missing=4 best_missing=1 clique=20
+BEST 21 joint21 t=596.52 steps=175551090 vertices=15861,1147,9326,7083,7999,14336,118,15160,5240,5858,9602,11410,245,12376,6740,12813,2538,1004,1823,10704,4602,
+JOINT_RECORD K=21 missing=0 t=596.52 step=175551090 extracted=21
+JOINT_RECORD K=22 missing=2 t=596.52 step=175551091 extracted=21
+STAT joint K=22 t=600.008 steps=176553213 restarts=6615 missing=7 best_missing=2 clique=21
+STAT joint K=22 t=620.008 steps=181860991 restarts=6816 missing=7 best_missing=2 clique=21
+STAT joint K=22 t=640.008 steps=187686508 restarts=7036 missing=9 best_missing=2 clique=21
+STAT joint K=22 t=660.009 steps=192725384 restarts=7226 missing=7 best_missing=2 clique=21
+STAT joint K=22 t=680.009 steps=198350560 restarts=7432 missing=8 best_missing=2 clique=21
+FINISHED 700 best=21
+STAT PEEL id=0 depth=4 q=16 t=120.003 trials=109936 m=644 best=20 build=0 amp=102.666
+STAT PEEL id=0 depth=4 q=16 t=140.003 trials=128959 m=1163 best=20 build=0 amp=119.79
+STAT PEEL id=0 depth=4 q=16 t=160.004 trials=147852 m=638 best=20 build=0 amp=136.951
+STAT PEEL id=0 depth=4 q=16 t=180.004 trials=166673 m=1133 best=20 build=0 amp=154.057
+STAT PEEL id=0 depth=4 q=16 t=200.005 trials=186837 m=1188 best=20 build=0 amp=171.113
+STAT PEEL id=0 depth=4 q=16 t=220.006 trials=207344 m=644 best=20 build=0 amp=188.213
+STAT PEEL id=0 depth=4 q=16 t=240.006 trials=224703 m=1186 best=20 build=0 amp=205.321
+STAT PEEL id=0 depth=4 q=16 t=260.008 trials=240622 m=643 best=20 build=0 amp=222.372
+STAT PEEL id=0 depth=4 q=16 t=280.008 trials=257859 m=1149 best=20 build=0 amp=239.446
+STAT PEEL id=0 depth=4 q=16 t=300.009 trials=276163 m=1192 best=20 build=0 amp=256.544
+STAT PEEL id=0 depth=4 q=16 t=320.011 trials=295881 m=1165 best=20 build=0 amp=273.64
+STAT PEEL id=0 depth=4 q=16 t=340.012 trials=316145 m=1171 best=20 build=0 amp=290.725
+STAT PEEL id=0 depth=4 q=16 t=360.018 trials=332555 m=1171 best=20 build=0 amp=307.891
+STAT PEEL id=0 depth=4 q=16 t=380.019 trials=348948 m=640 best=20 build=0 amp=325.017
+STAT PEEL id=0 depth=4 q=16 t=400.035 trials=364403 m=1206 best=20 build=0 amp=342.323
+STAT PEEL id=0 depth=4 q=16 t=420.037 trials=378363 m=1158 best=20 build=0 amp=359.461
+STAT PEEL id=0 depth=4 q=16 t=440.038 trials=391896 m=666 best=20 build=0 amp=376.614
+STAT PEEL id=0 depth=4 q=16 t=460.039 trials=403991 m=1144 best=20 build=0 amp=393.631
+STAT PEEL id=0 depth=4 q=16 t=480.039 trials=418402 m=627 best=20 build=0 amp=410.679
+STAT PEEL id=0 depth=4 q=16 t=500.04 trials=433372 m=624 best=20 build=0 amp=427.829
+STAT PEEL id=0 depth=4 q=16 t=520.041 trials=448141 m=1170 best=20 build=0 amp=445.015
+STAT PEEL id=0 depth=4 q=16 t=540.042 trials=464161 m=1137 best=20 build=0 amp=462.084
+STAT PEEL id=0 depth=4 q=16 t=560.05 trials=479483 m=1153 best=20 build=0 amp=479.262
+STAT PEEL id=0 depth=4 q=16 t=580.052 trials=495161 m=1142 best=20 build=0 amp=496.334
+STAT PEEL id=0 depth=4 q=16 t=600.053 trials=509837 m=1148 best=20 build=0 amp=513.451
+STAT PEEL id=0 depth=4 q=16 t=620.054 trials=523534 m=636 best=20 build=0 amp=530.702
+STAT PEEL id=0 depth=4 q=16 t=640.055 trials=539857 m=1164 best=20 build=0 amp=547.636
+STAT PEEL id=0 depth=4 q=16 t=660.056 trials=554799 m=1144 best=20 build=0 amp=564.763
+STAT PEEL id=0 depth=4 q=16 t=680.056 trials=569518 m=632 best=20 build=0 amp=581.788
+FINISHED 700.001 best=20
+CALIBRATION SUCCESS 8/20
+CALIBRATION SUCCESS 19/20

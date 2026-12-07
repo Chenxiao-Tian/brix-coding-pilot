@@ -1,0 +1,30 @@
+CPU vpopcnt 1073741824
+STAT greedy16 t=20.0004 runs=45182 last=17 best=20
+STAT greedy64 t=20.0013 runs=34742 last=16 best=20
+STAT greedy64 t=40.0014 runs=69935 last=18 best=20
+STAT greedy16 t=40.0049 runs=90655 last=16 best=20
+STAT greedy64 t=60.0019 runs=105290 last=17 best=20
+STAT greedy16 t=60.005 runs=136278 last=16 best=20
+STAT greedy64 t=80.0049 runs=140514 last=17 best=20
+STAT greedy16 t=80.0088 runs=181911 last=15 best=20
+STAT greedy64 t=100.005 runs=205604 last=16 best=20
+STAT greedy16 t=100.009 runs=266210 last=15 best=20
+STAT greedy64 t=120.005 runs=278239 last=15 best=20
+STAT greedy16 t=120.009 runs=357431 last=16 best=20
+STAT greedy64 t=140.006 runs=351454 last=16 best=20
+STAT greedy16 t=140.009 runs=448531 last=16 best=20
+STAT greedy64 t=160.007 runs=422425 last=17 best=20
+STAT greedy16 t=160.01 runs=538191 last=16 best=20
+STAT greedy64 t=180.007 runs=493777 last=16 best=20
+STAT greedy16 t=180.01 runs=628412 last=16 best=20
+STAT greedy64 t=200.008 runs=563307 last=16 best=20
+STAT greedy16 t=200.011 runs=715560 last=16 best=20
+STAT greedy64 t=220.008 runs=638206 last=17 best=20
+STAT greedy16 t=220.011 runs=807277 last=17 best=20
+STAT greedy64 t=240.008 runs=710768 last=17 best=20
+STAT greedy16 t=240.011 runs=898730 last=17 best=20
+STAT greedy64 t=260.009 runs=779522 last=16 best=20
+STAT greedy16 t=260.011 runs=988212 last=16 best=20
+STAT greedy64 t=280.009 runs=848620 last=16 best=20
+STAT greedy16 t=280.011 runs=1074852 last=16 best=20
+FINISHED 300 best=20

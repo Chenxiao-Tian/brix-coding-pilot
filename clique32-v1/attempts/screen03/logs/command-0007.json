@@ -1,0 +1,122 @@
+{
+  "attempt_id": "screen03",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "cat > /work/tabu.cpp <<'CPP'\n#define main first_main\n#include \"search.cpp\"\n#undef main\nvoid masks3(const vector<int>&c,uint64_t* __restrict z,uint64_t* __restrict o,uint64_t* __restrict t){\n for(int w=0;w<W;w++){z[w]=~0ULL;o[w]=0;t[w]=0;}\n for(int v:c){const uint64_t* __restrict a=G[v];for(int w=0;w<W;w++){uint64_t n=a[w];t[w]=(t[w]&n)|(o[w]&~n);o[w]=(o[w]&n)|(z[w]&~n);z[w]&=n;}}\n for(int v:c)o[v/64]&=~(1ULL<<(v%64));\n}\nvoid tabu(int id,double seconds,uint64_t seed,int tenure,int style){\n RNG r(seed);vector<int>c;array<int,N>blocked{};array<int,N>used{};uint64_t z[W],o[W],t[W];uint64_t steps=0,restarts=0,counts[40]={};double report=0;int localmax=0,stagn=0;int histbest[40]={};\n c.push_back(r.range(N));\n auto choose=[&](uint64_t*b,int it,int ct){\n  int bv=-1,bscore=1000000000,tie=0;\n  for(int w=0;w<W;w++){uint64_t x=b[w];while(x){int v=w*64+__builtin_ctzll(x);x&=x-1;if(blocked[v]>it)continue;\n   int score=style==0?0:used[v];\n   if(score<bscore){bscore=score;bv=v;tie=1;}else if(score==bscore&&r.range(++tie)==0)bv=v;\n  }}return bv;\n };\n while(elapsed()<seconds&&!done){\n  int it=steps+1;masks3(c,z,o,t);\n  int cost=0,v=choose(z,it,0);\n  if(v<0){cost=1;v=choose(o,it,1);}\n  if(v<0){cost=2;v=choose(t,it,2);}\n  if(v<0){\n   if(c.size()>2){int j=r.range(c.size());blocked[c[j]]=it+tenure+r.range(tenure);c[j]=c.back();c.pop_back();}\n   else{c.clear();c.push_back(r.range(N));}\n  }else{\n   int k=0;for(int u:c){if(G[v][u/64]>>(u%64)&1)c[k++]=u;else blocked[u]=it+tenure+r.range(tenure);}\n   c.resize(k);c.push_back(v);used[v]++;blocked[v]=0;\n  }\n  steps++;counts[c.size()]++;save(c,\"tabu\"+to_string(id),steps);\n  if((int)c.size()>localmax){localmax=c.size();stagn=0;}else stagn++;\n  if(stagn>=10000){\n   if(style%2==0){int j=r.range(N);c.erase(remove_if(c.begin(),c.end(),[&](int a){return !(G[j][a/64]>>(a%64)&1);}),c.end());c.push_back(j);}\n   else{c.clear();c.push_back(r.range(N));}\n   stagn=0;localmax=c.size();restarts++;\n  }\n  if(steps%1000000==0)for(int&v:used)v/=2;\n  if(elapsed()-report>20){lock_guard<mutex>p(printmu);cout<<\"STAT tabu\"<<id<<\" tenure=\"<<tenure<<\" style=\"<<style<<\" t=\"<<elapsed()<<\" steps=\"<<steps<<\" restarts=\"<<restarts<<\" current=\"<<c.size()<<\" best=\"<<bestsize<<\" counts=\";for(int j=16;j<33;j++)if(counts[j])cout<<j<<\":\"<<counts[j]<<\",\";cout<<endl;report=elapsed();}\n }\n}\nvoid readbest(){\n ifstream old(\"/work/answer.json\");if(old){string s((istreambuf_iterator<char>(old)),{});auto p=s.find(\"[\");auto q=s.find(\"]\");if(p!=string::npos&&q!=string::npos){vector<int>v;string a=s.substr(p+1,q-p-1);for(char&c:a)if(c==',')c=' ';istringstream ss(a);int x;while(ss>>x)v.push_back(x);bestsize=v.size();}}\n}\nint main(int argc,char**argv){\n ifstream f(\"/task/graph.bin\",ios::binary);f.read((char*)G,sizeof(G));if(!f)return 1;readbest();\n double secs=argc>1?stod(argv[1]):45;uint64_t seed=argc>2?stoull(argv[2]):782872;int ten=argc>3?stoi(argv[3]):12;\n thread a(tabu,0,secs,seed,ten,0);thread b(tabu,1,secs,seed+777,ten*2,1);a.join();b.join();cout<<\"FINISHED \"<<elapsed()<<\" best=\"<<bestsize<<endl;\n}\nCPP\ng++ -O3 -march=native -std=c++17 -pthread /work/tabu.cpp -o /work/tabu\n/work/tabu 60 98729872 10 > /work/tabu_run1.log 2>&1\ncat /work/tabu_run1.log"
+  ],
+  "command_id": 7,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 75.0,
+  "elapsed_seconds": 61.74114188799285,
+  "ended_epoch": 1796657999.7079077,
+  "ended_utc": "2026-12-07T15:39:59.707756+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.643979,
+  "requested_timeout_seconds": 75.0,
+  "started_epoch": 1796657937.9657028,
+  "started_utc": "2026-12-07T15:38:57.965691+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 214,
+    "path": "command-0007.stderr.txt",
+    "sha256": "e6ce7c8ff7ec0c5970dddd9ec23a9ff8cfdc36f4a07b4ed79d607d3c2943b5d1"
+  },
+  "stdout": {
+    "bytes": 575,
+    "path": "command-0007.stdout.txt",
+    "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+  },
+  "timed_out": false,
+  "work_after": [
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "ba72c2be9bcd39f85ce6fca1b7f270f7124af3c281dd8ad25d152df0e530d6d6"
+    },
+    {
+      "bytes": 2095,
+      "path": "greedy.cpp",
+      "sha256": "86fdd6ea76017749e7691f4060a5b2ab413754f1bb7bc07c704ef2bfb40ace84"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    },
+    {
+      "bytes": 70464,
+      "path": "tabu",
+      "sha256": "64e141a70a659a75bba526b3e0934ce8fd3c043a9ecf74189c315ecd7879c10b"
+    },
+    {
+      "bytes": 3001,
+      "path": "tabu.cpp",
+      "sha256": "57a1d5fb12ea1bb63ca6b1c9f41e2b3bf4fdf266eedd5155e78468b29e890e55"
+    },
+    {
+      "bytes": 575,
+      "path": "tabu_run1.log",
+      "sha256": "924130688a688bd2eec18454180fc358f9e670670bf68cb9acdf7366686523b4"
+    }
+  ],
+  "work_before": [
+    {
+      "bytes": 133,
+      "path": "answer.json",
+      "sha256": "e65394e6964c8f4b3e84d022ecd8b55a5305ab5caaba153107cdc5e2a1d42eb0"
+    },
+    {
+      "bytes": 2326,
+      "path": "best_history.jsonl",
+      "sha256": "a334b7c435261887236bd11f918245f5248c4392d51ce09527be6df8582a44a7"
+    },
+    {
+      "bytes": 70952,
+      "path": "greedy",
+      "sha256": "ba72c2be9bcd39f85ce6fca1b7f270f7124af3c281dd8ad25d152df0e530d6d6"
+    },
+    {
+      "bytes": 2095,
+      "path": "greedy.cpp",
+      "sha256": "86fdd6ea76017749e7691f4060a5b2ab413754f1bb7bc07c704ef2bfb40ace84"
+    },
+    {
+      "bytes": 1494,
+      "path": "greedy_run1.log",
+      "sha256": "c7317fbbda6f1a96c2007326159ef94ecaf92a678494a897cf1861b2906e9a4f"
+    },
+    {
+      "bytes": 48944,
+      "path": "search",
+      "sha256": "bf004beb779ec6278dc0fe808a033793d1ce3db71bdc6ba50435d867f738cf5f"
+    },
+    {
+      "bytes": 5856,
+      "path": "search.cpp",
+      "sha256": "ed22df08dbc26b07f43ce12937259cc8d016bd8d2371a8876720eb8236cc0faf"
+    }
+  ]
+}

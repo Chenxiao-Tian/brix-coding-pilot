@@ -1,0 +1,9 @@
+STAT PEEL id=1 depth=5 q=64 t=20.0075 trials=12176 m=645 best=20 build=0 amp=13.8544
+STAT PEEL id=0 depth=4 q=16 t=20.0078 trials=8385 m=1148 best=20 build=0 amp=19.1593
+STAT PEEL id=0 depth=4 q=16 t=40.0091 trials=16809 m=1182 best=20 build=0 amp=38.2611
+STAT PEEL id=1 depth=5 q=64 t=40.0094 trials=25597 m=653 best=20 build=0 amp=27.6673
+STAT PEEL id=1 depth=5 q=64 t=60.0097 trials=37442 m=645 best=20 build=0 amp=41.572
+STAT PEEL id=0 depth=4 q=16 t=60.0101 trials=25042 m=1156 best=20 build=0 amp=57.3526
+STAT PEEL id=1 depth=5 q=64 t=80.0105 trials=50148 m=646 best=20 build=0 amp=55.5509
+STAT PEEL id=0 depth=4 q=16 t=80.0108 trials=33618 m=1168 best=20 build=0 amp=76.5016
+FINISHED 90.0076 best=20

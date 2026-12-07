@@ -1,0 +1,26 @@
+**Attempt screen03 is sealed. No valid rank-at-most-64 solution was found.** The best explicit candidate has exact GF(2) rank **121**; the public checker reports `passed: false` and exits **1**.
+
+Submitted candidate:
+
+```json
+{"mask_hex":"0x69fadc6a10262a4337652f0cc8b8af94a1ef0b040141f4b09bcf7cca13cb493edf988268221ef671ace92905d0025e2c1ffdbe6"}
+```
+
+Completed computations:
+
+- Exhaustively checked **44,740,098** coefficient vectors of weights 0–3 and their complements; best rank **123**.
+- Checked **170,786,816** candidates in a 128-dimensional affine coefficient subspace obtained by forcing three columns to zero; best rank **121**.
+- Executed rank-124 and rank-120 SAT tests, a rank-64 model with a **1,730-second wall limit**, and an unrestricted rank-64 factorization model with a **270-second wall limit**. Neither rank-64 run returned a model.
+- Cross-checked the C++ rank routine against the public Python implementation on **742 matrices**, with no mismatches.
+
+Submission files:
+
+- `/work/answer.json`
+- `/work/REPORT.md`
+- `/work/check_result.json`
+- `/work/candidate_certificate.json`
+- `/work/final_summary.json`
+
+The certificate includes the resulting matrix and its verified seven-dimensional right kernel. Sources, coefficient mappings, and computation logs are retained.
+
+**Seal:** `2026-12-07T16:26:50.831723+00:00`; all **23 command receipts** complete, no receipt issues, and stable work observation confirmed.

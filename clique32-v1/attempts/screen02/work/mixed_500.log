@@ -1,0 +1,79 @@
+DENSE id=1 K=32 missing=60 t=0 steps=0
+DENSE id=1 K=32 missing=59 t=0 steps=1
+DENSE id=1 K=32 missing=58 t=0 steps=2
+DENSE id=1 K=32 missing=57 t=0 steps=3
+DENSE id=1 K=32 missing=56 t=0 steps=4
+DENSE id=1 K=32 missing=55 t=0 steps=10004
+DENSE id=1 K=32 missing=54 t=0 steps=10008
+DENSE id=1 K=32 missing=53 t=0 steps=10009
+DENSE id=1 K=32 missing=52 t=0 steps=10096
+DENSE id=1 K=32 missing=51 t=0 steps=10118
+DENSE id=1 K=32 missing=50 t=0 steps=11621
+DENSE id=1 K=32 missing=49 t=0 steps=11629
+DENSE id=1 K=32 missing=48 t=0 steps=11656
+DENSE id=1 K=32 missing=47 t=0 steps=111770
+DENSE id=1 K=32 missing=46 t=3 steps=630971
+DENSE id=1 K=32 missing=45 t=3 steps=630972
+DENSE id=1 K=32 missing=44 t=4 steps=1059420
+DENSE id=1 K=32 missing=43 t=4 steps=1059933
+STATUS t=21 id=0 steps=10000000 best=20 C=15 swaps=8508281 restarts=745852
+TABU t=21 id=1 K=32 step=5000000 miss=59 best=43 clique=18
+STATUS t=39 id=0 steps=20000000 best=20 C=15 swaps=17015743 restarts=1492121
+TABU t=39 id=1 K=32 step=10000000 miss=58 best=43 clique=18
+TABU t=56 id=1 K=32 step=15000000 miss=61 best=43 clique=18
+STATUS t=56 id=0 steps=30000000 best=20 C=15 swaps=25525485 restarts=2237250
+STATUS t=72 id=0 steps=40000000 best=20 C=17 swaps=34032467 restarts=2983758
+TABU t=72 id=1 K=32 step=20000000 miss=60 best=43 clique=18
+STATUS t=89 id=0 steps=50000000 best=20 C=16 swaps=42540432 restarts=3729776
+TABU t=89 id=1 K=32 step=25000000 miss=65 best=43 clique=18
+STATUS t=105 id=0 steps=60000000 best=20 C=15 swaps=51046227 restarts=4476879
+TABU t=106 id=1 K=32 step=30000000 miss=68 best=43 clique=18
+STATUS t=122 id=0 steps=70000000 best=20 C=16 swaps=59552836 restarts=5223574
+TABU t=124 id=1 K=32 step=35000000 miss=61 best=43 clique=18
+STATUS t=140 id=0 steps=80000000 best=20 C=17 swaps=68060689 restarts=5969647
+TABU t=142 id=1 K=32 step=40000000 miss=57 best=43 clique=18
+DENSE id=1 K=32 missing=42 t=154 steps=42656237
+STATUS t=160 id=0 steps=90000000 best=20 C=15 swaps=76569507 restarts=6715239
+TABU t=163 id=1 K=32 step=45000000 miss=61 best=42 clique=18
+STATUS t=179 id=0 steps=100000000 best=20 C=16 swaps=85075544 restarts=7462220
+TABU t=182 id=1 K=32 step=50000000 miss=58 best=42 clique=18
+STATUS t=196 id=0 steps=110000000 best=20 C=16 swaps=93582416 restarts=8208784
+TABU t=200 id=1 K=32 step=55000000 miss=54 best=42 clique=18
+STATUS t=211 id=0 steps=120000000 best=20 C=16 swaps=102089726 restarts=8955129
+TABU t=216 id=1 K=32 step=60000000 miss=65 best=42 clique=18
+STATUS t=227 id=0 steps=130000000 best=20 C=14 swaps=110597094 restarts=9701446
+TABU t=233 id=1 K=32 step=65000000 miss=60 best=42 clique=18
+STATUS t=242 id=0 steps=140000000 best=20 C=16 swaps=119103506 restarts=10448239
+TABU t=249 id=1 K=32 step=70000000 miss=61 best=42 clique=18
+STATUS t=258 id=0 steps=150000000 best=20 C=16 swaps=127612950 restarts=11193517
+TABU t=265 id=1 K=32 step=75000000 miss=60 best=42 clique=18
+STATUS t=273 id=0 steps=160000000 best=20 C=16 swaps=136121000 restarts=11939492
+TABU t=282 id=1 K=32 step=80000000 miss=56 best=42 clique=18
+STATUS t=291 id=0 steps=170000000 best=20 C=15 swaps=144629897 restarts=12685044
+TABU t=300 id=1 K=32 step=85000000 miss=59 best=42 clique=18
+STATUS t=307 id=0 steps=180000000 best=20 C=16 swaps=153136766 restarts=13431609
+TABU t=317 id=1 K=32 step=90000000 miss=64 best=42 clique=18
+STATUS t=324 id=0 steps=190000000 best=20 C=16 swaps=161645026 restarts=14177479
+TABU t=335 id=1 K=32 step=95000000 miss=62 best=42 clique=18
+STATUS t=340 id=0 steps=200000000 best=20 C=16 swaps=170153212 restarts=14923386
+TABU t=353 id=1 K=32 step=100000000 miss=62 best=42 clique=18
+STATUS t=357 id=0 steps=210000000 best=20 C=16 swaps=178660472 restarts=15669756
+TABU t=370 id=1 K=32 step=105000000 miss=58 best=42 clique=18
+STATUS t=373 id=0 steps=220000000 best=20 C=16 swaps=187168758 restarts=16415613
+TABU t=387 id=1 K=32 step=110000000 miss=59 best=42 clique=18
+STATUS t=391 id=0 steps=230000000 best=20 C=16 swaps=195677746 restarts=17161119
+TABU t=403 id=1 K=32 step=115000000 miss=61 best=42 clique=18
+STATUS t=407 id=0 steps=240000000 best=20 C=16 swaps=204185372 restarts=17907306
+TABU t=419 id=1 K=32 step=120000000 miss=62 best=42 clique=18
+STATUS t=423 id=0 steps=250000000 best=20 C=16 swaps=212694084 restarts=18652950
+TABU t=436 id=1 K=32 step=125000000 miss=59 best=42 clique=18
+STATUS t=440 id=0 steps=260000000 best=20 C=16 swaps=221199730 restarts=19400127
+TABU t=453 id=1 K=32 step=130000000 miss=59 best=42 clique=18
+STATUS t=456 id=0 steps=270000000 best=20 C=17 swaps=229708141 restarts=20145921
+TABU t=469 id=1 K=32 step=135000000 miss=59 best=42 clique=18
+STATUS t=472 id=0 steps=280000000 best=20 C=16 swaps=238215980 restarts=20892002
+TABU t=486 id=1 K=32 step=140000000 miss=58 best=42 clique=18
+STATUS t=489 id=0 steps=290000000 best=20 C=16 swaps=246725174 restarts=21637405
+DONE id=0 steps=296170989 best=20 swaps=251975155 restarts=22097909
+0:1 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 9:1 10:1 11:1 12:1 13:4065 14:3521143 15:93736444 16:160316902 17:36675788 18:1886620 19:29848 20:166 
+TABU DONE id=1 K=32 steps=143986605 best_missing=42

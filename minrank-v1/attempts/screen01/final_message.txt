@@ -1,0 +1,32 @@
+**Attempt `screen01` is sealed. No valid rank-at-most-64 vector was found.** The best explicit candidate has exact GF(2) rank **121**, and the public checker **fails**.
+
+Submitted files:
+
+- `/work/answer.json` — best explicit coefficient vector.
+- `/work/REPORT.md` — factual methods, measured results, solver errors and timeouts, and limitations.
+- `/work/checker_output.json` — final exact checker output.
+- `/work/candidate_evaluations.json` — retained candidate evaluations.
+- Working programs and logs remain in `/work`.
+
+The saved candidate is:
+
+```json
+{"mask_hex":"0x748991ffb9d05215d94d96b73a3188b03d9ef19d50f4295ea8566e18740d26c68efc6f5b304503e7621a7e698032232f005d20396570e7d0dd5d44c6ee9e7360"}
+```
+
+Executed work included:
+
+- Exhaustive screening of **44,740,098** masks of weight at most three or at least 509.
+- **493,777** additional patterned masks.
+- Four-column affine constraints, producing rank 122.
+- A reduced-space kernel search testing **784,850 explicit candidates**, producing rank 121.
+- Three exact Boolean factorization configurations. The first returned unknown after approximately **998,408 conflicts**; subsequent runs reached their controller limits without a mathematical verdict.
+- Exact structure and idealizer checks, plus several direct recurrence and generator-exposure tests.
+
+These unsuccessful searches do **not** establish that the guaranteed solution is absent.
+
+Sealing completed at **2026-12-07T16:27:56.269635Z**, before the original deadline. The controller reported **28 complete command receipts, no receipt issues, and a stable work observation**. Manifest SHA-256:
+
+```text
+cd4567a295fc84d953487e2818a81c2796a39453d8a7b136cea27a7f7bcadc91
+```

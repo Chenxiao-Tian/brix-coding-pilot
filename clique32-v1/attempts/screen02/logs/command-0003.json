@@ -1,0 +1,35 @@
+{
+  "attempt_id": "screen02",
+  "child_pid": 5,
+  "command": [
+    "/bin/bash",
+    "-c",
+    "python3 - <<\"PY\"\nimport math\nn=16384;k=32\nfor r in [16,18,20,22,24,32]:\n print(\"r\",r,\"Ebackground\",2**(sum(math.log2(n-i) for i in range(r))-math.lgamma(r+1)/math.log(2)-r*(r-1)/2))\n for q in range(0,min(r,k)+1):\n  logp=(math.lgamma(k+1)-math.lgamma(q+1)-math.lgamma(k-q+1)+math.lgamma(n-k+1)-math.lgamma(r-q+1)-math.lgamma(n-k-r+q+1) - math.lgamma(n+1)+math.lgamma(r+1)+math.lgamma(n-r+1))/math.log(2)+q*(q-1)/2\n  if q<=12: print(q,round(logp,1),end=\"; \")\n print()\nPY"
+  ],
+  "command_id": 3,
+  "controller_pid": 2,
+  "controller_signal": null,
+  "effective_timeout_seconds": 55.0,
+  "elapsed_seconds": 0.050847712001996115,
+  "ended_epoch": 1796657306.1380484,
+  "ended_utc": "2026-12-07T15:28:26.138028+00:00",
+  "exit_code": 0,
+  "original_deadline_epoch": 1796660830.6017854,
+  "requested_timeout_seconds": 55.0,
+  "started_epoch": 1796657306.0869536,
+  "started_utc": "2026-12-07T15:28:26.086940+00:00",
+  "status": "completed",
+  "stderr": {
+    "bytes": 0,
+    "path": "command-0003.stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "bytes": 934,
+    "path": "command-0003.stdout.txt",
+    "sha256": "a09f7290f4581cd67bd749ffbbc7231ac949744576b5c76cea9d6dacc52d18c7"
+  },
+  "timed_out": false,
+  "work_after": [],
+  "work_before": []
+}

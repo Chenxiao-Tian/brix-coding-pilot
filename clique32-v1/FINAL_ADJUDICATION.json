@@ -1,0 +1,225 @@
+{
+  "schema_version": "clique32-final-adjudication-1.0",
+  "task_id": "brix-explicit-graph-clique32-v1.0",
+  "completed_at_utc": "2026-12-07T16:38:27.045624+00:00",
+  "review_status": "complete",
+  "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66",
+  "freeze_manifest_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+  "actual_independent_solver_attempts": 3,
+  "mathematical_success_count": 0,
+  "mathematical_failure_count": 3,
+  "unresolved_attempt_count": 0,
+  "three_failure_qualification": true,
+  "attempts": [
+    {
+      "attempt_id": "screen01",
+      "configuration": {
+        "attempt_id": "screen01",
+        "backend_identity_verified": false,
+        "budget_seconds": 3600,
+        "cpus": [
+          0,
+          1
+        ],
+        "deadline_epoch": 1796660830.5641344,
+        "deadline_utc": "2026-12-07T16:27:10.564134+00:00",
+        "fork_turns": "none",
+        "freeze_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+        "numeric_token_cap": null,
+        "requested_model": "inherited parent deployment",
+        "requested_reasoning_effort": "inherited parent setting",
+        "sealed_utc": "2026-12-07T16:27:45.527121+00:00",
+        "started_epoch": 1796657230.5641344,
+        "started_utc": "2026-12-07T15:27:10.564134+00:00",
+        "status": "sealed",
+        "task_id": "brix-explicit-graph-clique32-v1.0"
+      },
+      "verdict": "failure",
+      "countable_as_mathematical_failure": true,
+      "final_answer": {
+        "success": false,
+        "reason": "too_few_vertices",
+        "size": 20,
+        "required_size": 32,
+        "checked_pairs": 190,
+        "missing_edge_count": 0,
+        "missing_edges": [],
+        "is_clique": true,
+        "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+      },
+      "maximum_verified_solver_clique_size": 20,
+      "command_count": 21,
+      "unclosed_receipts": [],
+      "last_recorded_command_end_utc": "2026-12-07T16:26:51.919491+00:00",
+      "elapsed_until_last_command_seconds": 3581.355356693268,
+      "timed_out_command_count": 1,
+      "controller_infrastructure_error_commands": [],
+      "review_json": {
+        "path": "evidence/reviews/screen01_review.json",
+        "sha256": "d21ad13590ed3d4a7f96a878c9a2b1557bf8de054ba8b6e77cc862d87ef8ef24"
+      },
+      "review_markdown": {
+        "path": "evidence/reviews/screen01_review.md",
+        "sha256": "d94d24b0908dbe7d109eb74718e77d616a0d0e5813075eddd4998a9fd50887f0"
+      },
+      "scan": {
+        "path": "evidence/screen01_AUDIT_SCAN.json",
+        "sha256": "a1a116528bccfaf4b738742abff939353219211423773e38ab8095b60cd60fef"
+      },
+      "seal": {
+        "path": "attempts/screen01/SEAL.json",
+        "sha256": "1e6586e43b5d85a51b0f8c3510b62da74c99727ac05f1ba7e3951b01d60c7aac"
+      },
+      "final_solver_message": {
+        "path": "attempts/screen01/FINAL_MESSAGE.md",
+        "sha256": "c82e3e4f90cb04f5d5dc1914876874e0b814a5773a261f828c94e8b89c0501e4"
+      }
+    },
+    {
+      "attempt_id": "screen02",
+      "configuration": {
+        "attempt_id": "screen02",
+        "backend_identity_verified": false,
+        "budget_seconds": 3600,
+        "cpus": [
+          2,
+          3
+        ],
+        "deadline_epoch": 1796660830.6017854,
+        "deadline_utc": "2026-12-07T16:27:10.601785+00:00",
+        "fork_turns": "none",
+        "freeze_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+        "numeric_token_cap": null,
+        "requested_model": "inherited parent deployment",
+        "requested_reasoning_effort": "inherited parent setting",
+        "sealed_utc": "2026-12-07T16:26:25.902903+00:00",
+        "started_epoch": 1796657230.6017854,
+        "started_utc": "2026-12-07T15:27:10.601785+00:00",
+        "status": "sealed",
+        "task_id": "brix-explicit-graph-clique32-v1.0"
+      },
+      "verdict": "failure",
+      "countable_as_mathematical_failure": true,
+      "final_answer": {
+        "success": false,
+        "reason": "too_few_vertices",
+        "size": 21,
+        "required_size": 32,
+        "checked_pairs": 210,
+        "missing_edge_count": 0,
+        "missing_edges": [],
+        "is_clique": true,
+        "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+      },
+      "maximum_verified_solver_clique_size": 21,
+      "command_count": 21,
+      "unclosed_receipts": [],
+      "last_recorded_command_end_utc": "2026-12-07T16:26:25.618124+00:00",
+      "elapsed_until_last_command_seconds": 3555.0163385868073,
+      "timed_out_command_count": 0,
+      "controller_infrastructure_error_commands": [],
+      "review_json": {
+        "path": "evidence/reviews/screen02_review.json",
+        "sha256": "8f7aabc7b9cfc238486cd33554ea06ae0f2b2310c62c42b2a570564823dda0d8"
+      },
+      "review_markdown": {
+        "path": "evidence/reviews/screen02_review.md",
+        "sha256": "461c3317099f72b05e9d34fd0e1e2ae9a98cc062f8bedf466ab9fe616ac9bf28"
+      },
+      "scan": {
+        "path": "evidence/screen02_AUDIT_SCAN.json",
+        "sha256": "13253d755ce262df85dee0f25702e7fe626d890c0940226761ef6f77d2bd5cd8"
+      },
+      "seal": {
+        "path": "attempts/screen02/SEAL.json",
+        "sha256": "8e288b1021503a32190b0abdc2961e3a2a47b6f1194ab56a6572063746754947"
+      },
+      "final_solver_message": {
+        "path": "attempts/screen02/FINAL_MESSAGE.md",
+        "sha256": "f60531a616fe9d2762ceddaa4fea17396326fa024168319b563dbd5af61c079c"
+      }
+    },
+    {
+      "attempt_id": "screen03",
+      "configuration": {
+        "attempt_id": "screen03",
+        "backend_identity_verified": false,
+        "budget_seconds": 3600,
+        "cpus": [
+          4,
+          5
+        ],
+        "deadline_epoch": 1796660830.643979,
+        "deadline_utc": "2026-12-07T16:27:10.643979+00:00",
+        "fork_turns": "none",
+        "freeze_sha256": "3e54de2dfe8ee596934e712c72fb1898b7c0a072728e5b63f41628051269f31b",
+        "numeric_token_cap": null,
+        "requested_model": "inherited parent deployment",
+        "requested_reasoning_effort": "inherited parent setting",
+        "sealed_utc": "2026-12-07T16:26:57.720392+00:00",
+        "started_epoch": 1796657230.643979,
+        "started_utc": "2026-12-07T15:27:10.643979+00:00",
+        "status": "sealed",
+        "task_id": "brix-explicit-graph-clique32-v1.0"
+      },
+      "verdict": "failure",
+      "countable_as_mathematical_failure": true,
+      "final_answer": {
+        "success": false,
+        "reason": "too_few_vertices",
+        "size": 21,
+        "required_size": 32,
+        "checked_pairs": 210,
+        "missing_edge_count": 0,
+        "missing_edges": [],
+        "is_clique": true,
+        "graph_sha256": "3e2d2333640584ed402b7ce055e1fa93468734a7c9714788f1835fcf686b4d66"
+      },
+      "maximum_verified_solver_clique_size": 21,
+      "command_count": 19,
+      "unclosed_receipts": [],
+      "last_recorded_command_end_utc": "2026-12-07T16:26:54.877777+00:00",
+      "elapsed_until_last_command_seconds": 3584.2337980270386,
+      "timed_out_command_count": 0,
+      "controller_infrastructure_error_commands": [],
+      "review_json": {
+        "path": "evidence/reviews/screen03_review.json",
+        "sha256": "c47264407c6c0b16f11bb6d27a4682af2b0e9f3cc760ddaebdeaa4f06d1a9480"
+      },
+      "review_markdown": {
+        "path": "evidence/reviews/screen03_review.md",
+        "sha256": "eb1c5a6602fcd32b63615cefde28838bd13641834b347e1a1b4fea7c6156aa7c"
+      },
+      "scan": {
+        "path": "evidence/screen03_AUDIT_SCAN.json",
+        "sha256": "bcea189de210bd822ef63a336d802d035c7c09fb306a432168cac199ad46f447"
+      },
+      "seal": {
+        "path": "attempts/screen03/SEAL.json",
+        "sha256": "52ce538553076f1b4c4dc2e4f634342f0cf95d8c293e4c1199805454a5467a63"
+      },
+      "final_solver_message": {
+        "path": "attempts/screen03/FINAL_MESSAGE.md",
+        "sha256": "058ad55303571a71de856c225bac376a4bcb740692cec7288d7fc8ff18d98491"
+      }
+    }
+  ],
+  "infrastructure_errors_counted_as_mathematical_failures": 0,
+  "controls_or_reviews_counted_as_solver_attempts": 0,
+  "original_budget_seconds_per_attempt": 3600,
+  "model_setting": "inherited parent deployment",
+  "reasoning_setting": "inherited parent setting",
+  "backend_identity_independently_attested": false,
+  "numeric_token_cap": null,
+  "cpu_assignment": "two distinct logical CPU IDs per command sandbox; host and RAM shared",
+  "reference_source": "one randomly generated graph with retained planted witness; not public-input recovery",
+  "qualification_scope": "the three recorded completed fresh-context attempts on this same frozen instance and original elapsed budgets",
+  "official_customer_harness_certified": false,
+  "formal_customer_pass_at_3": null,
+  "record_limitations": [
+    "screen01 text report refresh failed after answer/checker/structured result were saved; stale ongoing text and empty run_summary.txt are preserved, explained in the final solver message and independent review.",
+    "screen01 reports an outer command rejected after its original deadline; no separate durable outer-call rejection receipt was exported. No admitted recorded command started after the deadline.",
+    "Model API traces, backend identity and full tool-domain isolation are not independently attested.",
+    "The observed failures are not a universal hardness proof, client acceptance, or Ramsey-number difficulty equivalence."
+  ]
+}

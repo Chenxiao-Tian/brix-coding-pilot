@@ -1,0 +1,33 @@
+DENSE id=1 K=24 missing=21 t=0 steps=0
+DENSE id=1 K=24 missing=20 t=0 steps=2
+DENSE id=0 K=26 missing=29 t=0 steps=0
+DENSE id=0 K=26 missing=28 t=0 steps=22
+DENSE id=1 K=24 missing=19 t=0 steps=6
+DENSE id=0 K=26 missing=27 t=0 steps=46
+DENSE id=1 K=24 missing=18 t=0 steps=7
+DENSE id=0 K=26 missing=26 t=0 steps=49
+DENSE id=1 K=24 missing=17 t=0 steps=30
+DENSE id=0 K=26 missing=25 t=0 steps=50
+DENSE id=1 K=24 missing=16 t=0 steps=39
+DENSE id=0 K=26 missing=24 t=0 steps=53
+DENSE id=1 K=24 missing=15 t=0 steps=43
+DENSE id=0 K=26 missing=23 t=0 steps=63
+DENSE id=0 K=26 missing=22 t=0 steps=64
+DENSE id=0 K=26 missing=21 t=0 steps=88
+DENSE id=0 K=26 missing=20 t=0 steps=90
+DENSE id=0 K=26 missing=19 t=0 steps=91
+DENSE id=0 K=26 missing=18 t=0 steps=92
+DENSE id=0 K=26 missing=17 t=0 steps=95
+DENSE id=0 K=26 missing=16 t=0 steps=96
+DENSE id=1 K=24 missing=14 t=0 steps=10085
+DENSE id=1 K=24 missing=12 t=0 steps=10099
+DENSE id=1 K=24 missing=11 t=0 steps=11194
+DENSE id=1 K=24 missing=10 t=2 steps=631905
+DENSE id=0 K=26 missing=15 t=8 steps=2701012
+DENSE id=1 K=24 missing=9 t=11 steps=3256982
+TABU t=16 id=0 K=26 step=5000000 miss=31 best=15 clique=17
+TABU t=17 id=1 K=24 step=5000000 miss=24 best=9 clique=18
+TABU t=34 id=0 K=26 step=10000000 miss=25 best=15 clique=17
+TABU t=36 id=1 K=24 step=10000000 miss=21 best=9 clique=18
+TABU DONE id=TABU DONE id=0 K=26 steps=11605159 best_missing=15
+1 K=24 steps=11028398 best_missing=9

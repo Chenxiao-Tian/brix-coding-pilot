@@ -1,0 +1,43 @@
+{
+  "audited_at_utc": "2026-12-07T16:37:31.338031+00:00",
+  "freeze_sha256": "13e3b6671d0829fe247172d9df9774fbefc0bc950e949e9aa2ee4ab1b994e8b7",
+  "frozen_file_count": 134,
+  "frozen_mismatches": [],
+  "attempts": [
+    {
+      "attempt_id": "screen01",
+      "command_count": 28,
+      "completed_command_count": 28,
+      "timed_out_commands": 2,
+      "seal_present": true,
+      "sealed_content_mismatches": [],
+      "issues": [],
+      "start_utc": "2026-12-07T15:28:15.266343+00:00",
+      "original_deadline_utc": "2026-12-07T16:28:15.266339+00:00"
+    },
+    {
+      "attempt_id": "screen02",
+      "command_count": 25,
+      "completed_command_count": 25,
+      "timed_out_commands": 0,
+      "seal_present": true,
+      "sealed_content_mismatches": [],
+      "issues": [],
+      "start_utc": "2026-12-07T15:28:49.216081+00:00",
+      "original_deadline_utc": "2026-12-07T16:28:49.216077+00:00"
+    },
+    {
+      "attempt_id": "screen03",
+      "command_count": 23,
+      "completed_command_count": 23,
+      "timed_out_commands": 0,
+      "seal_present": true,
+      "sealed_content_mismatches": [],
+      "issues": [],
+      "start_utc": "2026-12-07T15:28:59.874557+00:00",
+      "original_deadline_utc": "2026-12-07T16:28:59.874550+00:00"
+    }
+  ],
+  "not_a_mathematical_verdict": true,
+  "model_attempts_created": 0
+}

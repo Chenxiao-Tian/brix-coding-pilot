@@ -1,0 +1,2 @@
+No qualifying 32-vertex clique was found. The saved clique is verified partial progress.
+Final verified size: 21 missing edges: 0

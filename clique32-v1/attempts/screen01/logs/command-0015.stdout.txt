@@ -1,0 +1,10 @@
+AVX512 enabled
+SIM 1 n 2035 lambda 0.642859 peak128 7 peak29 3
+SIM 1277 n 2056 lambda 0.639568 peak128 3 peak29 1
+SIM 1278 n 2108 lambda 0.63163 peak128 10 peak29 4
+SIM 1279 n 2030 lambda 0.64365 peak128 11 peak29 4
+SIMDONE total 1279 >=17 144 >=22 112 iterations 25580
+SIM 4279 n 1037 lambda 0.869498 peak128 6 peak29 2
+SIM 4280 n 1069 lambda 0.856385 peak128 25 peak29 19
+SIM 4281 n 1009 lambda 0.88148 peak128 9 peak29 6
+SIMDONE total 4281 >=17 1128 >=22 859 iterations 85620
