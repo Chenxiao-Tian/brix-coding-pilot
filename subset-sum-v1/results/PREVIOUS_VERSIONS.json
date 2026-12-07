@@ -1,0 +1,68 @@
+{
+  "kind": "separate_prior_versions_not_pooled_with_current_attempts",
+  "versions": [
+    {
+      "label": "datafusion",
+      "task_id": "brix-datafusion-output-lifecycle-v1.0",
+      "actual_attempts": 1,
+      "recorded_mathematical_api_successes": 1,
+      "recorded_mathematical_failures": 0,
+      "three_failure_qualification": false,
+      "adjudication_sha256": "a3a3bd4e4c2771e0483886f27c118fcb9fb34822975f959a468cf3ae582bffe0",
+      "note": "One valid success was sufficient to disqualify this version; the remaining two were not launched."
+    },
+    {
+      "label": "exact_roots",
+      "task_id": "brix-sympy-exact-roots-v1.0",
+      "actual_attempts": 3,
+      "recorded_mathematical_api_successes": 1,
+      "recorded_mathematical_failures": 2,
+      "three_failure_qualification": false,
+      "adjudication_sha256": "6277b1460d45992995a56252d850addf781b577522f1645438a78881b0207da5",
+      "note": "Two exact-root contract failures and one valid success; failures remain confined to this version."
+    },
+    {
+      "label": "drat_lrat",
+      "task_id": "brix-drat-lrat-kernel-v1.0",
+      "actual_attempts": 3,
+      "recorded_mathematical_api_successes": 3,
+      "recorded_mathematical_failures": 0,
+      "three_failure_qualification": false,
+      "adjudication_sha256": "a6bef353bbce1d829318832a6688316a1e440aa499aa87c0291ada06fcfcfd0d",
+      "note": "All three passed the fixed proof-checking contract; not a computation of Ramsey R(5,5)."
+    },
+    {
+      "label": "polynomial_kernels",
+      "task_id": "brix-sympy-polynomial-kernels-v1.0",
+      "actual_attempts": 3,
+      "recorded_mathematical_api_successes": 3,
+      "recorded_mathematical_failures": 0,
+      "three_failure_qualification": false,
+      "adjudication_sha256": "226c23dcc4f93ac05f4db29a8174c32518e2b285bc7d3a46fc28a74afa08d87f",
+      "note": "All three passed 209 frozen named functions."
+    },
+    {
+      "label": "numberfield_kernels",
+      "task_id": "brix-sympy-exact-algebra-and-numberfields-v1.0",
+      "actual_attempts": 3,
+      "recorded_mathematical_api_successes": 3,
+      "recorded_mathematical_failures": 0,
+      "three_failure_qualification": false,
+      "adjudication_sha256": "f9d263ac08612d3ef916d59e13fb97ed478385dad59c7bd533b96b908ec4afa1",
+      "note": "All three passed 334 mathematical/API functions; screen03 retains an explicit procedural qualification."
+    },
+    {
+      "label": "certified_integer_factorization",
+      "task_id": "brix-certified-integer-factorization-v1.0",
+      "actual_attempts": 3,
+      "recorded_mathematical_api_successes": 0,
+      "recorded_mathematical_failures": 3,
+      "unresolved_attempts": 0,
+      "three_failure_qualification": true,
+      "adjudication_sha256": "3d78b7d075bf6b6ba7f9089d83b461b36288a2aabdf01d17aeaabda1934ec1d9",
+      "public_url": "https://github.com/Chenxiao-Tian/brix-coding-pilot/tree/main/factorization-v1",
+      "note": "A separate mathematical task. screen01 and screen03 resumed after platform generation interruptions in their same contexts, under unchanged original clocks. Errors/resumes were not counted as failures/new attempts; final independent reviews established3completed failures."
+    }
+  ],
+  "source_prior_index_sha256": "73403e1d47b74b90c4be18f1f149ef3ff230e2bd9c4c3bca09a675548d49a22e"
+}

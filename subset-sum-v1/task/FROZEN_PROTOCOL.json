@@ -1,0 +1,33 @@
+{
+  "actual_stdout_stderr_recorded": true,
+  "allowed_write_paths": [
+    "answer.json",
+    "SUBMISSION.md",
+    "solution/**"
+  ],
+  "answer_format_issues_require_review": true,
+  "any_valid_subset_accepted": true,
+  "any_valid_success_disqualifies_three_failure_qualification": true,
+  "exact_original_deadline_enforced_in_command_launcher": true,
+  "fork_turns": "none",
+  "formal_customer_runner_verified": false,
+  "initial_context_has_no_inherited_history": true,
+  "mathematical_success": "Exactly 256 distinct indices in 1..512 whose public weights sum exactly to target.",
+  "model_api_wide_isolation_attested": false,
+  "original_elapsed_clock_never_reset": true,
+  "per_command_default_seconds": 300,
+  "per_command_max_seconds": 900,
+  "preflight_outside_solver_clock": true,
+  "provided_sympy_source_read_only": true,
+  "read_other_attempts_or_private_reference": false,
+  "requested_model": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "source_before_after_manifests_recorded": true,
+  "source_manifests_are_atomic": false,
+  "strict_numerical_token_cap": null,
+  "task_id": "brix-fixed-cardinality-subset-sum-v1.0",
+  "three_attempts_same_instance_and_contract": true,
+  "unexecuted_general_algorithm_alone_is_solution": false,
+  "unstable_seal_or_infrastructure_error_requires_review": true,
+  "wall_budget_seconds": 3600
+}

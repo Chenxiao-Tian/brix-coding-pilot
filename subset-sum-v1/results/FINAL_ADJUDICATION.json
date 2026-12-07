@@ -1,0 +1,295 @@
+{
+  "schema_version": "completed-subsetsum-adjudication-1.0",
+  "task_id": "brix-fixed-cardinality-subset-sum-v1.0",
+  "review_status": "complete",
+  "completed_at_utc": "2026-12-07T10:24:42.041085+00:00",
+  "freeze": {
+    "path": "FREEZE.json",
+    "sha256": "09376d3817d4507f9dd6d480f6e9ada7c7b60b84736caaa5db1da7b7ad8d3f0e"
+  },
+  "public_instance": {
+    "path": "candidate/instance.json",
+    "sha256": "b9d5706fabdaade97fe389f8c15e81c796803c44ad60367022856584f35c3d08"
+  },
+  "public_acceptance": "Any explicitly specified 256 distinct indices in 1..512 whose public weights sum exactly to the published target.",
+  "actual_independent_solver_attempts": 3,
+  "mathematical_success_count": 0,
+  "mathematical_failure_count": 3,
+  "unresolved_attempt_count": 0,
+  "three_failure_qualification": true,
+  "qualification_scope": "The observed same-instance attempts under their recorded original 3600-second elapsed budgets and requested configuration.",
+  "infrastructure_errors_counted_as_failures": 0,
+  "controls_and_reviews_counted_as_attempts": 0,
+  "resumptions_counted_as_new_attempts": 0,
+  "any_success_disqualifies": true,
+  "formal_brix_pass_at_3": null,
+  "formal_customer_runner_verified": false,
+  "formal_customer_acceptance": "not_verified",
+  "model_api_wide_isolation_attested": false,
+  "three_uninterrupted_api_runs_claimed": false,
+  "parent_continued_solver_search_after_deadline": false,
+  "reference_witness_published_in_this_record": false,
+  "attempts": [
+    {
+      "attempt_id": "screen01",
+      "solver_task": "/root/subsetsum_screen01",
+      "reviewer_task": "/root/audit_subsetsum_screen01",
+      "original_configuration_and_clock": {
+        "attempt_id": "screen01",
+        "agent_task_name": "/root/subsetsum_screen01",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning_effort": "max",
+        "fork_turns": "none",
+        "started_at_utc": "2026-12-07T09:02:20.966327+00:00",
+        "deadline_at_utc": "2026-12-07T10:02:20.966327+00:00",
+        "budget_seconds": 3600,
+        "strict_numerical_token_cap": null,
+        "status": "registered_for_dispatch",
+        "dispatch_prompt_sha256": "028d2e175fdecb074c7fcf0d1260283379f86f675a15a15c17e2cfc55bfc4fd3"
+      },
+      "verdict": "failure",
+      "failure_count_contribution": 1,
+      "completed_solver_attempt": true,
+      "unresolved_infrastructure": false,
+      "review_completed_at_utc": "2026-12-07T10:13:12.577289+00:00",
+      "review": {
+        "path": "adjudication/screen01_review.json",
+        "sha256": "2f45df4dba8c34b94d7fd90ae183804b2b3ce6229ae8145453830836ee4a3a6d"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen01_review.md",
+        "sha256": "b5f76c500d4a633f2684fac4dc6701863eecb432ab28048ee1efb85661828211"
+      },
+      "seal_record": {
+        "path": "submissions/screen01/seal_record.json",
+        "sha256": "7a0f8ef4b4919a2283967a3b2488dc280f67356733e5210067474777cae0301d"
+      },
+      "submitted_file_manifest": {
+        "path": "submissions/screen01/submitted_file_hashes.json",
+        "sha256": "2fec9a0274dfd376db2ff50dc9a5dd49b1876265feef4b9f7972adf6d075754e"
+      },
+      "completed_evaluation": {
+        "path": "evaluations/screen01/result.json",
+        "sha256": "bab3c19f7413cc8ba5d625c93a6ac673f7dc21fbcbcfc6321960a01235aca6ea"
+      },
+      "actual_final_message": {
+        "path": "evidence/screen01_final_message.md",
+        "sha256": "6c701630d900151c376c023bc3db235d07e92dfa2fe2fc28c7d22c5a458e32ed"
+      },
+      "raw_evaluator_verdict": "no_solution_found_pending_review",
+      "raw_worker_status": "no_valid_subset_in_parsed_answer",
+      "evaluator_issues": [],
+      "stable_seal": true,
+      "seal_trigger": "deadline",
+      "seal_issues": [],
+      "registered_solver_processes_started": 162,
+      "registered_solver_receipts_total": 162,
+      "first_process_started_at_utc": "2026-12-07T09:02:34.608386+00:00",
+      "last_process_ended_at_utc": "2026-12-07T10:02:13.130414+00:00",
+      "command_evidence_identity_issues": [],
+      "platform_interruption_observed_by_parent": false,
+      "original_clock_extended": false
+    },
+    {
+      "attempt_id": "screen02",
+      "solver_task": "/root/subsetsum_screen02",
+      "reviewer_task": "/root/audit_subsetsum_screen02",
+      "original_configuration_and_clock": {
+        "attempt_id": "screen02",
+        "agent_task_name": "/root/subsetsum_screen02",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning_effort": "max",
+        "fork_turns": "none",
+        "started_at_utc": "2026-12-07T09:02:34.050997+00:00",
+        "deadline_at_utc": "2026-12-07T10:02:34.050997+00:00",
+        "budget_seconds": 3600,
+        "strict_numerical_token_cap": null,
+        "status": "registered_for_dispatch",
+        "dispatch_prompt_sha256": "4f5be47a5fb57b68897dbaba58d791f0af880bc3b437ea8f407a3f6674a67480"
+      },
+      "verdict": "failure",
+      "failure_count_contribution": 1,
+      "completed_solver_attempt": true,
+      "unresolved_infrastructure": false,
+      "review_completed_at_utc": "2026-12-07T10:15:35.262990+00:00",
+      "review": {
+        "path": "adjudication/screen02_review.json",
+        "sha256": "4a6453d88651e56bdcfa6816a40bd0a57505355612a88256a1b542964c8d6d5f"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen02_review.md",
+        "sha256": "faca6949ee603db80b2e4a2f01489648a07ee8da8eef34f7a67c6ed43951498e"
+      },
+      "seal_record": {
+        "path": "submissions/screen02/seal_record.json",
+        "sha256": "91279180fb48afcfecb662ea41427e71141b7b18eebf23b419cf6ad9c545ee44"
+      },
+      "submitted_file_manifest": {
+        "path": "submissions/screen02/submitted_file_hashes.json",
+        "sha256": "822bf3df3ec556dad394511e654ece30d27e01bccb44b1790bb66dc43ff0b5b9"
+      },
+      "completed_evaluation": {
+        "path": "evaluations/screen02/result.json",
+        "sha256": "5562fd16ce93671a1d5964a6376ba6af97b183d845c0c954daf5ddd38ebc61e9"
+      },
+      "actual_final_message": {
+        "path": "evidence/screen02_final_message.md",
+        "sha256": "3e8602e94b8501250416f5ab7624c95ef4175ca506f924a894ddc4f52920a048"
+      },
+      "raw_evaluator_verdict": "no_solution_found_pending_review",
+      "raw_worker_status": "no_valid_subset_in_parsed_answer",
+      "evaluator_issues": [],
+      "stable_seal": true,
+      "seal_trigger": "deadline",
+      "seal_issues": [
+        "command_completion_unresolved_at_seal"
+      ],
+      "registered_solver_processes_started": 82,
+      "registered_solver_receipts_total": 82,
+      "first_process_started_at_utc": "2026-12-07T09:02:49.003400+00:00",
+      "last_process_ended_at_utc": "2026-12-07T10:02:32.358374+00:00",
+      "command_evidence_identity_issues": [
+        "1796636763259998662-49f6f7bf.json:stdout_hash_not_recorded_in_original_receipt",
+        "1796636763259998662-49f6f7bf.json:stderr_hash_not_recorded_in_original_receipt",
+        "1796636763259998662-49f6f7bf.json:start_manifest_hash_not_recorded_in_original_receipt",
+        "1796636763259998662-49f6f7bf.json:missing_end_source_manifest",
+        "1796636763259998662-49f6f7bf.json:receipt_not_complete"
+      ],
+      "platform_interruption_observed_by_parent": false,
+      "original_clock_extended": false
+    },
+    {
+      "attempt_id": "screen03",
+      "solver_task": "/root/subsetsum_screen03",
+      "reviewer_task": "/root/audit_subsetsum_screen03",
+      "original_configuration_and_clock": {
+        "attempt_id": "screen03",
+        "agent_task_name": "/root/subsetsum_screen03",
+        "requested_model": "gpt-6.2-astra",
+        "requested_reasoning_effort": "max",
+        "fork_turns": "none",
+        "started_at_utc": "2026-12-07T09:02:46.803185+00:00",
+        "deadline_at_utc": "2026-12-07T10:02:46.803185+00:00",
+        "budget_seconds": 3600,
+        "strict_numerical_token_cap": null,
+        "status": "registered_for_dispatch",
+        "dispatch_prompt_sha256": "26877e46aea4f1b197d16f052d1155664824cb7597de7ba8484faddb99c76b15"
+      },
+      "verdict": "failure",
+      "failure_count_contribution": 1,
+      "completed_solver_attempt": true,
+      "unresolved_infrastructure": false,
+      "review_completed_at_utc": "2026-12-07T10:16:49.572897+00:00",
+      "review": {
+        "path": "adjudication/screen03_review.json",
+        "sha256": "800456b16fe6b364ca4bd52a061777f405c4abb086cef6368b80f4e34c7b2787"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen03_review.md",
+        "sha256": "6ef363fac4e1c8af9935aeb4e2bbdfa878740ae9b8b31f29f25eb8ebcafcbb38"
+      },
+      "seal_record": {
+        "path": "submissions/screen03/seal_record.json",
+        "sha256": "c1f172ca504ba177f1d5add077a95b996124310545c0fee1f25d6913a1674631"
+      },
+      "submitted_file_manifest": {
+        "path": "submissions/screen03/submitted_file_hashes.json",
+        "sha256": "06f084bbb29cf80b4d600c802353c0be808c10f01719be66db3c9d9103c15860"
+      },
+      "completed_evaluation": {
+        "path": "evaluations/screen03/result.json",
+        "sha256": "063b784682efc16f7c6a8d3496deb5c36e9b05ecb7b68d634cc67a6e1f3a8454"
+      },
+      "actual_final_message": {
+        "path": "evidence/screen03_final_message.md",
+        "sha256": "f30c08d4453f0d8361a74cdddacdeddd2315aebb8f763caf87cffc8f942eb8b4"
+      },
+      "raw_evaluator_verdict": "no_solution_found_pending_review",
+      "raw_worker_status": "no_valid_subset_in_parsed_answer",
+      "evaluator_issues": [],
+      "stable_seal": true,
+      "seal_trigger": "deadline",
+      "seal_issues": [],
+      "registered_solver_processes_started": 71,
+      "registered_solver_receipts_total": 71,
+      "first_process_started_at_utc": "2026-12-07T09:03:02.608359+00:00",
+      "last_process_ended_at_utc": "2026-12-07T10:02:38.714841+00:00",
+      "command_evidence_identity_issues": [],
+      "platform_interruption_observed_by_parent": false,
+      "original_clock_extended": false
+    }
+  ],
+  "actual_solver_dispatches": {
+    "path": "evidence/actual_dispatch_records.json",
+    "sha256": "44d951d386860379544d40d607bcd1c27d1c7f0e8b9259b7401d5dbe76e7f421"
+  },
+  "actual_review_dispatches": {
+    "path": "evidence/independent_review_dispatches.json",
+    "sha256": "36353c12f9eff0bf8ef1fb2056f40167ee952b8276cc1ec93490acac3546995f"
+  },
+  "solver_completion_notifications": {
+    "path": "evidence/solver_completion_records.json",
+    "sha256": "5e4a4a5b2c7b5a2e05df2877ba083fbdc29e91aa1f34505b2c9f38f17068facd"
+  },
+  "prior_version_history": {
+    "path": "evidence/prior_versions/index.json",
+    "sha256": "2c294b008a099a0ab21271a867feca95c6a56a2f876fab9c2df53c952e7d7bac"
+  },
+  "neutral_clock_reminders": [
+    {
+      "path": "evidence/twenty_minute_reminders.json",
+      "sha256": "2862771a3637bb0cf9b5338c0b14ec6683040cc1990fb60cb8b8bc039c8ce116"
+    },
+    {
+      "path": "evidence/five_minute_reminders.json",
+      "sha256": "53a8f9f563d3cff8daca071770e86061b1e1a4c1ff4c3065faf5622d0c55d2b2"
+    }
+  ],
+  "original_registration": {
+    "path": "screens/attempts.json",
+    "sha256": "ff18e0472a1a3e8bf277c3f94a3ab132eef6b479a0ab1e14b5ab720d0b9a356b"
+  },
+  "registration_status_note": "Historical registration statuses are preserved; the completed independent reviews and final counts are supplied by this adjudication.",
+  "command_evidence_index": {
+    "path": "adjudication/COMMAND_EVIDENCE_INDEX.json",
+    "sha256": "f57b299af57902917cc010af0d601525858e1b58c67f22cd567c74f1d01e249f"
+  },
+  "pre_freeze_lifecycle_review": {
+    "path": "adjudication/lifecycle_review.json",
+    "sha256": "1f767fef2e016599341d29ed52e2711f80344c3c825a6a6828a1f286fb77733e"
+  },
+  "reference_verification": {
+    "path": "reference/verification.json",
+    "sha256": "992b0156da782c9b1be5d3872f2c337be3b8079c4b27c8d73b79052f2028dede"
+  },
+  "common_qualifications": [
+    "Three distinct fresh contexts were dispatched on the same frozen instance. No cross-version aggregation is used.",
+    "A failure means no correct explicitly computed subset was found in the completed sealed work and reviewed answer representations; it is not an impossibility proof.",
+    "Reference generation, calibration, grader replays and independent reviews create zero solver attempts. Every valid success is preserved.",
+    "Requested gpt-6.2-astra/max and fork_turns=none are parent dispatch records, not an independently exported serving attestation or complete model API transcript.",
+    "Isolation and stream recording concern observed command processes. Full model-API-wide isolation and a formal customer runner are not attested.",
+    "Before/after mutable-file hashes are observations, not atomic records of every byte read. Historical source bytes for every intermediate revision are not separately archived.",
+    "The original deadline limits command execution with operating-system scheduling latency; the controller does not provide an atomic real-time model-API cutoff.",
+    "The three solver contexts ran concurrently in the observed host environment; no dedicated per-solver CPU or memory allocation is claimed.",
+    "The reference subset was retained during construction, not independently recovered from the public target. Its exact correctness does not prove uniqueness or computational hardness.",
+    "The public protocol identifies the three-failure qualification goal; the trial is not blinded. Solver instructions positively require finding a correct answer.",
+    "The result is limited to this instance and budget; no difficulty equivalence to Ramsey-number computation, general lower bound or universal model failure is claimed.",
+    "Screen02 retains one incomplete receipt for an early deliberately canceled width23 command. The solver reported Ctrl-C and session exit130; a precise original UTC child-termination time is not independently established. The independent review considers the subsequent completed runs, explicit finalization and stable sealed mathematical output while preserving this recording gap."
+  ],
+  "screen02_cancellation_record_gap": {
+    "raw_receipt_remains_incomplete": true,
+    "receipt_path": "capsule/command_logs/screen02/1796636763259998662-49f6f7bf.json",
+    "original_solver_reported_interrupt": "Ctrl-C through write_stdin session64108, exit130, chunkb58a61",
+    "original_utc_child_completion_time_independently_known": false,
+    "original_receipt_or_seal_issue_rewritten": false,
+    "clarification": {
+      "path": "evidence/screen02_command_cancellation_clarification.json",
+      "sha256": "59603e70054e6d5ab2b25272408e9f28ea910c6998ac17c8beb1301dc6c75fe1"
+    },
+    "solver_account": {
+      "path": "evidence/screen02_post_run_clarification.md",
+      "sha256": "7148c72d35eb3491b3a594c30a9e1ad2de2c226e0ed9e12fd2bfa111f651bc30"
+    },
+    "classification_source": "The independent screen02 review determines the overall completed-attempt verdict; the stale receipt is never itself a mathematical failure."
+  }
+}

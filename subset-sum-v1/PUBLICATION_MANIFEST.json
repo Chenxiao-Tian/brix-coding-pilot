@@ -1,0 +1,82 @@
+{
+  "task_id": "brix-fixed-cardinality-subset-sum-v1.0",
+  "scope": "Answer-free subset-sum-v1 publication; this manifest excludes itself.",
+  "reference_witness_included": false,
+  "canonical_archive_unchanged": true,
+  "public_reading_copies_of_task": [
+    "task/TASK.md",
+    "task/instance.json",
+    "task/check_answer.py",
+    "task/FROZEN_PROTOCOL.json"
+  ],
+  "publication_adaptations": {
+    "LESSONS_CN.md": "Adapted from pretrial lessons, retaining original in full review kit and adding completed results, explicit screen02 exception and path clarification.",
+    "RUNNING_CANDIDATE.md": "Expanded publication runbook with platform prerequisites and a mode-only erratum; not byte-identical to the original archive entry."
+  },
+  "files": {
+    "LESSONS_CN.md": {
+      "sha256": "829cc850fa870442193553aca2c8ba83e285de9aeea621af50826e8828bff441",
+      "bytes": 6386
+    },
+    "README.md": {
+      "sha256": "dc664fcfaa27513a1817c7483e0e7dd0a95d6f79b1cff955bc708ee1beca6b5c",
+      "bytes": 4799
+    },
+    "RESULTS_CN.md": {
+      "sha256": "844054ada41ade7a8c1e63a2f97ca76e880e5c1d0736670cbdf6a57228f1f096",
+      "bytes": 15560
+    },
+    "RUNNING_CANDIDATE.md": {
+      "sha256": "a1b935bd0dc9c2315ee9301b4268919cc2be7f3faa890709c27be2b56c0ed6cb",
+      "bytes": 2392
+    },
+    "STATUS.json": {
+      "sha256": "405d6c35173efc5fafae8fa07255a3280c4439cca14b304233a6f6bb2462b0b0",
+      "bytes": 5529
+    },
+    "TASK_CN.md": {
+      "sha256": "00110e611727dbd72d4329e31234ca6d02115725e1f36896c77ab8f6255c154d",
+      "bytes": 2600
+    },
+    "downloads/Brix_Fixed_Cardinality_Subset_Sum_Candidate_v1_0_20261207.zip": {
+      "sha256": "9ea0a8dfe8e86ec667a941326893e15d982d841c1d5af58e20db284920f65c69",
+      "bytes": 7211841
+    },
+    "downloads/SHA256SUMS.txt": {
+      "sha256": "7a609273cc0535d224f7b9cb0158421020f9d3058fdc7903334d2345dcd144f7",
+      "bytes": 128
+    },
+    "results/CANDIDATE_ARCHIVE_ERRATUM.json": {
+      "sha256": "274783d1022b9ba06d526da3d8aeb8d2d68977c1aac7fbe1d11193af431dd40e",
+      "bytes": 885
+    },
+    "results/FINAL_ADJUDICATION.json": {
+      "sha256": "3def38bf9b21fcc4ccde360553f6c0028aa008146c2e31bcef919ea7c17bce6f",
+      "bytes": 14967
+    },
+    "results/PREVIOUS_VERSIONS.json": {
+      "sha256": "2c294b008a099a0ab21271a867feca95c6a56a2f876fab9c2df53c952e7d7bac",
+      "bytes": 3313
+    },
+    "results/REVIEW_REPORT_IDENTITIES.json": {
+      "sha256": "1424341cbc4f5a1107c591a1d09dca1aeb05cd8e3161306ac7f693135f22e10c",
+      "bytes": 1918
+    },
+    "task/FROZEN_PROTOCOL.json": {
+      "sha256": "e017910c03f253c407762275f3b5e67ff1e3ed4b6a8b09a2b3639f3a34f4ba34",
+      "bytes": 1354
+    },
+    "task/TASK.md": {
+      "sha256": "3393c73a8caea8c51698c73ba106a1f6b8afa522ac6df336ce9f999c4e753fd8",
+      "bytes": 5192
+    },
+    "task/check_answer.py": {
+      "sha256": "02869aa11382ebfe781efe733ca327a3eafa5ae8bb321f25e5bfdfdf3feb6dee",
+      "bytes": 3939
+    },
+    "task/instance.json": {
+      "sha256": "b9d5706fabdaade97fe389f8c15e81c796803c44ad60367022856584f35c3d08",
+      "bytes": 83725
+    }
+  }
+}

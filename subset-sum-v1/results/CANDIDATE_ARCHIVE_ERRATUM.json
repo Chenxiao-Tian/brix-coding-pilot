@@ -1,0 +1,15 @@
+{
+  "task_id": "brix-fixed-cardinality-subset-sum-v1.0",
+  "archive": "downloads/Brix_Fixed_Cardinality_Subset_Sum_Candidate_v1_0_20261207.zip",
+  "archive_sha256_unchanged": "9ea0a8dfe8e86ec667a941326893e15d982d841c1d5af58e20db284920f65c69",
+  "kind": "documentation_entry_mode_metadata_only",
+  "entry": "RUNNING_CANDIDATE.md",
+  "mode_declared_in_archive_manifest_octal": "0644",
+  "actual_zip_external_attr_mode_octal": "0600",
+  "entry_bytes_size_and_sha256_match_manifest": true,
+  "candidate_files_verified_with_matching_bytes_and_modes": 1665,
+  "capsule_files_verified_with_matching_bytes_and_modes": 3,
+  "task_runtime_checker_or_solver_attempt_changed": false,
+  "canonical_archive_rebuilt": false,
+  "note": "The generated explanatory Markdown has a mode-only manifest discrepancy. Frozen task/runtime files are unaffected; keep the original archive bytes and identity."
+}

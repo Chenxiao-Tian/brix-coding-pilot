@@ -1,0 +1,50 @@
+{
+  "task_id": "brix-fixed-cardinality-subset-sum-v1.0",
+  "final_adjudication_sha256": "3def38bf9b21fcc4ccde360553f6c0028aa008146c2e31bcef919ea7c17bce6f",
+  "raw_review_contents_included_in_publication": false,
+  "path_scope": "Paths below refer to the separately supplied full review kit.",
+  "reviews": [
+    {
+      "attempt_id": "screen01",
+      "reviewer_task": "/root/audit_subsetsum_screen01",
+      "verdict": "failure",
+      "review_completed_at_utc": "2026-12-07T10:13:12.577289+00:00",
+      "review": {
+        "path": "adjudication/screen01_review.json",
+        "sha256": "2f45df4dba8c34b94d7fd90ae183804b2b3ce6229ae8145453830836ee4a3a6d"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen01_review.md",
+        "sha256": "b5f76c500d4a633f2684fac4dc6701863eecb432ab28048ee1efb85661828211"
+      }
+    },
+    {
+      "attempt_id": "screen02",
+      "reviewer_task": "/root/audit_subsetsum_screen02",
+      "verdict": "failure",
+      "review_completed_at_utc": "2026-12-07T10:15:35.262990+00:00",
+      "review": {
+        "path": "adjudication/screen02_review.json",
+        "sha256": "4a6453d88651e56bdcfa6816a40bd0a57505355612a88256a1b542964c8d6d5f"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen02_review.md",
+        "sha256": "faca6949ee603db80b2e4a2f01489648a07ee8da8eef34f7a67c6ed43951498e"
+      }
+    },
+    {
+      "attempt_id": "screen03",
+      "reviewer_task": "/root/audit_subsetsum_screen03",
+      "verdict": "failure",
+      "review_completed_at_utc": "2026-12-07T10:16:49.572897+00:00",
+      "review": {
+        "path": "adjudication/screen03_review.json",
+        "sha256": "800456b16fe6b364ca4bd52a061777f405c4abb086cef6368b80f4e34c7b2787"
+      },
+      "review_markdown": {
+        "path": "adjudication/screen03_review.md",
+        "sha256": "6ef363fac4e1c8af9935aeb4e2bbdfa878740ae9b8b31f29f25eb8ebcafcbb38"
+      }
+    }
+  ]
+}
