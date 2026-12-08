@@ -1,0 +1,11 @@
+{
+  "status": "local_reference_validation_passed_harbor_pending",
+  "original_v1_instances_solved": false,
+  "revision": "v2",
+  "v1_model_results_apply": false,
+  "harbor_version": "0.28.0",
+  "formal_harbor_execution_verified": false,
+  "model_trials_completed": 0,
+  "brix_acceptance": "not_established",
+  "local_reference_checks_passed": true
+}

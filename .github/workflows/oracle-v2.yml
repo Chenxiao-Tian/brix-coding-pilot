@@ -1,0 +1,70 @@
+name: Validate revised Oracle solutions
+
+on:
+  push:
+    branches:
+      - oracle-solutions-v2-20261208
+      - main
+    paths:
+      - 'oracle-v2/**'
+      - '.github/workflows/oracle-v2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: oracle-v2-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  oracle-and-nop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      HARBOR_NO_TELEMETRY: '1'
+    steps:
+      - name: Check out the exact revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install Python 3.12
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install the fixed Harbor version
+        run: python -m pip install harbor==0.28.0
+      - name: Record runtime versions
+        run: |
+          mkdir -p oracle-v2/validation/ci
+          python --version > oracle-v2/validation/ci/python.txt
+          harbor --version > oracle-v2/validation/ci/harbor.txt
+          docker version > oracle-v2/validation/ci/docker.txt
+          python -m pip freeze > oracle-v2/validation/ci/requirements.lock.txt
+      - name: Validate task schemas
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from harbor.models.task.config import TaskConfig
+          for path in sorted(Path('oracle-v2/tasks').iterdir()):
+              config = TaskConfig.model_validate_toml((path / 'task.toml').read_text())
+              for relative in ['instruction.md', 'environment/Dockerfile', 'tests/Dockerfile', 'tests/test.sh', 'solution/solve.sh']:
+                  assert (path / relative).is_file(), (path, relative)
+              assert config.verifier.environment_mode.value == 'separate'
+              assert config.verifier.environment.network_mode.value == 'no-network'
+              print(path.name, 'valid')
+          PY
+      - name: Run genuine reference computations in Harbor
+        run: |
+          harbor run -p oracle-v2/tasks -a oracle -n 1 --jobs-dir oracle-v2/validation/harbor --job-name oracle
+          python oracle-v2/check_harbor_results.py oracle-v2/validation/harbor/oracle --expected 1 --count 3
+      - name: Reject empty submissions in Harbor
+        run: |
+          harbor run -p oracle-v2/tasks -a nop -n 1 --jobs-dir oracle-v2/validation/harbor --job-name nop
+          python oracle-v2/check_harbor_results.py oracle-v2/validation/harbor/nop --expected 0 --count 3
+      - name: Preserve exact run evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: oracle-v2-validation-${{ github.sha }}
+          path: oracle-v2/validation/
+          retention-days: 30
+          if-no-files-found: error

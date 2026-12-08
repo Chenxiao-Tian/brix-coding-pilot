@@ -1,0 +1,17 @@
+{
+  "task_id": "brix-structured-affine-minrank-128-v2.0",
+  "public_instance_sha256": "14ca6790634cc2e575e9285664475b7166582889510e9b7e3f48fdeb02054f26",
+  "common_image_dimension": 64,
+  "fixed_quotient_rank": 64,
+  "fixed_quotient_kernel_dimension": 64,
+  "linear_system_variables": 512,
+  "linear_system_raw_equations": 8192,
+  "linear_system_column_rank": 512,
+  "answer_rank_gf2": 64,
+  "elapsed_sec": 0.6350808790011797,
+  "instance_files_read": [
+    "/tmp/minrank_v2_public_only_q9jw5up9/instance.json"
+  ],
+  "private_witness_or_seed_read": false,
+  "method": "Recover W; compute Q and ker(QM0); solve A(x)|ker(QM0)=0 over GF(2)"
+}

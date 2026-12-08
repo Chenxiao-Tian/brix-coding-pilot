@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python3",
+    "solution/solve.py",
+    "--instance",
+    "public/instance.json",
+    "--output",
+    "evidence/computed_answer.json"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 4.390356602001702,
+  "peak_child_rss_kib": 174312,
+  "stdout": "Wrote 22 exact indices to evidence/computed_answer.json\n",
+  "stderr": "{\"status\":\"solved\",\"left_subsets\":4194304,\"right_subsets_visited\":3279111,\"modular_candidates\":1,\"full_sum_rejections\":0,\"algorithm_seconds\":2.20761}\n",
+  "instance_sha256": "2518274e609c68c94b3750753b125934bcda173b3f2343ab9748e2b761f53f0b"
+}

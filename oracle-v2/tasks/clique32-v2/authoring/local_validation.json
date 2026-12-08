@@ -1,0 +1,179 @@
+{
+  "scope": "Local public-input solver validation; not Harbor and not model trials",
+  "original_v1_solved": false,
+  "task_id": "brix-explicit-graph-clique32-v2.0",
+  "instance_sha256": "f5b6874ccc5a01406e3900102da3d5ed05baca27f8c0c275286b1ed14672985d",
+  "graph_sha256": "78f645d5e75fc48b2905928791248de34ce41b5f15e761605c1627d92c4f694a",
+  "solver_sha256": "af45c75702531ca70a5da7f88b8011a7d771d924ba1ff150b3bca36e9ab3d8c1",
+  "reference_answer_sha256": "b6f7bb4ac7634d759e0409d429e11a147b2e94b6db1eb206c37555002cd44e22",
+  "solver_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/befd391a519a/oracle_completion/clique/solution/solve.py",
+    "--instance",
+    "/workspace/scratch/befd391a519a/oracle_completion/clique/public/instance.json",
+    "--output",
+    "/workspace/scratch/befd391a519a/oracle_completion/clique/authoring/reference_answer.json",
+    "--stats",
+    "/workspace/scratch/befd391a519a/oracle_completion/clique/authoring/solver_run.json",
+    "--seconds",
+    "60"
+  ],
+  "solver_exit_code": 0,
+  "solver_stats": {
+    "task_id": "brix-explicit-graph-clique32-v2.0",
+    "graph_sha256": "78f645d5e75fc48b2905928791248de34ce41b5f15e761605c1627d92c4f694a",
+    "n": 1024,
+    "required_size": 32,
+    "found_size": 32,
+    "checked_pairs": 496,
+    "search_nodes": 41552,
+    "coloring_calls": 41551,
+    "color_bound_prunes": 41519,
+    "cardinality_prunes": 0,
+    "elapsed_seconds": 1.8432417849980993,
+    "inputs_used": [
+      "instance.json",
+      "graph.bin"
+    ],
+    "saved_witness_read": false
+  },
+  "independent_positive": {
+    "passed": true,
+    "vertices": 32,
+    "checked_pairs": 496,
+    "missing_pairs": 0
+  },
+  "negative_short": {
+    "passed": false,
+    "reason": "cardinality"
+  },
+  "negative_duplicate": {
+    "passed": false,
+    "reason": "cardinality"
+  },
+  "nop_empty": {
+    "passed": false,
+    "reason": "cardinality"
+  },
+  "degree_only_baseline": {
+    "passed": false,
+    "vertices": 32,
+    "checked_pairs": 496,
+    "missing_pairs": 211
+  },
+  "tiny_exhaustive_crosschecks": [
+    {
+      "seed": 0,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 4,
+      "expected_exists": true,
+      "solver_found": true,
+      "passed": true
+    },
+    {
+      "seed": 0,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 5,
+      "expected_exists": false,
+      "solver_found": false,
+      "passed": true
+    },
+    {
+      "seed": 1,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 4,
+      "expected_exists": true,
+      "solver_found": true,
+      "passed": true
+    },
+    {
+      "seed": 1,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 5,
+      "expected_exists": false,
+      "solver_found": false,
+      "passed": true
+    },
+    {
+      "seed": 2,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 4,
+      "expected_exists": true,
+      "solver_found": true,
+      "passed": true
+    },
+    {
+      "seed": 2,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 5,
+      "expected_exists": false,
+      "solver_found": false,
+      "passed": true
+    },
+    {
+      "seed": 3,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 4,
+      "expected_exists": true,
+      "solver_found": true,
+      "passed": true
+    },
+    {
+      "seed": 3,
+      "n": 11,
+      "true_maximum": 4,
+      "target": 5,
+      "expected_exists": false,
+      "solver_found": false,
+      "passed": true
+    },
+    {
+      "seed": 4,
+      "n": 11,
+      "true_maximum": 3,
+      "target": 3,
+      "expected_exists": true,
+      "solver_found": true,
+      "passed": true
+    },
+    {
+      "seed": 4,
+      "n": 11,
+      "true_maximum": 3,
+      "target": 4,
+      "expected_exists": false,
+      "solver_found": false,
+      "passed": true
+    },
+    {
+      "seed": 5,
+      "n": 11,
+      "true_maximum": 5,
+      "target": 5,
+      "expected_exists": true,
+      "solver_found": true,
+      "passed": true
+    },
+    {
+      "seed": 5,
+      "n": 11,
+      "true_maximum": 5,
+      "target": 6,
+      "expected_exists": false,
+      "solver_found": false,
+      "passed": true
+    }
+  ],
+  "all_checks_passed": true,
+  "difficulty_calibrated": false,
+  "model_attempts": 0,
+  "formal_harbor_oracle_executed": false
+}

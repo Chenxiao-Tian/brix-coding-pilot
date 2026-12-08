@@ -1,0 +1,326 @@
+{
+  "all_passed": true,
+  "case_count": 22,
+  "cases": [
+    {
+      "case": "random_0",
+      "n": 4,
+      "k": 0,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 4,
+        "right_subsets_visited": 4,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_1",
+      "n": 5,
+      "k": 1,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 4,
+        "right_subsets_visited": 1,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 0.000169816
+      }
+    },
+    {
+      "case": "random_2",
+      "n": 6,
+      "k": 2,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 8,
+        "right_subsets_visited": 8,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_3",
+      "n": 7,
+      "k": 3,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 8,
+        "right_subsets_visited": 9,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 7.313e-05
+      }
+    },
+    {
+      "case": "random_4",
+      "n": 8,
+      "k": 4,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 16,
+        "right_subsets_visited": 16,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_5",
+      "n": 9,
+      "k": 5,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 16,
+        "right_subsets_visited": 10,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 7.6245e-05
+      }
+    },
+    {
+      "case": "random_6",
+      "n": 10,
+      "k": 6,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 32,
+        "right_subsets_visited": 32,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_7",
+      "n": 11,
+      "k": 7,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 32,
+        "right_subsets_visited": 22,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 9.6886e-05
+      }
+    },
+    {
+      "case": "random_8",
+      "n": 12,
+      "k": 8,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 64,
+        "right_subsets_visited": 64,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_9",
+      "n": 4,
+      "k": 4,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 4,
+        "right_subsets_visited": 3,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 6.9495e-05
+      }
+    },
+    {
+      "case": "random_10",
+      "n": 5,
+      "k": 4,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 4,
+        "right_subsets_visited": 8,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_11",
+      "n": 6,
+      "k": 4,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 8,
+        "right_subsets_visited": 4,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 7.0386e-05
+      }
+    },
+    {
+      "case": "random_12",
+      "n": 7,
+      "k": 4,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 8,
+        "right_subsets_visited": 16,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_13",
+      "n": 8,
+      "k": 4,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 16,
+        "right_subsets_visited": 9,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 7.6125e-05
+      }
+    },
+    {
+      "case": "random_14",
+      "n": 9,
+      "k": 4,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 16,
+        "right_subsets_visited": 32,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_15",
+      "n": 10,
+      "k": 4,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 32,
+        "right_subsets_visited": 15,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 8.9575e-05
+      }
+    },
+    {
+      "case": "random_16",
+      "n": 11,
+      "k": 4,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 32,
+        "right_subsets_visited": 64,
+        "modular_candidates": 0,
+        "full_sum_rejections": 0
+      }
+    },
+    {
+      "case": "random_17",
+      "n": 12,
+      "k": 4,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 64,
+        "right_subsets_visited": 9,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 9.0606e-05
+      }
+    },
+    {
+      "case": "forced_modular_collisions",
+      "n": 10,
+      "k": 5,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 32,
+        "right_subsets_visited": 26,
+        "modular_candidates": 199,
+        "full_sum_rejections": 198,
+        "algorithm_seconds": 6.66e-05
+      }
+    },
+    {
+      "case": "forced_collisions_unsatisfiable",
+      "n": 10,
+      "k": 5,
+      "expected_solvable": false,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "no_solution",
+        "left_subsets": 32,
+        "right_subsets_visited": 32,
+        "modular_candidates": 252,
+        "full_sum_rejections": 252
+      }
+    },
+    {
+      "case": "zero_selection",
+      "n": 3,
+      "k": 0,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 2,
+        "right_subsets_visited": 1,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 3.8238e-05
+      }
+    },
+    {
+      "case": "all_selected",
+      "n": 3,
+      "k": 3,
+      "expected_solvable": true,
+      "passed": true,
+      "solver_diagnostics": {
+        "status": "solved",
+        "left_subsets": 2,
+        "right_subsets_visited": 3,
+        "modular_candidates": 1,
+        "full_sum_rejections": 0,
+        "algorithm_seconds": 5.8599e-05
+      }
+    }
+  ]
+}
