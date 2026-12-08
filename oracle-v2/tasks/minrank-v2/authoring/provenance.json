@@ -1,0 +1,12 @@
+{
+  "task_id": "brix-structured-affine-minrank-128-v2.0",
+  "generated_at_utc": "2026-12-08T01:48:59.388493+00:00",
+  "instance_sha256": "14ca6790634cc2e575e9285664475b7166582889510e9b7e3f48fdeb02054f26",
+  "construction": "Choose complementary random injections L,Z and a full-row-rank F. Let Mi=L Di for independent random Di; set M0=ZF+sum(ci Mi). The ci are discarded, not saved. A public-input linear algebra solver is used for validation.",
+  "randomness": "Python secrets using operating-system randomness; no seed retained",
+  "retained_private_witness": false,
+  "constant_rank_gf2": 128,
+  "base_rank_gf2": 64,
+  "same_instance_as_v1": false,
+  "v1_model_results_apply": false
+}

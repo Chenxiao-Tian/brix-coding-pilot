@@ -1,0 +1,136 @@
+{
+  "scope": "Verifier direct-call negative controls on retained reference answers; code read-only. Fresh computational solver rerun in local_recheck.json.",
+  "results": [
+    {
+      "task": "clique32-v2",
+      "data_integrity": [
+        {
+          "file": "graph.bin",
+          "sha256": "78f645d5e75fc48b2905928791248de34ce41b5f15e761605c1627d92c4f694a",
+          "three_copies_identical": true
+        },
+        {
+          "file": "instance.json",
+          "sha256": "f5b6874ccc5a01406e3900102da3d5ed05baca27f8c0c275286b1ed14672985d",
+          "three_copies_identical": true
+        }
+      ],
+      "positive": {
+        "passed": true,
+        "size": 32,
+        "checked_pairs": 496,
+        "missing_pairs": 0
+      },
+      "negative_controls": {
+        "missing_edges": {
+          "passed": false,
+          "size": 32,
+          "checked_pairs": 496,
+          "missing_pairs": 19
+        },
+        "duplicate": {
+          "passed": false,
+          "reason": "duplicate_vertices"
+        },
+        "out_of_range": {
+          "passed": false,
+          "reason": "invalid_vertex"
+        },
+        "bool_vertex": {
+          "passed": false,
+          "reason": "invalid_vertex"
+        },
+        "bad_index_base": {
+          "passed": false,
+          "reason": "indices_must_be_zero_based"
+        },
+        "short_clique": {
+          "passed": false,
+          "reason": "wrong_vertex_count"
+        }
+      }
+    },
+    {
+      "task": "minrank-v2",
+      "data_integrity": [
+        {
+          "file": "instance.json",
+          "sha256": "14ca6790634cc2e575e9285664475b7166582889510e9b7e3f48fdeb02054f26",
+          "three_copies_identical": true
+        }
+      ],
+      "positive": {
+        "passed": true,
+        "rank_gf2": 64,
+        "rank_bound": 64
+      },
+      "negative_controls": {
+        "wrong_rank": {
+          "passed": false,
+          "rank_gf2": 127,
+          "rank_bound": 64
+        },
+        "all_zero": {
+          "passed": false,
+          "rank_gf2": 128,
+          "rank_bound": 64
+        },
+        "bad_character": {
+          "passed": false,
+          "reason": "invalid_x_bits"
+        },
+        "short_bits": {
+          "passed": false,
+          "reason": "invalid_x_bits"
+        },
+        "non_string": {
+          "passed": false,
+          "reason": "invalid_x_bits"
+        }
+      }
+    },
+    {
+      "task": "subset-sum-v2",
+      "data_integrity": [
+        {
+          "file": "instance.json",
+          "sha256": "2518274e609c68c94b3750753b125934bcda173b3f2343ab9748e2b761f53f0b",
+          "three_copies_identical": true
+        }
+      ],
+      "positive": {
+        "passed": true,
+        "count": 22,
+        "difference_decimal": "0"
+      },
+      "negative_controls": {
+        "wrong_exact_sum": {
+          "passed": false,
+          "count": 22,
+          "difference_decimal": "2771803665568769638202026913205730121441053520976974488083016714353997586951110171647618703649550909583229528996329262741567442232061765916193345749334368"
+        },
+        "duplicate": {
+          "passed": false,
+          "reason": "duplicate_indices"
+        },
+        "out_of_range": {
+          "passed": false,
+          "reason": "invalid_index"
+        },
+        "bool_index": {
+          "passed": false,
+          "reason": "invalid_index"
+        },
+        "string_indices": {
+          "passed": false,
+          "reason": "invalid_index"
+        },
+        "wrong_cardinality": {
+          "passed": false,
+          "reason": "wrong_cardinality"
+        }
+      }
+    }
+  ],
+  "all_passed": true
+}

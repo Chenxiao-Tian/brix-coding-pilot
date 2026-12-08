@@ -1,0 +1,21 @@
+{
+  "kind": "reference_implementation_development_not_model_trials",
+  "n512": {
+    "found": true,
+    "seconds": 0.04537512800015975,
+    "search_nodes": 33
+  },
+  "n2048": {
+    "found": false,
+    "termination": "30-second-search-budget timeout",
+    "not_a_model_failure": true
+  },
+  "selected_n1024": {
+    "found": true,
+    "seconds": 1.9458857370009355,
+    "search_nodes": 41552
+  },
+  "original_v1_input_changed": false,
+  "original_v1_solution_obtained": false,
+  "formal_model_trials": 0
+}

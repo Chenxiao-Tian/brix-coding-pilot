@@ -1,0 +1,12 @@
+{
+  "seed": 202612080901,
+  "n": 1024,
+  "k": 32,
+  "graph_sha256": "78f645d5e75fc48b2905928791248de34ce41b5f15e761605c1627d92c4f694a",
+  "undirected_edges": 261383,
+  "top_degree_vertices_form_clique": false,
+  "top_degree_missing_pairs": 211,
+  "reference_solver_uses_seed": false,
+  "original_v1_results_inherited": false,
+  "difficulty_calibrated": false
+}
