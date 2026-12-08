@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "scope": "Harbor 0.28.0 Docker Oracle/NOP integration; no model trials",
+  "verified_at_utc": "2026-12-08T02:13:33.182362+00:00",
+  "run": {
+    "id": 47966304995,
+    "head_sha": "b282ce0f987fe330249510a789d2d1ce08ab197e",
+    "head_branch": "oracle-solutions-v2-20261208",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-08T01:53:19Z",
+    "updated_at": "2026-12-08T01:57:37Z",
+    "html_url": "https://github.com/Chenxiao-Tian/brix-coding-pilot/actions/runs/47966304995"
+  },
+  "job_id": 147140888393,
+  "tested_commit": "b282ce0f987fe330249510a789d2d1ce08ab197e",
+  "python": "Python 3.12.16",
+  "harbor": "0.28.0",
+  "artifact": {
+    "id": 16125664778,
+    "name": "oracle-v2-validation-b282ce0f987fe330249510a789d2d1ce08ab197e",
+    "sha256": "49f0b296b35e21986e5d73b5a0904c1690a603c85c700bf801fbc9c8d1301378",
+    "size_bytes": 40895,
+    "file": "harbor-validation.zip",
+    "original_retention_expires_at": "2027-01-07T01:57:32Z",
+    "repository_archive_persisted": true
+  },
+  "job_log_sha256": "bf4484de784a959146477264f8a3032a03436f1b8d00637c571af542d0b32ae9",
+  "trials": [
+    {
+      "task": "clique32-v2",
+      "agent": "nop",
+      "reward": 0.0,
+      "exception_info": null,
+      "reward_valid": true,
+      "verifier_environment_mode": "separate",
+      "task_checksum": "053bf0329788c8e5ede73f2c3dca93fcf4d90b0ab1018d9ab33dd05fa2147c36",
+      "started_at": "2026-12-08T01:56:09.179217Z",
+      "finished_at": "2026-12-08T01:56:36.105269Z",
+      "metrics": {
+        "passed": false,
+        "reason": "answer_missing"
+      },
+      "result_file": "trials/nop/clique32-v2/result.json",
+      "metrics_file": "trials/nop/clique32-v2/metrics.json",
+      "artifact_member": "harbor/nop/clique32-v2__pSNos7E/result.json"
+    },
+    {
+      "task": "minrank-v2",
+      "agent": "nop",
+      "reward": 0.0,
+      "exception_info": null,
+      "reward_valid": true,
+      "verifier_environment_mode": "separate",
+      "task_checksum": "518b65f3735625c8ecbd5995cd0bb292ec0c205eeb16bad54819028cc8d9cb83",
+      "started_at": "2026-12-08T01:56:36.128145Z",
+      "finished_at": "2026-12-08T01:57:02.988176Z",
+      "metrics": {
+        "passed": false,
+        "reason": "answer_missing"
+      },
+      "result_file": "trials/nop/minrank-v2/result.json",
+      "metrics_file": "trials/nop/minrank-v2/metrics.json",
+      "artifact_member": "harbor/nop/minrank-v2__rNaNMUv/result.json"
+    },
+    {
+      "task": "subset-sum-v2",
+      "agent": "nop",
+      "reward": 0.0,
+      "exception_info": null,
+      "reward_valid": true,
+      "verifier_environment_mode": "separate",
+      "task_checksum": "39e7155744b4f4ea99faa207f1b95f29092253649f87db7736cb4623649f9268",
+      "started_at": "2026-12-08T01:57:03.004327Z",
+      "finished_at": "2026-12-08T01:57:29.783025Z",
+      "metrics": {
+        "passed": false,
+        "reason": "answer_missing"
+      },
+      "result_file": "trials/nop/subset-sum-v2/result.json",
+      "metrics_file": "trials/nop/subset-sum-v2/metrics.json",
+      "artifact_member": "harbor/nop/subset-sum-v2__cKfaCJ2/result.json"
+    },
+    {
+      "task": "clique32-v2",
+      "agent": "oracle",
+      "reward": 1.0,
+      "exception_info": null,
+      "reward_valid": true,
+      "verifier_environment_mode": "separate",
+      "task_checksum": "053bf0329788c8e5ede73f2c3dca93fcf4d90b0ab1018d9ab33dd05fa2147c36",
+      "started_at": "2026-12-08T01:54:21.933118Z",
+      "finished_at": "2026-12-08T01:54:59.798310Z",
+      "metrics": {
+        "passed": true,
+        "size": 32,
+        "checked_pairs": 496,
+        "missing_pairs": 0
+      },
+      "result_file": "trials/oracle/clique32-v2/result.json",
+      "metrics_file": "trials/oracle/clique32-v2/metrics.json",
+      "artifact_member": "harbor/oracle/clique32-v2__J92wfwD/result.json"
+    },
+    {
+      "task": "minrank-v2",
+      "agent": "oracle",
+      "reward": 1.0,
+      "exception_info": null,
+      "reward_valid": true,
+      "verifier_environment_mode": "separate",
+      "task_checksum": "518b65f3735625c8ecbd5995cd0bb292ec0c205eeb16bad54819028cc8d9cb83",
+      "started_at": "2026-12-08T01:54:59.827998Z",
+      "finished_at": "2026-12-08T01:55:27.843414Z",
+      "metrics": {
+        "passed": true,
+        "rank_gf2": 64,
+        "rank_bound": 64
+      },
+      "result_file": "trials/oracle/minrank-v2/result.json",
+      "metrics_file": "trials/oracle/minrank-v2/metrics.json",
+      "artifact_member": "harbor/oracle/minrank-v2__SbQhfPy/result.json"
+    },
+    {
+      "task": "subset-sum-v2",
+      "agent": "oracle",
+      "reward": 1.0,
+      "exception_info": null,
+      "reward_valid": true,
+      "verifier_environment_mode": "separate",
+      "task_checksum": "39e7155744b4f4ea99faa207f1b95f29092253649f87db7736cb4623649f9268",
+      "started_at": "2026-12-08T01:55:27.867055Z",
+      "finished_at": "2026-12-08T01:56:05.016312Z",
+      "metrics": {
+        "passed": true,
+        "count": 22,
+        "difference_decimal": "0"
+      },
+      "result_file": "trials/oracle/subset-sum-v2/result.json",
+      "metrics_file": "trials/oracle/subset-sum-v2/metrics.json",
+      "artifact_member": "harbor/oracle/subset-sum-v2__faZgJ6k/result.json"
+    }
+  ],
+  "oracle_passed": 3,
+  "nop_rejected": 3,
+  "exceptions": 0,
+  "formal_model_trials_completed": 0,
+  "v1_difficulty_evidence_applies_to_v2": false,
+  "network_scope": {
+    "agent": "public",
+    "verifier": "no-network",
+    "verifier_environment": "separate"
+  }
+}

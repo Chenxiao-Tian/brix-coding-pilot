@@ -12,7 +12,7 @@ Oracle 只读取公开的 `instance.json`，不读取生成器、私有答案、
 
 ```bash
 python3 solution/solve.py --instance public/instance.json --output answer.json
-python3 tests/check_answer.py answer.json --instance public/instance.json
+python3 tests/verify.py --answer answer.json --tests tests --logs verification-local
 ```
 
 `solve.py` 在临时目录编译 `solver.cpp`，运行完成后删除可执行文件。输出为 `{"indices": [...]}`，索引从 1 开始。主搜索支持 `0 <= k <= n <= 46`，超过资源上限会明确拒绝。

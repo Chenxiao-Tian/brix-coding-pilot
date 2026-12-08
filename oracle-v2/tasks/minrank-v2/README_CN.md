@@ -29,7 +29,7 @@
 ## 文件与输入输出
 
 - `public/instance.json`：新题的全部矩阵和公开结构声明。
-- `instruction.md`：面向被测 agent 的题目，约定容器路径 `/app/instance.json` 与 `/app/answer.json`。
+- `instruction.md`：面向被测 agent 的题目，约定容器路径 `/app/data/instance.json` 与 `/app/answer.json`。
 - `solution/solve.py`：标准库参考求解程序，只读取 `--instance` 指定的公开文件。
 - `authoring/generate.py`：作者侧生成器，使用系统随机数，不保存种子或构造答案。
 - `authoring/independent_check.py`：独立验收程序，不导入参考解，采用显式 0/1 数组进行 GF(2) 消元。
@@ -46,4 +46,4 @@ python3 solution/solve.py --instance public/instance.json --output evidence/answ
 python3 authoring/independent_check.py --instance public/instance.json --answer evidence/answer.json
 ```
 
-参考解、验收器均只需 Python 标准库，无外部依赖、网络请求或私有见证读取。实际环境、用时、哈希、正例与负例结果见 `evidence/local_validation.json`。主交付另外配置 Harbor 环境和测试入口后，需要独立验证其容器结果。
+参考解、验收器均只需 Python 标准库，无外部依赖、网络请求或私有见证读取。实际环境、用时、哈希、正例与负例结果见 `evidence/local_validation.json`。主交付已另外配置 Harbor 环境和测试入口并完成容器验证，见[上层 Harbor 原始记录](../../validation/harbor-run-47966304995/README.md)。

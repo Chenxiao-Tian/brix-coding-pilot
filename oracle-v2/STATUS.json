@@ -1,11 +1,32 @@
 {
-  "status": "local_reference_validation_passed_harbor_pending",
+  "status": "harbor_oracle_and_nop_verified_model_trials_pending",
   "original_v1_instances_solved": false,
   "revision": "v2",
   "v1_model_results_apply": false,
   "harbor_version": "0.28.0",
-  "formal_harbor_execution_verified": false,
+  "formal_harbor_execution_verified": true,
   "model_trials_completed": 0,
   "brix_acceptance": "not_established",
-  "local_reference_checks_passed": true
+  "local_reference_checks_passed": true,
+  "harbor_oracle_rewards": [
+    1,
+    1,
+    1
+  ],
+  "harbor_nop_rewards": [
+    0,
+    0,
+    0
+  ],
+  "harbor_exceptions": 0,
+  "harbor_tested_commit": "b282ce0f987fe330249510a789d2d1ce08ab197e",
+  "harbor_run_id": 47966304995,
+  "harbor_run_url": "https://github.com/Chenxiao-Tian/brix-coding-pilot/actions/runs/47966304995",
+  "harbor_run_conclusion": "success",
+  "harbor_evidence": "validation/harbor-run-47966304995/summary.json",
+  "review_entry": "README.md",
+  "pull_request_url": "https://github.com/Chenxiao-Tian/brix-coding-pilot/pull/1",
+  "verifier_environment_mode": "separate",
+  "verifier_network_mode": "no-network",
+  "agent_network_mode": "public"
 }

@@ -1,0 +1,120 @@
+{
+  "checked_at_utc": "2026-12-08T02:10:41.085196+00:00",
+  "scope": "Local subprocess recheck, not Harbor or container validation; no model trials.",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "results": [
+    {
+      "task": "clique32-v2",
+      "solution_exit_code": 0,
+      "solution_wall_seconds": 1.886872797003889,
+      "answer_sha256": "b6f7bb4ac7634d759e0409d429e11a147b2e94b6db1eb206c37555002cd44e22",
+      "positive": {
+        "exit_code": 0,
+        "reward": "1",
+        "metrics": {
+          "passed": true,
+          "size": 32,
+          "checked_pairs": 496,
+          "missing_pairs": 0
+        },
+        "stderr": ""
+      },
+      "invalid_answer": {
+        "exit_code": 0,
+        "reward": "0",
+        "metrics": {
+          "passed": false,
+          "reason": "wrong_vertex_count"
+        },
+        "stderr": ""
+      },
+      "nop": {
+        "exit_code": 0,
+        "reward": "0",
+        "metrics": {
+          "passed": false,
+          "reason": "answer_missing"
+        },
+        "stderr": ""
+      },
+      "solution_stdout": "{\"cardinality_prunes\": 0, \"checked_pairs\": 496, \"color_bound_prunes\": 41519, \"coloring_calls\": 41551, \"elapsed_seconds\": 1.839257171995996, \"found_size\": 32, \"graph_sha256\": \"78f645d5e75fc48b2905928791248de34ce41b5f15e761605c1627d92c4f694a\", \"inputs_used\": [\"instance.json\", \"graph.bin\"], \"n\": 1024, \"required_size\": 32, \"saved_witness_read\": false, \"search_nodes\": 41552, \"task_id\": \"brix-explicit-graph-clique32-v2.0\"}\n",
+      "solution_stderr": ""
+    },
+    {
+      "task": "minrank-v2",
+      "solution_exit_code": 0,
+      "solution_wall_seconds": 0.7628302759985672,
+      "answer_sha256": "612d9fb60cb67b04838d7687446b69dca613b779bc0d6ef177a1316ee534a0a6",
+      "positive": {
+        "exit_code": 0,
+        "reward": "1",
+        "metrics": {
+          "passed": true,
+          "rank_gf2": 64,
+          "rank_bound": 64
+        },
+        "stderr": ""
+      },
+      "invalid_answer": {
+        "exit_code": 0,
+        "reward": "0",
+        "metrics": {
+          "passed": false,
+          "reason": "invalid_x_bits"
+        },
+        "stderr": ""
+      },
+      "nop": {
+        "exit_code": 0,
+        "reward": "0",
+        "metrics": {
+          "passed": false,
+          "reason": "answer_missing"
+        },
+        "stderr": ""
+      },
+      "solution_stdout": "{\"task_id\": \"brix-structured-affine-minrank-128-v2.0\", \"public_instance_sha256\": \"14ca6790634cc2e575e9285664475b7166582889510e9b7e3f48fdeb02054f26\", \"common_image_dimension\": 64, \"fixed_quotient_rank\": 64, \"fixed_quotient_kernel_dimension\": 64, \"linear_system_variables\": 512, \"linear_system_raw_equations\": 8192, \"linear_system_column_rank\": 512, \"answer_rank_gf2\": 64, \"elapsed_sec\": 0.720298714004457, \"instance_files_read\": [\"/workspace/scratch/e13551561050/audit/brix-reference-check-ty3u5xjk/minrank-v2/app/data/instance.json\"], \"private_witness_or_seed_read\": false, \"method\": \"Recover W; compute Q and ker(QM0); solve A(x)|ker(QM0)=0 over GF(2)\"}\n",
+      "solution_stderr": ""
+    },
+    {
+      "task": "subset-sum-v2",
+      "solution_exit_code": 0,
+      "solution_wall_seconds": 3.951277667998511,
+      "answer_sha256": "0a8ba86839820d6cc71e77438f98bb94124c3f3790378dc91454cb3996a7df32",
+      "positive": {
+        "exit_code": 0,
+        "reward": "1",
+        "metrics": {
+          "passed": true,
+          "count": 22,
+          "difference_decimal": "0"
+        },
+        "stderr": ""
+      },
+      "invalid_answer": {
+        "exit_code": 0,
+        "reward": "0",
+        "metrics": {
+          "passed": false,
+          "reason": "wrong_cardinality"
+        },
+        "stderr": ""
+      },
+      "nop": {
+        "exit_code": 0,
+        "reward": "0",
+        "metrics": {
+          "passed": false,
+          "reason": "answer_missing"
+        },
+        "stderr": ""
+      },
+      "solution_stdout": "Wrote 22 exact indices to /workspace/scratch/e13551561050/audit/brix-reference-check-ty3u5xjk/subset-sum-v2/app/answer.json\n",
+      "solution_stderr": "{\"status\":\"solved\",\"left_subsets\":4194304,\"right_subsets_visited\":3279111,\"modular_candidates\":1,\"full_sum_rejections\":0,\"algorithm_seconds\":2.03925}\n"
+    }
+  ],
+  "all_local_checks_passed": true,
+  "harbor_oracle_confirmed": false,
+  "v1_results_apply_to_v2": false
+}
