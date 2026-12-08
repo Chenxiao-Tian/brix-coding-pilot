@@ -1,5 +1,15 @@
 # Brix Coding Pilot
 
+## Oracle v2 评审入口（2026-12-08）
+
+**三题可执行参考解已在 Harbor 0.28.0 的 Docker 环境完成验证：Oracle 3/3 得分为 1，NOP 3/3 得分为 0，六次均无异常。**
+
+- **[给 Alex 的评审总览：解法、源码与复跑入口](https://github.com/Chenxiao-Tian/brix-coding-pilot/tree/oracle-solutions-v2-20261208/oracle-v2)**
+- [PR #1：版本变化与评审讨论](https://github.com/Chenxiao-Tian/brix-coding-pilot/pull/1) · [实际 Harbor 运行](https://github.com/Chenxiao-Tian/brix-coding-pilot/actions/runs/47966304995)
+- [永久保存的逐题结果与原始证据](https://github.com/Chenxiao-Tian/brix-coding-pilot/tree/oracle-solutions-v2-20261208/oracle-v2/validation/harbor-run-47966304995)
+
+本次为**单独修订的 v2**：子集和改为 44 选 22，MinRank 增加公开共享像空间保证，Clique32 改为 1,024 顶点。v1 的三次失败记录不适用于 v2；v2 正式模型试跑尚未完成。评审包含参考解及答案，供人工复核；后续难度测评需使用隔离的候选输入。
+
 ## 最新进展：MinRank 与 Clique32 各完成三次内部独立尝试
 
 **2026-12-08：两道不同的新题分别在各自同一冻结实例上完成三个全新求解上下文。每题均为 0 成功 / 3 次失败 / 0 次待定，独立复核与原始记录随各自目录提供，不跨题累加。** 本次发布恢复已有成品并修复大文件交付，没有新增求解尝试，也没有修改冻结题目或原始裁决。
