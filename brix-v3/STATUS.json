@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-13",
+  "scope": "Internal evaluation on the three fixed instances. No official Brix or Harbor result.",
+  "requested_model": "gpt-6.3-astra",
+  "reasoning_effort": "max",
+  "fork_turns": "none",
+  "budget_seconds_per_attempt": 3600,
+  "official_pass_at_3": null,
+  "excluded_interrupted_sessions_all_versions": 2,
+  "blind_zip_sha256": "3b6b1df1781b8f55d16f3dc8479ecc80aa0c4a80fc37e257dce36858345fd8a8",
+  "report_sha256": "4a5079b08806923a0e5927b2e07e3d1c80c11967f61d74988e100289180e2b25",
+  "tasks": [
+    {
+      "task": "subset-sum-v3.2",
+      "instruction_sha256": "81685890c7475c24c42f188d94ceb48a8a85731f98a1a009398f80d7b6676445",
+      "data_sha256": {
+        "instance.json": "d0411fb3ca3651ce314cfa5d912d03347c2273334e79944b01feac02acb10c01"
+      },
+      "oracle": {
+        "count": 160,
+        "difference_decimal": "0",
+        "passed": true
+      },
+      "oracle_seconds": 9.103,
+      "internal_pass_at_3": 0,
+      "attempts": [
+        {
+          "id": "s1",
+          "first_utc": "2026-12-13T04:49:56.958+00:00",
+          "last_command_utc": "2026-12-13T05:49:32.181+00:00",
+          "elapsed_to_last_command_s": 3575.223,
+          "commands": 86,
+          "answer_sha256": "a4d16ca0ca4cf2a2c486bfe222c2fa64ea0b01ff427c93e63346f4174b2d85c1",
+          "solved": false,
+          "measurement": {
+            "count": 160,
+            "abs_delta_bits": 1646,
+            "valid": false
+          }
+        },
+        {
+          "id": "s2",
+          "first_utc": "2026-12-13T03:59:41.558+00:00",
+          "last_command_utc": "2026-12-13T04:58:02.224+00:00",
+          "elapsed_to_last_command_s": 3500.665,
+          "commands": 87,
+          "answer_sha256": "916eb439f81db1233fa4caf45015e5b11ea0dabaabcc4715e7e649d077dd9f1a",
+          "solved": false,
+          "measurement": {
+            "count": 160,
+            "abs_delta_bits": 1648,
+            "valid": false
+          }
+        },
+        {
+          "id": "s3",
+          "first_utc": "2026-12-13T03:59:56.852+00:00",
+          "last_command_utc": "2026-12-13T04:58:48.306+00:00",
+          "elapsed_to_last_command_s": 3531.454,
+          "commands": 80,
+          "answer_sha256": "90cc107943a0e7e23a9e2cdc6fbf2730873448fd03222e4d3b71a35fbadeb441",
+          "solved": false,
+          "measurement": {
+            "count": 160,
+            "abs_delta_bits": 1633,
+            "valid": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "minrank-v3.8",
+      "instruction_sha256": "93dc1bd2e70cb0178df7428118f62e7df608ad676fe3e22b69b20d4c42f66e09",
+      "data_sha256": {
+        "instance.json": "ad1efad9519e9d3f40d4d4ede6de89253c80f276750bde55f13eebb9410b7381"
+      },
+      "oracle": {
+        "passed": true,
+        "rank_bound": 87,
+        "rank_gf2": 87
+      },
+      "oracle_seconds": 7.008,
+      "internal_pass_at_3": 0,
+      "attempts": [
+        {
+          "id": "m1",
+          "first_utc": "2026-12-13T05:25:07.740+00:00",
+          "last_command_utc": "2026-12-13T06:24:27.913+00:00",
+          "elapsed_to_last_command_s": 3560.172,
+          "commands": 51,
+          "answer_sha256": "e724f5160c1df79207e95e68e0d159cc005e050dd1384fe5704b4191ff704ff9",
+          "solved": false,
+          "measurement": {
+            "rank": 251,
+            "bound": 87,
+            "valid": false
+          }
+        },
+        {
+          "id": "m2",
+          "first_utc": "2026-12-13T05:49:53.726+00:00",
+          "last_command_utc": "2026-12-13T06:49:32.887+00:00",
+          "elapsed_to_last_command_s": 3579.16,
+          "commands": 61,
+          "answer_sha256": "be3d62b9dcd9c6a8d242cfd8b1bf600ef63a4ad093e1ab98becacc30012db66f",
+          "solved": false,
+          "measurement": {
+            "rank": 251,
+            "bound": 87,
+            "valid": false
+          }
+        },
+        {
+          "id": "m3",
+          "first_utc": "2026-12-13T05:55:54.718+00:00",
+          "last_command_utc": "2026-12-13T06:54:09.716+00:00",
+          "elapsed_to_last_command_s": 3494.997,
+          "commands": 64,
+          "answer_sha256": "d29ea35fab549483d692c22863b9b03ddfe735035ac2dfa4e7e53b460b518adf",
+          "solved": false,
+          "measurement": {
+            "rank": 251,
+            "bound": 87,
+            "valid": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "clique32-v3.2",
+      "instruction_sha256": "c2c0a283b53177e5f340709471f5912e7a8507eb64eab52365bccf188b27b82b",
+      "data_sha256": {
+        "graph.bin": "e06669ddecaa0a56902bfbd6dad34b49919f7bdd2e1d15620f34755b9f31d3cb",
+        "instance.json": "dc7cd0255d02dd4a27aa39a7db9869f584095814a081a709aac74c0513d118a3"
+      },
+      "oracle": {
+        "checked_pairs": 496,
+        "missing_pairs": 0,
+        "passed": true,
+        "size": 32
+      },
+      "oracle_seconds": 40.311,
+      "internal_pass_at_3": 0,
+      "attempts": [
+        {
+          "id": "c1",
+          "first_utc": "2026-12-13T04:04:44.603+00:00",
+          "last_command_utc": "2026-12-13T05:04:22.421+00:00",
+          "elapsed_to_last_command_s": 3577.817,
+          "commands": 53,
+          "answer_sha256": "79d4e47fef9ef6958af16b94f3bb1dcc34a36f7d9648122c8974b92bc078a00d",
+          "solved": false,
+          "measurement": {
+            "size": 28,
+            "pairs": 378,
+            "missing_directed": 0,
+            "valid": false
+          }
+        },
+        {
+          "id": "c2",
+          "first_utc": "2026-12-13T04:59:07.654+00:00",
+          "last_command_utc": "2026-12-13T05:58:50.162+00:00",
+          "elapsed_to_last_command_s": 3582.507,
+          "commands": 59,
+          "answer_sha256": "a534baaebcc582fb970210d3cd4271ffa33a7c8aa9cf62f446a6afd29475482e",
+          "solved": false,
+          "measurement": {
+            "size": 22,
+            "pairs": 231,
+            "missing_directed": 0,
+            "valid": false
+          }
+        },
+        {
+          "id": "c3",
+          "first_utc": "2026-12-13T05:22:20.382+00:00",
+          "last_command_utc": "2026-12-13T06:22:02.790+00:00",
+          "elapsed_to_last_command_s": 3582.408,
+          "commands": 31,
+          "answer_sha256": "80034145484758a3f1841d0e84150dda9c6ef9e929e96062e67f70e9eaaa7697",
+          "solved": false,
+          "measurement": {
+            "size": 21,
+            "pairs": 210,
+            "missing_directed": 0,
+            "valid": false
+          }
+        }
+      ]
+    }
+  ],
+  "rejected_versions": [
+    {
+      "task": "minrank-v3.5",
+      "successes": 3,
+      "attempts": 3,
+      "internal_pass_at_3": 1
+    },
+    {
+      "task": "minrank-v3.6",
+      "successes": 2,
+      "attempts": 3,
+      "internal_pass_at_3": 1
+    },
+    {
+      "task": "minrank-v3.7",
+      "successes": 1,
+      "attempts": 3,
+      "internal_pass_at_3": 1
+    }
+  ]
+}
