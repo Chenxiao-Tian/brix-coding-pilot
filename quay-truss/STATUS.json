@@ -1,0 +1,100 @@
+{
+  "release": "QTR-03",
+  "route": "Codex Work Mode native subagent",
+  "model_requested": "gpt-6-astra",
+  "reasoning_effort": "platform default, not overridden",
+  "context": "fresh per run; separate input copies on one host; no separate Docker namespaces",
+  "clock_limit_per_run_seconds": 3600,
+  "host_python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "official_harbor_trials": false,
+  "official_harness_attestation": false,
+  "successful": 0,
+  "trials": 4,
+  "ordered_first_three": 0,
+  "outcomes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "estimates": {
+    "pass@1": 0.0,
+    "pass@2": 0.0,
+    "pass@3": 0.0,
+    "pass@4": 0.0
+  },
+  "attempts": [
+    {
+      "index": 1,
+      "model": "gpt-6-astra",
+      "certificate_count": 132,
+      "category": "scientific-inference",
+      "failure": "The provisional identity map drops both channels 34 and 35 of site 17 and therefore violates mandatory station coverage. The damage pattern was assumed.",
+      "environment_or_verifier_fault": false,
+      "submission_sha256": "4a7587ea7c1eaf4e09dc9d8374da27d2f5d17a51b3ec26b59be342985dc8dc26",
+      "reward": 0,
+      "reason": "unobserved site"
+    },
+    {
+      "index": 2,
+      "model": "gpt-6-astra",
+      "certificate_count": 154,
+      "category": "scientific-inference",
+      "failure": "The proposed port subset and archive permutation do not reconstruct the measured subspace. The maximum projector discrepancy is 2.71951618 against a 2e-6 limit.",
+      "environment_or_verifier_fault": false,
+      "submission_sha256": "66605c5bf987c9995e28ddfea55994df8a06c4e3be5709857fe5ed74192de859",
+      "reward": 0,
+      "reason": "survey projector error 2.71951618 exceeds 2e-6"
+    },
+    {
+      "index": 3,
+      "model": "gpt-6-astra",
+      "certificate_count": 140,
+      "category": "scientific-inference",
+      "failure": "The default channel map leaves site 17 entirely unobserved. The identity tone permutation and uniform 25 percent losses also remain unsubstantiated.",
+      "environment_or_verifier_fault": false,
+      "submission_sha256": "c692fe26a2bea2cf8ee9343b1186fdb2d9648f8bd5cbbf36824d9e9527ed26f8",
+      "reward": 0,
+      "reason": "unobserved site"
+    },
+    {
+      "index": 4,
+      "model": "gpt-6-astra",
+      "certificate_count": 161,
+      "category": "scientific-inference",
+      "failure": "The graph matching attempt returned incompatible tone and port assignments. Its maximum projector discrepancy is 2.71477275 against a 2e-6 limit.",
+      "environment_or_verifier_fault": false,
+      "submission_sha256": "2527994a19b772c7bc6e4f35fd9f37079aab5e11900edf55cb44d021084cd5f8",
+      "reward": 0,
+      "reason": "survey projector error 2.71477275 exceeds 2e-6"
+    }
+  ],
+  "oracle_reward_local": 1,
+  "harbor_acceptance": null,
+  "development_outcomes": {
+    "QTR-01": [
+      1,
+      1,
+      1,
+      null
+    ],
+    "QTR-02": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "development_note": "QTR-01 attempt 4 was discontinued and is excluded. Only QTR-03 enters the reported estimates.",
+  "input_sha256": {
+    "instruction.md": "d3f8b23e2cf4377aadf86c7c197c62d10d3f6ac709330bd23eceeb784fee2efe",
+    "environment/data/bridge.json": "4bec0aa3d87a12203542cef45214bd0c6ed14c5f5f171563fcb098ff5af9a513",
+    "environment/data/inventory.npz": "07a94382ba84c4c760ce0a15a27aea7e80b7552a6f16914349fea220c4d8c075",
+    "environment/data/spectra.npz": "7da657ae98f3dc6c07b26fa0db351184ffbf782240c2bcc5c449ffbaf70d33d1",
+    "environment/data/survey.json": "3e40c151d28df3384e8778b3eb017811f5a72cd004b3073b9f7296bbf5c6d164"
+  },
+  "blind_sha256": "72c27322308ee432290e04f59229775d0e450029cea3979969bcef43698e0962",
+  "scope": "Local pilot. The public verifier checks optimality by proof coverage. The reviewer verifier also compares against an independently solved reference objective."
+}

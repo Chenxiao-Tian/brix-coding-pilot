@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## Quay Truss · 结构工程科研任务 QTR-03 · 2026-12-14
+
+从无标签互谱识别铁路桥损伤，计算移动荷载包络，并在 16,777,216 种加固订单中证明全局最优。**本地参考解得分 1，GPT-6 Astra 四次独立盲测 0/4 解出，样本 pass@3 为 0。** 官方 Harbor 复测与采购验收待完成。
+
+[任务与复跑说明](quay-truss/README.md) · [中文题面](quay-truss/Quay_Truss_CN.pdf) · [无答案盲测包](quay-truss/Quay_Truss_Blind.zip) · [开源验证器](quay-truss/tests/check.py) · [逐场结果](quay-truss/STATUS.json)
+
 ## Brix v3 · 2026-12-13
 
 **三道题的可执行 Oracle 均通过。GPT-6.3 Astra / max 内部盲测每题 0/3 解出，逐题 Pass@3 均为 0。** 本轮覆盖 Subset Sum v3.2、MinRank v3.8 和 Clique32 v3.2，每场限时 60 分钟。正式 Brix 验收仍待确认。
