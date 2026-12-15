@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## Thermal Weave · 芯片热管理工程任务 TW-05 · 2026-12-15
+
+从 12 位回绕计数、热流协方差和热浴读数恢复 1,200 条热导，在 9,075,135,300 种冷却布局中证明最优性，再计算周期温升和热导灵敏度。**本地 Oracle 得分 1，GPT-6 Astra 前三场 0/3、全部 0/4 解出，样本 pass@3 为 0。** 第 3 场仅因证明权重越界被拒，修正副本通过。官方 Harbor 复测与采购验收待完成。
+
+[任务与复跑说明](thermal-weave/README.md) · [中文题面](thermal-weave/Thermal_Weave_CN.pdf) · [无答案盲测包](thermal-weave/Thermal_Weave_Blind.zip) · [开源评分器](thermal-weave/tests/check.py) · [逐场记录](thermal-weave/STATUS.json)
+
 ## Fiber Sweep · 光通信工程科研任务 FSW-02 · 2026-12-15
 
 从 9,100 条偏振测量和 140 条热控校验读数中恢复 24 段光纤与 72 个微调码，再为三种候选延迟设计均衡器并验证连续频带上的最优性。**本地 Oracle 得分 1，GPT-6 Astra 前三场 0/3、全部 0/4 解出，样本 pass@3 为 0。** 官方 Harbor 复测与采购验收待完成。
