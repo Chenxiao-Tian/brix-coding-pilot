@@ -1,0 +1,45 @@
+schema_version = "1.4"
+artifacts = ["/app/output/result.json"]
+
+[task]
+name = "brix/fiber-sweep"
+description = "Identify a 24-section polarization emulator from a corrupted polarimeter survey, restore thermal controller telemetry and certify minimax equalizers across two continuous bands and three thermal states."
+authors = []
+keywords = ["optical-communications", "inverse-problems", "polarimetry", "minimax-optimization"]
+
+[metadata]
+difficulty = "hard"
+domain = "engineering-sciences"
+field = "electrical-engineering"
+category = "scientific-computing"
+tags = ["error-correction", "signal-processing", "system-identification", "polarization-mode-dispersion", "fir-design"]
+expert_time_estimate_hours = 22
+pass-rates = [{ model = "gpt-6-astra", harness = "codex-work-mode-subagent", outcomes = [0, 0, 0, 0] }]
+pilot-pass-at-k = [0.0, 0.0, 0.0, 0.0]
+official-harness-verified = false
+pilot-timeout-sec = 3600
+pilot-oracle-reward = 1
+calibration-status = "local pilot only; independent Harbor replay pending"
+
+[verifier]
+timeout_sec = 180.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+
+[agent]
+timeout_sec = 28800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

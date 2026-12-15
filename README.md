@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## Fiber Sweep · 光通信工程科研任务 FSW-02 · 2026-12-15
+
+从 9,100 条偏振测量和 140 条热控校验读数中恢复 24 段光纤与 72 个微调码，再为三种候选延迟设计均衡器并验证连续频带上的最优性。**本地 Oracle 得分 1，GPT-6 Astra 前三场 0/3、全部 0/4 解出，样本 pass@3 为 0。** 官方 Harbor 复测与采购验收待完成。
+
+[任务与复跑说明](fiber-sweep/README.md) · [中文题面](fiber-sweep/Fiber_Sweep_CN.pdf) · [无答案盲测包](fiber-sweep/Fiber_Sweep_Blind.zip) · [开源评分器](fiber-sweep/tests/check.py) · [逐场结果](fiber-sweep/STATUS.json)
+
 ## Quay Truss · 结构工程科研任务 QTR-03 · 2026-12-14
 
 从无标签互谱识别铁路桥损伤，计算移动荷载包络，并在 16,777,216 种加固订单中证明全局最优。**本地参考解得分 1，GPT-6 Astra 四次独立盲测 0/4 解出，样本 pass@3 为 0。** 官方 Harbor 复测与采购验收待完成。

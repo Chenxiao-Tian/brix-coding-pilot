@@ -1,0 +1,35 @@
+title = "General scientific task quality checks"
+version = "1.0"
+basis = "Original vendor checklist informed by the public TBS implementation rubric"
+reference = "https://github.com/harbor-framework/terminal-bench-science/blob/main/rubrics/task-implementation.toml"
+decision = "Retain every failed or pending gate. Resolve infrastructure issues separately from assessed scientific difficulty."
+[[gate]]
+id = "originality"
+check = "Document independent origin, technical context, data provenance and redistribution conditions. Exclude adapted benchmark tasks."
+[[gate]]
+id = "scientific_value"
+check = "Identify a real scientific decision and the domain assumptions connecting measurements, computation and output."
+[[gate]]
+id = "contract"
+check = "Declare inputs, permitted paths, units, conventions, indices, formats, ordering, precision, tolerances and binary acceptance."
+[[gate]]
+id = "oracle"
+check = "Run the executable oracle starting only with the agent-visible data. Preserve stdout, artifact, diagnostic and reward. Require 1."
+[[gate]]
+id = "independence"
+check = "Use analytical checks, separately implemented numerical methods or external ground truth. Keep assumptions traceable and justify tolerances."
+[[gate]]
+id = "grading"
+check = "Grade outputs only. Include malformed, missing, nonfinite, near-miss, alternate valid, shortcut and method-specific controls."
+[[gate]]
+id = "isolation"
+check = "Verify the built agent image exposes no reference. Transfer only declared artifacts into a distinct offline verifier image. Preinstall dependencies."
+[[gate]]
+id = "replay"
+check = "Record release hash, package versions, hardware limits, model, provider harness, effort, budget, attempts, rewards, failure categories and available trajectories."
+[[gate]]
+id = "calibration"
+check = "Four independent valid trials on the unchanged task. At most two successes on the frontier route or one on the specified smaller-model route. Report pass@1 through pass@4, and the ordered first three separately."
+[[gate]]
+id = "exclusions"
+check = "Exclude task, verifier and infrastructure defects from difficulty estimates. Fix and recalibrate an affected release. Keep development runs distinct."

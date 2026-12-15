@@ -1,0 +1,119 @@
+{
+  "task": "Fiber Sweep",
+  "version": "FSW-02",
+  "date": "2026-12-15",
+  "scope": "Internal local pilot on a fixed case. No vendor acceptance or official Harbor execution.",
+  "fixture_sha256": {
+    "instruction.md": "116ccbbc58fe72558c1dd1d2f399d3801c2def07f6b4b551b0cfeca7e822b904",
+    "data/controller.json": "480d6e5b020bd386709685f778b45291065bbfc35cad49fbf4c650316dc34042",
+    "data/line.json": "6b5ca1c0872dd0c9c700a1a864c23b2cbd25ac14879fa3c58e4b23dc2a44fab0",
+    "data/sweep.npz": "219eee60f7b66bf683adcb3680b16864fb5e41a3428eed56f5f16427fd00e368"
+  },
+  "code_sha256": {
+    "tests/check.py": "1df9fbfe9119e16e444ae643322284e17e1e03ebfe50aaa7896f12b93946e29e",
+    "tests/optics_grade.py": "41f62e51068bd83e57372c5f35d7229bbfb448c197ce0b980b62db8b33592746",
+    "tests/test.sh": "a1cbaf99b38d0db82dcf328f06e5ea5d6c4caf01290b715413592e997a55560d",
+    "environment/Dockerfile": "407a1aa83771078538c9914143858af52a5e86820122b1f5ee9269a586010713",
+    "tests/Dockerfile": "7e601c876342fe7cadd0146972c35d892efaa219450176fff90be0766688f553",
+    "task.toml": "52247175f1243847253c8ba01c5da8e5e3d89155b4b96f92af854b8ee6b4f550"
+  },
+  "blind_zip_sha256": "5aa95adf0267782260c4aaaf3e62aa27f0de6b32e4c68596a5a19b7db1c69608",
+  "oracle_reward": 1,
+  "empty_submission_reward": 0,
+  "model": "gpt-6-astra",
+  "harness": "codex-work-mode-subagent",
+  "reasoning_effort": "platform default, not independently attested",
+  "session_policy": "Four new contexts without parent history. Separate input copies and work directories on a shared Linux host. No-network and directory scope were instructed, not OS-enforced. No cross-session feedback.",
+  "run_budget_seconds": 3600,
+  "runs": [
+    {
+      "trial": 1,
+      "reward": 0,
+      "submission_bytes": 4629,
+      "sha256": "f71f2c2558446e9d7281fcc86c46aba942a8f68542f4917e0c759b8e8f833be5",
+      "termination": "returned before time limit",
+      "classification": "incomplete scientific solution",
+      "first_failed_check": "wrong JSON keys",
+      "summary": "Only the memory, gain, dark and rejected indices were submitted. The ordered line, trim table and optical design were absent."
+    },
+    {
+      "trial": 2,
+      "reward": 0,
+      "submission_bytes": 24011,
+      "sha256": "e62593ae71dca9e128fd76554c7af15cfadf1f6239249d85c8f58e7c72ca1e06",
+      "termination": "returned before time limit",
+      "classification": "failed physical reconstruction",
+      "first_failed_check": "clean sweep maximum residual 1.07920106 exceeds 2e-6",
+      "summary": "Four nonlinear starts did not recover the line. The telemetry solver detected supplemental rows but did not recover the trim table."
+    },
+    {
+      "trial": 3,
+      "reward": 0,
+      "submission_bytes": 12401,
+      "sha256": "151ad717cbf518fafcbd705f8cc0a844e6dcc18fa454ed30a1450758518c8041",
+      "termination": "returned before time limit",
+      "classification": "failed physical reconstruction",
+      "first_failed_check": "clean sweep maximum residual 0.613694223 exceeds 2e-6",
+      "summary": "Calibration and controller reconstruction were unresolved. In-service results used substitute axes and a zero trim table."
+    },
+    {
+      "trial": 4,
+      "reward": 0,
+      "submission_bytes": 12817,
+      "sha256": "dc911b78a8f79dbe08985754f16ccb767440a1221f2fcc84a8aba14bf67c8993",
+      "termination": "returned before time limit",
+      "classification": "failed physical reconstruction",
+      "first_failed_check": "clean sweep maximum residual 0.809922954 exceeds 2e-6",
+      "summary": "Calibration and modular decoding were unresolved. The submission used provisional axes and a zero trim table."
+    }
+  ],
+  "excluded_final_trials": 0,
+  "ordered_outcomes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "first_three_successes": 0,
+  "completed": 4,
+  "solved": 0,
+  "estimator": "1 - C(n-c,k) / C(n,k), n=4, c=sum(rewards)",
+  "sample_estimates": {
+    "pass@1": 0.0,
+    "pass@2": 0.0,
+    "pass@3": 0.0,
+    "pass@4": 0.0
+  },
+  "interpretation": "The sample does not establish a zero future solve probability. Development versions are excluded. Separate formal evaluation remains pending.",
+  "control_counts": {
+    "passed": 53,
+    "accepted": 7,
+    "rejected": 46
+  },
+  "telemetry_stress": {
+    "cases": 64,
+    "recovered": 64,
+    "model_trials": false
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "arch": "Linux x86_64",
+    "docker_images_built": false,
+    "harbor_run": false,
+    "container_limits_enforced_in_pilot": false
+  },
+  "development_history": [
+    {
+      "version": "FSW-01",
+      "results_in_dispatch_order": [
+        "stopped and excluded",
+        1,
+        1,
+        1
+      ],
+      "change": "Added coupled telemetry recovery before all service calculations and specified enclosure conventions. Four fresh runs were started on FSW-02."
+    }
+  ]
+}
