@@ -94,5 +94,16 @@
     "trials": 3,
     "configuration": "inherited",
     "reason": "Different design, instance and configuration."
+  },
+  "oracle_release": {
+    "solver": "reference/solve.py",
+    "answer": "validation/oracle_answer.json",
+    "method": "reference/SOLUTION_CN.md",
+    "generator": "reference/generate.py",
+    "seed": "reference/seed.txt",
+    "replay": "tests/replay_oracle.py",
+    "original_runs": "validation/oracle_replays.json",
+    "first_public_task_commit": "2c36c765c93bb3479969967237f890c5ac48d292",
+    "disclosure": "Released after the three original attempts. Use only the isolated blind archive in later trials."
   }
 }

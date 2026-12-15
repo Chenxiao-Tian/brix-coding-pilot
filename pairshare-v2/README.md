@@ -4,9 +4,37 @@
 
 **只让 136 人回传局部乘积，能否准确还原两项秘密的乘积？** 这道合成题给出 6,143 名参与者的两套线性编码。求解者要选出参与者和固定权重，保证对所有输入都成立。题目考查多方计算中的重构步骤，不评估完整协议的隐私保证。
 
+## Oracle 已开源
+
+[下载完整复现包（含答案）](https://raw.githubusercontent.com/Chenxiao-Tian/brix-coding-pilot/main/pairshare-v2/PairShare_2.0_Oracle.zip) · [求解源码](reference/solve.py) · [中文数学推导](reference/SOLUTION_CN.md) · [136 人及权重](validation/oracle_answer.json) · [生成器](reference/generate.py) · [复验记录](validation/oracle_replays.json)
+
+**解法与答案在三次盲测结束后公开。** 如果要独立试做，请直接下载上方的盲测包。后续联网试跑可能检索到解法，应与原始盲测分开统计。
+
+### 从公开矩阵算出答案
+
+进入本目录，或解压完整复现包后进入 `pairshare-v2`。建议使用 Python 3.12，在虚拟环境内安装记录的 NumPy 版本。若已安装所需依赖，可直接运行后两行。
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 -B reference/solve.py public/instance.json answer.json
+python3 -B public/check.py public/instance.json answer.json
+```
+
+预期结果为 `ok=true`、`support=136`、`mismatches=0`。求解脚本只读取公开矩阵。它利用了这个题族的分组方式和原始行序，求解时不读取生成种子、参考答案或模型提交。此解证明 136 人可行，尚未证明全局最优。
+
+### 可复现的检查
+
+| 命令 | 检查内容 | 环境 |
+|---|---|---|
+| `python3 -B verify.py` | 核对文件、判定参考答案、重算三场成绩和额外候选的秩 | Python 3.10+ 标准库 |
+| `python3 -B verify.py --oracle` | 另在临时目录只用公开数据重跑求解脚本，核对答案哈希并用第二套判题器复核 | 推荐 Python 3.12 和 NumPy 2.3.5 |
+| `python3 -B verify.py --full` | 再运行 38 项判题对照、12 种布局、3 组保留结构的变换及 10 个新实例 | Linux、Python 3.11+ 和 NumPy 2.3.5 |
+
+完整复验会在临时目录中用[原种子](reference/seed.txt)和生成器还原数据，核对公开输入。重建实例和求解是两步独立操作。复验不需要再次调用模型。历史测速来自原始运行，复跑秒数视硬件而定。
+
 ## 组织盲测
 
-只把 [PairShare_2.0_Blind.zip](PairShare_2.0_Blind.zip) 解压到求解者的空目录。里面只有英文题面、公开数据和标准库判题器。复测时请隔离仓库中的成绩与已提交候选。题面已给出小规模示例。
+只把 [PairShare_2.0_Blind.zip](PairShare_2.0_Blind.zip) 解压到求解者的空目录。里面只有英文题面、公开数据和标准库判题器。不要向求解者提供本仓库、复现包或可检索答案的联网环境。题面已给出小规模示例。
 
 在解压目录中运行以下命令检查选手提交的 `answer.json`。
 
@@ -41,16 +69,10 @@ $$
 
 R1 判题完成后，平台曾中断会话总结。原会话在原时限内确认提交，失败原因是人数超限。各场共享主机，依靠独立目录和协作约定隔离。结果属于本地试验，无供应商签名或 Brix 官方验收回执。三次结果不能推断未来成功率为零。
 
-## 复核公开记录
+## 证据与授权
 
-在本目录下运行以下命令。第一条只用 Python 3.10+ 标准库，核对清单、题包与三份最终提交，重算交集和额外候选的秩。第二条用 NumPy 运行两套判题器的 29 个小型对照。第三条用独立矩阵乘法检查单份提交。
+[完整判题对照](validation/checker_controls.json) · [布局诊断](validation/layout_scan.json) · [发布清单](SHA256SUMS) · [答案公开前的题目版本](https://github.com/Chenxiao-Tian/brix-coding-pilot/tree/2c36c765c93bb3479969967237f890c5ac48d292/pairshare-v2)
 
-```bash
-python3 -B verify.py
-python3 -B tests/controls.py
-python3 -B tests/crosscheck.py public/instance.json results/r1.json
-```
+公开脚本可以复核已提交的答案和重跑参考程序。模型配置与时间取自原始记录，完整命令日志另存以避免公开本机路径。复现包内清单覆盖解压后的文件，仓库清单另含复现包本身。
 
-最后一条对未通过的候选按设计返回退出码 1。内部还运行了 9 项完整实例对照，共 38 项符合预期。公开脚本复算已发布的候选，模型配置与运行时间来自本地记录。参考解、生成器及完整命令日志保留在独立评审包中。
-
-本目录原创代码及配套文档沿用仓库同类任务的 [MIT 许可](LICENSE)。
+本目录原创代码及配套文档使用 [MIT 许可](LICENSE)。

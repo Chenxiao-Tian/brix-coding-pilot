@@ -1,0 +1,93 @@
+{
+  "baseline": {
+    "rank": 256,
+    "support": 256,
+    "mismatches": 0
+  },
+  "families": [
+    {
+      "r": 1,
+      "left": "consecutive",
+      "right": "consecutive",
+      "groups": 3072,
+      "matched": 0
+    },
+    {
+      "r": 1,
+      "left": "consecutive",
+      "right": "interleaved",
+      "groups": 3072,
+      "matched": 0
+    },
+    {
+      "r": 1,
+      "left": "interleaved",
+      "right": "consecutive",
+      "groups": 3072,
+      "matched": 0
+    },
+    {
+      "r": 1,
+      "left": "interleaved",
+      "right": "interleaved",
+      "groups": 3072,
+      "matched": 0
+    },
+    {
+      "r": 2,
+      "left": "consecutive",
+      "right": "consecutive",
+      "groups": 1536,
+      "matched": 0
+    },
+    {
+      "r": 2,
+      "left": "consecutive",
+      "right": "interleaved",
+      "groups": 1536,
+      "matched": 0
+    },
+    {
+      "r": 2,
+      "left": "interleaved",
+      "right": "consecutive",
+      "groups": 1536,
+      "matched": 0
+    },
+    {
+      "r": 2,
+      "left": "interleaved",
+      "right": "interleaved",
+      "groups": 1536,
+      "matched": 0
+    },
+    {
+      "r": 3,
+      "left": "consecutive",
+      "right": "consecutive",
+      "groups": 1024,
+      "matched": 0
+    },
+    {
+      "r": 3,
+      "left": "consecutive",
+      "right": "interleaved",
+      "groups": 1024,
+      "matched": 1024
+    },
+    {
+      "r": 3,
+      "left": "interleaved",
+      "right": "consecutive",
+      "groups": 1024,
+      "matched": 0
+    },
+    {
+      "r": 3,
+      "left": "interleaved",
+      "right": "interleaved",
+      "groups": 1024,
+      "matched": 0
+    }
+  ]
+}

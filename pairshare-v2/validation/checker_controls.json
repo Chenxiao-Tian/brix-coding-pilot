@@ -1,0 +1,404 @@
+{
+  "groups": {
+    "full": [
+      {
+        "case": "given valid answer",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 136
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "dense centered",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 136
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "reordered and split",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 136
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "unused cancels",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 136
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "exact over-budget",
+        "expected": false,
+        "independent": {
+          "mismatches": 0,
+          "ok": false,
+          "support": 393
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "one coefficient +1",
+        "expected": false,
+        "independent": {
+          "mismatches": 256,
+          "ok": false,
+          "support": 136
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "remove one party",
+        "expected": false,
+        "independent": {
+          "mismatches": 256,
+          "ok": false,
+          "support": 135
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "target row",
+        "expected": false,
+        "independent": {
+          "error": "party outside 1..n",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "illegal extension",
+        "expected": false,
+        "independent": {
+          "error": "party outside 1..n",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      }
+    ],
+    "toy": [
+      {
+        "case": "sparse",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "reversed",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "dense",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "alternate support",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "negative",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "large residue",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "very large negative",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "split weight",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "zero modulo p",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "cancel duplicates",
+        "expected": true,
+        "independent": {
+          "mismatches": 0,
+          "ok": true,
+          "support": 4
+        },
+        "public_exit": 0
+      },
+      {
+        "case": "exact but 5 parties",
+        "expected": false,
+        "independent": {
+          "mismatches": 0,
+          "ok": false,
+          "support": 5
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "exact but null row counts",
+        "expected": false,
+        "independent": {
+          "mismatches": 0,
+          "ok": false,
+          "support": 5
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "wrong single cell",
+        "expected": false,
+        "independent": {
+          "mismatches": 1,
+          "ok": false,
+          "support": 4
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "missing last cell",
+        "expected": false,
+        "independent": {
+          "mismatches": 1,
+          "ok": false,
+          "support": 3
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "zero vector",
+        "expected": false,
+        "independent": {
+          "mismatches": 4,
+          "ok": false,
+          "support": 0
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "empty",
+        "expected": false,
+        "independent": {
+          "mismatches": 4,
+          "ok": false,
+          "support": 0
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "dense short",
+        "expected": false,
+        "independent": {
+          "error": "expected [party, weight]",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "dense long",
+        "expected": false,
+        "independent": {
+          "error": "expected [party, weight]",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "malformed pair",
+        "expected": false,
+        "independent": {
+          "error": "expected [party, weight]",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "target as party",
+        "expected": false,
+        "independent": {
+          "error": "party outside 1..n",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "negative party",
+        "expected": false,
+        "independent": {
+          "error": "party outside 1..n",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "oversize party",
+        "expected": false,
+        "independent": {
+          "error": "party outside 1..n",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "bool party",
+        "expected": false,
+        "independent": {
+          "error": "party and weight must be integers",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "bool weight",
+        "expected": false,
+        "independent": {
+          "error": "party and weight must be integers",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "dense bool",
+        "expected": false,
+        "independent": {
+          "error": "expected [party, weight]",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "float party",
+        "expected": false,
+        "independent": {
+          "error": "party and weight must be integers",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "float weight",
+        "expected": false,
+        "independent": {
+          "error": "party and weight must be integers",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "string weight",
+        "expected": false,
+        "independent": {
+          "error": "party and weight must be integers",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      },
+      {
+        "case": "non-list",
+        "expected": false,
+        "independent": {
+          "error": "expected terms or a list",
+          "mismatches": null,
+          "ok": false,
+          "support": null
+        },
+        "public_exit": 1
+      }
+    ]
+  },
+  "passed": 38
+}

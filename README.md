@@ -4,7 +4,7 @@
 
 从 6,143 名参与者中选出最多 136 人，用固定权重精确重构乘积。**GPT-6.3 Astra / max 本地盲测 0/3 通过，样本 pass@3 = 0。** 三份最终答案都满足全部 256 条等式，但均用了 253 人。参考程序用 136 人通过。初版 3/3 通过，已单独列为开发对照。
 
-[题面与复核说明](pairshare-v2/README.md) · [无答案盲测包](pairshare-v2/PairShare_2.0_Blind.zip) · [开源判题器](pairshare-v2/public/check.py) · [逐场结果](pairshare-v2/STATUS.json)
+[任务与结果](pairshare-v2/README.md) · [无答案盲测包](pairshare-v2/PairShare_2.0_Blind.zip) · [Oracle 源码](pairshare-v2/reference/solve.py) · [数学推导](pairshare-v2/reference/SOLUTION_CN.md) · [完整复现包（含答案）](pairshare-v2/PairShare_2.0_Oracle.zip) · [三场记录](pairshare-v2/STATUS.json)
 
 ## Thermal Weave · 芯片热管理工程任务 TW-05 · 2026-12-15
 

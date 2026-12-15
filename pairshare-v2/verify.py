@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Recompute the published submissions with the standard library, offline."""
+import argparse
+import subprocess
+import shutil
+import tempfile
 import hashlib
 import itertools
 import json
@@ -47,7 +51,54 @@ def rank(matrix, p):
     return r
 
 
+def replay(status, full):
+    if not __debug__:
+        raise RuntimeError("Run verification without Python -O")
+    ref = status['internal_reference']
+    expected = read('validation/oracle_replays.json')
+    with tempfile.TemporaryDirectory() as tmp:
+        run = Path(tmp)
+        for f in ('reference/solve.py','public/instance.json'):
+            shutil.copyfile(ROOT/f,run/Path(f).name)
+        subprocess.run([sys.executable,'-I','-B','solve.py','instance.json','answer.json'],
+                       cwd=run,check=True)
+        ans = run/'answer.json'
+        require(hashlib.sha256(ans.read_bytes()).hexdigest()==ref['answer_sha256'],
+                'Fresh solver output differs from the recorded reference')
+        def execute(script,*args):
+            return subprocess.check_output([sys.executable,'-B',str(ROOT/script),*map(str,args)],
+                                           cwd=run)
+        for f in ('public/check.py','tests/crosscheck.py'):
+            report=json.loads(execute(f,run/'instance.json',ans))
+            require(report['ok'] and report['support']==136 and report['mismatches']==0,f)
+            print(f,report)
+        if not full:
+            return
+        ctrl=json.loads(execute('tests/controls.py',run/'instance.json',ans))
+        require(ctrl==read('validation/checker_controls.json') and ctrl['passed']==38,'controls')
+        scan=json.loads(execute('tests/layout_scan.py'))
+        require(scan==read('validation/layout_scan.json') and len(scan['families'])==12,'layouts')
+        dest=run/'experiments'
+        log=execute('tests/replay_oracle.py',dest)
+        actual=json.loads((dest/'oracle_replays.json').read_bytes())
+        require(actual['generation_matches'] and actual['support_matches_design'],'regeneration')
+        require(actual['base']['answer_sha256']==ref['answer_sha256'],'base')
+        for group,total in [('transformed',3),('fresh',10)]:
+            require(len(actual[group])==len(expected[group])==total,group)
+            for x,y in zip(actual[group],expected[group]):
+                require(x['public']['ok'] and x['independent']['ok'],group)
+                for key in ('input_sha256','answer_sha256','solver_sha256','public','independent'):
+                    require(x[key]==y[key],group+' '+key)
+                if group=='transformed':
+                    require(x['back_check']['ok'],'back check')
+        print('Verified 38 controls, 12 layouts, 3 transformations and 10 fresh instances.')
+
+
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--oracle',action='store_true',help='recompute solution with NumPy')
+    parser.add_argument('--full',action='store_true',help='include all oracle replays on Linux')
+    args=parser.parse_args()
     status = read('STATUS.json')
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         h,name = line.split('  ',1)
@@ -62,6 +113,12 @@ def main():
             require(archive.read(f)==(ROOT/f).read_bytes(),'ZIP differs from '+f)
     data=read('public/instance.json')
     n,p=data['n'],data['p']
+    ref=status['internal_reference']
+    require(digest('reference/solve.py')==ref['solver_sha256'],'Wrong solver')
+    require(digest('validation/oracle_answer.json')==ref['answer_sha256'],'Wrong reference answer')
+    score=grader.check(data,read('validation/oracle_answer.json'))
+    require(score['ok'] and score['support']==ref['support'] and not score['mismatches'],'Oracle failed')
+    print('Saved Oracle',score)
     successes=0
     supports={}
     require([t['slot'] for t in status['attempts']]==['r1','r2','r3'],'Expected three trials')
@@ -92,6 +149,9 @@ def main():
     print('R2 alternate (not an additional trial)',diag,'ranks',ranks)
     print('Overlaps',overlaps)
     print('Verified published results:',successes,'/ 3 solved, observed pass@3 =',int(successes>0))
+
+    if args.oracle or args.full:
+        replay(status,args.full)
 
 
 if __name__=='__main__':
