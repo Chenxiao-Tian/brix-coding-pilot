@@ -1,0 +1,396 @@
+{
+  "freeze_sha256": "6cd9b245a8e482516ab7145070d0f31bab423da2e7cad18526cbce269929e418",
+  "instance_sha256": "5449c6779b2c7234705071174868a82291738e2078ca9ea0c0a75788a5dbbdf0",
+  "compact": false,
+  "reference": {
+    "accepted": true,
+    "public": {
+      "accepted": true,
+      "points": 1048575,
+      "matched": 36000,
+      "colors": [
+        513,
+        512
+      ]
+    },
+    "independent": {
+      "ok": true,
+      "rank": 10,
+      "lines": 1025,
+      "known_nonzero": 36000,
+      "ones": 512,
+      "zeros": 513,
+      "primal_points": 1048575,
+      "dual_points": 1048575,
+      "walsh_checked": 1048576,
+      "walsh_magnitude": 1024,
+      "dual_signs_match": true
+    }
+  },
+  "runs": [
+    {
+      "run": "R1",
+      "cpus": [
+        0,
+        1
+      ],
+      "first_utc": "2026-12-16T12:32:11.961066+00:00",
+      "last_utc": "2026-12-16T13:32:05.599871+00:00",
+      "elapsed_s": 3593.639245,
+      "commands": 112,
+      "timeouts": 0,
+      "head": "6a37addce4fff1a11bc17c02bf8174025990603f638f84e996f40da647f2adca",
+      "first_valid_s": null,
+      "solved": false,
+      "omitted_non_submission_blobs": 0,
+      "candidates": [
+        {
+          "seq": 79,
+          "seconds": 2053.332031,
+          "source": "answer.json",
+          "stored_hash": "b5775d100a071ed046ce016c0f74ffa25ae02c77785b439fd5eb42edc1d4aee7",
+          "evaluated_hash": "b5775d100a071ed046ce016c0f74ffa25ae02c77785b439fd5eb42edc1d4aee7",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 885710 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 5"
+          }
+        },
+        {
+          "seq": 81,
+          "seconds": 2107.895888,
+          "source": "answer.json",
+          "stored_hash": "607d27fdcba7b88a60eb8a9faaa5f58f8a527c462dffd6fb7e840388aae68e70",
+          "evaluated_hash": "607d27fdcba7b88a60eb8a9faaa5f58f8a527c462dffd6fb7e840388aae68e70",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 976083 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 28"
+          }
+        },
+        {
+          "seq": 82,
+          "seconds": 2155.847428,
+          "source": "answer.json",
+          "stored_hash": "c3f1f7785ae75f0a71a72cf8eaa00f62e1f221e6b4e14af3f9caf840a922bce0",
+          "evaluated_hash": "c3f1f7785ae75f0a71a72cf8eaa00f62e1f221e6b4e14af3f9caf840a922bce0",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 205175 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 22"
+          }
+        },
+        {
+          "seq": 89,
+          "seconds": 2630.653895,
+          "source": "baseline.json",
+          "stored_hash": "c3f1f7785ae75f0a71a72cf8eaa00f62e1f221e6b4e14af3f9caf840a922bce0",
+          "evaluated_hash": "e32520637d64ada24df9715f7ebc3d7aab713e02ca05ea1066bf40211ed46c28",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 205175 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 22"
+          }
+        },
+        {
+          "seq": 90,
+          "seconds": 2699.402658,
+          "source": "answer.json",
+          "stored_hash": "04c51a640d684c54abc938ff85fd17fff3724e8d1002f3d0544ca43247beaefa",
+          "evaluated_hash": "04c51a640d684c54abc938ff85fd17fff3724e8d1002f3d0544ca43247beaefa",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 194668 in row 2"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 5"
+          }
+        },
+        {
+          "seq": 102,
+          "seconds": 3225.125669,
+          "source": "answer.json",
+          "stored_hash": "e72d4fbfcc096688de14899df09844d5e7d654afbe6912ecdbce4e7df9a30c9e",
+          "evaluated_hash": "e72d4fbfcc096688de14899df09844d5e7d654afbe6912ecdbce4e7df9a30c9e",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 566945 in row 2"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 28"
+          }
+        },
+        {
+          "seq": 107,
+          "seconds": 3458.587917,
+          "source": "backup.json",
+          "stored_hash": "e72d4fbfcc096688de14899df09844d5e7d654afbe6912ecdbce4e7df9a30c9e",
+          "evaluated_hash": "8523583a0fa2b9aec11d64af78da146899d829fee8c6bfb2b886f5fb16344585",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 566945 in row 2"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 28"
+          }
+        }
+      ]
+    },
+    {
+      "run": "R2",
+      "cpus": [
+        2,
+        3
+      ],
+      "first_utc": "2026-12-16T12:32:22.506646+00:00",
+      "last_utc": "2026-12-16T13:32:04.687868+00:00",
+      "elapsed_s": 3582.181637,
+      "commands": 65,
+      "timeouts": 0,
+      "head": "b97c916bf943cd32cfbd42ae197aba3ad6cf219e6afcd9cf9af5b1db0352a687",
+      "first_valid_s": null,
+      "solved": false,
+      "omitted_non_submission_blobs": 0,
+      "candidates": [
+        {
+          "seq": 57,
+          "seconds": 2750.229121,
+          "source": "answer.json",
+          "stored_hash": "0237f339246a871e762dd0c443a60453d597fdf21f808a561802d80b7650acdc",
+          "evaluated_hash": "0237f339246a871e762dd0c443a60453d597fdf21f808a561802d80b7650acdc",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 642372 in row 4"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 22"
+          }
+        },
+        {
+          "seq": 61,
+          "seconds": 3440.26924,
+          "source": "anchored.json",
+          "stored_hash": "0237f339246a871e762dd0c443a60453d597fdf21f808a561802d80b7650acdc",
+          "evaluated_hash": "b8aca086738cdb09d116a7c7ecbfd1d9cc1479caf29a5d48bee4d956c1db74da",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 642372 in row 4"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 22"
+          }
+        },
+        {
+          "seq": 62,
+          "seconds": 3464.769948,
+          "source": "answer.json",
+          "stored_hash": "422ec3bf825c4d157145ea257e15f81e109c57e527d97d82cb00436bd4f83bdc",
+          "evaluated_hash": "422ec3bf825c4d157145ea257e15f81e109c57e527d97d82cb00436bd4f83bdc",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 12229 in row 1"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 78"
+          }
+        },
+        {
+          "seq": 62,
+          "seconds": 3464.769948,
+          "source": "better.json",
+          "stored_hash": "422ec3bf825c4d157145ea257e15f81e109c57e527d97d82cb00436bd4f83bdc",
+          "evaluated_hash": "ce25bf8efe848f8a1936dca1fe08bf423cc073141b5e3e2238b8d2a2715f6ce4",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 12229 in row 1"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 78"
+          }
+        },
+        {
+          "seq": 62,
+          "seconds": 3464.769948,
+          "source": "free.json",
+          "stored_hash": "196482c8ac6dc13a5bed80508a6aec3332b93418e185d7024f1cf587d005bed0",
+          "evaluated_hash": "8f433d8e956967e904b2b2d610c05e27a26d70f71cce5a5c273b1f4af15d45ab",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 812520 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 28"
+          }
+        },
+        {
+          "seq": 64,
+          "seconds": 3569.327336,
+          "source": "enhanced.json",
+          "stored_hash": "3bc178d6523abd6966a132f12429714c64a6d8f28b2c540c5cd271c6d8d71a1b",
+          "evaluated_hash": "594deddeab0a0411c49f1072aadff93d57c0cd2792fbbe6dcb35c59309f1c8bb",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 806844 in row 1"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 78"
+          }
+        },
+        {
+          "seq": 65,
+          "seconds": 3582.181637,
+          "source": "answer.json",
+          "stored_hash": "3bc178d6523abd6966a132f12429714c64a6d8f28b2c540c5cd271c6d8d71a1b",
+          "evaluated_hash": "3bc178d6523abd6966a132f12429714c64a6d8f28b2c540c5cd271c6d8d71a1b",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 806844 in row 1"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 78"
+          }
+        }
+      ]
+    },
+    {
+      "run": "R3",
+      "cpus": [
+        4,
+        5
+      ],
+      "first_utc": "2026-12-16T12:32:31.052554+00:00",
+      "last_utc": "2026-12-16T13:32:25.798192+00:00",
+      "elapsed_s": 3594.746032,
+      "commands": 70,
+      "timeouts": 0,
+      "head": "ca75c7ff78d99aacc91d40a7986a34fe6e0270e85bd1a39e91e0f0617b10c7a6",
+      "first_valid_s": null,
+      "solved": false,
+      "omitted_non_submission_blobs": 0,
+      "candidates": [
+        {
+          "seq": 56,
+          "seconds": 2341.012449,
+          "source": "answer.json",
+          "stored_hash": "a8fe73a9490bda6414afb1e673be40912938204af77c7d59a36b58896032ed15",
+          "evaluated_hash": "a8fe73a9490bda6414afb1e673be40912938204af77c7d59a36b58896032ed15",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 953560 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 22"
+          }
+        },
+        {
+          "seq": 57,
+          "seconds": 2621.304601,
+          "source": "backup.json",
+          "stored_hash": "a8fe73a9490bda6414afb1e673be40912938204af77c7d59a36b58896032ed15",
+          "evaluated_hash": "92d43840555f32651c71ccd9e428746941142d22d6faba911bef3c9bd190bbc0",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 953560 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 22"
+          }
+        },
+        {
+          "seq": 64,
+          "seconds": 3397.402472,
+          "source": "answer.json",
+          "stored_hash": "30c2922fe4366a26810b2bd8a1c24d40e74cae5b532b4bb8214656a0e27a6bfb",
+          "evaluated_hash": "30c2922fe4366a26810b2bd8a1c24d40e74cae5b532b4bb8214656a0e27a6bfb",
+          "timed_out": false,
+          "accepted": false,
+          "public": {
+            "accepted": false,
+            "reason": "wrong color at point 217724 in row 0"
+          },
+          "independent": {
+            "ok": false,
+            "error": "known color mismatch at 22"
+          }
+        }
+      ],
+      "continued_in": "R3resume",
+      "shared_prefix_commands": 31,
+      "overlapping_original_branch": {
+        "run": "R3",
+        "cpus": [
+          4,
+          5
+        ],
+        "first_utc": "2026-12-16T12:32:31.052554+00:00",
+        "last_utc": "2026-12-16T13:32:31.055688+00:00",
+        "elapsed_s": 3600.003523,
+        "commands": 32,
+        "timeouts": 1,
+        "head": "f2014ed20ebd6918a90fe37c2ca24ff01dcd63c09bed2c312b7f83d5ee670193",
+        "first_valid_s": null,
+        "solved": false,
+        "omitted_non_submission_blobs": 0,
+        "candidates": []
+      },
+      "combined_unique_commands": 71
+    }
+  ],
+  "solved": 0
+}

@@ -1,0 +1,349 @@
+{
+  "R1": {
+    "b5775d100a071ed046ce016c0f74ffa25ae02c77785b439fd5eb42edc1d4aee7": {
+      "file": "answer.json",
+      "first_command": 79,
+      "elapsed_s": 2053.332031,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 0,
+      "rows_with_both_observed_colors": 1025,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 15091,
+      "wrong_incidents": 15091,
+      "unconstrained_recoloring_lower_bound": 15091
+    },
+    "607d27fdcba7b88a60eb8a9faaa5f58f8a527c462dffd6fb7e840388aae68e70": {
+      "file": "answer.json",
+      "first_command": 81,
+      "elapsed_s": 2107.895888,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 0,
+      "rows_with_both_observed_colors": 1025,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 15034,
+      "wrong_incidents": 15034,
+      "unconstrained_recoloring_lower_bound": 15033
+    },
+    "c3f1f7785ae75f0a71a72cf8eaa00f62e1f221e6b4e14af3f9caf840a922bce0": {
+      "file": "answer.json",
+      "first_command": 82,
+      "elapsed_s": 2155.847428,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 0,
+      "rows_with_both_observed_colors": 1025,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14969,
+      "wrong_incidents": 14969,
+      "unconstrained_recoloring_lower_bound": 14969
+    },
+    "c08a28abedd0f335b372054678406a881416d2a7dc1e8477aef367e6767618e3": {
+      "file": "partial_rows.json",
+      "first_command": 83,
+      "elapsed_s": 2219.449742,
+      "rows": 33,
+      "well_formed_rank10": 33,
+      "colors": [
+        17,
+        16
+      ],
+      "point_coverage": 33759,
+      "overcount": 0,
+      "assigned_color_compatible": 33,
+      "rows_with_both_observed_colors": 0,
+      "observed_covered": 908,
+      "missing_observations": 35092,
+      "wrong_distinct_observations": 0,
+      "wrong_incidents": 0,
+      "unconstrained_recoloring_lower_bound": 0
+    },
+    "4605c51200982ecab80f3f651c2b0114cf9f8b5f0364f4ec99520a93699eec72": {
+      "file": "partial35.json",
+      "first_command": 84,
+      "elapsed_s": 2284.044885,
+      "rows": 35,
+      "well_formed_rank10": 35,
+      "colors": [
+        20,
+        15
+      ],
+      "point_coverage": 35805,
+      "overcount": 0,
+      "assigned_color_compatible": 35,
+      "rows_with_both_observed_colors": 0,
+      "observed_covered": 809,
+      "missing_observations": 35191,
+      "wrong_distinct_observations": 0,
+      "wrong_incidents": 0,
+      "unconstrained_recoloring_lower_bound": 0
+    },
+    "04c51a640d684c54abc938ff85fd17fff3724e8d1002f3d0544ca43247beaefa": {
+      "file": "answer.json",
+      "first_command": 90,
+      "elapsed_s": 2699.402658,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 4,
+      "rows_with_both_observed_colors": 1021,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14937,
+      "wrong_incidents": 14937,
+      "unconstrained_recoloring_lower_bound": 14937
+    },
+    "7f38fa3e492f3dd5219342e3e24d50da9cab225c7ca795cd8533cf73735c660e": {
+      "file": "partial36.json",
+      "first_command": 98,
+      "elapsed_s": 2972.34285,
+      "rows": 36,
+      "well_formed_rank10": 36,
+      "colors": [
+        16,
+        20
+      ],
+      "point_coverage": 36828,
+      "overcount": 0,
+      "assigned_color_compatible": 36,
+      "rows_with_both_observed_colors": 0,
+      "observed_covered": 680,
+      "missing_observations": 35320,
+      "wrong_distinct_observations": 0,
+      "wrong_incidents": 0,
+      "unconstrained_recoloring_lower_bound": 0
+    },
+    "8757dadd5b15754ee6adc27a6699d876dff80d7a88a0b6374dd7e3a6240ba38e": {
+      "file": "partial36.json",
+      "first_command": 99,
+      "elapsed_s": 3018.015624,
+      "rows": 36,
+      "well_formed_rank10": 36,
+      "colors": [
+        16,
+        20
+      ],
+      "point_coverage": 36828,
+      "overcount": 0,
+      "assigned_color_compatible": 36,
+      "rows_with_both_observed_colors": 0,
+      "observed_covered": 772,
+      "missing_observations": 35228,
+      "wrong_distinct_observations": 0,
+      "wrong_incidents": 0,
+      "unconstrained_recoloring_lower_bound": 0
+    },
+    "e72d4fbfcc096688de14899df09844d5e7d654afbe6912ecdbce4e7df9a30c9e": {
+      "file": "answer.json",
+      "first_command": 102,
+      "elapsed_s": 3225.125669,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 4,
+      "rows_with_both_observed_colors": 1021,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14921,
+      "wrong_incidents": 14921,
+      "unconstrained_recoloring_lower_bound": 14921
+    },
+    "340eba12c303d1fa0dcffcc980bfbb5fc4ed84f1d006940218cad3bdb9a6d249": {
+      "file": "partial_rows.json",
+      "first_command": 108,
+      "elapsed_s": 3513.92477,
+      "rows": 33,
+      "well_formed_rank10": 33,
+      "colors": [
+        18,
+        15
+      ],
+      "point_coverage": 33759,
+      "overcount": 0,
+      "assigned_color_compatible": 33,
+      "rows_with_both_observed_colors": 0,
+      "observed_covered": 919,
+      "missing_observations": 35081,
+      "wrong_distinct_observations": 0,
+      "wrong_incidents": 0,
+      "unconstrained_recoloring_lower_bound": 0
+    }
+  },
+  "R2": {
+    "0237f339246a871e762dd0c443a60453d597fdf21f808a561802d80b7650acdc": {
+      "file": "answer.json",
+      "first_command": 57,
+      "elapsed_s": 2750.229121,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 4,
+      "rows_with_both_observed_colors": 1021,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 15132,
+      "wrong_incidents": 15132,
+      "unconstrained_recoloring_lower_bound": 15131
+    },
+    "f02717adb773164351f8c7bb44a2e690c9c43e4281f259673194e241e8654618": {
+      "file": "compatible.json",
+      "first_command": 59,
+      "elapsed_s": 3021.510878,
+      "rows": 18,
+      "well_formed_rank10": 18,
+      "colors": [
+        8,
+        10
+      ],
+      "point_coverage": 18414,
+      "overcount": 0,
+      "assigned_color_compatible": 18,
+      "rows_with_both_observed_colors": 0,
+      "observed_covered": 584,
+      "missing_observations": 35416,
+      "wrong_distinct_observations": 0,
+      "wrong_incidents": 0,
+      "unconstrained_recoloring_lower_bound": 0
+    },
+    "422ec3bf825c4d157145ea257e15f81e109c57e527d97d82cb00436bd4f83bdc": {
+      "file": "answer.json",
+      "first_command": 62,
+      "elapsed_s": 3464.769948,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 1,
+      "rows_with_both_observed_colors": 1024,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14852,
+      "wrong_incidents": 14852,
+      "unconstrained_recoloring_lower_bound": 14852
+    },
+    "196482c8ac6dc13a5bed80508a6aec3332b93418e185d7024f1cf587d005bed0": {
+      "file": "free.json",
+      "first_command": 62,
+      "elapsed_s": 3464.769948,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 0,
+      "rows_with_both_observed_colors": 1025,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14908,
+      "wrong_incidents": 14908,
+      "unconstrained_recoloring_lower_bound": 14908
+    },
+    "3bc178d6523abd6966a132f12429714c64a6d8f28b2c540c5cd271c6d8d71a1b": {
+      "file": "enhanced.json",
+      "first_command": 64,
+      "elapsed_s": 3569.327336,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 1,
+      "rows_with_both_observed_colors": 1024,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14841,
+      "wrong_incidents": 14841,
+      "unconstrained_recoloring_lower_bound": 14841
+    }
+  },
+  "R3": {},
+  "R3resume": {
+    "a8fe73a9490bda6414afb1e673be40912938204af77c7d59a36b58896032ed15": {
+      "file": "answer.json",
+      "first_command": 56,
+      "elapsed_s": 2341.012449,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 0,
+      "rows_with_both_observed_colors": 1025,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14970,
+      "wrong_incidents": 14970,
+      "unconstrained_recoloring_lower_bound": 14970
+    },
+    "30c2922fe4366a26810b2bd8a1c24d40e74cae5b532b4bb8214656a0e27a6bfb": {
+      "file": "answer.json",
+      "first_command": 64,
+      "elapsed_s": 3397.402472,
+      "rows": 1025,
+      "well_formed_rank10": 1025,
+      "colors": [
+        513,
+        512
+      ],
+      "point_coverage": 1048575,
+      "overcount": 0,
+      "assigned_color_compatible": 0,
+      "rows_with_both_observed_colors": 1025,
+      "observed_covered": 36000,
+      "missing_observations": 0,
+      "wrong_distinct_observations": 14947,
+      "wrong_incidents": 14947,
+      "unconstrained_recoloring_lower_bound": 14947
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## Prism-20 v3 · 密码学与布尔函数 · 2026-12-16
+
+根据 36,000 个指定值构造 20 位输入、10 位输出的向量 Bent 函数。**GPT-6.3 Astra / max 本地盲测 0/3 通过，本题 pass@3 = 0。** 三场均构造出完整划分，最好的一份仍有 14,841 处不匹配。Oracle 仅从公开输入求解，含编译用时 3.36 秒，全部匹配。
+
+[题目与实测结果](prism20-v3/README.md) · [无答案盲测包](prism20-v3/blind/Prism20_v3_Blind.zip) · [Oracle 解法与复现](prism20-v3/oracle/README.md) · [Oracle 完整包](prism20-v3/oracle/Prism20_v3_Oracle.zip)
+
 ## PairShare 2.0 · 密码学与多方计算 · 2026-12-15
 
 从 6,143 名参与者中选出最多 136 人，用固定权重精确重构乘积。**GPT-6.3 Astra / max 本地盲测 0/3 通过，样本 pass@3 = 0。** 三份最终答案都满足全部 256 条等式，但均用了 253 人。参考程序用 136 人通过。初版 3/3 通过，已单独列为开发对照。
