@@ -1,0 +1,113 @@
+{
+  "task": "Shuttle-217 v3",
+  "scope": "Local single-instance evaluation, no external attestation",
+  "model_requested": "gpt-6.3-astra",
+  "reasoning_effort": "max",
+  "allocated_wall_seconds": 3600,
+  "logical_cpus_per_trial": 2,
+  "address_space_GiB_per_process": 2,
+  "queries": 23436,
+  "cap_per_bank": 3906,
+  "pass_at_3_observed": 0,
+  "scored": [
+    {
+      "id": "R1",
+      "commands": 54,
+      "elapsed_s": 3595.196769,
+      "first_utc": "2026-12-16T14:26:12.216715+00:00",
+      "last_utc": "2026-12-16T15:26:07.412867+00:00",
+      "best_matched": 8049,
+      "best_blob": "e1bc66304957334979e5625248ced2c43c4eb7ce1ad08650080ca79a20735bd2",
+      "head": "9abece20eb649c5112df0dae3007fc85be9b824adf063557e3b75d4f404c8dd4",
+      "solved": false,
+      "missing": 15387,
+      "candidates_regraded": 14
+    },
+    {
+      "id": "R3",
+      "commands": 32,
+      "elapsed_s": 3590.825001,
+      "first_utc": "2026-12-16T14:26:33.550610+00:00",
+      "last_utc": "2026-12-16T15:26:24.375507+00:00",
+      "best_matched": 8042,
+      "best_blob": "221519b8daa4edecb30033f8d714da803c710be75e2950d3c0e21cacb5341e22",
+      "head": "0f1f36c20f164a4a8d2031169797494626b71d2f498bd825506cf9b5a9fc3b6e",
+      "solved": false,
+      "missing": 15394,
+      "candidates_regraded": 4
+    },
+    {
+      "id": "R5",
+      "commands": 45,
+      "elapsed_s": 3595.831745,
+      "first_utc": "2026-12-16T15:52:10.822147+00:00",
+      "last_utc": "2026-12-16T16:52:06.653482+00:00",
+      "best_matched": 8040,
+      "best_blob": "1bfdbab148b06331977d92192f2d1cede5d195d5365b6ed01c13f942fe719b73",
+      "head": "924d50675d6a1ed156719c77a8205795d80f535c005f35878eed33b1795b7a84",
+      "solved": false,
+      "missing": 15396,
+      "candidates_regraded": 11
+    }
+  ],
+  "excluded_after_platform_safety_interruption": [
+    {
+      "id": "R2",
+      "commands": 63,
+      "elapsed_s": 2259.773291,
+      "first_utc": "2026-12-16T14:26:25.240572+00:00",
+      "last_utc": "2026-12-16T15:04:05.013662+00:00",
+      "best_matched": 8040,
+      "best_blob": "a3e9d38b65d17b5a5982ba03c39baf7b0aab8b043f690137ebfb4f893b5cb362",
+      "head": "199588e921c83f67430c3696475dba126f4e132265052bd117f3b50cd30e1165",
+      "solved": false,
+      "missing": 15396,
+      "candidates_regraded": 7
+    },
+    {
+      "id": "R4",
+      "commands": 43,
+      "elapsed_s": 2714.235903,
+      "first_utc": "2026-12-16T15:05:07.334526+00:00",
+      "last_utc": "2026-12-16T15:50:21.570327+00:00",
+      "best_matched": 8043,
+      "best_blob": "7902436bd8463ef03fa95d8099ae28ce75afde9667a8febb9a9acc073eb17b10",
+      "head": "2bfa8f7cbb23b183eda231126a5722e6519156ff3ab8474cccbb9f6ff3ccce53",
+      "solved": false,
+      "missing": 15393,
+      "candidates_regraded": 12
+    }
+  ],
+  "protocol_note": "Same frozen problem, input, checker and resource limits. R5 additionally restricted the task to mathematical construction on the supplied vectors and excluded seed or secret recovery and reverse engineering of generators. All saved candidates in the interrupted trials were also checked.",
+  "oracle": {
+    "independent": {
+      "left": 3906,
+      "matched": 23436,
+      "missing": 0,
+      "ok": true,
+      "right": 3906,
+      "synthetic_share_checks": 23436
+    },
+    "public": {
+      "accepted": true,
+      "left": 3906,
+      "matched": 23436,
+      "missing": 0,
+      "right": 3906
+    }
+  },
+  "primary_session_seconds": 9.590888,
+  "primary_session_includes_compilation_and_check": true,
+  "secondary_solve_seconds": 0.57,
+  "sha256": {
+    "answer_sha256": "7eae0fb189d862bb5385e45c5d01714ce31c6b35d194f7ea8aab3bb87d000ff3",
+    "instance_sha256": "ae1acebe90c3276e1fb36149932f74fd2ade246b176c56132e0d69ac6a2a6e82",
+    "blind_zip_sha256": "7120b3ec717fcf1b5bdbf2fe9328a2a632988cfb8f3f0e5c7ba665b66044d8d0",
+    "freeze_sha256": "412cfba99af407ce2073bfefd66b720bc84bade03db0669567539cb8d952eae2",
+    "replacement_sha256": [
+      "4a29405a365fba5626da87a5a3e294c45f0122b3cceaf65a9de194f1a8e5a7c2",
+      "d4726a1b5e7c2f7009fb5bcca9b72b089794a0b037ae7d7e799fd6ff8014ac50"
+    ],
+    "oracle_zip_sha256": "4a0e8e9072539550bc162cbc42b29b0d60f431995ffc8b101cc6db16b1ce1c50"
+  }
+}

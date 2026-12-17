@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## Shuttle-217 v3 · 密码学与秘密共享 · 2026-12-17
+
+用两张各 3,906 格的表覆盖 23,436 条线性查询。**GPT-6.3 Astra / max 本地三场有效盲测 0/3 通过，单题实测 pass@3 = 0。** 另两场中断未计分，补测提示差异见评测记录。两种 Oracle 解法均覆盖全部查询，附容量最优性证明。
+
+[任务与实测结果](shuttle217-v3/README.md) · [无答案盲测包](shuttle217-v3/blind/Shuttle217_v3_Blind.zip) · [Oracle 解法与复现](shuttle217-v3/oracle/README.md) · [Oracle 完整包](shuttle217-v3/oracle/Shuttle217_v3_Oracle.zip)
+
 ## Prism-20 v3 · 密码学与布尔函数 · 2026-12-16
 
 根据 36,000 个指定值构造 20 位输入、10 位输出的向量 Bent 函数。**GPT-6.3 Astra / max 本地盲测 0/3 通过，本题 pass@3 = 0。** 三场均构造出完整划分，最好的一份仍有 14,841 处不匹配。Oracle 仅从公开输入求解，含编译用时 3.36 秒，全部匹配。
