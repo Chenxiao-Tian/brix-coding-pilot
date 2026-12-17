@@ -1,0 +1,22 @@
+{"audit": {"first_bad_pair": null, "first_bad_plane": null, "full_rank_pairs": 134209536, "pairs_total": 134209536, "planes_matched": 16383, "planes_total": 16383, "status": "pass"}, "case": "all basis choices", "public": {"permutation_directions": 16383, "planes_matched": 16383, "score": 1}}
+{"audit": {"first_bad_pair": null, "first_bad_plane": null, "full_rank_pairs": 134209536, "pairs_total": 134209536, "planes_matched": 16383, "planes_total": 16383, "status": "pass"}, "case": "exactly 2 MiB", "public": {"permutation_directions": 16383, "planes_matched": 16383, "score": 1}}
+{"audit": {"reason": "file exceeds 2 MiB", "status": "invalid"}, "case": "oversized", "public": {"error": "file size", "score": 0}}
+{"audit": {"reason": "missing words", "status": "invalid"}, "case": "empty", "public": {"error": "expected a four-digit word", "score": 0}}
+{"audit": {"reason": "missing words", "status": "invalid"}, "case": "missing word", "public": {"error": "expected a four-digit word", "score": 0}}
+{"audit": {"reason": "extra words", "status": "invalid"}, "case": "extra word", "public": {"error": "extra word", "score": 0}}
+{"audit": {"reason": "invalid byte", "status": "invalid"}, "case": "uppercase", "public": {"error": "not lowercase hexadecimal", "score": 0}}
+{"audit": {"reason": "word exceeds 14 bits", "status": "invalid"}, "case": "out of range", "public": {"error": "word out of range", "score": 0}}
+{"audit": {"reason": "invalid byte", "status": "invalid"}, "case": "NUL", "public": {"error": "expected a four-digit word", "score": 0}}
+{"audit": {"reason": "invalid byte", "status": "invalid"}, "case": "non-ASCII", "public": {"error": "extra word", "score": 0}}
+{"audit": {"reason": "expected four hex digits", "status": "invalid"}, "case": "short word", "public": {"error": "expected a four-digit word", "score": 0}}
+{"audit": {"reason": "word too long", "status": "invalid"}, "case": "long word", "public": {"error": "expected a four-digit word", "score": 0}}
+{"audit": {"reason": "extra words", "status": "invalid"}, "case": "included zero map", "public": {"error": "extra word", "score": 0}}
+{"audit": {"first_bad_pair": null, "first_bad_plane": 16383, "full_rank_pairs": 134209536, "pairs_total": 134209536, "planes_matched": 16382, "planes_total": 16383, "status": "fail"}, "case": "one changed input plane", "public": {"permutation_directions": 16383, "planes_matched": 16382, "score": 0}}
+{"audit": {"first_bad_pair": [0, 1], "first_bad_plane": 1, "full_rank_pairs": 134201344, "pairs_total": 134209536, "planes_matched": 16382, "planes_total": 16383, "status": "fail"}, "case": "collapsed image", "public": {"permutation_directions": 8191, "planes_matched": 16382, "score": 0}}
+{"audit": {"first_bad_pair": [63, 64], "first_bad_plane": 64, "full_rank_pairs": 134209535, "pairs_total": 134209536, "planes_matched": 16382, "planes_total": 16383, "status": "fail"}, "case": "one singular pair", "public": {"permutation_directions": 0, "planes_matched": 16382, "score": 0}}
+{"audit": {"first_bad_pair": [0, 44], "first_bad_plane": 1, "full_rank_pairs": 130771856, "pairs_total": 134209536, "planes_matched": 3, "planes_total": 16383, "status": "fail"}, "case": "repeated maps", "public": {"permutation_directions": 0, "planes_matched": 3, "score": 0}}
+{"audit": {"first_bad_pair": [0, 1], "first_bad_plane": 1, "full_rank_pairs": 39435954, "pairs_total": 134209536, "planes_matched": 0, "planes_total": 16383, "status": "fail"}, "case": "scalar rank comparison", "public": {"permutation_directions": 0, "planes_matched": 0, "score": 0}}
+{"audit": {"first_bad_pair": [0, 1], "first_bad_plane": null, "full_rank_pairs": 0, "pairs_total": 134209536, "planes_matched": 16383, "planes_total": 16383, "status": "fail"}, "case": "one bad direction", "public": {"permutation_directions": 16382, "planes_matched": 16383, "score": 0}}
+{"audit": {"reason": "invalid input: degenerate plane", "status": "setup_error"}, "case": "zero input vector"}
+{"audit": {"reason": "invalid input: degenerate plane", "status": "setup_error"}, "case": "repeated output vector"}
+{"cases": 21, "checked_by_both": 19, "counts": {"fail": 6, "invalid": 11, "pass": 2, "setup_error": 2}, "result": "PASS"}

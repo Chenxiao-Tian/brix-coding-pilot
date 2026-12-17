@@ -1,0 +1,11 @@
+{
+  "seed": 2411,
+  "original_sha256": "a484f1a5f4cfbed34168d0bd04fb10b4f0bf96641420860c1d04d7899bd28ac2",
+  "relabeled_sha256": "ac5788f93ef6f4918996b02c6794a7e2968ad98edf3c2b60e0163a54ec0c6c75",
+  "new_answer_sha256": "121bd5c742a9401a7cf0b3c861d0fba27c1ff148d87fba5e2fc5cd07f66eba3f",
+  "verdict": {
+    "score": 1,
+    "planes_matched": 16383,
+    "permutation_directions": 16383
+  }
+}

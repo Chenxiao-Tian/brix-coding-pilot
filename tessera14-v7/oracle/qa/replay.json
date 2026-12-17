@@ -1,0 +1,31 @@
+{
+  "wall_seconds": 15.278,
+  "answer_sha256": "dedccd17bcf15054f09fc43741b70c004e86c9dade07f9d5b9757d68ad1e5f0b",
+  "input_sha256": "a484f1a5f4cfbed34168d0bd04fb10b4f0bf96641420860c1d04d7899bd28ac2",
+  "public": {
+    "score": 1,
+    "planes_matched": 16383,
+    "permutation_directions": 16383
+  },
+  "trace": [
+    "input missing 831, refinement steps 2, observed orbits 5184",
+    "output missing 831, refinement steps 2, observed orbits 5184",
+    "binary nullity 2",
+    "rows with a forced match 12285",
+    "ternary nullity 4",
+    "class 0, rows 4101, anchors 2704",
+    "bilinear forms 14, map space 14",
+    "class 1, rows 4084, anchors 2787",
+    "bilinear forms 14, map space 14",
+    "class 2, rows 4100, anchors 2738",
+    "bilinear forms 14, map space 14",
+    "unique row extensions in union of spaces 16383/16383"
+  ],
+  "max_rss_KiB": 137408,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_affinity": [
+    6,
+    7
+  ],
+  "per_process_RLIMIT_AS": 2147483648
+}

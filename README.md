@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## Tessera 14 v7 · 密码学与一次性认证标签 · 2026-12-17
+
+给定 16,383 对没有标注点对应关系的平面，构造一组两两独立的标签映射。**GPT-6.3 Astra / max 本地盲测 0/3 通过，单题实测 pass@3 = 0。** Oracle 含编译和判题用时 15.28 秒，独立复核全部 134,209,536 个消息对。
+
+[题目与实测](tessera14-v7/README.md) · [无答案盲测包](tessera14-v7/blind/Tessera14_v7_Blind.zip) · [Oracle 解法](tessera14-v7/oracle/SOLUTION.md) · [Oracle 完整包](tessera14-v7/oracle/Tessera14_v7_Oracle.zip) · [中文评测报告](tessera14-v7/Tessera14_v7_Report_CN.pdf)
+
 ## Echo Aperture 509 v3 · 相控阵与射频工程 · 2026-12-17
 
 从成对扫频的功率差恢复 26 个阵列单元和 95,416 条延迟路径，再证明同一套幅度设置在 81 种工况与失效组合下接近最优。**GPT-6.3 Astra / max 本地三场有效盲测 0/3 通过，单题实测 pass@3 = 0。** 最佳提交匹配相位板 5,118 / 18,000 帧。Oracle 完整通过，复跑含判题 65.46 秒。

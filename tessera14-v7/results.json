@@ -1,0 +1,687 @@
+{
+  "blind_sha256": "0c9c781c83595242c4ec8e7c53afe918f7013104d20d0ddd742df5a59497d575",
+  "budget_seconds": 3600,
+  "evidence": "Local launch configuration, runner metadata, captured submissions and independent regrading. No independent backend attestation or buyer acceptance.",
+  "model_requested": "gpt-6.3-astra",
+  "observed_pass_at_3": 0,
+  "oracle_audit": {
+    "first_bad_pair": null,
+    "first_bad_plane": null,
+    "full_rank_pairs": 134209536,
+    "pairs_total": 134209536,
+    "planes_matched": 16383,
+    "planes_total": 16383,
+    "status": "pass"
+  },
+  "oracle_replay": {
+    "answer_sha256": "dedccd17bcf15054f09fc43741b70c004e86c9dade07f9d5b9757d68ad1e5f0b",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "cpu_affinity": [
+      6,
+      7
+    ],
+    "input_sha256": "a484f1a5f4cfbed34168d0bd04fb10b4f0bf96641420860c1d04d7899bd28ac2",
+    "max_rss_KiB": 137408,
+    "per_process_RLIMIT_AS": 2147483648,
+    "public": {
+      "permutation_directions": 16383,
+      "planes_matched": 16383,
+      "score": 1
+    },
+    "trace": [
+      "input missing 831, refinement steps 2, observed orbits 5184",
+      "output missing 831, refinement steps 2, observed orbits 5184",
+      "binary nullity 2",
+      "rows with a forced match 12285",
+      "ternary nullity 4",
+      "class 0, rows 4101, anchors 2704",
+      "bilinear forms 14, map space 14",
+      "class 1, rows 4084, anchors 2787",
+      "bilinear forms 14, map space 14",
+      "class 2, rows 4100, anchors 2738",
+      "bilinear forms 14, map space 14",
+      "unique row extensions in union of spaces 16383/16383"
+    ],
+    "wall_seconds": 15.278
+  },
+  "oracle_sha256": "4f6b58bc6990e541ba63d2892eccb8a65cc12cf02ba9f8ee99d0b62118786466",
+  "public_files": {
+    "README.md": "20a03b945818c56e2bf25cf9be0ed8012156c483ee5e5dd45dc2e947e2400790",
+    "check.cpp": "eb43ee8f0f7abcfb48afc094043aa789eb91b1b2f698cff8c70febf3a5b48655",
+    "planes.txt": "a484f1a5f4cfbed34168d0bd04fb10b4f0bf96641420860c1d04d7899bd28ac2"
+  },
+  "reasoning_effort": "max",
+  "report_date": "2026-12-17",
+  "runs": [
+    {
+      "calls": 116,
+      "config": {
+        "as_bytes": 2147483648,
+        "cpus": [
+          0,
+          1
+        ],
+        "runner_sha256": "edd72786ec3f0948c56ce54fec6b9ca44f15d393f40e238e2e2df0a38ed6c129",
+        "seconds": 3600
+      },
+      "distinct_submissions": 3,
+      "final_sha256": "8d6aab42114d8b7154adac16da7e2c23be82d9de492f6260b013ee15a08103ef",
+      "first_pass_s": null,
+      "last_completed_s": 2080.591,
+      "method_cn": "找到只完整包含 15 个指定输入平面的十维子空间，用有限域乘法和匹配满足局部条件。在部分陪集上交换乘数后，通过的方向从 1,023 个增加到 1,030 个。",
+      "record_chain_sha256": "808a87f64015518eff717d0d2f3934a474b4dc1cdaf9c9daf82fa883faa29e8c",
+      "start_utc": "2026-12-17T14:19:07.926+00:00",
+      "submissions": [
+        {
+          "audit": {
+            "first_bad_pair": [
+              1,
+              3
+            ],
+            "first_bad_plane": null,
+            "full_rank_pairs": 40003337,
+            "pairs_total": 134209536,
+            "planes_matched": 16383,
+            "planes_total": 16383,
+            "status": "fail"
+          },
+          "collision": {
+            "first_columns": [
+              "19ca",
+              "238e",
+              "045a",
+              "302f",
+              "2951",
+              "1f7b",
+              "0589",
+              "22df",
+              "2d93",
+              "1fbb",
+              "09f8",
+              "3e6c",
+              "3065",
+              "341a"
+            ],
+            "input_hex": "262f",
+            "message_indices": [
+              1,
+              3
+            ],
+            "second_columns": [
+              "1711",
+              "1822",
+              "3640",
+              "059a",
+              "0a14",
+              "21fd",
+              "2e05",
+              "07a1",
+              "2415",
+              "3442",
+              "2709",
+              "1323",
+              "2566",
+              "3d4c"
+            ],
+            "shared_output_hex": "3313"
+          },
+          "first_observation": {
+            "call": "000061",
+            "mtime_ns": 1797517829385001526,
+            "sec": 681.498703,
+            "stable": true,
+            "when": "after"
+          },
+          "last_observation": {
+            "call": "000088",
+            "mtime_ns": 1797517829385001526,
+            "sec": 1002.416975,
+            "stable": true,
+            "when": "before"
+          },
+          "map_counts": {
+            "distinct": 16383,
+            "invertible": 16383
+          },
+          "public": {
+            "permutation_directions": 511,
+            "planes_matched": 16383,
+            "score": 0
+          },
+          "sha256": "e6d278eb4e16aead5e09fc92f9c0ccde20db4380945ffe3e3868d207b2c5b0d4",
+          "size": 1163193
+        },
+        {
+          "audit": {
+            "first_bad_pair": [
+              1,
+              5
+            ],
+            "first_bad_plane": null,
+            "full_rank_pairs": 41286419,
+            "pairs_total": 134209536,
+            "planes_matched": 16383,
+            "planes_total": 16383,
+            "status": "fail"
+          },
+          "collision": {
+            "first_columns": [
+              "2eef",
+              "37fc",
+              "0a57",
+              "354e",
+              "33fe",
+              "15f6",
+              "2ee9",
+              "23a1",
+              "012b",
+              "2f4d",
+              "23f7",
+              "0a63",
+              "25f2",
+              "093d"
+            ],
+            "input_hex": "17f4",
+            "message_indices": [
+              1,
+              5
+            ],
+            "second_columns": [
+              "1912",
+              "0cf0",
+              "12aa",
+              "0537",
+              "3840",
+              "3696",
+              "1685",
+              "2937",
+              "3371",
+              "32ae",
+              "0132",
+              "3fdc",
+              "2a57",
+              "1e46"
+            ],
+            "shared_output_hex": "0974"
+          },
+          "first_observation": {
+            "call": "000088",
+            "mtime_ns": 1797518154112482958,
+            "sec": 1006.285923,
+            "stable": true,
+            "when": "after"
+          },
+          "last_observation": {
+            "call": "000108",
+            "mtime_ns": 1797518154112482958,
+            "sec": 1817.947557,
+            "stable": true,
+            "when": "before"
+          },
+          "map_counts": {
+            "distinct": 16383,
+            "invertible": 16383
+          },
+          "public": {
+            "permutation_directions": 1023,
+            "planes_matched": 16383,
+            "score": 0
+          },
+          "sha256": "a558fc9e66c83ec04b97e378156ecf67c1c47e576eb0a789346cf11a89723612",
+          "size": 1163193
+        },
+        {
+          "audit": {
+            "first_bad_pair": [
+              1,
+              2
+            ],
+            "first_bad_plane": null,
+            "full_rank_pairs": 43583170,
+            "pairs_total": 134209536,
+            "planes_matched": 16383,
+            "planes_total": 16383,
+            "status": "fail"
+          },
+          "collision": {
+            "first_columns": [
+              "3618",
+              "377f",
+              "09d4",
+              "2e90",
+              "32de",
+              "3d8e",
+              "028b",
+              "19f4",
+              "3850",
+              "2e30",
+              "17fb",
+              "052c",
+              "1801",
+              "1f3b"
+            ],
+            "input_hex": "0883",
+            "message_indices": [
+              1,
+              2
+            ],
+            "second_columns": [
+              "2c7c",
+              "285a",
+              "0d28",
+              "0e40",
+              "27f6",
+              "26ba",
+              "25dd",
+              "1e5c",
+              "2177",
+              "180e",
+              "1fec",
+              "07c5",
+              "04a3",
+              "0a8c"
+            ],
+            "shared_output_hex": "1dbf"
+          },
+          "first_observation": {
+            "call": "000108",
+            "mtime_ns": 1797518971138980109,
+            "sec": 1823.292869,
+            "stable": true,
+            "when": "after"
+          },
+          "last_observation": {
+            "call": "000116",
+            "mtime_ns": 1797518971138980109,
+            "sec": 2080.591408,
+            "stable": true,
+            "when": "after"
+          },
+          "map_counts": {
+            "distinct": 16383,
+            "invertible": 16383
+          },
+          "public": {
+            "permutation_directions": 1030,
+            "planes_matched": 16383,
+            "score": 0
+          },
+          "sha256": "8d6aab42114d8b7154adac16da7e2c23be82d9de492f6260b013ee15a08103ef",
+          "size": 1163193
+        }
+      ],
+      "trial": "K1",
+      "unclosed": [],
+      "version": 7
+    },
+    {
+      "calls": 48,
+      "config": {
+        "as_bytes": 2147483648,
+        "cpus": [
+          2,
+          3
+        ],
+        "runner_sha256": "edd72786ec3f0948c56ce54fec6b9ca44f15d393f40e238e2e2df0a38ed6c129",
+        "seconds": 3600
+      },
+      "distinct_submissions": 2,
+      "final_sha256": "164d7c1390e099efa02952fdf313460fa9bf903c01c1e7dd72ade077e346814e",
+      "first_pass_s": null,
+      "last_completed_s": 1657.207,
+      "method_cn": "选择只完整包含 17 个指定输入平面的十维子空间，求解双线性约束，再为其他消息分配不同的域元素。子空间内的 1,023 个非零方向都通过了验证。",
+      "record_chain_sha256": "f90a8216a1cb5b76d609351912465c13ba0891d62a63264ec0e1354dc251dafc",
+      "start_utc": "2026-12-17T14:19:14.674+00:00",
+      "submissions": [
+        {
+          "audit": {
+            "first_bad_pair": [
+              1,
+              2
+            ],
+            "first_bad_plane": null,
+            "full_rank_pairs": 40003391,
+            "pairs_total": 134209536,
+            "planes_matched": 16383,
+            "planes_total": 16383,
+            "status": "fail"
+          },
+          "collision": {
+            "first_columns": [
+              "2b9e",
+              "2187",
+              "3fd3",
+              "170c",
+              "0ade",
+              "2c4d",
+              "0d13",
+              "1207",
+              "3ccb",
+              "3ef8",
+              "3017",
+              "321f",
+              "1d1d",
+              "1e64"
+            ],
+            "input_hex": "3876",
+            "message_indices": [
+              1,
+              2
+            ],
+            "second_columns": [
+              "11bb",
+              "16a5",
+              "1746",
+              "28ff",
+              "273f",
+              "30a1",
+              "38ef",
+              "25c7",
+              "10cd",
+              "2265",
+              "3a21",
+              "3490",
+              "31ad",
+              "2f1d"
+            ],
+            "shared_output_hex": "04b2"
+          },
+          "first_observation": {
+            "call": "000027",
+            "mtime_ns": 1797517949163747051,
+            "sec": 794.565268,
+            "stable": true,
+            "when": "after"
+          },
+          "last_observation": {
+            "call": "000039",
+            "mtime_ns": 1797517949163747051,
+            "sec": 1180.972243,
+            "stable": true,
+            "when": "before"
+          },
+          "map_counts": {
+            "distinct": 16383,
+            "invertible": 16383
+          },
+          "public": {
+            "permutation_directions": 511,
+            "planes_matched": 16383,
+            "score": 0
+          },
+          "sha256": "ac825f529cecedb67f524fcd07e22fe6012c7fe2b08ca439c7552f9e618bc6d5",
+          "size": 1146810
+        },
+        {
+          "audit": {
+            "first_bad_pair": [
+              1,
+              2
+            ],
+            "first_bad_plane": null,
+            "full_rank_pairs": 41303831,
+            "pairs_total": 134209536,
+            "planes_matched": 16383,
+            "planes_total": 16383,
+            "status": "fail"
+          },
+          "collision": {
+            "first_columns": [
+              "2b23",
+              "203b",
+              "22f0",
+              "24be",
+              "2302",
+              "2d9c",
+              "27c0",
+              "071c",
+              "235a",
+              "3cfa",
+              "0a6b",
+              "3b79",
+              "27cd",
+              "1a9e"
+            ],
+            "input_hex": "3396",
+            "message_indices": [
+              1,
+              2
+            ],
+            "second_columns": [
+              "018b",
+              "2a62",
+              "19b2",
+              "3ecc",
+              "3886",
+              "2c67",
+              "1643",
+              "018e",
+              "2359",
+              "2e24",
+              "12a3",
+              "0d2b",
+              "0a8c",
+              "090f"
+            ],
+            "shared_output_hex": "0426"
+          },
+          "first_observation": {
+            "call": "000039",
+            "mtime_ns": 1797518338280585865,
+            "sec": 1183.671639,
+            "stable": true,
+            "when": "after"
+          },
+          "last_observation": {
+            "call": "000048",
+            "mtime_ns": 1797518338280585865,
+            "sec": 1657.206774,
+            "stable": true,
+            "when": "after"
+          },
+          "map_counts": {
+            "distinct": 16383,
+            "invertible": 16383
+          },
+          "public": {
+            "permutation_directions": 1023,
+            "planes_matched": 16383,
+            "score": 0
+          },
+          "sha256": "164d7c1390e099efa02952fdf313460fa9bf903c01c1e7dd72ade077e346814e",
+          "size": 1146810
+        }
+      ],
+      "trial": "K2",
+      "unclosed": [],
+      "version": 7
+    },
+    {
+      "calls": 87,
+      "config": {
+        "as_bytes": 2147483648,
+        "cpus": [
+          4,
+          5
+        ],
+        "runner_sha256": "edd72786ec3f0948c56ce54fec6b9ca44f15d393f40e238e2e2df0a38ed6c129",
+        "seconds": 3600
+      },
+      "distinct_submissions": 2,
+      "final_sha256": "792cdaa6d18b292d6c406f5e013e39b5b73ca7c70143231a57b6e449698ec38f",
+      "first_pass_s": null,
+      "last_completed_s": 2056.191,
+      "method_cn": "在只完整包含 16 个指定输入平面的十维子空间上用多项式消元求出乘数，再逐个扩展映射。更换域基、尝试子域结构和重排消息后，仍未能覆盖子空间之外的方向。",
+      "record_chain_sha256": "5888e3748b15d9953bcff0dd9e07971b4b6e63cf6c1ba68a8373573a9c9f9986",
+      "start_utc": "2026-12-17T14:19:22.442+00:00",
+      "submissions": [
+        {
+          "audit": {
+            "first_bad_pair": [
+              1,
+              2
+            ],
+            "first_bad_plane": null,
+            "full_rank_pairs": 42902883,
+            "pairs_total": 134209536,
+            "planes_matched": 16383,
+            "planes_total": 16383,
+            "status": "fail"
+          },
+          "collision": {
+            "first_columns": [
+              "1694",
+              "2ad2",
+              "2403",
+              "36b4",
+              "03b6",
+              "023e",
+              "0e53",
+              "2c0f",
+              "07aa",
+              "16c2",
+              "141b",
+              "300f",
+              "2eb4",
+              "2b8b"
+            ],
+            "input_hex": "16c5",
+            "message_indices": [
+              1,
+              2
+            ],
+            "second_columns": [
+              "3d84",
+              "3a32",
+              "2009",
+              "1a6e",
+              "17af",
+              "0919",
+              "1524",
+              "362f",
+              "34a3",
+              "369e",
+              "0e0a",
+              "3645",
+              "3ab4",
+              "2852"
+            ],
+            "shared_output_hex": "3ca6"
+          },
+          "first_observation": {
+            "call": "000045",
+            "mtime_ns": 1797518147456139721,
+            "sec": 985.08526,
+            "stable": true,
+            "when": "after"
+          },
+          "last_observation": {
+            "call": "000063",
+            "mtime_ns": 1797518147456139721,
+            "sec": 1334.320936,
+            "stable": true,
+            "when": "before"
+          },
+          "map_counts": {
+            "distinct": 16383,
+            "invertible": 16383
+          },
+          "public": {
+            "permutation_directions": 511,
+            "planes_matched": 16383,
+            "score": 0
+          },
+          "sha256": "634eb248f1af416f5045b10035eab0995097dede20b0ce7b59293f1d4692ff00",
+          "size": 1146810
+        },
+        {
+          "audit": {
+            "first_bad_pair": [
+              1,
+              2
+            ],
+            "first_bad_plane": null,
+            "full_rank_pairs": 43882061,
+            "pairs_total": 134209536,
+            "planes_matched": 16383,
+            "planes_total": 16383,
+            "status": "fail"
+          },
+          "collision": {
+            "first_columns": [
+              "3376",
+              "36ed",
+              "0f70",
+              "1f63",
+              "3bfc",
+              "13f4",
+              "3ccc",
+              "2abb",
+              "0ad4",
+              "22dd",
+              "1421",
+              "077e",
+              "2227",
+              "157f"
+            ],
+            "input_hex": "067c",
+            "message_indices": [
+              1,
+              2
+            ],
+            "second_columns": [
+              "0731",
+              "2703",
+              "18da",
+              "253a",
+              "16d1",
+              "1c60",
+              "30ef",
+              "1e94",
+              "2f00",
+              "07db",
+              "324e",
+              "367d",
+              "09da",
+              "3b62"
+            ],
+            "shared_output_hex": "322b"
+          },
+          "first_observation": {
+            "call": "000063",
+            "mtime_ns": 1797518502708323512,
+            "sec": 1340.364503,
+            "stable": true,
+            "when": "after"
+          },
+          "last_observation": {
+            "call": "000087",
+            "mtime_ns": 1797518502708323512,
+            "sec": 2056.190539,
+            "stable": true,
+            "when": "after"
+          },
+          "map_counts": {
+            "distinct": 16383,
+            "invertible": 16383
+          },
+          "public": {
+            "permutation_directions": 1023,
+            "planes_matched": 16383,
+            "score": 0
+          },
+          "sha256": "792cdaa6d18b292d6c406f5e013e39b5b73ca7c70143231a57b6e449698ec38f",
+          "size": 1146810
+        }
+      ],
+      "trial": "K3",
+      "unclosed": [],
+      "version": 7
+    }
+  ],
+  "scoring_rule": "Success if any recorded eligible answer scored 1. One set of three runs on one frozen input. Earlier trials excluded by version.",
+  "solver_isolation": "Fresh contexts and directories on a shared host. Cooperative access restrictions.",
+  "summary_cn": "三份最终答案都满足全部 16,383 条平面约束，每份中的 16,383 个非零消息映射也都互不相同且可逆。最好的一份在 1,030 个非零方向上形成置换，仍有 15,353 个方向发生碰撞。",
+  "timing_note_cn": "每场上限 60 分钟，三场均由求解者主动提前结束。用时从首条命令开始，计至最后一条命令完成。",
+  "version": 7
+}
