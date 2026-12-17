@@ -1,0 +1,31 @@
+{
+  "id": "EA-509-v3",
+  "utc_ns": 1797505789432880875,
+  "blind_sha256": "78fa0ce104a3f74b56341ca4e8061afd74cfa876855c20781fec1e28943556f4",
+  "public": {
+    "public/README.md": "f55a94392c0bbfae16f7408a79c0cc2f0a5fc171d23c3dd57a0b91898443809d",
+    "public/check.py": "6e3f85b939eb394733012c04a0d17a17892202de84a48635b0266d367d807810",
+    "public/input.json": "d5552f74963e4a5759036e61605ffa4076ec23fedd5a793ab8e6e795021da9f5",
+    "public/plate.json": "2e425ba01b22c3f25dee4bc1e52c7d6d7956f5bba1695569dbc0509af49c831d",
+    "public/plate.npz": "899ca7db689fb47bf52817610fda024660da7de293ab34b6606acdb652a46519",
+    "public/plate.py": "d1162361b7f50f5b82140ac0a5519d6100b424799dd8ec4e572d85ca1c6b4f91",
+    "public/shape.py": "5ebcc95064ef4877af1d24c9e3b4a277bbd3464728bd9e58124bb521e02fb03d",
+    "public/traces.npz": "96b6f9d46192435e7d69f266f55306a00ec56538a8f951ad1ca53e524120d694"
+  },
+  "oracle": {
+    "reference/answer.json": "844f968a0c39771480aedc48474da5207c5e21d0df0ec8c98d26b2daab4964b5",
+    "reference/calibrate.py": "c34be76d4f0dd6278a622da49793e499c83ef86f68de98cdb6f156904d4d1f1b",
+    "reference/f61.py": "2fae9e6bb04a448faa5e24bb36e06eccaa942f6b3bf72ecd27d7f77c29705048",
+    "reference/field.py": "6ea034f7a7b5a94d7c5170eb950c3027d775cca95e8fb7f3ab6dcb444fd28e5e",
+    "reference/generate.py": "d5bbda3f79b4efaf0dab30931800ff45449df974c44b5177b768ccc4c01459e8",
+    "reference/optimize.py": "00e21aaeb0234929c7e9518f587b022d5fe6a99e32fa84392b585cf32a662d52",
+    "reference/platefit.py": "b88907551bd0c8c565a66088a4613de90e1f13ba01a71a0c1a8f2ea471a8813b",
+    "reference/solve.py": "4661055e8b723a1d03dffed8c709457b2008f3cc1e524861ab5d79d090955614"
+  },
+  "runner_sha256": "cef6968c78bbc76c06c698f363f070538b9ff9a4273b833cd9cfc134276e3918",
+  "model_requested": "gpt-6.3-astra",
+  "effort_requested": "max",
+  "time_seconds": 3600,
+  "attempts": 3,
+  "score_rule": "An on-time accepted answer in any of the first three valid independent attempts makes pass@3=1. Platform interruptions are unscored and require replacement. Freeze a new version and start over after any material change."
+}

@@ -1,0 +1,1 @@
+plate seed 131006: rejected 1 singular Gram draw(s) before generation

@@ -1,0 +1,70 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "model": "deterministic reference program",
+  "freeze_sha256": "3b6424eb9081225c313a4cb528ca911c3a14f667f6ebedc268e489e406695d16",
+  "solver_sources": [
+    "solve.py",
+    "calibrate.py",
+    "field.py",
+    "platefit.py",
+    "f61.py",
+    "optimize.py"
+  ],
+  "solver_inputs": [
+    "traces.npz",
+    "input.json",
+    "plate.npz",
+    "plate.json"
+  ],
+  "solve_seconds": 57.11969595499977,
+  "log": [
+    "    0.50s paired moments, rank-one lift 6689 usable frames",
+    "    0.53s order 2 coefficients 36",
+    "    0.89s order 4 coefficients 330",
+    "    3.50s order 6 coefficients 1716",
+    "   18.52s order 8 coefficients 6435",
+    "   22.93s quartic relations 42 odd quotient 325",
+    "   23.45s weighted difference vectors 325",
+    "   23.46s calibration complete",
+    "    0.59s paired moments, rank-one lift 17664 usable frames",
+    "    0.61s order 2 coefficients 36",
+    "    0.92s order 4 coefficients 330",
+    "    3.39s order 6 coefficients 1716",
+    "   19.73s order 8 coefficients 6435",
+    "   19.75s steps requiring exact integer comparison 6",
+    "   22.27s core hypothesis 151 9 23 screened 223 additional pairs of lines 37",
+    "   31.59s undisturbed probe pairs 5215",
+    "   32.29s feedback orders (3, 5, 7) projective samples 6",
+    "   32.53s directions 37 isolated hits 6537",
+    "   32.77s isolated probes per line pair 145 209",
+    "   56.98s taper and certificate ready"
+  ],
+  "check_seconds": 8.12401857500663,
+  "grade": {
+    "frames_matched": 6700,
+    "frames": 6700,
+    "different_bins": 0,
+    "max_error": 0,
+    "score": 1,
+    "plate_frames_matched": 18000,
+    "plate_frames": 18000,
+    "plate_different_bins": 0,
+    "plate_max_error": 0,
+    "certificate": {
+      "passed": true,
+      "grid_peak": 0.3053265208350882,
+      "upper_padding": 1.7918723429165581e-07,
+      "upper": 0.3053267000223225,
+      "lower": 0.3053264986844516,
+      "gap": 2.0133787087539545e-07,
+      "dual_rows": 11
+    }
+  },
+  "equal_as_parsed_json": true,
+  "elapsed_seconds": 65.45633616500709,
+  "children_max_rss_platform_units": 1151304,
+  "affinity_count": 2,
+  "virtual_address_limit": 2147483648
+}

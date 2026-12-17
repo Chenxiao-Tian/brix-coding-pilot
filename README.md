@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## Echo Aperture 509 v3 · 相控阵与射频工程 · 2026-12-17
+
+从成对扫频的功率差恢复 26 个阵列单元和 95,416 条延迟路径，再证明同一套幅度设置在 81 种工况与失效组合下接近最优。**GPT-6.3 Astra / max 本地三场有效盲测 0/3 通过，单题实测 pass@3 = 0。** 最佳提交匹配相位板 5,118 / 18,000 帧。Oracle 完整通过，复跑含判题 65.46 秒。
+
+[题目与实测](echo-aperture-509-v3/README.md) · [无答案盲测包](echo-aperture-509-v3/blind/EchoAperture509_v3_Blind.zip) · [Oracle 解法](echo-aperture-509-v3/oracle/SOLUTION.md) · [Oracle 完整包](echo-aperture-509-v3/oracle/EchoAperture509_v3_Oracle.zip) · [中文评测报告](echo-aperture-509-v3/EchoAperture509_v3_Report_CN.pdf)
+
 ## Shuttle-217 v3 · 密码学与秘密共享 · 2026-12-17
 
 用两张各 3,906 格的表覆盖 23,436 条线性查询。**GPT-6.3 Astra / max 本地三场有效盲测 0/3 通过，单题实测 pass@3 = 0。** 另两场中断未计分，补测提示差异见评测记录。两种 Oracle 解法均覆盖全部查询，附容量最优性证明。

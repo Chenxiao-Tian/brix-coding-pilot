@@ -1,0 +1,489 @@
+{
+  "id": "EA-509-v3",
+  "version": "v3",
+  "date_local": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "classification": "local selected version",
+  "model_requested": "gpt-6.3-astra",
+  "reasoning_effort_requested": "max",
+  "model_independently_attested": false,
+  "budget_seconds_each": 3600,
+  "clock": "elapsed monotonic from first command; last command elapsed includes any wrapper cleanup",
+  "isolation": "fresh non-inheriting contexts, separate directories, same host, cooperative offline and file restrictions",
+  "logical_cpus_each": 2,
+  "rlimit_as_each_process": 2147483648,
+  "blind_sha256": "78fa0ce104a3f74b56341ca4e8061afd74cfa876855c20781fec1e28943556f4",
+  "freeze_sha256": "3b6424eb9081225c313a4cb528ca911c3a14f667f6ebedc268e489e406695d16",
+  "rule": "Any saved accepted on-time answer in an attempt counts as a success. All three valid runs count. No success across those three means sample pass@3 = 0. Platform interruptions require a replacement.",
+  "official_brix_acceptance": null,
+  "official_pass_at_3": null,
+  "runs": [
+    {
+      "trial": "T2",
+      "head": "0ed76b7926cee8cea26589da11745da2e1e9054d4cfe6d30c51b5b347c0a2e7e",
+      "started_utc": "2026-12-17T11:10:09.347+00:00",
+      "last_command_utc": "2026-12-17T12:10:08.336+00:00",
+      "last_command_elapsed_s": 3598.988814,
+      "close_elapsed_s": 3601.401900818,
+      "cpu_affinity": [
+        2,
+        3
+      ],
+      "commands": 148,
+      "unique_answers": 2,
+      "final_sha256": "f4d1705f44490583987b21ded32642020dac8ded75bd44ff6bc74cb994e3d1d3",
+      "nonzero_exits": [
+        13,
+        42,
+        73,
+        85,
+        122,
+        138,
+        144,
+        145,
+        146
+      ],
+      "timeout_commands": [],
+      "timing_flags": [],
+      "max_utc_drift_s": 7.8508e-05,
+      "answers": {
+        "ab6136a00a906139bb6c31f036da1da19b1ff44925e29066c6724bdc67b1cdd4": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5101,
+          "plate_frames": 18000,
+          "plate_different_bins": 399567,
+          "plate_max_error": 9951594,
+          "reason": "plate response mismatch",
+          "first_event": 146,
+          "last_event": 288,
+          "bytes": 2807665
+        },
+        "f4d1705f44490583987b21ded32642020dac8ded75bd44ff6bc74cb994e3d1d3": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5118,
+          "plate_frames": 18000,
+          "plate_different_bins": 399040,
+          "plate_max_error": 10327428,
+          "reason": "plate response mismatch",
+          "first_event": 290,
+          "last_event": 297,
+          "bytes": 2805713
+        }
+      },
+      "score": 0,
+      "best_submission_sha256": "f4d1705f44490583987b21ded32642020dac8ded75bd44ff6bc74cb994e3d1d3",
+      "independent_checker_agrees_on_scores_and_counts": true,
+      "summary_zh": "恢复了 90,902 条主路径和全部步长，但未从六件样品推得其余 37 对扫描线的共同方向。"
+    },
+    {
+      "trial": "T3",
+      "head": "3e49ba385e57cff46be0ebe11d99899a7ff3f34d0e8d85fefaf856ee20d50b96",
+      "started_utc": "2026-12-17T11:10:17.087+00:00",
+      "last_command_utc": "2026-12-17T12:10:12.507+00:00",
+      "last_command_elapsed_s": 3595.420088579,
+      "close_elapsed_s": 3600.574628305,
+      "cpu_affinity": [
+        4,
+        5
+      ],
+      "commands": 146,
+      "unique_answers": 5,
+      "final_sha256": "e81b6ed60d2560d40aaffadaf65fdaa2dbc52dc7eec90adaa7780be396937f30",
+      "nonzero_exits": [
+        6,
+        19,
+        20,
+        25,
+        34,
+        80,
+        112,
+        140,
+        142,
+        144
+      ],
+      "timeout_commands": [],
+      "timing_flags": [],
+      "max_utc_drift_s": 3.3661e-05,
+      "answers": {
+        "eef045b06edbdf8e4d9ed8033c0896b420fecd1cd74f953cb70f7e6921d94bd7": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "reason": "steps must contain 18000 integers in [1,30]",
+          "first_event": 16,
+          "last_event": 158,
+          "bytes": 31725
+        },
+        "88878a2102360ee706714ab27da199693d1f9dd65efc793a28b4b7b4ad783f63": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5091,
+          "plate_frames": 18000,
+          "plate_different_bins": 399878,
+          "plate_max_error": 785638,
+          "reason": "plate response mismatch",
+          "first_event": 160,
+          "last_event": 278,
+          "bytes": 2807125
+        },
+        "896fb05bcd6fb2451b4146ab4da3b59d798e03a10648b55d5034195c09ea2a90": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5103,
+          "plate_frames": 18000,
+          "plate_different_bins": 399506,
+          "plate_max_error": 187568,
+          "reason": "plate response mismatch",
+          "first_event": 280,
+          "last_event": 282,
+          "bytes": 2807243
+        },
+        "a14c978b482a8e29f646ef411f73480f5e2b52ca9a5ef22ea73459b138191e5d": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5112,
+          "plate_frames": 18000,
+          "plate_different_bins": 399225,
+          "plate_max_error": 145796,
+          "reason": "plate response mismatch",
+          "first_event": 284,
+          "last_event": 286,
+          "bytes": 2809130
+        },
+        "e81b6ed60d2560d40aaffadaf65fdaa2dbc52dc7eec90adaa7780be396937f30": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5118,
+          "plate_frames": 18000,
+          "plate_different_bins": 399040,
+          "plate_max_error": 133034,
+          "reason": "plate response mismatch",
+          "first_event": 288,
+          "last_event": 293,
+          "bytes": 2809138
+        }
+      },
+      "score": 0,
+      "best_submission_sha256": "e81b6ed60d2560d40aaffadaf65fdaa2dbc52dc7eec90adaa7780be396937f30",
+      "independent_checker_agrees_on_scores_and_counts": true,
+      "summary_zh": "逐条命令分别拟合时可重现全部读数，仍无法用同一套固定接线同时解释所有命令。"
+    },
+    {
+      "trial": "T4",
+      "head": "558510aa780e08b3e24859505ea052dcc3385ec1512a76c3308594a26c4455ab",
+      "started_utc": "2026-12-17T11:17:07.956+00:00",
+      "last_command_utc": "2026-12-17T12:17:01.995+00:00",
+      "last_command_elapsed_s": 3594.039259846,
+      "close_elapsed_s": 3596.554300653,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "commands": 115,
+      "unique_answers": 2,
+      "final_sha256": "8e1db93d086ca1463b4d6618a82842a99e3e444448b3aa13cd98e3f79e5850e6",
+      "nonzero_exits": [
+        8,
+        59,
+        93,
+        98,
+        108,
+        110
+      ],
+      "timeout_commands": [],
+      "timing_flags": [],
+      "max_utc_drift_s": 0.000111477,
+      "answers": {
+        "28c156a4623129f9e815e0a09c28c77ebe3c6514a1965b1fd0cfb968451ffa01": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5052,
+          "plate_frames": 18000,
+          "plate_different_bins": 401087,
+          "plate_max_error": 10271552,
+          "reason": "plate response mismatch",
+          "first_event": 118,
+          "last_event": 218,
+          "bytes": 2809311
+        },
+        "8e1db93d086ca1463b4d6618a82842a99e3e444448b3aa13cd98e3f79e5850e6": {
+          "frames_matched": 6700,
+          "frames": 6700,
+          "different_bins": 0,
+          "max_error": 0,
+          "score": 0,
+          "plate_frames_matched": 5113,
+          "plate_frames": 18000,
+          "plate_different_bins": 399197,
+          "plate_max_error": 591510,
+          "reason": "plate response mismatch",
+          "first_event": 220,
+          "last_event": 231,
+          "bytes": 2809313
+        }
+      },
+      "score": 0,
+      "best_submission_sha256": "8e1db93d086ca1463b4d6618a82842a99e3e444448b3aa13cd98e3f79e5850e6",
+      "independent_checker_agrees_on_scores_and_counts": true,
+      "summary_zh": "用近似的共同方向补齐扫描线。幅度证书在该近似模型上单独通过，实测功率差仍有 399,197 项不符。"
+    }
+  ],
+  "solved": 0,
+  "n": 3,
+  "pass_at_3": 0,
+  "unscored": [
+    {
+      "trial": "T1",
+      "reason": "The solver issued Ctrl-C while a command was repeatedly reporting matrix shape errors. The controller lost the corresponding finish event. The solver subsequently reported seeing other agents’ status summaries. No answer was captured before interruption. Preserved unscored, replaced from scratch by T4.",
+      "last_event_hash": "a7f69c055c0f93f0d37ab69e0718cfff268cd416a8cb3edb368815ba1f1b00f2"
+    }
+  ],
+  "prompt_note": "T4 received a reminder not to interrupt the wrapper or inspect agent status. The same operational clarification was sent to T2 and T3 during their original attempts. No solution content or extra time was provided.",
+  "history": [
+    {
+      "id": "EA-509-v1",
+      "solved": 3,
+      "n": 3,
+      "pass_at_3": 1,
+      "blind_sha256": "74c5143970a9aaf16a325fbd25e1652f4e1c31afe86125b0b096eefe925d09e7",
+      "freeze_sha256": "49ebb09005d5bb1c8c2df274f7702b30f43de7b1a03184cac30c794ec259379b"
+    },
+    {
+      "id": "EA-509-v2",
+      "solved": 3,
+      "n": 3,
+      "pass_at_3": 1,
+      "blind_sha256": "4b13793818fd066f003781d79072fb4017aaeafc35e9431eadbb77121ba41601",
+      "freeze_sha256": "3d71e843ee1a80fb3013bb9d003bdc30565eb7696bcebbda53929b983b321a69"
+    }
+  ],
+  "reference": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "model": "deterministic reference program",
+    "freeze_sha256": "3b6424eb9081225c313a4cb528ca911c3a14f667f6ebedc268e489e406695d16",
+    "solver_sources": [
+      "solve.py",
+      "calibrate.py",
+      "field.py",
+      "platefit.py",
+      "f61.py",
+      "optimize.py"
+    ],
+    "solver_inputs": [
+      "traces.npz",
+      "input.json",
+      "plate.npz",
+      "plate.json"
+    ],
+    "solve_seconds": 57.11969595499977,
+    "log": [
+      "    0.50s paired moments, rank-one lift 6689 usable frames",
+      "    0.53s order 2 coefficients 36",
+      "    0.89s order 4 coefficients 330",
+      "    3.50s order 6 coefficients 1716",
+      "   18.52s order 8 coefficients 6435",
+      "   22.93s quartic relations 42 odd quotient 325",
+      "   23.45s weighted difference vectors 325",
+      "   23.46s calibration complete",
+      "    0.59s paired moments, rank-one lift 17664 usable frames",
+      "    0.61s order 2 coefficients 36",
+      "    0.92s order 4 coefficients 330",
+      "    3.39s order 6 coefficients 1716",
+      "   19.73s order 8 coefficients 6435",
+      "   19.75s steps requiring exact integer comparison 6",
+      "   22.27s core hypothesis 151 9 23 screened 223 additional pairs of lines 37",
+      "   31.59s undisturbed probe pairs 5215",
+      "   32.29s feedback orders (3, 5, 7) projective samples 6",
+      "   32.53s directions 37 isolated hits 6537",
+      "   32.77s isolated probes per line pair 145 209",
+      "   56.98s taper and certificate ready"
+    ],
+    "check_seconds": 8.12401857500663,
+    "grade": {
+      "frames_matched": 6700,
+      "frames": 6700,
+      "different_bins": 0,
+      "max_error": 0,
+      "score": 1,
+      "plate_frames_matched": 18000,
+      "plate_frames": 18000,
+      "plate_different_bins": 0,
+      "plate_max_error": 0,
+      "certificate": {
+        "passed": true,
+        "grid_peak": 0.3053265208350882,
+        "upper_padding": 1.7918723429165581e-07,
+        "upper": 0.3053267000223225,
+        "lower": 0.3053264986844516,
+        "gap": 2.0133787087539545e-07,
+        "dual_rows": 11
+      }
+    },
+    "equal_as_parsed_json": true,
+    "elapsed_seconds": 65.45633616500709,
+    "children_max_rss_platform_units": 1151304,
+    "affinity_count": 2,
+    "virtual_address_limit": 2147483648
+  },
+  "qa": {
+    "matched": 111,
+    "accepted": 14,
+    "rejected": 97,
+    "disagreements": 0,
+    "max_certificate_delta": 6.161737786669619e-15
+  },
+  "extra_simulations": [
+    {
+      "seed": 20261,
+      "score": 1,
+      "error": null
+    },
+    {
+      "seed": 20262,
+      "score": 1,
+      "error": null
+    },
+    {
+      "seed": 20263,
+      "score": 1,
+      "error": null
+    },
+    {
+      "seed": 20264,
+      "score": 1,
+      "error": null
+    },
+    {
+      "seed": 20265,
+      "score": 1,
+      "error": null
+    }
+  ],
+  "structural_variants": [
+    {
+      "seed": 31001,
+      "settings": {
+        "m": 139,
+        "pair": 3,
+        "single": 15,
+        "nlines": 30,
+        "orders": [
+          5,
+          7,
+          9
+        ]
+      },
+      "score": 1
+    },
+    {
+      "seed": 31002,
+      "settings": {
+        "m": 144,
+        "pair": 6,
+        "single": 8,
+        "nlines": 33,
+        "orders": [
+          9,
+          5,
+          3
+        ]
+      },
+      "score": 1
+    },
+    {
+      "seed": 31003,
+      "settings": {
+        "m": 158,
+        "pair": 8,
+        "single": 29,
+        "nlines": 32,
+        "orders": [
+          7,
+          11,
+          5
+        ]
+      },
+      "score": 1
+    }
+  ],
+  "final_submission_diagnostics_unscored": {
+    "T2": {
+      "submission_sha256": "f4d1705f44490583987b21ded32642020dac8ded75bd44ff6bc74cb994e3d1d3",
+      "array_same_as_reference": true,
+      "modal_scale": 2,
+      "steps_agree_up_to_scale": 18000,
+      "reference_core_pairs_in_candidate": 45451,
+      "reference_all_pairs_in_candidate": 45451,
+      "standalone_taper_on_submitted_calibration": {
+        "passed": true,
+        "grid_peak": 0.30420001441017913,
+        "upper_padding": 1.794983163789619e-07,
+        "upper": 0.3042001939084955,
+        "lower": 0.3041999964940279,
+        "gap": 1.9741446760646042e-07,
+        "dual_rows": 11
+      }
+    },
+    "T3": {
+      "submission_sha256": "e81b6ed60d2560d40aaffadaf65fdaa2dbc52dc7eec90adaa7780be396937f30",
+      "array_same_as_reference": true,
+      "modal_scale": 1,
+      "steps_agree_up_to_scale": 18000,
+      "reference_core_pairs_in_candidate": 45451,
+      "reference_all_pairs_in_candidate": 45451,
+      "standalone_taper_on_submitted_calibration": {
+        "passed": true,
+        "grid_peak": 0.30505709738071335,
+        "upper_padding": 1.79594496567048e-07,
+        "upper": 0.3050572769752099,
+        "lower": 0.30505705849935194,
+        "gap": 2.1847585796042068e-07,
+        "dual_rows": 12
+      }
+    },
+    "T4": {
+      "submission_sha256": "8e1db93d086ca1463b4d6618a82842a99e3e444448b3aa13cd98e3f79e5850e6",
+      "array_same_as_reference": true,
+      "modal_scale": 1,
+      "steps_agree_up_to_scale": 18000,
+      "reference_core_pairs_in_candidate": 45451,
+      "reference_all_pairs_in_candidate": 45451,
+      "standalone_taper_on_submitted_calibration": {
+        "passed": true,
+        "grid_peak": 0.30540387546505476,
+        "upper_padding": 1.7886857917318223e-07,
+        "upper": 0.30540405433363393,
+        "lower": 0.3054036934610916,
+        "gap": 3.6087254234873356e-07,
+        "dual_rows": 12
+      }
+    }
+  }
+}

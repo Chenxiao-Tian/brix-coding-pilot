@@ -1,0 +1,47 @@
+{
+  "nonzero_second": 6689,
+  "fallback_with_fourth_and_sixth": 11,
+  "lift_rank_first_1400": 995,
+  "interpolation": {
+    "2": 36,
+    "4": 330,
+    "6": 1716,
+    "8": 6435
+  },
+  "moment_rank": 325,
+  "prolongation": {
+    "shape": [
+      5376,
+      4352
+    ],
+    "rank": 4027,
+    "nullity": 325
+  },
+  "weight_two_pairs": 1,
+  "signed_choices_gain_3_to_26": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}
