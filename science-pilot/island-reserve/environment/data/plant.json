@@ -1,0 +1,351 @@
+{
+  "nodes": [
+    {
+      "id": "b384",
+      "parent": "b167",
+      "net": 1,
+      "priority": 1,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b257",
+      "parent": "b135",
+      "net": 6,
+      "priority": 1,
+      "fuel": 4,
+      "weight": 3
+    },
+    {
+      "id": "b682",
+      "parent": "b586",
+      "net": 5,
+      "priority": 2,
+      "fuel": 3,
+      "weight": 2
+    },
+    {
+      "id": "b418",
+      "parent": "b921",
+      "net": 4,
+      "priority": 1,
+      "fuel": 7,
+      "weight": 0
+    },
+    {
+      "id": "b285",
+      "parent": "b384",
+      "net": 6,
+      "priority": 1,
+      "fuel": 5,
+      "weight": 4
+    },
+    {
+      "id": "b528",
+      "parent": "b106",
+      "net": 3,
+      "priority": 1,
+      "fuel": 7,
+      "weight": 0
+    },
+    {
+      "id": "b768",
+      "parent": "b643",
+      "net": 1,
+      "priority": 1,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b479",
+      "parent": "b821",
+      "net": 0,
+      "priority": 3,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b321",
+      "parent": "b647",
+      "net": 3,
+      "priority": 1,
+      "fuel": 6,
+      "weight": 0
+    },
+    {
+      "id": "b106",
+      "parent": "b821",
+      "net": -1,
+      "priority": 2,
+      "fuel": 3,
+      "weight": 0
+    },
+    {
+      "id": "b938",
+      "parent": "b186",
+      "net": 2,
+      "priority": 2,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b914",
+      "parent": "b122",
+      "net": 1,
+      "priority": 1,
+      "fuel": 4,
+      "weight": 0
+    },
+    {
+      "id": "b109",
+      "parent": "b368",
+      "net": 4,
+      "priority": 3,
+      "fuel": 4,
+      "weight": 5
+    },
+    {
+      "id": "b881",
+      "parent": "b254",
+      "net": 3,
+      "priority": 1,
+      "fuel": 3,
+      "weight": 0
+    },
+    {
+      "id": "b921",
+      "parent": "b807",
+      "net": 2,
+      "priority": 3,
+      "fuel": 4,
+      "weight": 0
+    },
+    {
+      "id": "b647",
+      "parent": "b196",
+      "net": 0,
+      "priority": 1,
+      "fuel": 6,
+      "weight": 0
+    },
+    {
+      "id": "b784",
+      "parent": "b528",
+      "net": 1,
+      "priority": 3,
+      "fuel": 4,
+      "weight": 0
+    },
+    {
+      "id": "b610",
+      "parent": "b643",
+      "net": -1,
+      "priority": 1,
+      "fuel": 3,
+      "weight": 0
+    },
+    {
+      "id": "b196",
+      "parent": "b821",
+      "net": 0,
+      "priority": 3,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b471",
+      "parent": "b768",
+      "net": 4,
+      "priority": 1,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b801",
+      "parent": "b845",
+      "net": 4,
+      "priority": 2,
+      "fuel": 3,
+      "weight": 5
+    },
+    {
+      "id": "b807",
+      "parent": "b643",
+      "net": 4,
+      "priority": 3,
+      "fuel": 4,
+      "weight": 0
+    },
+    {
+      "id": "b821",
+      "parent": "b468",
+      "net": 4,
+      "priority": 1,
+      "fuel": 3,
+      "weight": 0
+    },
+    {
+      "id": "b135",
+      "parent": "b542",
+      "net": -1,
+      "priority": 1,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b942",
+      "parent": "b938",
+      "net": 5,
+      "priority": 1,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b586",
+      "parent": "b270",
+      "net": 0,
+      "priority": 3,
+      "fuel": 5,
+      "weight": 0
+    },
+    {
+      "id": "b845",
+      "parent": "b471",
+      "net": 5,
+      "priority": 2,
+      "fuel": 4,
+      "weight": 0
+    },
+    {
+      "id": "b677",
+      "parent": "b881",
+      "net": 1,
+      "priority": 2,
+      "fuel": 6,
+      "weight": 0
+    },
+    {
+      "id": "b167",
+      "parent": "b881",
+      "net": 3,
+      "priority": 2,
+      "fuel": 7,
+      "weight": 0
+    },
+    {
+      "id": "b453",
+      "parent": "b914",
+      "net": 3,
+      "priority": 2,
+      "fuel": 7,
+      "weight": 5
+    },
+    {
+      "id": "b542",
+      "parent": "b881",
+      "net": 3,
+      "priority": 2,
+      "fuel": 7,
+      "weight": 0
+    },
+    {
+      "id": "b622",
+      "parent": "b418",
+      "net": 5,
+      "priority": 2,
+      "fuel": 4,
+      "weight": 1
+    },
+    {
+      "id": "b575",
+      "parent": "b321",
+      "net": 4,
+      "priority": 1,
+      "fuel": 3,
+      "weight": 2
+    },
+    {
+      "id": "b799",
+      "parent": "b938",
+      "net": 2,
+      "priority": 2,
+      "fuel": 3,
+      "weight": 0
+    },
+    {
+      "id": "b862",
+      "parent": "b784",
+      "net": 5,
+      "priority": 1,
+      "fuel": 6,
+      "weight": 5
+    },
+    {
+      "id": "b122",
+      "parent": "b479",
+      "net": -2,
+      "priority": 2,
+      "fuel": 7,
+      "weight": 0
+    },
+    {
+      "id": "b270",
+      "parent": "b610",
+      "net": 0,
+      "priority": 2,
+      "fuel": 7,
+      "weight": 0
+    },
+    {
+      "id": "b254",
+      "parent": "b942",
+      "net": 5,
+      "priority": 3,
+      "fuel": 4,
+      "weight": 0
+    },
+    {
+      "id": "b468",
+      "parent": "b938",
+      "net": -2,
+      "priority": 1,
+      "fuel": 4,
+      "weight": 0
+    },
+    {
+      "id": "b368",
+      "parent": "b677",
+      "net": 4,
+      "priority": 3,
+      "fuel": 3,
+      "weight": 0
+    },
+    {
+      "id": "b186",
+      "parent": null,
+      "net": 3,
+      "priority": 1,
+      "fuel": 3,
+      "weight": 0
+    },
+    {
+      "id": "b643",
+      "parent": "b799",
+      "net": 2,
+      "priority": 3,
+      "fuel": 7,
+      "weight": 0
+    }
+  ],
+  "power": 3,
+  "capacity": 5,
+  "initial": 3,
+  "reserve": 2,
+  "budget": 8,
+  "min_on": 2,
+  "min_off": 2,
+  "start": 5,
+  "wear": 1,
+  "risk": 3,
+  "tail": 9
+}

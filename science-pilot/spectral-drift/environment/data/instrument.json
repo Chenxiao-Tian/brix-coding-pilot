@@ -1,0 +1,17 @@
+{
+  "center_nm": 542.5,
+  "scale_nm": 39.0,
+  "center_c": 19.75,
+  "scale_c": 3.0,
+  "night_sd_pm": 1.25,
+  "exposure_cov_pm2": [
+    [
+      1.69,
+      -0.572
+    ],
+    [
+      -0.572,
+      0.64
+    ]
+  ]
+}
