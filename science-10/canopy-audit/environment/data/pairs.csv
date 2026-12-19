@@ -1,0 +1,13 @@
+pair,district,treated,weight,gap,offset_min
+U12,ridge,B,96,-3,330
+FG32,ridge,A,112,-1,330
+PP20,delta,B,252,-4,-240
+U4,delta,A,113,-3,-240
+L2,ridge,A,223,-7,330
+L19,delta,B,135,4,-240
+KJ11,delta,A,158,1,-240
+T8,delta,B,116,6,-240
+RX17,delta,A,206,5,-240
+Z15,ridge,B,213,-3,330
+CW7,ridge,A,91,5,330
+T11,ridge,B,190,-2,330

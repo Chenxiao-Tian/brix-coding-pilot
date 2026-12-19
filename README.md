@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## 科研计算十题合集 · 2026 年 12 月 19 日
+
+[十题目录与公开数据](science-10/) · [下载十题 ZIP](https://github.com/Chenxiao-Tian/brix-coding-pilot/raw/refs/heads/main/science-10/Brix_Science_10_Questions.zip) · [英文题册](science-10/Brix_Science_10_EN.pdf) · [第四批中文质检报告](science-10/Brix_Batch4_Validation_Public_CN.pdf)
+
+第四批新增拉索加载、光学相位屏反演和铁路连通性三题。GPT-6.3 Astra Max 与 GPT-6.2 Astra Max 每题各独立作答 3 次，第四批通过 18/18 场，第三、四批合计通过 36/36 场。以上为本地替代测试，未使用 Neon 和 Opus 5.5 的原生工具。
+
 ## Tessera 14 v7 · 密码学与一次性认证标签 · 2026-12-17
 
 给定 16,383 对没有标注点对应关系的平面，构造一组两两独立的标签映射。**GPT-6.3 Astra / max 本地盲测 0/3 通过，单题实测 pass@3 = 0。** Oracle 含编译和判题用时 15.28 秒，独立复核全部 134,209,536 个消息对。
