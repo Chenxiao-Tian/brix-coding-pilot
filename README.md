@@ -1,5 +1,11 @@
 # Brix Coding Pilot
 
+## 药物发现 01 · 卡马西平共晶的取样稳定性 · 2026 年 12 月 21 日
+
+三种共晶、两次常规取样。分析组还能否多取 5.00 mL 留作复测？这道公开样题提供论文数据、试验条件和可逐项核对的 JSON 参考结果。
+
+[样题与出处](drug-discovery/cbz-cocrystal/) · [盲测 ZIP](https://github.com/Chenxiao-Tian/brix-coding-pilot/raw/refs/heads/main/drug-discovery/cbz-cocrystal/CBZ_Blind.zip) · [盲测纯文本](drug-discovery/cbz-cocrystal/CBZ_Blind.txt) · [含答案审阅稿](https://github.com/Chenxiao-Tian/brix-coding-pilot/raw/refs/heads/main/drug-discovery/cbz-cocrystal/CBZ_Review.zip)
+
 ## 科研计算十题合集 · 2026 年 12 月 19 日
 
 [十题目录与公开数据](science-10/) · [下载十题 ZIP](https://github.com/Chenxiao-Tian/brix-coding-pilot/raw/refs/heads/main/science-10/Brix_Science_10_Questions.zip) · [英文题册](science-10/Brix_Science_10_EN.pdf) · [第四批中文质检报告](science-10/Brix_Batch4_Validation_Public_CN.pdf)
